@@ -97,8 +97,9 @@ button:focus-visible{outline:2px solid #ffe27a;outline-offset:2px}
 .meta .tm{color:var(--ink);font-weight:600}
 .zp{border:0;padding:0;min-height:0;font-size:12px;color:var(--sky);background:none;border-radius:0}
 .zp:hover{text-decoration:underline}
-.sl{display:inline-flex;gap:3px}
-.sl b{font-size:11px;font-weight:700;width:17px;height:17px;display:inline-grid;place-items:center;border-radius:4px;background:#1f3b5a;color:#d9e8f6}
+.sl{display:inline-flex;flex-wrap:wrap;gap:4px}
+.sl b{font-size:11px;font-weight:500;display:inline-flex;align-items:center;gap:5px;height:19px;padding:0 7px 0 0;border-radius:4px;background:#1f3b5a;color:#d9e8f6;white-space:nowrap}
+.sl b em{font-style:normal;font-weight:700;height:100%;padding:0 5px;display:inline-grid;place-items:center;border-radius:4px 0 0 4px;background:#2b5279}
 .new{font-size:11px;font-weight:700;color:#06121f;background:var(--pink);border-radius:4px;padding:0 5px}
 .ttl{display:block;font-weight:600;font-size:15.5px;line-height:1.35;margin:4px 0 3px;text-decoration:none}
 a.ttl:hover{text-decoration:underline}
@@ -267,7 +268,7 @@ function drawList(){
  $('fc').textContent=`${L.length} i ${WIN===24?'24 t':'7 døgn'}`;
  $('zf').classList.toggle('on',!!FZ);$('zf').textContent=FZ?Z[FZ][0]+' ✕':'';
  $('list').innerHTML=L.length?L.map(e=>{const z=Z[e.zone];const u=/^https:\/\//.test(e.url||'');const isNew=SEEN&&Date.parse(e.tilfoejet||e.ts)>SEEN;
-  return`<li><div class="meta"><span class="tm num">${esc(age(e)<24?clock(e.ts):day(e.ts))}</span><span>${esc(rel(e.ts))}</span>${z?`<button class="zp" data-z="${esc(e.zone)}">${esc(z[0])}</button>`:''}${(e.scen||[]).length?`<span class="sl">${e.scen.map(x=>`<b>${esc(x)}</b>`).join('')}</span>`:''}${isNew?'<span class="new">NY</span>':''}</div>`
+  return`<li><div class="meta"><span class="tm num">${esc(age(e)<24?clock(e.ts):day(e.ts))}</span><span>${esc(rel(e.ts))}</span>${z?`<button class="zp" data-z="${esc(e.zone)}">${esc(z[0])}</button>`:''}${(e.scen||[]).length?`<span class="sl">${e.scen.map(x=>{const c=SC.find(y=>y[0]===x);return`<b><em>${esc(x)}</em>${c?esc(c[1]):''}</b>`}).join('')}</span>`:''}${isNew?'<span class="new">NY</span>':''}</div>`
   +(u?`<a class="ttl" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titel)}</a>`:`<span class="ttl">${esc(e.titel)}</span>`)
   +(e.resume?`<p class="res">${esc(e.resume.length>220?e.resume.slice(0,217)+'…':e.resume)}</p>`:'')+`<div class="src">${esc(e.kilde||'')}${e.sikkerhed==='bekræftet'?' · bekræftet':''}</div>`+also(e)+`</li>`}).join('')
   :`<li class="empty">${EV.length?'Ingen hændelser med dette filter.':'Ingen hændelser endnu.'}</li>`;
