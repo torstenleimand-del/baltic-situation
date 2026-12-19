@@ -53,6 +53,17 @@ svg#map{display:block;width:100%;height:auto}
 @keyframes rg{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(2.1)}}
 .z.sel .bub{stroke:#ffe27a;stroke-width:3}
 .z.sel .lab{fill:#ffe27a}
+.z .bub,.z .dot{transition:transform .15s;transform-box:fill-box;transform-origin:center}
+.z:hover .bub,.z:hover .dot{transform:scale(1.15)}
+.z:hover .lab{fill:#fff;text-decoration:underline}
+#map.has .z:not(.sel){opacity:.4}
+.hint{position:absolute;left:12px;top:12px;display:flex;align-items:center;gap:8px;background:rgba(6,18,31,.85);border:1px solid var(--line);border-radius:20px;padding:6px 12px 6px 10px;font-size:13px;color:var(--ink);pointer-events:none;transition:opacity .3s}
+.hint i{width:18px;height:18px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px rgba(255,92,138,.25);flex:none}
+.hint.off{opacity:0}
+.zinfo{display:none;align-items:center;gap:10px;padding:10px 16px;background:#ffe27a;color:#06121f;font-size:14px;font-weight:600}
+.zinfo.on{display:flex}
+.zinfo span{margin-right:auto}
+.zinfo button{color:#06121f;border-color:#06121f;min-height:32px;font-size:13px}
 .z:focus-visible{outline:none}.z:focus-visible .lab{fill:#ffe27a}
 .mlegend{position:absolute;left:12px;bottom:10px;display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
 .mlegend span{display:inline-flex;align-items:center;gap:6px}
@@ -141,8 +152,10 @@ footer a{color:var(--mut)}
  <div id="left">
   <div class="mapcol">
    <svg id="map" viewBox="0 0 1000 620" role="img" aria-label="Kort over Østersøen. Bobler viser antal hændelser pr. område."></svg>
+   <div class="hint" id="hint"><i></i>Tryk på en boble for at se nyhederne derfra</div>
    <div class="mlegend"><span><i style="background:var(--pink)"></i>Seneste 24 t</span><span><i style="background:var(--sky)"></i>2–7 døgn</span><span><i style="background:var(--amber);height:3px;border-radius:2px"></i>Skyggeflådens rute</span></div>
   </div>
+  <div class="zinfo" id="zinfo"><span id="zt"></span><button id="zgo">Vis nyheder ↓</button><button id="zx">Ryd ✕</button></div>
   <div class="act">
    <div class="acth"><span>Aktivitet pr. time · 48 t</span><span id="peak"></span></div>
    <div class="bars" id="bars"></div>
@@ -222,7 +235,8 @@ function drawMap(){
   s+=`<g class="z ${cls} ${FZ===k?'sel':''}" data-z="${k}" tabindex="0" role="button" aria-label="${n}: ${h} hændelser 24 t, ${w} på 7 døgn"><circle class="hit" cx="${x}" cy="${y}" r="${Math.max(r,20)}"/>`
    +(show?`${h?`<circle class="ring" cx="${x}" cy="${y}" r="${r}"/>`:''}<circle class="bub" cx="${x}" cy="${y}" r="${r}"/><text class="cnt num" x="${x}" y="${y}">${WIN===24&&h?h:w}</text>`:`<circle class="dot" cx="${x}" cy="${y}" r="4"/>`)
    +`<text class="lab" x="${lx}" y="${y+4}" text-anchor="${an}">${n}</text></g>`}
- $('map').innerHTML=s;
+ $('map').innerHTML=s;$('map').classList.toggle('has',!!FZ);
+ const L=FZ?EV.filter(e=>e.zone===FZ&&ok(e)).length:0;$('zinfo').classList.toggle('on',!!FZ);if(FZ)$('zt').textContent=`${Z[FZ][0]}: ${L} hændelse${L===1?'':'r'} i ${WIN===24?'24 t':'7 døgn'}`;
  $('kz').textContent=Object.keys(c24).length;
 }
 
@@ -262,7 +276,11 @@ function drawInd(){
 function drawUpd(){const o=META.opdateret;if(!o)return;const r=rel(o);$('upd').textContent=`Opdateret ${r==='lige nu'?r:r+' siden'} · kl. ${clock(o)}`}
 function drawAll(){drawMap();drawBars();drawList();drawScen();drawInd();drawUpd();document.querySelectorAll('#win button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===WIN))}
 
-const setZ=z=>{FZ=FZ===z?null:z;drawAll()};
+const setZ=z=>{FZ=FZ===z?null:z;drawAll();try{localStorage.setItem('hinted',1)}catch(e){}$('hint').classList.add('off');
+ if(FZ&&innerWidth<=980)document.querySelector('.feed').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})};
+try{if(localStorage.getItem('hinted'))$('hint').classList.add('off')}catch(e){}
+$('zgo').addEventListener('click',()=>document.querySelector('.feed').scrollIntoView({behavior:'smooth',block:'start'}));
+$('zx').addEventListener('click',()=>{FZ=null;drawAll()});
 const setS=s=>{FS=s&&FS!==s?s:null;drawAll()};
 $('map').addEventListener('click',e=>{const g=e.target.closest('.z');g&&setZ(g.dataset.z)});
 $('map').addEventListener('keydown',e=>{const g=e.target.closest('.z');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setZ(g.dataset.z)}});
