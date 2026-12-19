@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T09:40:58.039Z",
+ "opdateret": "2026-12-19T09:47:22.021Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -7,7 +7,9 @@
   "TV2 Bornholm",
   "LRT English",
   "SVT Nyheter",
-  "Militær kilde"
+  "Militær kilde",
+  "Analyse",
+  "NAVTEX"
  ],
  "note": "1 nye hændelser",
  "events": [
@@ -547,6 +549,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.643Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261218-litauen-varsler-militærøvelse-i-område-eyd18-til-2",
+   "ts": "2026-12-18T12:35:00.000Z",
+   "titel": "Litauen varsler militærøvelse i område EYD-18 til 27. dec.",
+   "resume": "SOUTH-EASTERN BALTIC  LITHUANIAN COAST – MILITARY EXERCISES  MILITARY EXERCISES 27 DEC 0800–1400 UTC  IN AREA EYD-18, CENTERED  IN 55-29.6N 020-51.0E.  AREA TEMPORARILY DANGEROUS TO SHIPPING.  WIDE BERTH REQUESTED.  CANCEL THIS MSG 271500 UTC DEC 26.",
+   "kilde": "Navigationsvarsel LITHUANIAN NAV WARN 098/26",
+   "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#LITHUANIAN%20NAV%20WARN%20098%2F26",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "NAVTEX",
+   "tilfoejet": "2026-12-19T09:47:22.014Z",
+   "type": "data",
    "ogsaa": []
   },
   {
