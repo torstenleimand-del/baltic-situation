@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-19T14:47:06.243Z",
+ "opdateret": "2026-12-19T15:02:40.522Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -16,6 +15,21 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261219-putins-military-manoeuvres-raise-alarm-over-natos-",
+   "ts": "2026-12-19T14:56:09.000Z",
+   "titel": "Putin’s military manoeuvres raise alarm over NATO’s vulnerable Suwałki corridor",
+   "resume": "",
+   "kilde": "London Business News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2M4X3RKbHg3ZXhRRnhzOTZoUkFueXlTLWVjRFRadmdkTFgwRjJEdmdGLW9fMHAtQXY4SUNJd2paS0R3SHJxdjA4VU9QQklTZ2lWU0VwY1JvWHVZQVlBOFhKcUdEaDJWN1o2YWFIWlRyNGVleXFMazhvN0wtX1lqWV92SnVmLWtlSHBaOC1QOFJSSTRHbVhQSWJtUWJCUl9xS1JpSUkxWGRlMGVZUzF3?oc=5",
+   "zone": "suwalki",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T15:02:40.512Z",
+   "ogsaa": []
+  },
   {
    "id": "20261219-russia-is-flying-mystery-cargo-into-kaliningradand",
    "ts": "2026-12-19T14:35:27.000Z",
