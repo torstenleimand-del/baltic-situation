@@ -1,18 +1,18 @@
 {
- "opdateret": "2026-12-19T14:32:10.433Z",
+ "opdateret": "2026-12-19T14:39:02.819Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "LRT English",
+  "ERR News",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261219-kamertonmissilen-rysslands-nya-trumfkort-i-arktis-",
@@ -524,7 +524,22 @@
    "zone": "bornholm",
    "id": "20261218-dk-se-jagerfly",
    "via": "Claude",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261219-danske-og-svenske-kampfly-har-trænet-sammen-omkrin",
+     "ts": "2026-12-19T14:25:00.000Z",
+     "titel": "Danske og svenske kampfly har trænet sammen omkring Bornholm",
+     "resume": "Danske og svenske kampfly har tidligere på ugen gennemført en fælles militærøvelse i luftrummet omkring Bornholm. Det oplyser Forsvaret i en pressemeddelelse. Her trænede danske F-35 og svenske Gripen-fly blandt andet i at rykke ud og identificere et ukendt fly på radaren. Et dansk Challenger-fly spillede rollen som det ukendte fly. Udbygger samarbejdet Som en del af øvelsen landede de danske kamp",
+     "kilde": "TV2 Bornholm",
+     "url": "https://www.tv2bornholm.dk/bornholm/danske-og-svenske-kampfly-har-traenet-sammen-omkring-bornholm-ec778",
+     "zone": "bornholm",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "TV2 Bornholm",
+     "tilfoejet": "2026-12-19T14:39:02.809Z"
+    }
+   ]
   },
   {
    "ind": "i1",
