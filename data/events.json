@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T18:02:39.299Z",
+ "opdateret": "2026-12-19T18:17:35.682Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,38 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261219-poland-questions-russias-airlift-capacity-in-kalin",
+   "ts": "2026-12-19T18:03:00.000Z",
+   "titel": "Poland Questions Russia's Airlift Capacity in Kaliningrad",
+   "resume": "",
+   "kilde": "BeritaJejaring.co.id",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85ejIzZmNkbWszRUV3YVZFYmRrYkdsRVB6LVBOMW55UWVFTlpqTGhxN2N4MzRBQkgzOEgtNEVIakxTUURuZW9fTWdLR09OdTB0azQxaXF4S2VZemFfMU1hUjdBSzJYWTN2MVVXYXJrYlhuN2M?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T18:17:35.672Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261219-russian-airlifts-expose-supply-limits-in-kaliningr",
+   "ts": "2026-12-19T17:58:00.000Z",
+   "titel": "Russian Airlifts Expose Supply Limits in Kaliningrad",
+   "resume": "",
+   "kilde": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NOF9FQVN5VjVMbWZqSjJKRV82dWdmR2g3cjkzbnZSZjVDdEdxVDJYelNXeThzOVZ5VU9kU2hrMmRFbXpWaHBQbDBvS1hibV9ZaDNvMnphZ1pzWF8xNlZxLVJoMEF5ZVJFY2pVeTllMVBGMWVtNFEwYjN3?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T18:17:35.672Z",
+   "ogsaa": []
+  },
   {
    "id": "20261219-russia-defends-kaliningrad-buildup-with-nato-block",
    "ts": "2026-12-19T17:52:00.000Z",
