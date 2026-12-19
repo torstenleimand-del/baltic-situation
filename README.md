@@ -39,3 +39,8 @@ Nøglen (fine-grained token) må kun have adgang til dette repository med **Acti
 | Request body | `{"ref":"main"}` |
 
 Svar **204** betyder, at det virker. 401 = forkert nøgle, 403 = mangler Actions-rettighed, 404 = forkert URL eller repository, 422 = forkert body.
+
+## Skyggeflåden (AIS)
+`scripts/ais.mjs` henter skibspositioner og krydstjekker dem mod OpenSanctions' maritime liste (sanktionerede og mistænkte skyggeflåde-skibe, opdateres dagligt, CC BY-NC 4.0).
+Uden nøgle bruges Digitraffic (Finland), der dækker den nordlige Østersø og Den Finske Bugt.
+Hele Østersøen inkl. Bornholm: opret en gratis nøgle på aisstream.io og gem den som repository secret `AISSTREAM_KEY` (Settings → Secrets and variables → Actions).
