@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T13:15:00.811Z",
+ "opdateret": "2026-12-19T13:18:56.700Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -11,7 +11,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "4 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261219-kamertonmissilen-rysslands-nya-trumfkort-i-arktis-",
@@ -41,6 +41,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T09:40:58.024Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261219-grukopplad-soldat-rekryterade-legosoldater-i-öster",
+   "ts": "2026-12-19T08:38:31.000Z",
+   "titel": "GRU-kopplad soldat rekryterade legosoldater i Östersjön",
+   "resume": "",
+   "kilde": "TV4 Nyheterna",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORF8tTFFIaS11LXduUUlmWWdSWWhDRmNXX1lCdXFPSkZjaUNHa1ZTX3NXZDltR2pFUVBnMWZpYUFvdFAzRzU0c3hLcXJ2YjNtSk4ta2I2elhqRktQU2dOQ0N4SEdNRk9YUUtUZUFuZ28ydXI4aDk0VEtyeXdleWZlUGZQM2VYY3pJd1gtbzB0WGdRVnN2em52eGRnNW5kclYzUDg0MnN2NlBMT3RLdDZMS3FkZ1RGVDI1LXc?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T13:18:56.689Z",
    "ogsaa": []
   },
   {
