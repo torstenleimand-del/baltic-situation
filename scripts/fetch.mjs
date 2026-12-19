@@ -1,6 +1,7 @@
 // Henter nyheder fra Google News RSS, GDELT og direkte RSS, sorterer dem efter
 // områder og indikatorer og skriver data/events.json. Kræver Node 20+, ingen pakker.
 import fs from 'node:fs';
+import { cluster, flatten } from './cluster.mjs';
 import { GOOGLE_NEWS, GN_QUERIES, GDELT_QUERY, RSS, ZONES, INDICATORS, GLOBAL_OK, NOISE, SECURITY, KEEP_DAYS } from './config.mjs';
 
 const OUT = new URL('../data/events.json', import.meta.url);
@@ -97,7 +98,7 @@ async function main() {
   const now = Date.now(), cutoff = now - KEEP_DAYS * 864e5;
 
   const seen = new Map();
-  for (const e of old.events || []) seen.set(norm(e.titel), e);
+  for (const e of flatten(old.events || [])) seen.set(norm(e.titel), e);
   let added = 0;
   for (const raw of fetched) {
     const t = Date.parse(raw.ts); if (!(t > now - 864e5 * 2) || t > now + 36e5) continue; // kun friske
@@ -109,8 +110,8 @@ async function main() {
   }
   // Manuelle hændelser (data/manual.json) vinder altid og slettes ikke automatisk.
   for (const m of manual) seen.set(norm(m.titel), { sikkerhed: 'bekræftet', ...m });
-  const events = [...seen.values()]
-    .filter(e => e.sikkerhed === 'bekræftet' || Date.parse(e.ts) >= cutoff)
+  // Samme historie på flere sprog/medier -> én hændelse med de øvrige under `ogsaa`.
+  const events = cluster([...seen.values()].filter(e => e.sikkerhed === 'bekræftet' || Date.parse(e.ts) >= cutoff))
     .sort((a, b) => Date.parse(b.ts) - Date.parse(a.ts));
   const kilder = [...new Set(fetched.map(e => e.via))];
   fs.writeFileSync(OUT, JSON.stringify({ opdateret: new Date().toISOString(), kilder, note: `${added} nye hændelser`, events }, null, 1));

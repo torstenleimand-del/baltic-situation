@@ -104,6 +104,9 @@ button:focus-visible{outline:2px solid #ffe27a;outline-offset:2px}
 a.ttl:hover{text-decoration:underline}
 .res{font-size:14px;color:#b9cde0;margin:0 0 3px}
 .src{font-size:12px;color:var(--dim)}
+.also{margin-top:6px;font-size:12px}.also summary{cursor:pointer;color:var(--sky,#7dd3fc);list-style:none;display:inline-block;padding:2px 8px;border:1px solid currentColor;border-radius:99px;opacity:.85}
+.also summary::-webkit-details-marker{display:none}.also[open] summary{opacity:1}
+.also ul{margin:6px 0 0;padding:0 0 0 14px;color:var(--dim)}#list .also li{margin:3px 0;list-style:disc;border:0;padding:0}.also a{color:inherit}.also i{opacity:.7;font-style:normal}
 .empty{color:var(--mut);padding:24px 0;font-size:15px}
 
 .lower{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);border-bottom:1px solid var(--line)}
@@ -250,6 +253,8 @@ function drawBars(){
  $('k24').textContent=d24;$('kd').textContent=(df>0?'↑':df<0?'↓':'±')+Math.abs(df);$('kd').className='num '+(df>0?'up':df<0?'dn':'');
 }
 
+function also(e){const o=e.ogsaa||[];if(!o.length)return'';
+ return`<details class="also"><summary>+${o.length} ${o.length>1?'andre kilder':'anden kilde'} om samme historie</summary><ul>${o.map(x=>{const t=`${esc(x.titel)} <i>${esc(x.kilde||'')}</i>`;return`<li>${/^https:\/\//.test(x.url||'')?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${t}</a>`:t}</li>`}).join('')}</ul></details>`}
 function drawList(){
  const L=list();
  $('fc').textContent=`${L.length} i ${WIN===24?'24 t':'7 døgn'}`;
@@ -257,7 +262,7 @@ function drawList(){
  $('list').innerHTML=L.length?L.map(e=>{const z=Z[e.zone];const u=/^https:\/\//.test(e.url||'');const isNew=SEEN&&Date.parse(e.tilfoejet||e.ts)>SEEN;
   return`<li><div class="meta"><span class="tm num">${esc(age(e)<24?clock(e.ts):day(e.ts))}</span><span>${esc(rel(e.ts))}</span>${z?`<button class="zp" data-z="${esc(e.zone)}">${esc(z[0])}</button>`:''}${(e.scen||[]).length?`<span class="sl">${e.scen.map(x=>`<b>${esc(x)}</b>`).join('')}</span>`:''}${isNew?'<span class="new">NY</span>':''}</div>`
   +(u?`<a class="ttl" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titel)}</a>`:`<span class="ttl">${esc(e.titel)}</span>`)
-  +(e.resume?`<p class="res">${esc(e.resume.length>220?e.resume.slice(0,217)+'…':e.resume)}</p>`:'')+`<div class="src">${esc(e.kilde||'')}${e.sikkerhed==='bekræftet'?' · bekræftet':''}</div></li>`}).join('')
+  +(e.resume?`<p class="res">${esc(e.resume.length>220?e.resume.slice(0,217)+'…':e.resume)}</p>`:'')+`<div class="src">${esc(e.kilde||'')}${e.sikkerhed==='bekræftet'?' · bekræftet':''}</div>`+also(e)+`</li>`}).join('')
   :`<li class="empty">${EV.length?'Ingen hændelser med dette filter.':'Ingen hændelser endnu.'}</li>`;
 }
 
