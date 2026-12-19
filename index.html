@@ -68,6 +68,29 @@ svg#map{display:block;width:100%;height:auto}
 .mlegend{position:absolute;left:12px;bottom:10px;display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
 .mlegend span{display:inline-flex;align-items:center;gap:6px}
 .mlegend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.lt{font:inherit;color:var(--mut);background:rgba(6,18,31,.7);border:1px solid var(--line);border-radius:99px;padding:3px 9px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.mlegend .lt[aria-pressed]{background:rgba(6,18,31,.7);color:var(--ink);border:1px solid var(--line);font-size:12px;padding:3px 9px;min-height:0}
+.mlegend .lt[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.jamk{background:radial-gradient(circle,#ff7a45 30%,rgba(255,122,69,.25) 70%)}
+.navk{border-radius:2px!important;background:rgba(242,184,75,.25);outline:1.5px dashed var(--amber)}
+#map .jam{fill:#ff7a45;pointer-events:none}
+#map .nav{fill:rgba(242,184,75,.13);stroke:var(--amber);stroke-width:1.3;stroke-dasharray:4 3;pointer-events:none}
+#map .nav.o{fill:rgba(143,211,255,.08);stroke:#6fa3c9}
+.sig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);border-bottom:1px solid var(--line)}
+@media(max-width:860px){.sig{grid-template-columns:minmax(0,1fr)}}
+.jr{display:grid;grid-template-columns:110px minmax(0,1fr) 78px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.jr .b{height:8px;background:#16304b;border-radius:4px;overflow:hidden}.jr .b i{display:block;height:100%;background:#ff7a45;border-radius:4px}
+.jr .v{text-align:right;font-weight:600}.jr .v small{display:block;font-weight:400;font-size:11px;color:var(--mut)}
+.jr .v .up{color:var(--pink)}
+.nw{padding:10px 0;border-bottom:1px solid var(--line)}
+.nw .h{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-weight:600;font-size:14px}
+.nw .h .f{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 6px;border-radius:4px;background:#1f3b5a;color:#d9e8f6}
+.nw .h .f.ru{background:rgba(242,184,75,.16);color:var(--amber)}
+.nw .m{font-size:12px;color:var(--mut);margin-top:2px}
+.nw details{font-size:12px;color:var(--dim);margin-top:4px}.nw summary{cursor:pointer;color:var(--sky)}
+.nw pre{white-space:pre-wrap;font:12px/1.45 ui-monospace,Menlo,monospace;margin:6px 0 0;color:#b9cde0}
+.data{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 6px;border-radius:4px;background:rgba(255,122,69,.15);color:#ff9a6e}
+.ana{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 6px;border-radius:4px;background:rgba(190,160,255,.15);color:#c9b4ff}
 @media(max-width:600px){.mlegend{position:static;padding:8px 16px 0}}
 @media(prefers-reduced-motion:reduce){.live i,.z .ring{animation:none}.z .ring{opacity:0}}
 
@@ -161,7 +184,7 @@ footer a{color:var(--mut)}
   <div class="mapcol">
    <svg id="map" viewBox="0 0 1000 620" role="img" aria-label="Kort over Østersøen. Bobler viser antal hændelser pr. område."></svg>
    <div class="hint" id="hint"><i></i>Tryk på en boble for at se nyhederne derfra</div>
-   <div class="mlegend"><span><i style="background:var(--pink)"></i>Seneste 24 t</span><span><i style="background:var(--sky)"></i>2–7 døgn</span><span><i style="background:var(--amber);height:3px;border-radius:2px"></i>Skyggeflådens rute</span></div>
+   <div class="mlegend"><span><i style="background:var(--pink)"></i>Seneste 24 t</span><span><i style="background:var(--sky)"></i>2–7 døgn</span><span><i style="background:var(--amber);height:3px;border-radius:2px"></i>Skyggeflådens rute</span><button class="lt" data-l="jam" aria-pressed="true"><i class="jamk"></i>GPS-jamming</button><button class="lt" data-l="nav" aria-pressed="true"><i class="navk"></i>Varslede øvelser</button></div>
   </div>
   <div class="zinfo" id="zinfo"><span id="zt"></span><button id="zgo">Vis nyheder ↓</button><button id="zx">Ryd ✕</button></div>
   <div class="act">
@@ -196,8 +219,21 @@ footer a{color:var(--mut)}
  </section>
 </div>
 
+<div class="sig">
+ <section class="pan">
+  <h2>GPS-jamming</h2>
+  <p class="s">Andel af fly med forstyrret GPS i hvert område <span id="jd"></span>, målt af gpsjam.org. På kortet vises områder med over 10 %. Lille tal er gennemsnittet for ugen før. Rapportens indikator er en markant stigning ved Bornholm.</p>
+  <div id="jam"></div>
+ </section>
+ <section class="pan">
+  <h2>Varslede øvelser til søs</h2>
+  <p class="s">Aktive navigationsvarsler fra landene om Østersøen om militærøvelser, skydeområder og forstyrrelser. Områderne er tegnet på kortet: gule er russiske, blå er andre landes.</p>
+  <div id="navl"></div>
+ </section>
+</div>
+
 <footer><div class="wrap">
- <p>Hændelser hentes automatisk hvert 30. minut fra Google News, GDELT, RSS-feeds fra DR, TV2 Bornholm, ERR, LRT og SVT, officielle militære kilder (bl.a. Forsvaret, Försvarsmakten, Estlands forsvar og Nato) og offentlige Telegram-kanaler. Telegram-beskeder er ofte russisk propaganda eller ubekræftede og er markeret med gult. De oversættes automatisk og kan være upræcise. De sorteres med søgeord og er ikke kontrolleret af en analytiker. Kortet er skematisk.</p>
+ <p>Hændelser hentes automatisk hvert 30. minut fra Google News, GDELT, RSS-feeds fra DR, TV2 Bornholm, ERR, LRT og SVT, officielle militære kilder (bl.a. Forsvaret, Försvarsmakten, Estlands forsvar og Nato) og tænketanken ISW. GPS-jamming kommer fra gpsjam.org (opdateres en gang i døgnet) og navigationsvarsler fra Sjöfartsverkets NAVTEX-oversigt for Østersøen. De sorteres med søgeord og er ikke kontrolleret af en analytiker. Kortet er skematisk.</p>
  <p>Scenarier og indikatorer stammer fra rapporten "Operationsscenarier for Østersøen og Bornholm 2027" (5. december 2026), som også har sandsynlighederne.</p>
  <p><a href="https://github.com/torstenleimand-del/baltic-situation">Kildekode og data på GitHub</a></p>
 </div></footer>
@@ -233,6 +269,22 @@ function grat(){let s='';const L=(a,b)=>`M${a[0].toFixed(1)},${a[1].toFixed(1)}L
  for(let lo=10;lo<=30;lo+=2)s+=L(P([53,lo]),P([61,lo]));for(let la=54;la<=60;la++)s+=L(P([la,8]),P([la,32]));return`<path class="grat" d="${s}"/>`}
 
 let BASE='';
+let SIG={},LAY={jam:true,nav:true};try{Object.assign(LAY,JSON.parse(localStorage.getItem('lay')||'{}'))}catch(e){}
+function layers(){let s='';
+ if(LAY.jam&&SIG.gpsjam)for(const[lo,la,p]of SIG.gpsjam.cells){if(p<10)continue;const[x,y]=P([la,lo]);s+=`<circle class="jam" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6.5" opacity="${Math.min(.6,.15+p/100).toFixed(2)}"/>`}
+ if(LAY.nav)for(const w of SIG.navtex||[]){const c=w.coords||[];if(!c.length)continue;const pts=c.map(([lo,la])=>P([la,lo]).map(v=>v.toFixed(1)).join(','));
+  s+=c.length>=3?`<polygon class="nav ${w.ru?'':'o'}" points="${pts.join(' ')}"/>`:`<circle class="nav ${w.ru?'':'o'}" cx="${pts[0].split(',')[0]}" cy="${pts[0].split(',')[1]}" r="9"/>`}
+ return s}
+function drawSig(){
+ document.querySelectorAll('.lt').forEach(b=>b.setAttribute('aria-pressed',!!LAY[b.dataset.l]));
+ const g=SIG.gpsjam;if(g&&g.hist){const days=Object.keys(g.hist).sort(),d=days.at(-1),prev=days.slice(-8,-1);
+  $('jd').textContent=`døgnet ${new Date(d).toLocaleDateString('da-DK',{day:'numeric',month:'long'})}`;
+  const rows=Object.entries(g.hist[d]).filter(([,v])=>v!=null).sort((a,b)=>b[1]-a[1]);const mx=Math.max(10,...rows.map(r=>r[1]));
+  $('jam').innerHTML=rows.map(([k,v])=>{const a=prev.map(x=>g.hist[x][k]).filter(x=>x!=null);const av=a.length?a.reduce((p,c)=>p+c,0)/a.length:null;const up=av!=null&&v>=10&&v>=2*Math.max(av,3);
+   return`<div class="jr"><span>${esc(Z[k]?Z[k][0]:k)}</span><span class="b"><i style="width:${v/mx*100}%"></i></span><span class="v num ${up?'up':''}">${v.toLocaleString('da-DK')} %<small>${av==null?'':'uge '+av.toLocaleString('da-DK',{maximumFractionDigits:1})+' %'}</small></span></div>`}).join('')}
+ const N=SIG.navtex||[];const dk=s=>s?new Date(s).toLocaleDateString('da-DK',{day:'numeric',month:'short'}):'';
+ $('navl').innerHTML=N.length?N.map(w=>`<div class="nw"><div class="h"><span class="f ${w.ru?'ru':''}">${esc(w.fra)}</span>${esc(w.type[0].toUpperCase()+w.type.slice(1))}${w.area?' · område '+esc(w.area):''}</div><div class="m">${w.til?'Til '+esc(dk(w.til)):'Indtil videre'} · udsendt ${esc(dk(w.udstedt))} · ${esc(Z[w.zone]?Z[w.zone][0]:'')}</div><details><summary>Vis varslet</summary><pre>${esc(w.tekst)}</pre></details></div>`).join(''):'<p class="s">Ingen aktive militære varsler.</p>';
+}
 function drawMap(){
  if(!M)return;
  if(!BASE){BASE=`<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#22111f"/><line x1="0" y1="0" x2="0" y2="7" stroke="#4a1d3a" stroke-width="2.2"/></pattern></defs>`+grat()
@@ -241,7 +293,7 @@ function drawMap(){
   +`<path class="route" d="M${ROUTE.map(p=>P(p).map(v=>v.toFixed(1)).join(',')).join('L')}"/>`;
   const[c1,c2]=[P([55.03,14.73]),P([55.43,14.18])];BASE+=`<line class="cable" x1="${c1[0]}" y1="${c1[1]}" x2="${c2[0]}" y2="${c2[1]}"/>`}
  const c24={},c7={};EV.forEach(e=>{if(!Z[e.zone])return;const a=age(e);if(a<=-1)return;if(a<=24)c24[e.zone]=(c24[e.zone]||0)+1;if(a<=168)c7[e.zone]=(c7[e.zone]||0)+1});
- let s=BASE;
+ let s=BASE+layers();
  for(const k of Object.keys(Z).sort((a,b)=>(c7[a]||0)-(c7[b]||0))){const[n,ll,side]=Z[k];const[x,y]=P(ll);const h=c24[k]||0,w=c7[k]||0;
   const show=WIN===24?(h||w):w;const cls=h?'h':w?'w':'';const r=show?Math.min(30,11+Math.sqrt(WIN===24&&h?h:w)*4.5):4;
   const lx=side==='l'?x-r-6:x+r+6,an=side==='l'?'end':'start';
@@ -270,7 +322,7 @@ function drawList(){
  $('fc').textContent=`${L.length} i ${WIN===24?'24 t':'7 døgn'}`;
  $('zf').classList.toggle('on',!!FZ);$('zf').textContent=FZ?Z[FZ][0]+' ✕':'';
  $('list').innerHTML=L.length?L.map(e=>{const z=Z[e.zone];const u=/^https:\/\//.test(e.url||'');const isNew=SEEN&&Date.parse(e.tilfoejet||e.ts)>SEEN;
-  return`<li><div class="meta"><span class="tm num">${esc(age(e)<24?clock(e.ts):day(e.ts))}</span><span>${esc(rel(e.ts))}</span>${z?`<button class="zp" data-z="${esc(e.zone)}">${esc(z[0])}</button>`:''}${(e.scen||[]).length?`<span class="sl">${e.scen.map(x=>{const c=SC.find(y=>y[0]===x);return`<b><em>${esc(x)}</em>${c?esc(c[1]):''}</b>`}).join('')}</span>`:''}${e.type==='tg'?'<span class="tg">Telegram</span>':e.type==='mil'?'<span class="mil">Militær kilde</span>':''}${isNew?'<span class="new">NY</span>':''}</div>`
+  return`<li><div class="meta"><span class="tm num">${esc(age(e)<24?clock(e.ts):day(e.ts))}</span><span>${esc(rel(e.ts))}</span>${z?`<button class="zp" data-z="${esc(e.zone)}">${esc(z[0])}</button>`:''}${(e.scen||[]).length?`<span class="sl">${e.scen.map(x=>{const c=SC.find(y=>y[0]===x);return`<b><em>${esc(x)}</em>${c?esc(c[1]):''}</b>`}).join('')}</span>`:''}${e.type==='tg'?'<span class="tg">Telegram</span>':e.type==='mil'?'<span class="mil">Militær kilde</span>':e.type==='data'?'<span class="data">Måling</span>':e.type==='analyse'?'<span class="ana">Analyse</span>':''}${isNew?'<span class="new">NY</span>':''}</div>`
   +(u?`<a class="ttl" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titel)}</a>`:`<span class="ttl">${esc(e.titel)}</span>`)
   +(e.resume?`<p class="res">${esc(e.resume.length>220?e.resume.slice(0,217)+'…':e.resume)}</p>`:'')+`<div class="src">${esc(e.kilde||'')}${e.kildetype?' · '+esc(e.kildetype):''}${e.sikkerhed==='bekræftet'?' · bekræftet':''}${e.oversat?` · <span title="${esc(e.orig||'')}">oversat automatisk fra ${/[іїєґ]/i.test(e.orig||'')?'ukrainsk':'russisk'}</span>`:''}</div>`+also(e)+`</li>`}).join('')
   :`<li class="empty">${EV.length?'Ingen hændelser med dette filter.':'Ingen hændelser endnu.'}</li>`;
@@ -289,7 +341,7 @@ function drawInd(){
 }
 
 function drawUpd(){const o=META.opdateret;if(!o)return;const r=rel(o);$('upd').textContent=`Opdateret ${r==='lige nu'?r:r+' siden'} · kl. ${clock(o)}`}
-function drawAll(){drawMap();drawBars();drawList();drawScen();drawInd();drawUpd();document.querySelectorAll('#win button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===WIN))}
+function drawAll(){drawSig();drawMap();drawBars();drawList();drawScen();drawInd();drawUpd();document.querySelectorAll('#win button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===WIN))}
 
 const setZ=z=>{FZ=FZ===z?null:z;drawAll();try{localStorage.setItem('hinted',1)}catch(e){}$('hint').classList.add('off');
  if(FZ&&innerWidth<=980)document.querySelector('.feed').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})};
@@ -301,6 +353,7 @@ $('map').addEventListener('click',e=>{const g=e.target.closest('.z');g&&setZ(g.d
 $('map').addEventListener('keydown',e=>{const g=e.target.closest('.z');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setZ(g.dataset.z)}});
 $('list').addEventListener('click',e=>{const b=e.target.closest('.zp');b&&setZ(b.dataset.z)});
 $('zf').addEventListener('click',()=>{FZ=null;drawAll()});
+document.querySelector('.mlegend').addEventListener('click',e=>{const b=e.target.closest('.lt');if(!b)return;LAY[b.dataset.l]=!LAY[b.dataset.l];try{localStorage.setItem('lay',JSON.stringify(LAY))}catch(x){}drawSig();drawMap()});
 $('win').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;WIN=+b.dataset.w;try{localStorage.setItem('win',WIN)}catch(x){}drawAll()});
 $('sf').addEventListener('click',e=>{const b=e.target.closest('button');b&&setS(b.dataset.s)});
 $('scen').addEventListener('click',e=>{const b=e.target.closest('.sc');b&&setS(b.dataset.s)});
@@ -308,7 +361,9 @@ $('scen').addEventListener('keydown',e=>{const b=e.target.closest('.sc');if(b&&(
 
 async function load(){
  try{const r=await fetch('data/events.json?t='+Date.now(),{cache:'no-store'});const d=await r.json();
-  EV=(d.events||[]).filter(e=>e&&e.ts);META={opdateret:d.opdateret};drawAll()}
+  EV=(d.events||[]).filter(e=>e&&e.ts);META={opdateret:d.opdateret};
+  try{SIG=await (await fetch('data/signals.json?t='+Date.now(),{cache:'no-store'})).json()}catch(x){}
+  drawAll()}
  catch(e){if(!EV.length)$('list').innerHTML='<li class="empty">Kunne ikke hente hændelser. Prøver igen om lidt.</li>'}}
 fetch('map.json').then(r=>r.json()).then(m=>{M=m;drawMap()});
 const fit=()=>{const f=document.querySelector('.feed');f.style.height=innerWidth>980?$('left').offsetHeight+'px':''};new ResizeObserver(fit).observe($('left'));addEventListener('resize',fit);

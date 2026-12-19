@@ -2,6 +2,7 @@
 // områder og indikatorer og skriver data/events.json. Kræver Node 20+, ingen pakker.
 import fs from 'node:fs';
 import { cluster, flatten } from './cluster.mjs';
+import { signals } from './signals.mjs';
 import { GOOGLE_NEWS, GN_QUERIES, GDELT_QUERY, RSS, MIL_RSS, MIL_SITES, TELEGRAM, TG_CHANNELS, TRANSLATE, ZONES, INDICATORS, GLOBAL_OK, NOISE, SECURITY, KEEP_DAYS } from './config.mjs';
 
 const OUT = new URL('../data/events.json', import.meta.url);
@@ -84,10 +85,10 @@ async function military() {
     catch (e) { log('MIL fejl', name, e.message); }
   }
   const loc = { en: 'hl=en-US&gl=US&ceid=US:en', da: 'hl=da&gl=DK&ceid=DK:da', sv: 'hl=sv&gl=SE&ceid=SE:sv' };
-  for (const [name, site, l] of MIL_SITES) {
+  for (const [name, site, l, type = 'mil'] of MIL_SITES) {
     try {
       const xml = await get(`https://news.google.com/rss/search?q=${encodeURIComponent(`site:${site} when:1d`)}&${loc[l]}`);
-      const items = parseRss(xml, 'Google News').map(e => ({ ...e, kilde: name, type: 'mil', via: 'Militær kilde' }));
+      const items = parseRss(xml, 'Google News').map(e => ({ ...e, kilde: name, type, via: type === 'mil' ? 'Militær kilde' : 'Analyse' }));
       out.push(...items); log('MIL', name, items.length);
     } catch (e) { log('MIL fejl', name, e.message); }
     await sleep(1200);
@@ -151,7 +152,7 @@ const idOf = e => e.ts.slice(0, 10).replace(/-/g, '') + '-' + norm(e.titel).repl
 async function main() {
   const old = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : { events: [] };
   const manual = fs.existsSync(MANUAL) ? JSON.parse(fs.readFileSync(MANUAL, 'utf8')) : [];
-  const fetched = [...await googleNews(), ...await gdelt(), ...await rss(), ...await military(), ...await telegram()];
+  const fetched = [...await googleNews(), ...await gdelt(), ...await rss(), ...await military(), ...await telegram(), ...await signals()];
   const now = Date.now(), cutoff = now - KEEP_DAYS * 864e5;
 
   const seen = new Map();
@@ -159,7 +160,7 @@ async function main() {
   let added = 0;
   for (const raw of fetched) {
     const t = Date.parse(raw.ts); if (!(t > now - 864e5 * 2) || t > now + 36e5) continue; // kun friske
-    const e = classify(raw); if (!e) continue;
+    const e = raw.type === 'data' ? raw : classify(raw); if (!e) continue; // målte data er allerede sorteret
     const k = norm(e.titel); if (seen.has(k)) continue;
     if ([...seen.values()].some(x => x.url && x.url === e.url)) continue;
     seen.set(k, { id: idOf(e), ts: e.ts, titel: e.titel, resume: e.resume, kilde: e.kilde, url: /^https:\/\//.test(e.url) ? e.url : '', zone: e.zone, scen: e.scen, ind: e.ind, sikkerhed: 'ubekræftet', via: e.via, tilfoejet: new Date().toISOString(),

@@ -42,6 +42,7 @@ export const MIL_SITES = [
   ['Letlands forsvar', 'mil.lv', 'en'],
   ['Natos luftkommando', 'ac.nato.int', 'en'],
   ['Nato', 'nato.int', 'en'],
+  ['ISW (amerikansk tænketank)', 'understandingwar.org', 'en', 'analyse'],
 ];
 
 // Offentlige Telegram-kanaler (læses via t.me/s/<kanal>, kræver ingen konto).
