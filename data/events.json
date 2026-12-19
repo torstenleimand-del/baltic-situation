@@ -1,15 +1,15 @@
 {
- "opdateret": "2026-12-19T08:55:33.743Z",
+ "opdateret": "2026-12-19T08:57:48.057Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "ind": "",
@@ -385,42 +385,6 @@
   },
   {
    "ind": "i1",
-   "kilde": "UNN",
-   "resume": "Modstemme til meldingerne om opbygning: Budrys siger, at styrkerne fra Kaliningrad er sendt til fronten i Ukraine.",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Litauens udenrigsminister: Kaliningrads hovedstyrker er flyttet til Ukraine",
-   "ts": "2026-12-18T15:58:05.000Z",
-   "url": "",
-   "zone": "kaliningrad",
-   "id": "20261218-litauen-kaliningrad-styrker",
-   "via": "Claude",
-   "ogsaa": [
-    {
-     "id": "20261218-russias-main-forces-from-kaliningrad-have-been-tra",
-     "ts": "2026-12-18T15:58:05.000Z",
-     "titel": "Russia’s main forces from Kaliningrad have been transferred to Ukraine, where the Ukrainian Armed Forces are successfully destroying them – Lithuania’s foreign minister",
-     "resume": "",
-     "kilde": "Українські Національні Новини (УНН)",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbmdINXFtZGJaTlZ3VDV4OUdwN0xSLVAzTVJWTG1Wa3RXcU91VnNnX3QweHNvaWNCZExYNmVLM0JGbk0xby13bDhyd09GVnN0OGxPUm0xYTl5TUN2N0UxaUx2dFMzd2xqRWxCUTVHOFJoZ1NTRC11WUh4QW9JYVRQNnhtbk11U2c4dUZZVEx3WEZ6U1RqaG0za3FLNXBoZFk1MWtKWVFxYnVrZWhBZUlFVzNaNktONTZVXzRZbC1iZFc1NjJzT1cyeWdHbS01ZEc5Sm1yZXRnUDVjTnpJOUtFcnVlY250RnVUMmJVV0tKU2tXdklIbXZBQ3FjU2dlaWhHXzhvSHBDSzZidjRpRkJzeS1zbjLSAZMCQVVfeXFMT09NTGg2S2dITmZfRjgxLXFJUWFlTGxCajE3M0NzbGJscWtFSkN1ejZ5bDN2YWhEbWxJcmM3S1JLX2M1OVhoQjNEeDF6YzlPNUVSTGNGb2loZGpxME55b1RvVDJKSTVsWk9adjduQ2MyZUxXeTc2N3pqNmNpNHdhazc0TF9tWU5oMzJvbzNmaTVHTU01dmlPZmdBUUMtQkFuc25wVEdYVmlsemtFUnBvNGFkRjFnU2RtV0hSUkJpT2dhYThuUkRHMzJlUndpN1RTeFVRdFFhUExqSjBpNXBiNWR2RnVnejRRdkNFYUNkZVBjS1VXZVNSMjZPQ1cwWnJXS3N6ZTRZbXUzYjhkajdCdTdUT1U?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T08:27:24.643Z"
-    }
-   ]
-  },
-  {
-   "ind": "i1",
    "kilde": "The Conversation",
    "resume": "The Conversation vurderer, at Ruslands kapacitet til at styrke Kaliningrad er begrænset af krigen i Ukraine, som også har trukket på 11. armékorps, der forsvarer eksklaven.",
    "scen": [
@@ -766,6 +730,40 @@
      "zone": "kaliningrad",
      "scen": [],
      "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T08:27:24.643Z"
+    },
+    {
+     "ind": "i1",
+     "kilde": "UNN",
+     "resume": "Modstemme til meldingerne om opbygning: Budrys siger, at styrkerne fra Kaliningrad er sendt til fronten i Ukraine.",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "sikkerhed": "ubekræftet",
+     "tilfoejet": "2026-12-19T08:15:00Z",
+     "titel": "Litauens udenrigsminister: Kaliningrads hovedstyrker er flyttet til Ukraine",
+     "ts": "2026-12-18T15:58:05.000Z",
+     "url": "",
+     "zone": "kaliningrad",
+     "id": "20261218-litauen-kaliningrad-styrker",
+     "via": "Claude"
+    },
+    {
+     "id": "20261218-russias-main-forces-from-kaliningrad-have-been-tra",
+     "ts": "2026-12-18T15:58:05.000Z",
+     "titel": "Russia’s main forces from Kaliningrad have been transferred to Ukraine, where the Ukrainian Armed Forces are successfully destroying them – Lithuania’s foreign minister",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbmdINXFtZGJaTlZ3VDV4OUdwN0xSLVAzTVJWTG1Wa3RXcU91VnNnX3QweHNvaWNCZExYNmVLM0JGbk0xby13bDhyd09GVnN0OGxPUm0xYTl5TUN2N0UxaUx2dFMzd2xqRWxCUTVHOFJoZ1NTRC11WUh4QW9JYVRQNnhtbk11U2c4dUZZVEx3WEZ6U1RqaG0za3FLNXBoZFk1MWtKWVFxYnVrZWhBZUlFVzNaNktONTZVXzRZbC1iZFc1NjJzT1cyeWdHbS01ZEc5Sm1yZXRnUDVjTnpJOUtFcnVlY250RnVUMmJVV0tKU2tXdklIbXZBQ3FjU2dlaWhHXzhvSHBDSzZidjRpRkJzeS1zbjLSAZMCQVVfeXFMT09NTGg2S2dITmZfRjgxLXFJUWFlTGxCajE3M0NzbGJscWtFSkN1ejZ5bDN2YWhEbWxJcmM3S1JLX2M1OVhoQjNEeDF6YzlPNUVSTGNGb2loZGpxME55b1RvVDJKSTVsWk9adjduQ2MyZUxXeTc2N3pqNmNpNHdhazc0TF9tWU5oMzJvbzNmaTVHTU01dmlPZmdBUUMtQkFuc25wVEdYVmlsemtFUnBvNGFkRjFnU2RtV0hSUkJpT2dhYThuUkRHMzJlUndpN1RTeFVRdFFhUExqSjBpNXBiNWR2RnVnejRRdkNFYUNkZVBjS1VXZVNSMjZPQ1cwWnJXS3N6ZTRZbXUzYjhkajdCdTdUT1U?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T08:27:24.643Z"
