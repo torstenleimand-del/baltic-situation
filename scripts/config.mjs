@@ -14,6 +14,7 @@ export const GN_QUERIES = [
   ['Bornholm forsvar OR beredskab OR russisk', 'da'],
   ['Østersøen russisk OR skyggeflåde OR søkabel', 'da'],
   ['Östersjön rysk OR skuggflottan OR Gotland', 'sv'],
+  ['site:news.err.ee', 'en'], // ERR blokerer GitHubs servere, så vi henter via Google News
 ];
 
 // GDELT: global nyhedsovervågning, gratis, uden nøgle.
@@ -34,6 +35,7 @@ export const MIL_RSS = [
   ['Estlands forsvar', 'https://mil.ee/en/feed/'],
 ];
 export const MIL_SITES = [
+  ['Estlands forsvar', 'mil.ee', 'en'], // mil.ee blokerer GitHubs servere direkte
   ['Forsvaret', 'forsvaret.dk', 'da'],
   ['Forsvarsministeriet', 'fmn.dk', 'da'],
   ['Försvarsmakten', 'forsvarsmakten.se', 'sv'],
