@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T23:02:53.574Z",
+ "opdateret": "2026-12-19T23:16:23.595Z",
  "kilder": [
   "Google News",
   "GDELT",
@@ -14,8 +14,38 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261219-russia-sends-tough-message-on-kaliningrad-territor",
+   "ts": "2026-12-19T23:00:00.000Z",
+   "titel": "Russia sends tough message on Kaliningrad territory's supply line",
+   "resume": "",
+   "kilde": "Laodong.vn",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSzZmYXM2c2hjaTBjYW0tbDhGRTQ2eURpNlJRMmlMNFpJbjQxTUtkbTNQN1pqbEVRODVuNjZuM2pOTlhpSVRZLVF2emZkT3RFaE5Pa01RTHRTYWZoNzlneUpVYXRZWWtnalB5eEZvZW5XeE1GQlViZW9ZZ3NBcWFhamtNQkZlNmVCMW5vOEFqQ1dVU0hzMnpCMjNNQWREYjRpUnVPWGYyci1ZVGRsNWhqUDY4VkZhNDA?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T23:16:23.583Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261219-ryssland-vill-flytta-gränser-i-östersjön-väcker-or",
+   "ts": "2026-12-19T20:22:46.000Z",
+   "titel": "Ryssland vill flytta gränser i Östersjön: ”Väcker oro”",
+   "resume": "",
+   "kilde": "TV4 Nyheterna",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2ZRTVE1Ri1zUGFZbWRzVW9HajZRWGNYZXRJcVl5eUliZG9kcFpvVFlfRzRlMzJOYURlSnNZaXRUSGVCMlQxMUJkNXVoVkQ0WkZkTEpqUkl6WkJfemVmbmxUWk5INmh0bUNQWWJ1ZEVPYWxRX2hLNWJnUWZPZmRtLTI2bGxucHlja25IWU9UWEVfdkdjVkt3UFhBeUtjUUo1SUE?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T23:16:23.584Z",
+   "ogsaa": []
+  },
   {
    "id": "20261219-poland-questions-russias-airlift-capacity-in-kalin",
    "ts": "2026-12-19T18:03:00.000Z",
