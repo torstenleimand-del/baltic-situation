@@ -93,7 +93,7 @@ function similar(a, b) {
 }
 
 const isDa = e => /[æøå]/i.test(e.titel) && !/(\boch\b|\bför\b|\bhva\b|\så\s|\bikke\b)/i.test(e.titel);
-const score = e => (e.sikkerhed === 'bekræftet' ? 10 : 0) + (isDa(e) ? 4 : 0) + (e.resume ? 2 : 0) + (/^https:/.test(e.url || '') ? 1 : 0);
+const score = e => (e.sikkerhed === 'bekræftet' ? 10 : 0) + (e.type === 'mil' ? 3 : 0) + (e.type === 'tg' ? -3 : 0) + (isDa(e) ? 4 : 0) + (e.resume ? 2 : 0) + (/^https:/.test(e.url || '') ? 1 : 0);
 
 // Tager en flad liste og returnerer hændelser med `ogsaa` (andre kilder om samme historie).
 export function cluster(flat) {

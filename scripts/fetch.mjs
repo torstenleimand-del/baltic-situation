@@ -2,7 +2,7 @@
 // områder og indikatorer og skriver data/events.json. Kræver Node 20+, ingen pakker.
 import fs from 'node:fs';
 import { cluster, flatten } from './cluster.mjs';
-import { GOOGLE_NEWS, GN_QUERIES, GDELT_QUERY, RSS, ZONES, INDICATORS, GLOBAL_OK, NOISE, SECURITY, KEEP_DAYS } from './config.mjs';
+import { GOOGLE_NEWS, GN_QUERIES, GDELT_QUERY, RSS, MIL_RSS, MIL_SITES, TELEGRAM, TG_CHANNELS, TRANSLATE, ZONES, INDICATORS, GLOBAL_OK, NOISE, SECURITY, KEEP_DAYS } from './config.mjs';
 
 const OUT = new URL('../data/events.json', import.meta.url);
 const MANUAL = new URL('../data/manual.json', import.meta.url);
@@ -76,14 +76,71 @@ async function rss() {
   return out;
 }
 
+// Officielle militære kilder: direkte RSS + Google News afgrænset til myndighedens domæne.
+async function military() {
+  const out = [];
+  for (const [name, url] of MIL_RSS) {
+    try { const items = parseRss(await get(url), name).map(e => ({ ...e, type: 'mil' })); out.push(...items); log('MIL', name, items.length); }
+    catch (e) { log('MIL fejl', name, e.message); }
+  }
+  const loc = { en: 'hl=en-US&gl=US&ceid=US:en', da: 'hl=da&gl=DK&ceid=DK:da', sv: 'hl=sv&gl=SE&ceid=SE:sv' };
+  for (const [name, site, l] of MIL_SITES) {
+    try {
+      const xml = await get(`https://news.google.com/rss/search?q=${encodeURIComponent(`site:${site} when:1d`)}&${loc[l]}`);
+      const items = parseRss(xml, 'Google News').map(e => ({ ...e, kilde: name, type: 'mil', via: 'Militær kilde' }));
+      out.push(...items); log('MIL', name, items.length);
+    } catch (e) { log('MIL fejl', name, e.message); }
+    await sleep(1200);
+  }
+  return out;
+}
+
+// Offentlige Telegram-kanaler via webvisningen t.me/s/<kanal> (de ca. 20 seneste beskeder).
+async function telegram() {
+  if (!TELEGRAM) return [];
+  const out = [];
+  for (const [ch, name, kind] of TG_CHANNELS) {
+    try {
+      const html = await get(`https://t.me/s/${ch}`);
+      const posts = html.split('data-post="').slice(1).map(part => {
+        const id = part.slice(0, part.indexOf('"'));
+        const tm = part.match(/<time[^>]*datetime="([^"]+)"/);
+        const tx = part.match(/class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/);
+        if (!tm || !tx || !/^[\w]+\/\d+$/.test(id)) return null;
+        const text = strip(tx[1].replace(/<br\s*\/?>/gi, '. '));
+        if (text.length < 25) return null;
+        // Første sætning som overskrift.
+        const first = (text.match(/^(.{25,220}?[.!?])(\s|$)/) || [, text.slice(0, 200)])[1].replace(/\.\s*\.$/, '.').trim();
+        return { titel: first, resume: text.slice(0, 400), full: text.slice(0, 3000), orig: first, kilde: `${name} (Telegram)`, kildetype: kind, url: `https://t.me/${id}`, ts: new Date(tm[1]).toISOString(), via: 'Telegram', type: 'tg' };
+      }).filter(Boolean);
+      out.push(...posts); log('TG', ch, posts.length);
+    } catch (e) { log('TG fejl', ch, e.message); }
+    await sleep(800);
+  }
+  return out;
+}
+
+// Oversætter korte tekster til dansk. Returnerer null, hvis kvoten er brugt eller noget fejler.
+async function translate(text) {
+  const src = /[іїєґ]/i.test(text) ? 'uk' : /[а-яё]/i.test(text) ? 'ru' : null;
+  if (!TRANSLATE || !src) return null;
+  try {
+    const j = JSON.parse(await get(`https://api.mymemory.translated.net/get?langpair=${src}|da&q=${encodeURIComponent(text.slice(0, 450))}`, 1));
+    const t = j?.responseData?.translatedText;
+    if (j.quotaFinished || j.responseStatus !== 200 || !t || /MYMEMORY WARNING|QUERY LENGTH/i.test(t)) return null;
+    return decode(t).replace(/\s+([,.!?:;])/g, '$1').replace(/([«„])\s+/g, '$1').replace(/\s{2,}/g, ' ').trim();
+  } catch { return null; }
+}
+
 function classify(e) {
-  const text = `${e.titel} ${e.resume}`;
+  const text = e.full || `${e.titel} ${e.resume}`;
   if (!e.titel || NOISE.test(text)) return null;
   const zone = (ZONES.find(([, re]) => re.test(text)) || [''])[0];
   const hits = INDICATORS.filter(([, re]) => re.test(text));
   const ind = hits[0]?.[0] || '';
   if (!zone && !hits.some(([id]) => GLOBAL_OK.includes(id))) return null;
   if (zone && !hits.length && !SECURITY.test(text)) return null;
+  if (e.type === 'tg' && !zone) return null; // Telegram: kun beskeder om vores område
   const scen = [...new Set(hits.flatMap(h => h[2]))].sort();
   return { ...e, zone, ind, scen };
 }
@@ -94,7 +151,7 @@ const idOf = e => e.ts.slice(0, 10).replace(/-/g, '') + '-' + norm(e.titel).repl
 async function main() {
   const old = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : { events: [] };
   const manual = fs.existsSync(MANUAL) ? JSON.parse(fs.readFileSync(MANUAL, 'utf8')) : [];
-  const fetched = [...await googleNews(), ...await gdelt(), ...await rss()];
+  const fetched = [...await googleNews(), ...await gdelt(), ...await rss(), ...await military(), ...await telegram()];
   const now = Date.now(), cutoff = now - KEEP_DAYS * 864e5;
 
   const seen = new Map();
@@ -105,9 +162,20 @@ async function main() {
     const e = classify(raw); if (!e) continue;
     const k = norm(e.titel); if (seen.has(k)) continue;
     if ([...seen.values()].some(x => x.url && x.url === e.url)) continue;
-    seen.set(k, { id: idOf(e), ts: e.ts, titel: e.titel, resume: e.resume, kilde: e.kilde, url: /^https:\/\//.test(e.url) ? e.url : '', zone: e.zone, scen: e.scen, ind: e.ind, sikkerhed: 'ubekræftet', via: e.via, tilfoejet: new Date().toISOString() });
+    seen.set(k, { id: idOf(e), ts: e.ts, titel: e.titel, resume: e.resume, kilde: e.kilde, url: /^https:\/\//.test(e.url) ? e.url : '', zone: e.zone, scen: e.scen, ind: e.ind, sikkerhed: 'ubekræftet', via: e.via, tilfoejet: new Date().toISOString(),
+      ...(e.type ? { type: e.type } : {}), ...(e.kildetype ? { kildetype: e.kildetype } : {}), ...(e.orig ? { orig: e.orig } : {}) });
     added++;
   }
+  // Oversæt Telegram-beskeder, der endnu ikke er oversat (højst 15 pr. kørsel for at spare kvoten).
+  let tr = 0;
+  for (const e of seen.values()) {
+    if (tr >= 15) break;
+    if (e.type !== 'tg' || e.oversat || !e.orig || Date.parse(e.ts) < now - 864e5 * 2) continue;
+    tr++; const t = await translate(e.orig);
+    if (t) { e.titel = t; e.resume = ''; e.oversat = true; }
+    await sleep(500);
+  }
+  if (tr) log('Oversat', tr);
   // Manuelle hændelser (data/manual.json) vinder altid og slettes ikke automatisk.
   for (const m of manual) seen.set(norm(m.titel), { sikkerhed: 'bekræftet', ...m });
   // Samme historie på flere sprog/medier -> én hændelse med de øvrige under `ogsaa`.
