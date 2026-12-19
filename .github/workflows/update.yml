@@ -1,0 +1,27 @@
+name: Hent nyheder
+on:
+  schedule:
+    - cron: '7,37 * * * *'   # hvert 30. minut
+  workflow_dispatch:          # "Run workflow"-knap til manuel kørsel
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/fetch.mjs
+      - name: Gem nye hændelser
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/events.json
+          git diff --cached --quiet || git commit -m "Opdater hændelser $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

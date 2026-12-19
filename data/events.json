@@ -1,0 +1,721 @@
+{
+ "opdateret": "2026-12-19T08:29:09.885Z",
+ "kilder": [
+  "Google News",
+  "DR Indland",
+  "DR Udland",
+  "TV2 Bornholm",
+  "ERR News",
+  "LRT English",
+  "SVT Nyheter"
+ ],
+ "note": "0 nye hændelser",
+ "events": [
+  {
+   "id": "20261219-russia-warns-of-nato-war-by-2030-sets-six-prioriti",
+   "ts": "2026-12-19T07:24:00.000Z",
+   "titel": "Russia warns of Nato war by 2030; sets six priorities, boosts nuclear and drone forces",
+   "resume": "",
+   "kilde": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdU9SOFZQenNUTmxOUno0eHpDNmZZX0pHS1ZsSWhldWdDVHlfXzNFbmF3NWctdVlOSkhuSkVfM2RlQXllRjJoX3VCSDNkN1BJQ2FEVUstMTVfY2VMM3JfS1hXYWNOanU3blQ0a1ptRDNHY2N4MFFzcXdZaTROY3NkTjNlVkNBY3o3aEUyZEJQRHVrUFIwOGo4aDNnMHRWRzJRRnU3V3JtVndyamNJWldiWUpvb2tWWEJLaW5adTdWb2NfRU5aWGJkb0xPU2NOVGJrcWtqOUxfRFFyT2RmRzFiU1FMcWpkd3lYOGVEX1lITGpoUXVmMkVfX2I1aljSAYICQVVfeXFMTmxRbUxTVHctSDZLVEQ1ZnlUOXJTM3VDaVlra3pLY0VWN0NIWGY2VmYwUEZGUkNYMHF0OUlPUjh6bU9rS0NUVEFPYmVWRWJwYm9RN1Q0cXp2WmxycWFKYjNjV0cyZFFCTVdBN1loMjd3YlE1WWJPa0V3eXhtazE0eFhUUXY4NUduYmcyc3BWYl9aRi1QNXhHQ1Y2bEVTMEdGaUlGWkhaUElaNzhJZFZYN3ktbm4wRF9aS1ktTUtfUG9tMGtFMVljdTdSRWM0R25xc3VXNDlUZVc0Q3B1M2tMSlVKNGs1MTNNYmxYemxsb3pMSWhVaUliWHROWmJPN3ZUSTdn?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "ind": "",
+   "kilde": "Caspian Post",
+   "resume": "Letland risikerer at miste vigtige transitforbindelser til Kasakhstan og Usbekistan, hvis landet beslutter at lukke grænsen til Rusland.",
+   "scen": [
+    "A"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:17:24Z",
+   "titel": "Letland overvejer at lukke grænsen til Rusland",
+   "ts": "2026-12-19T07:23:00Z",
+   "url": "https://caspianpost.com/regions/latvia-risks-losing-transit-ties-with-kazakhstan-uzbekistan-over-russian-border-closure",
+   "zone": "riga",
+   "id": "20261219-letland-graenselukning",
+   "via": "Claude"
+  },
+  {
+   "ind": "i7",
+   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
+   "resume": "Moskva fremlægger seks militære prioriteter, herunder flere atommissiler og droneenheder.",
+   "scen": [
+    "B"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Rusland advarer om Nato-krig inden 2030 og styrker atom- og droneenheder",
+   "ts": "2026-12-19T07:23:00Z",
+   "url": "",
+   "zone": "",
+   "id": "20261219-rusland-nato-2030",
+   "via": "Claude"
+  },
+  {
+   "id": "20261219-russland-advarer-nato-om-planer-om-å-blokere-livsl",
+   "ts": "2026-12-19T06:34:24.000Z",
+   "titel": "Russland advarer NATO om planer om å blokere «livslinjen» Kaliningrad.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONENobEtlVFB5Z0swZkhvLTRYWDk0NURwZDA5anRmcjN6azBxcWw2YU13c3ZXcE8tRHVoTXNaVEFydkhzVFEzZVJtQlFReXhzUGQ5SGRwWFl3OUFKSFdrb1RmOWhseVo5d0kxRmdrYnVDSDJhSElxVzVQSHN0bC1McXZwNThpY2kyNmlzcEdwV1dvZw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.644Z"
+  },
+  {
+   "ind": "i1",
+   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
+   "resume": "Kreml styrker den militære tilstedeværelse i eksklaven, og nabolandene frygter en konfrontation.",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Putin begynder at forstærke Kaliningrad",
+   "ts": "2026-12-19T05:10:00Z",
+   "url": "",
+   "zone": "kaliningrad",
+   "id": "20261219-kaliningrad-fortify",
+   "via": "Claude"
+  },
+  {
+   "id": "20261219-russia-flies-20-transport-aircraft-into-kaliningra",
+   "ts": "2026-12-19T05:07:44.000Z",
+   "titel": "Russia Flies 20 Transport Aircraft Into Kaliningrad in Four Days",
+   "resume": "",
+   "kilde": "Envanter Medya",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeGtqclVTYXR5VUxNTG5NbHJjMVZpN0lkRElLT1cwUU9VVEpHUkdRMHk5TE1ZbHo3LWRMSEJqNzhoSDlEdUxsQ2FQSVZlWkQ4M29lZG1Nb212ZVdHa09aSEdDSHVSSG9XcUNlU1hhNFZrazg3eXhFY2ZMb3NPYmwwbFN6a18zMlE?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "id": "20261219-ryssland-varnar-nato-för-planer-på-att-blockera-li",
+   "ts": "2026-12-19T04:51:00.000Z",
+   "titel": "Ryssland varnar NATO för planer på att blockera \"livlinan\" Kaliningrad.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTdRbXJlQjFwMXJoZ1p4akJfS3BGekJKLTU1NFNRcHdXcmlPbUljNVBRUEcxQXBDTjNiTUtieHBKcS1NMFpMeXAtc1N4X0lSVXJSd3JPcGtTaHpHYVJxZVpXajg0QXZZejR4RG81dzJLR1RjRlpESEpacEg3QW5iZkU5Nk1hZVlaekpfMmVwQW1adw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.644Z"
+  },
+  {
+   "ind": "",
+   "kilde": "El País",
+   "resume": "El País beskriver, hvordan Estland møder både militær optrapning og en hybrid strategi med sabotage og spionage fra Rusland, bl.a. med forhindringssystemer få hundrede meter fra grænsen.",
+   "scen": [
+    "A"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:17:24Z",
+   "titel": "El País: Estland står over for russisk trussel på to fronter",
+   "ts": "2026-12-19T04:17:00Z",
+   "url": "https://english.elpais.com/international/2026-12-19/estonia-faces-a-growing-russian-threat-on-two-fronts-military-escalation-and-a-hybrid-strategy-of-sabotage-and-espionage.html",
+   "zone": "narva",
+   "id": "20261219-elpais-estland-trusler",
+   "via": "Claude"
+  },
+  {
+   "ind": "i1",
+   "kilde": "The War Zone",
+   "resume": "The War Zone gennemgår, om de seneste russiske forsyningsbevægelser til Kaliningrad er en trussel.",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Russiske logistikbevægelser ind i Kaliningrad",
+   "ts": "2026-12-19T02:10:00Z",
+   "url": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+   "zone": "kaliningrad",
+   "id": "20261219-twz-kaliningrad-logistik",
+   "via": "Claude"
+  },
+  {
+   "id": "20261219-are-russian-logistical-movements-into-its-kalining",
+   "ts": "2026-12-19T02:00:03.000Z",
+   "titel": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
+   "resume": "",
+   "kilde": "TWZ",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdV9zdldMUGFDTUJ0WXkzdlRJY21taS12bzhwa3BuWkNCenREYmt3REw5dFhidkhPWHJNUDlTUVRaR2NLSkVXUFVlNk5aZ2RaZzNkUmU2N1Zla05SQ2NoM3Y2ZC1zVndncFpxSVQyaktsNTMtb3h4cEYzakVlcjFzbGRkVHl2bVFLSWZ6QmVlV0I4LTkxQ0F5SXlB?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.642Z"
+  },
+  {
+   "ind": "i7",
+   "kilde": "Institute for the Study of War",
+   "resume": "ISW vurderer, at nylige udtalelser fra højtstående russiske embedsmænd om Ruslands atomtriade sandsynligvis skal fremstille Moskva som i defensiven over for en påstået Nato-trussel.",
+   "scen": [
+    "B"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:20:00Z",
+   "titel": "ISW: russisk atomretorik skal fremstille Moskva som truet af Nato",
+   "ts": "2026-12-19T01:15:00Z",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-18-2026/",
+   "zone": "",
+   "id": "20261219-isw-atomretorik",
+   "via": "Claude"
+  },
+  {
+   "ind": "i9",
+   "kilde": "Carnegie Endowment",
+   "resume": "Krigsskibe med atomkapable missiler følger skyggeflådens tankskibe. Europa er splittet om håndhævelse af sanktioner.",
+   "scen": [
+    "A",
+    "E"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Carnegie: russiske krigsskibe eskorterer nu rutinemæssigt tankskibe i Østersøen",
+   "ts": "2026-12-19T01:10:00Z",
+   "url": "https://carnegieendowment.org/research/2026/12/how-russias-shadow-war-undermines-the-trump-administrations-goals-in-europe",
+   "zone": "ostersoen",
+   "id": "20261218-carnegie-eskorte",
+   "via": "Claude"
+  },
+  {
+   "ind": "",
+   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
+   "resume": "Efter at tre russiske krydsermissiler styrtede ned i Polen i november, presser Warszawa på for mere amerikansk støtte.",
+   "scen": [
+    "B",
+    "D"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Polen forbereder sig på mulig kamp på Natos østflanke",
+   "ts": "2026-12-19T00:10:00Z",
+   "url": "",
+   "zone": "suwalki",
+   "id": "20261219-polen-oestflanke",
+   "via": "Claude"
+  },
+  {
+   "ind": "i3",
+   "kilde": "Anadolu (aNews)",
+   "resume": "Zelenskyj siger, at USA-mæglede fredsforhandlinger med Rusland kan genoptages i Abu Dhabi efter nytår, og Ukraine støtter en våbenhvile i julen og nytåret. USA skal først drøfte forslaget med Rusland.",
+   "scen": [
+    "C"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:20:00Z",
+   "titel": "Zelenskyj foreslår helligdagsvåbenhvile og nye fredsforhandlinger i Abu Dhabi",
+   "ts": "2026-12-18T22:15:00Z",
+   "url": "https://www.anews.com.tr/world/2026/12/18/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year",
+   "zone": "",
+   "id": "20261218-zelenskyj-abu-dhabi",
+   "via": "Claude"
+  },
+  {
+   "ind": "",
+   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
+   "resume": "Myndighederne siger, at Natos og EU's østgrænse blev opgraderet, netop da der var mest brug for det.",
+   "scen": [
+    "A"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Estland har afsluttet 10-årigt projekt for at styrke grænsen til Rusland",
+   "ts": "2026-12-18T22:10:00Z",
+   "url": "",
+   "zone": "narva",
+   "id": "20261218-estland-graense",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-hva-pønsker-russerne-på-i-kaliningrad",
+   "ts": "2026-12-18T21:14:46.000Z",
+   "titel": "Hva pønsker russerne på i Kaliningrad?",
+   "resume": "",
+   "kilde": "Aftenposten",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGpIUXNQd0dVRmNNTktEMTRSUENYV09lMy1BOXhCTWxJSzRranZyXzRzWUtFN1J1bzlRWEtmamp4Y0lPekY1TlpnODNKelcxUVFKMEtGbmFvZWxKMndSdG9jSkIzUkVHcnMyTmF5MzYweDc2dUhTU1QwbXJFX0w3dGdWcXk4VmVreHhKMld2Sm9WYnptanZR?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.644Z"
+  },
+  {
+   "ind": "i8",
+   "kilde": "Letlands indenrigsministerium",
+   "resume": "Indenrigs- og justitsministre mødtes 17. december om fælles svar på hybride angreb.",
+   "scen": [
+    "A"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Norden, Baltikum, Tyskland og Polen styrker samarbejdet mod hybride trusler",
+   "ts": "2026-12-18T21:10:00Z",
+   "url": "https://www.iem.gov.lv/en/NB81812",
+   "zone": "riga",
+   "id": "20261218-nb8-hybrid",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-russias-sabotage-plot-in-romania-gives-nato-the-ul",
+   "ts": "2026-12-18T19:55:45.000Z",
+   "titel": "Russia’s sabotage plot in Romania gives NATO the ultimate excuse to invade Kaliningrad? | Putin, War | Hindustan Times",
+   "resume": "",
+   "kilde": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeXdCR1dnYVozLVdXNkU1SndpMlp1ZmZsV1R2aTlOZU5mZU5LVklnRGlyLU5TSGJsYVRsc2RFLUx2alhjbzYzbmdPM1NwQ1owUFRJLXJDc01kLVBpNHQyYXREZUVlWXpIRUVfMGNWVlhkMVBoa3U1eGFnTEJUajN6WTh6NmVmRGdEeUsxMXYtMUhfd1JObXdTNGNHV2szRjdLdWtmNVF0Wkg0MUlFT0NCTU1Mc29hQ1pNRGZ1czA5QVZFU1M0VjcwZWZQTXE4YWFPTGpSU2puRjZ0ZjBMWmRvSkpiSFZnTTgyYzJtVGlKQmcwM2ZWVHIySdIB_gFBVV95cUxQbDFxeG0tUXVkYkFjSHFpaGplekF0VmVYYmNyZjFtc1Q4aDFPbUt3cTlYYU94aWIwbkM5Vnh1ZVR2cTY1NnZvVnZ3aURIclpEdlM3SWV2VmJvNlYzbUZDdXFqakpZN19wVzlLdjdhSFk0NzBpREtQTVI1aGs1Z0xSY2dVQ3hybGlUYU9VNzczb2ZNRVU0elMzZkZXVG5YUGJaRjNrdmlWNmZVa0xRWXlvUjFSSERkeWd2UWhRNWlCMWlLOUZQRnpSOTJmN0lVSEFTLW1QYW02SkE5YnEwSm9TYW8yb3IzdEdJNktRdDNXaFhwd2t5QWFWZURCZndWdw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "A",
+    "B"
+   ],
+   "ind": "i8",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "ind": "i1",
+   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
+   "resume": "Putin siger, at russisk infrastruktur nær Natos nyeste medlemmer skal øges, samtidig med meldinger om opbygning i Kaliningrad.",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Putin lover at udbygge infrastrukturen ved Natos grænse",
+   "ts": "2026-12-18T18:10:00Z",
+   "url": "",
+   "zone": "kaliningrad",
+   "id": "20261218-putin-natograense",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-russias-top-general-valery-gerasimov-claims-nato-c",
+   "ts": "2026-12-18T18:05:00.000Z",
+   "titel": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+   "resume": "",
+   "kilde": "Meduza",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNU1BHV1NjenVCc0JIQ05iZEVIX1VSOHdGcmtxQnFvODZ0T3E3RXZGR3JQSXZLM2lhS2lEOWJScFQyQ21CckxOQkFxN0FUeG5YbjhQVF9tendjamgydk1VajI5SzdUMy1MRmprbWp0NHRhT2FKTFpUWi1FTEk0MnVEbmxBajdOTnM5TElNOW1mNzVYY2lGMkc2M0RCOWR5YkY1bHpTVXBUc014aTJSQUZBYTZuUzZZVkdJRFNzbGRZaTlFQXdrQjlEVmg3Nm5vcjFObHBIaHh6T0tLamNoOUVHT0FKQ25JVzUxSnhmU1ZjTG9EalNUcmp0TjJtbWxteWdhSlRSWFBxYm9SemV6ZWZFc2I1bzZoUTJoeDVDVzAtSGpKX2lrUFRVUUZR0gGvAkFVX3lxTE1rWHBEcjNhS2hTdW9qdWNvQ3JoRjRHcEp2Yk5TTDcwUlc3bWtIM0R4ZVB6dUJQWHFOM3Ywb0xuMHhHUmpiVmE0enZKNjdJQzBhb0ltZEJPb0w0clUyWDJzeGdsN20yLUh2VjZYRV9PUlJmT0xvLUZ2eTZVVkFYckZyZGJyVGVvaVkzRGYwbTRxbERnektQa2VFUl9YSWxkZ3RKSHZwX2JOTkpTMkV2Y2RFMmhwaGJzUjUzaXpWWXNKQlZXdDBURnQycjltX3hfTlJ0bllMNnAwNlhFU3dHSlRDaktPSlVUUC1WTk9UcktuR0xaMjlBTW9WYjdjSzRNdmlwbUItcTdwcDd5UjVleXhhU2dFR2s5bEU0N1pBemhLRkRUejdxQlMwbm1FcDlrYw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "ind": "i7",
+   "kilde": "AOL",
+   "resume": "Ruslands øverste general angriber Nato og kommer med atomtrusler mod Storbritannien.",
+   "scen": [
+    "B"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Russisk general: Nato kan samle 300.000 soldater ved grænsen på en måned",
+   "ts": "2026-12-18T17:10:00Z",
+   "url": "https://www.aol.com/articles/russia-issues-sick-nuclear-strike-163600000.html",
+   "zone": "",
+   "id": "20261218-general-atomtrussel",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-russia-issues-sick-nuclear-strike-threat-to-uk-in-",
+   "ts": "2026-12-18T16:41:52.000Z",
+   "titel": "Russia issues sick nuclear strike threat to UK in chilling '800,000 troops' warning",
+   "resume": "",
+   "kilde": "AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXBZazRHSi1WR1hQZ1RaQzNEanNVenJ3dmZPUmNtSXhrQUNIbDVMMzU4RjJoMEI5ZzZuWV9WS1dnZkhUZ1Q4a0F0cDJQU196V0E0WE5KbklwWFZhUVk2WmxjeE9ZUjZzN1BCbnZqdWpLcnZWSEdBaVNpR1BVWTlMQ2Qxdw?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "ind": "",
+   "kilde": "UNN",
+   "resume": "Modstemme til meldingerne om opbygning: Budrys siger, at styrkerne fra Kaliningrad er sendt til fronten i Ukraine.",
+   "scen": [],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Litauens udenrigsminister: Kaliningrads hovedstyrker er flyttet til Ukraine",
+   "ts": "2026-12-18T16:10:00Z",
+   "url": "",
+   "zone": "kaliningrad",
+   "id": "20261218-litauen-kaliningrad-styrker",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-russias-main-forces-from-kaliningrad-have-been-tra",
+   "ts": "2026-12-18T15:58:05.000Z",
+   "titel": "Russia’s main forces from Kaliningrad have been transferred to Ukraine, where the Ukrainian Armed Forces are successfully destroying them – Lithuania’s foreign minister",
+   "resume": "",
+   "kilde": "Українські Національні Новини (УНН)",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbmdINXFtZGJaTlZ3VDV4OUdwN0xSLVAzTVJWTG1Wa3RXcU91VnNnX3QweHNvaWNCZExYNmVLM0JGbk0xby13bDhyd09GVnN0OGxPUm0xYTl5TUN2N0UxaUx2dFMzd2xqRWxCUTVHOFJoZ1NTRC11WUh4QW9JYVRQNnhtbk11U2c4dUZZVEx3WEZ6U1RqaG0za3FLNXBoZFk1MWtKWVFxYnVrZWhBZUlFVzNaNktONTZVXzRZbC1iZFc1NjJzT1cyeWdHbS01ZEc5Sm1yZXRnUDVjTnpJOUtFcnVlY250RnVUMmJVV0tKU2tXdklIbXZBQ3FjU2dlaWhHXzhvSHBDSzZidjRpRkJzeS1zbjLSAZMCQVVfeXFMT09NTGg2S2dITmZfRjgxLXFJUWFlTGxCajE3M0NzbGJscWtFSkN1ejZ5bDN2YWhEbWxJcmM3S1JLX2M1OVhoQjNEeDF6YzlPNUVSTGNGb2loZGpxME55b1RvVDJKSTVsWk9adjduQ2MyZUxXeTc2N3pqNmNpNHdhazc0TF9tWU5oMzJvbzNmaTVHTU01dmlPZmdBUUMtQkFuc25wVEdYVmlsemtFUnBvNGFkRjFnU2RtV0hSUkJpT2dhYThuUkRHMzJlUndpN1RTeFVRdFFhUExqSjBpNXBiNWR2RnVnejRRdkNFYUNkZVBjS1VXZVNSMjZPQ1cwWnJXS3N6ZTRZbXUzYjhkajdCdTdUT1U?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "id": "20261218-kaliningrad-russias-plan-for-military-buildup-need",
+   "ts": "2026-12-18T15:27:52.000Z",
+   "titel": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
+   "resume": "",
+   "kilde": "The Conversation",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU2lHanNXc3JtQ21aMmZEUndIc2wxUUt0eG1HeXNqQU9VemxCV1NXNThTOXNGSXNzcWdxVFRIS2lrWW1leWNWX0NYbERBUVM0UVd3QVVZUzZCQTBqZGg0Y3ZaOGs5RHRGc3BmQVlCaUMtRk5EVnZNZjliWnRqeDVWRkNLZzA3MGRLOUx6UlNBYjVkRmpqal9LeTZMYS03RG1TbF9ZXzktYXNEMXVsUUdlVS1wS01KUmFoWnE0?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.641Z"
+  },
+  {
+   "ind": "i1",
+   "kilde": "The Conversation",
+   "resume": "The Conversation vurderer, at Ruslands kapacitet til at styrke Kaliningrad er begrænset af krigen i Ukraine, som også har trukket på 11. armékorps, der forsvarer eksklaven.",
+   "scen": [],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:20:00Z",
+   "titel": "Analyse: Ruslands planer om oprustning i Kaliningrad skal tages med forbehold",
+   "ts": "2026-12-18T15:15:00Z",
+   "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
+   "zone": "kaliningrad",
+   "id": "20261218-conversation-kaliningrad",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-edf-intel-chief-russia-waging-an-information-war-i",
+   "ts": "2026-12-18T14:58:00.000Z",
+   "titel": "EDF intel chief: Russia waging an information war in the Baltic",
+   "resume": "Russia continues to launch large-scale attacks on Ukraine's energy infrastructure and wage an active information war in the Baltic Sea region, Col. Ants Kiviselg, head of the EDF Intelligence Center, said",
+   "kilde": "ERR News",
+   "url": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "ERR News",
+   "tilfoejet": "2026-12-19T08:27:24.645Z"
+  },
+  {
+   "id": "20261218-russia-prepares-kaliningrad-for-additional-troops-",
+   "ts": "2026-12-18T14:45:11.000Z",
+   "titel": "Russia Prepares Kaliningrad for Additional Troops but Lacks Resources to Deploy Them - Lithuanian Foreign Minister",
+   "resume": "",
+   "kilde": "Perspectify",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORjM5STNzNWQ3cWtsa3NCZWo0VEZUbGZlVU5QSWx2dUMzVTdBSUVDcXctdkZTNlhsc2g4YkFuSUM1U254TEVtRGd4OHE5MnVEcERvVFdnT1BQLUMxdVVmWmlxWnFaYVphcGpzVEN1bFF3YXY5bGxIa0c2QUJxemxPeTNsUTdCcTJ5N2lqU0U1X283MzRCRm5Wa3NWek5vY3RZR05RMHBVY21WZldHU2dvaU40aVRhelJXVlpTcE1nUDVtWWRjenlHbGVhT3hqSEJKREZkc2xZa2dYY2xUVXlWdnFucVlXZTZZMjhqSE82N3JTQQ?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "id": "20261218-gallery-estonia-finishes-eastern-border-constructi",
+   "ts": "2026-12-18T14:42:00.000Z",
+   "titel": "Gallery: Estonia finishes eastern border construction",
+   "resume": "Estonia's eastern border construction project, which lasted more than a decade, has been completed, with all planned work along the land border and Narva River finished. The reconstruction of the Luhamaa border guard station also included a new border guard command center.",
+   "kilde": "ERR News",
+   "url": "https://news.err.ee/1610229013/gallery-estonia-finishes-eastern-border-construction",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "ERR News",
+   "tilfoejet": "2026-12-19T08:27:24.645Z"
+  },
+  {
+   "id": "20261218-kremlin-says-british-french-troops-in-narva-would-",
+   "ts": "2026-12-18T13:18:51.000Z",
+   "titel": "Kremlin Says British, French Troops in Narva Would Mean New Confrontation",
+   "resume": "",
+   "kilde": "The Eastern Herald",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXBmOTRCVU9Pd1Vjc05hN3dqbHAzNFJydlJrQnlBeFplRTBjRU16WFo4QlVUdTd3aGtDc1VxN1BLVDA4bXRfUTh2YmlBTE5FS0t5S243elpRRFlyZXNOUkgtMnQ1LUhmZ2t4R1dlelJMZEZLci1JLS1OVkQzY0ZOQm9RN0RQY0k?oc=5",
+   "zone": "narva",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "ind": "",
+   "kilde": "Forsvaret",
+   "resume": "Forsvaret oplyser, at danske og svenske kampfly træner beredskab sammen over Østersøen ved Bornholm. Svenske Gripen har tidligere landet i Rønne Lufthavn som led i afprøvning af alternative landingspladser.",
+   "scen": [],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:20:00Z",
+   "titel": "Danske og svenske jagerpiloter træner sammen over Østersøen",
+   "ts": "2026-12-18T13:15:00Z",
+   "url": "https://www.forsvaret.dk/da/nyheder/2026/dansk-svensk-qra/",
+   "zone": "bornholm",
+   "id": "20261218-dk-se-jagerfly",
+   "via": "Claude"
+  },
+  {
+   "ind": "",
+   "kilde": "Anadolu",
+   "resume": "Rusland kalder en mulig udstationering af franske og britiske soldater i Estland for 'endnu en runde konfrontation'. Kreml siger, at Moskva ikke har oplysninger om planer om tropper i Narva.",
+   "scen": [],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:20:00Z",
+   "titel": "Kreml: mulige franske og britiske tropper i Estland er ny konfrontation",
+   "ts": "2026-12-18T13:15:00Z",
+   "url": "",
+   "zone": "narva",
+   "id": "20261218-kreml-narva-tropper",
+   "via": "Claude"
+  },
+  {
+   "ind": "i10",
+   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
+   "resume": "Forbundsdagen vedtog en resolution om at skærpe indsatsen mod skyggeflåden, herunder bording og konfiskation.",
+   "scen": [
+    "E"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Tyskland overvejer at borde skibe fra skyggeflåden",
+   "ts": "2026-12-18T12:40:00Z",
+   "url": "",
+   "zone": "gedser",
+   "id": "20261218-tyskland-bording",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-russia-loads-nuclearcapable-yars-missile-into-silo",
+   "ts": "2026-12-18T12:35:44.000Z",
+   "titel": "Russia loads nuclear-capable Yars missile into silo as Kremlin blames Europe over Kaliningrad tensions",
+   "resume": "",
+   "kilde": "IFN",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMVlzT3FWcGVTNmhVMEpYNWh0SW9EaVFkQWFzVW4zb3p1VmlnY0VxYTNLWFl5SGdYeHdvUE54NUZJZEN1Uk1MOGZFSnZJOGdxM29uUnZpWkNUcDZSc3NlSk9YMXVfYlVGOWdUQnhCUmJadlBwQ0FSeFdib2padWJXYWVoallkU3VIdDlWQ1Y1YjJnTkRYSncyRms3S1N1V0xNaTI5T0Y1S0xEZjFxQXE3eXQ0SVUtbnNLdjZGNkVWaUJaSDZx0gHKAUFVX3lxTE93cnZxcnBsYTFVc2lkSlBrN1RSa3B1SnhScjdrbFVndHFHZDRPeWpQZHZONDQ3TTEtNnEzZUpfVi1BRXlFdnV4bnlDbk1QS25wRnZzVnIzc3ZRbFhSSWMwbVRHZkhyYVVxRjhBNHpPcTc4SzgtbVlLbGZ1OTJid0V1alJLQUhwYzNTR2R2RndvQWRMY3ZXRXJUaVJVZ21keU90M0lGS2hwVnFXd1kwLXNvREZhcDBuVmROWkZWSk9KeXZwMU5HZDRscUE?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "id": "20261218-lithuania-says-putin-lacks-troops-to-reinforce-kal",
+   "ts": "2026-12-18T11:21:00.000Z",
+   "titel": "Lithuania Says Putin Lacks Troops to Reinforce Kaliningrad",
+   "resume": "",
+   "kilde": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVdBd1N0M3dUYWlvZ2d1cmtaa2tPSTd4cGlqbHBZMUhqZXQwTEtJTnI0WUxqcF9vQi1wNllud0hQaXdBTVpOOUprSmFkbUNxbHJWM0llckFrSVY1YTQ3NVpMRHVwMlRsdVFZYkFLRl9tMUthZC1NdTJXN1Vzc0dOZU0zOHpidWwxcjBzWlNFaXNWdw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "ind": "",
+   "kilde": "TV2 Bornholm",
+   "resume": "Et bornholmsk projekt har fået over otte millioner kroner og tre år til at udvikle lokale løsninger for forsvaret.",
+   "scen": [],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Millionprojekt på Bornholm skal styrke samarbejdet mellem virksomheder og forsvar",
+   "ts": "2026-12-18T11:10:00Z",
+   "url": "https://www.tv2bornholm.dk/bornholm/samarbejde-mellem-virksomheder-og-forsvar-skal-styrkes-44fb4",
+   "zone": "bornholm",
+   "id": "20261218-tv2b-forsvarssamarbejde",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-nuclear-weapons-ready-putin-loads-nuclear-icbm-as-",
+   "ts": "2026-12-18T10:50:02.000Z",
+   "titel": "'Nuclear Weapons Ready': Putin Loads Nuclear ICBM as Russian Forces Move Into Kaliningrad| Watch",
+   "resume": "",
+   "kilde": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDVhT0tWaGMteWZhLVZTY1BsV1huLUJUOVY3VUJNd0owcjhTelVGWWE1RWV1Wjl6bHlPa05DZUcyYVNkZmlBWjM5ckZwZHlDRFZub2tFQ2JQQmFsb2tGWUtiZ183emNzZVZ6dHVNVnA2aGxHUWQ0MnVIejlzdXNvX3pJaGY5NHVhUTk5eGY1czltSHlNNkFUMzB0RkJvbDNKLTJObGdaUU1IV0hkSTVxaFdQTWw2V3BaOG5ycmxwT0czekVVQ01vck0tRHBHcHBGOU5fT0RCdzhOQnBTazVzLUt6UE9wNEx5LTlsdGFuRG51YTl6aFhJ0gH8AUFVX3lxTE9OTGM2R3QtOGY1d3BOUVlXSUdweVJTaTZWMUNJblZGUFk0bUdkcG1mZ3VOVzNRcmxKTEdfZlJ1UlJFX3o5S0llZTY1Z0k3aHJzOWZ0Q3M2U3BPNmx6QjItQ1Iwb1RxMFVjdWJfcXVudmdVWG9Rd004NllwU2xURnpQamFPdFBHZEJNYlZGOXNGSzlkV2lUVU5OWFplejkycVY2Y3pXRWtXNG1Yek85anh4TjY0RldYY2hkRF82R0U0VWVFNjh5QWlVUzJoU3E1NUhYTUctQ1kzUlJFTU9SU2x1RlRNTW9GWm8zcnpFaV9jYmEwMGZoQUpFODBlRg?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "id": "20261218-russia-may-redeploy-some-assets-from-africa-to-kal",
+   "ts": "2026-12-18T10:32:55.000Z",
+   "titel": "Russia may redeploy some assets from Africa to Kaliningrad, Lithuanian PM says",
+   "resume": "",
+   "kilde": "Yeni Safak English",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ01SWEREZ3k0VVN3NFZ0bGVXQnlpcS1XaWgzU0dDU0VUa01jR1VGY0hpX1ZsQlVDaXhHSWVfVGpRajFZY0lBS3lXUHVTYkZVVkZIb2NkUVVvakFXSXhEdi0yY0s2RmRQZ0F5Q0MzNGxNS05FNHlWNmlkdDF1VWU0UU9yRVZVVzF5UDVwbHdITEpqb2lRX0hOQjVsN0F3S21hamhDU2JMQlFsNWtpMXpRVjc2R1FKSGM?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "id": "20261218-any-attempts-to-isolate-kaliningrad-region-to-not-",
+   "ts": "2026-12-18T10:32:07.000Z",
+   "titel": "Any Attempts to Isolate Kaliningrad Region to Not Go Unpunished - Russian Foreign Ministry",
+   "resume": "",
+   "kilde": "www.nampa.org",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92X19qYUJ0a0JLMVBnMW8xVXVIaUxwXzFkU1pxRWlDR0xrVkRZUFpZNDUwSW5JdFdOaWxFdFJrMVEyakhxMlRYUGlEVQ?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "id": "20261218-russia-is-recruiting-foreigners-to-carry-out-sabot",
+   "ts": "2026-12-18T09:54:53.000Z",
+   "titel": "Russia Is Recruiting Foreigners to Carry Out Sabotage Operations in Europe Using the Schengen Area — Latvian Ministry of the Interior",
+   "resume": "",
+   "kilde": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHluVG5xR0hmYVJzSHZnMkpJNEFsdi1rZFBHaV9UMlpjdGRqQjVyTDVVSlNxQTc2RUVsMkRHZnFqajJ6dFJuaU9VcjBaUnplQS04X1ZaX3NYVUZObWRYMVRoblNmUE5MMkRxU0l3VDVxd1VPUGJQcEF6RGJaVVFwaW9HckdzUHV4MG00STNtdmQ1cnBkcGtwclJuVV94eWJBcXJQcVZITjJpY2pZUjFz?oc=5",
+   "zone": "riga",
+   "scen": [
+    "A",
+    "B"
+   ],
+   "ind": "i8",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.644Z"
+  },
+  {
+   "ind": "",
+   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
+   "resume": "Ifølge finske myndigheder har russiske efterretningstjenester forsøgt at overtage Signal-konti hos finske embedsmænd, der arbejder med udenrigs- og sikkerhedspolitik.",
+   "scen": [
+    "A"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:17:24Z",
+   "titel": "Finland: russisk efterretning forsøgte at kapre embedsmænds Signal-konti",
+   "ts": "2026-12-18T09:17:00Z",
+   "url": "",
+   "zone": "",
+   "id": "20261218-finland-signal-hacking",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-putin-has-reason-to-be-concerned-about-kaliningrad",
+   "ts": "2026-12-18T09:01:00.000Z",
+   "titel": "Putin Has Reason to Be Concerned About Kaliningrad: Ingram on a Possible NATO Plan and the Isolation of Crimea",
+   "resume": "",
+   "kilde": "24 Канал",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQTM4a2FyMnlXbXVpbVpyVG5qRVk4N3JwVHlWZ1NEeFpjV0VWNUJ2bGV0RW4wNm4wQ0xDSkU0OUJRTFZRWXY2S3d2blRCcjEwdDJ3eEFUbmpoaHRNZVdfS29kdjhLYjBqM2RSdGhuRy1YU3lUM2lYSG5GcDRxVnNlNDVrUjQxN1NxajhldGFYWkRwWHhw0gGaAUFVX3lxTFBpd3g2ZjVmZEQwR2NtSmozTF83X0J4a0ZvOGxTRkprTWE2aWp2aDFMQ0JxYTQyU0c1TFhlc2k3MmdheHo2TGExZFVQS09PQlAyWnI1SEg4ZXRVNktHeFV2MEltNTV0ZVdXR3dYMjZnaFFuSF9vRmc5Zm5vVk1NanZRWmhqT2E0YTJDTVY2c3Q4MHU0TTlxeWR1ZEE?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z"
+  },
+  {
+   "ind": "i8",
+   "kilde": "Censor.net",
+   "resume": "Ifølge Letlands indenrigsministerium bruger Rusland Schengen-friheden til at organisere sabotage. Polen og Tyskland var hyppigste mål.",
+   "scen": [
+    "A",
+    "B"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Letland: over halvdelen af årets russiske hybridangreb ramte Baltikum",
+   "ts": "2026-12-18T08:40:00Z",
+   "url": "https://censor.net/en/news/4039348/russia-is-using-freedom-of-movement-within-schengen-area-to-organize-acts-of-sabotage-in-europe",
+   "zone": "riga",
+   "id": "20261218-letland-sabotage",
+   "via": "Claude"
+  },
+  {
+   "id": "20261218-baltic-sea-ministers-urge-faster-intel-sharing-to-",
+   "ts": "2026-12-18T07:26:00.000Z",
+   "titel": "Baltic Sea ministers urge faster intel sharing to thwart Russian sabotage",
+   "resume": "Interior ministers from the Baltic Sea nations meeting in Tallinn called for European states to share intelligence faster to foil Russian sabotage and hybrid attacks.",
+   "kilde": "ERR News",
+   "url": "https://news.err.ee/1610228536/baltic-sea-ministers-urge-faster-intel-sharing-to-thwart-russian-sabotage",
+   "zone": "ostersoen",
+   "scen": [
+    "A",
+    "B"
+   ],
+   "ind": "i8",
+   "sikkerhed": "ubekræftet",
+   "via": "ERR News",
+   "tilfoejet": "2026-12-19T08:27:24.645Z"
+  },
+  {
+   "id": "20261217-lithuanias-pm-says-russia-may-move-some-forces-fro",
+   "ts": "2026-12-17T11:54:00.000Z",
+   "titel": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+   "resume": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
+   "kilde": "LRT English",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "LRT English",
+   "tilfoejet": "2026-12-19T08:27:24.646Z"
+  }
+ ]
+}
