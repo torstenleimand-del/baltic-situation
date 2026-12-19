@@ -1,11 +1,13 @@
 {
- "opdateret": "2026-12-19T14:39:02.819Z",
+ "opdateret": "2026-12-19T14:47:06.243Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -14,6 +16,21 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261219-russia-is-flying-mystery-cargo-into-kaliningradand",
+   "ts": "2026-12-19T14:35:27.000Z",
+   "titel": "Russia Is Flying Mystery Cargo Into Kaliningrad—and Its Giant An-124 Is Returning Empty",
+   "resume": "",
+   "kilde": "UNITED24 Media",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPek5NNDNiQ0tGUUhjanpjVXptQzRId3Y4UkYzazM0ZFNzaTFjTVk3N2Y3MjZoYkRvWUgzcGZOQzNoLVRLRVBjb0l4VXFtOElHQkJHNmZLUEU4UGtYcUJQR2RCMWVCbXdvZWhuWkxWYkFERzlJSU90SkVwYl9mVEJqLU9OQldHM2FxQ1dseG0td0lOcHJzcGdPUGo5ZXNsM21sRHRTcGpEelBwVzJkcjlwNHRUZUFmVWszYkRPV0xMOGRPVFc4SXJGWmxTajJ6QW8?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T14:47:06.229Z",
+   "ogsaa": []
+  },
   {
    "id": "20261219-kamertonmissilen-rysslands-nya-trumfkort-i-arktis-",
    "ts": "2026-12-19T13:11:19.000Z",
