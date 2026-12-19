@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T17:47:22.317Z",
+ "opdateret": "2026-12-19T18:02:39.299Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -15,6 +15,56 @@
  ],
  "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261219-russia-defends-kaliningrad-buildup-with-nato-block",
+   "ts": "2026-12-19T17:52:00.000Z",
+   "titel": "Russia Defends Kaliningrad Buildup With NATO Blockade Claims",
+   "resume": "",
+   "kilde": "BeritaJejaring.co.id",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xTm9EVWZVZXNjT1ltU1NPaWIyNnNqa0JWZmx6cVJxMWxxU0ZhbHFnekN4aUItdDZ5OHNXOTRvZmd3MWoxaGRGTEdCdnhzWEh6TURrb2lsQWdRcjU3RFYzRW0zeEVYdTY1VmhsbW9tNTBLTExyM0pPYWNDbw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T18:02:39.289Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261219-russia-faces-limits-on-kaliningrad-military-expans",
+   "ts": "2026-12-19T17:48:00.000Z",
+   "titel": "Russia Faces Limits on Kaliningrad Military Expansion",
+   "resume": "",
+   "kilde": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hTWx5Yy1RUHgyeXh4Q182VVNHZy1SSWtHU3FKU3ZsVmdaYVpHbWFqSmJScnZndEdyZVBsWG5rZG9XdER2RjlrZ19zTzI2QkQtWXk4bTMwOUdnVElUYkhrX3pkenF4dHN5SWVzbFJxOHUzSTA?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T18:02:39.289Z",
+   "ogsaa": [
+    {
+     "id": "20261219-ukraine-war-limits-russia-military-expansion-in-ka",
+     "ts": "2026-12-19T17:51:00.000Z",
+     "titel": "Ukraine War Limits Russia Military Expansion in Kaliningrad",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CbVhlZWVmTFh4SGNoa2RWN2JrRzBnZm4zNWN3UUtIaDhrMnJYMUwyM3FQOTE3ekxsYkxsTGl4N2o0eEVjeksyUTFDeXpxX2xUSnFNcVBReXUwQUlXeU1ubWVFVjdOa1A3cjQtZw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T18:02:39.289Z"
+    }
+   ]
+  },
   {
    "id": "20261219-putins-military-manoeuvres-raise-alarm-over-natos-",
    "ts": "2026-12-19T14:56:09.000Z",
