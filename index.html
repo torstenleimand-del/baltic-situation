@@ -117,9 +117,11 @@ a.ttl:hover{text-decoration:underline}
 .pan h2{font-size:24px;font-weight:300;margin:0 0 4px;line-height:1.15}
 .pan p.s{font-size:14px;color:var(--mut);margin:0 0 14px}
 .sc{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:3px 12px;align-items:center;padding:10px 6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:4px}
-.sc .L{font-size:26px;font-weight:300;line-height:1;grid-row:span 2}
+.sc{grid-template-areas:'L n c' 'L d c' 'L pb c'}
+.sc .L{grid-area:L;font-size:26px;font-weight:300;line-height:1;align-self:start}.sc .n{grid-area:n}.sc .d{grid-area:d}.sc .pb{grid-area:pb}
+.sc .d{font-size:13px;color:var(--mut);line-height:1.4}
 .sc .n{font-weight:600;font-size:15px}
-.sc .c{font-size:20px;font-weight:600;text-align:right;grid-row:span 2}
+.sc .c{grid-area:c;font-size:20px;font-weight:600;text-align:right;align-self:start;white-space:nowrap}
 .sc .c small{display:block;font-size:11px;font-weight:400;color:var(--mut)}
 .sc .bar{display:block;height:5px;background:#16304b;border-radius:3px;overflow:hidden;margin:2px 0 3px}
 .sc .bar i{display:block;height:100%;background:var(--pink);border-radius:3px}
@@ -181,7 +183,7 @@ footer a{color:var(--mut)}
 <div class="lower">
  <section class="pan">
   <h2>Hvad peger nyhederne mod?</h2>
-  <p class="s">Hændelser i tidsvinduet fordelt på scenarierne. Tryk for at filtrere.</p>
+  <p class="s">Rapporten beskriver seks mulige udviklinger i Østersøen i 2027. Hver nyhed sorteres efter, hvilket scenarie den peger mod. Tallet til højre viser, hvor mange nyheder i tidsvinduet der peger mod scenariet. Mange nyheder betyder, at emnet fylder i medierne, ikke at scenariet er blevet mere sandsynligt. Tryk på et scenarie for at se nyhederne.</p>
   <div id="scen"></div>
  </section>
  <section class="pan">
@@ -199,7 +201,12 @@ footer a{color:var(--mut)}
 
 <script>
 {
-const SC=[['A','Kronisk gråzone',55],['B','Begrænset angreb på Nato',7],['C','Våbenhvile og genopbygning',20],['D','Splittet alliance',10],['E','Hændelse til søs eskalerer',5],['F','Afspænding',8]];
+const SC=[['A','Kronisk gråzone',55,'Krigen i Ukraine fortsætter. Sabotage, droner, GPS-jamming og kabelbrud tager til, men Rusland angriber ikke militært.'],
+ ['B','Begrænset angreb på Nato',7,'Rusland angriber et afgrænset mål, fx Narva eller en ø, for at teste om Nato står sammen.'],
+ ['C','Våbenhvile og genopbygning',20,'Roligere 2027 efter en våbenhvile i Ukraine, men Rusland genopbygger sine styrker frem mod 2028–30.'],
+ ['D','Splittet alliance',10,'USA trækker sig, Europa er uenigt, og Rusland vinder politisk uden at kæmpe.'],
+ ['E','Hændelse til søs eskalerer',5,'Et sammenstød til søs, fx om skyggeflåden, udvikler sig til en væbnet konfrontation. Kan ske i alle scenarier.'],
+ ['F','Afspænding',8,'Økonomisk pres og afskrækkelse får Rusland til at trappe ned.']];
 const IND=[['i1','Styrkeopbygning','Narva, Pskov, Kaliningrad'],['i2','Mobilisering','Indkaldelsesbølge'],['i3','Våbenhvile i Ukraine','Aftale eller forhandling'],['i4','USA trækker tropper ud','Over 25.000 soldater'],['i5','Narva-retorik','"Beskyttelse", folkerepublik'],['i6','Kaliningrad-transit','Krise via Litauen'],['i7','Atomtrusler','Iskander vestpå'],['i8','Sabotage og cyber','Dødsofre eller ødelæggelse'],['i9','Skyggeflåde-eskorte','Nærkontakter til søs'],['i10','Bording af skyggeflåde','Skibe besat i Østersøen'],['i11','GPS-jamming','Markant stigning ved Bornholm'],['i12','Russisk nedtrapning','Budgetnedskæringer']];
 const Z={bornholm:['Bornholm',[55.13,14.92]],kabel:['Strømkablet',[55.32,14.4],'l'],gedser:['Gedser/Femern',[54.55,11.7]],straeder:['Danske stræder',[55.75,11.0]],gotland:['Gotland',[57.45,18.5]],kaliningrad:['Kaliningrad',[54.75,21.0]],baltijsk:['Baltijsk',[54.65,19.85],'l'],suwalki:['Suwałki',[54.1,23.2]],riga:['Rigabugten',[57.55,23.6]],finske:['Finske Bugt',[59.85,25.4]],narva:['Narva',[59.38,28.19]],ostersoen:['Østersøen',[56.2,17.3]]};
 const ROUTE=[[60.05,29.2],[59.75,26.5],[59.45,23.6],[58.6,21.4],[57.4,19.9],[56.1,18.6],[55.45,16.4],[54.95,14.6],[54.75,13.2],[54.55,11.8],[55.2,10.95],[56.3,11.2],[57.4,11.0]];
@@ -268,7 +275,7 @@ function drawList(){
 
 function drawScen(){
  const w=EV.filter(ok).filter(e=>!FZ||e.zone===FZ);const cnt=SC.map(([l])=>w.filter(e=>(e.scen||[]).includes(l)).length);const mx=Math.max(1,...cnt);
- $('scen').innerHTML=SC.map(([l,n,p],i)=>`<div class="sc ${cnt[i]?'':'off'}" role="button" tabindex="0" data-s="${l}" aria-pressed="${FS===l}"><span class="L">${l}</span><span class="n">${n}</span><span class="c num">${cnt[i]}<small>${WIN===24?'24 t':'7 d'}</small></span><span><span class="bar"><i style="width:${cnt[i]/mx*100}%"></i></span><span class="p">Rapportens vurdering ca. ${p} %${l==='E'?' (oven i)':''}</span></span></div>`).join('');
+ $('scen').innerHTML=SC.map(([l,n,p,d],i)=>`<div class="sc ${cnt[i]?'':'off'}" role="button" tabindex="0" data-s="${l}" aria-pressed="${FS===l}"><span class="L">${l}</span><span class="n">${n}</span><span class="d">${d}</span><span class="c num">${cnt[i]}<small>${WIN===24?'24 t':'7 d'}</small></span><span class="pb"><span class="bar"><i style="width:${cnt[i]/mx*100}%"></i></span><span class="p">Rapportens vurdering ca. ${p} %${l==='E'?' (oven i)':''}</span></span></div>`).join('');
  $('sf').innerHTML=`<button data-s="" aria-pressed="${!FS}">Alle</button>`+SC.map(([l,n])=>`<button data-s="${l}" aria-pressed="${FS===l}" title="${n}">${l}</button>`).join('');
 }
 
