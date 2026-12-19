@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T09:47:22.021Z",
+ "opdateret": "2026-12-19T13:15:00.811Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -11,8 +11,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261219-kamertonmissilen-rysslands-nya-trumfkort-i-arktis-",
+   "ts": "2026-12-19T13:11:19.000Z",
+   "titel": "Kamerton-missilen: Rysslands nya trumfkort i Arktis och Östersjön.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWVDRmpuUnFRQUhXZi03UnNOeUtDNndTdXFXYkJKNWYzXy1qbmV4Q1MzOFd6eU9uOVEwT1hvcmpDZ0J5TUhMNEZqZUZ4bmtQSFBudHhOaTlRUjU0RWN6bHN0NTJXSTFHZ3pWNlg0N3k3dmtFTmZzdUtKOXN1Rm9MTE1YLXpGaU80dkdicEpR?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T13:15:00.801Z",
+   "ogsaa": []
+  },
   {
    "id": "20261219-a-russianpolish-deescalation-deal-is-the-key-to-av",
    "ts": "2026-12-19T09:13:00.000Z",
@@ -380,6 +395,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T08:27:24.643Z"
+    },
+    {
+     "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
+     "ts": "2026-12-19T11:38:00.000Z",
+     "titel": "Gerasimov claims NATO is planning blockade of Russia's Kaliningrad region",
+     "resume": "",
+     "kilde": "AzerNews",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BQk9MMjdabDQ3R3FTdGUyVzJJR0hCeTVIVVhIYTlqc01lYnpRd2loQ0I4QVBmX3BCN1l5ckN3bmNPUlBydGFCeWZ3SDlwOHJmczNkRA?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T13:15:00.796Z"
     }
    ]
   },
@@ -800,6 +829,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T08:27:24.643Z"
+    },
+    {
+     "id": "20261219-ukraina-40-000-ryska-soldater-ska-förstärka-kalini",
+     "ts": "2026-12-19T09:58:20.000Z",
+     "titel": "Ukraina: 40 000 ryska soldater ska förstärka Kaliningrad",
+     "resume": "",
+     "kilde": "https://morgonbladet.se/",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXF3VDdQMWxvSk9vc0hNMzBKSUp2Nnd6YjdLaUQ1S1NYTWNnT1dLeWJXT3A4dkRkcmppZTgxVzNmTnNzTlNuY2x5UDR5NU96ZVQ0YjBFeUhuSVpYcDFuNDhWZnhzclRqVGs2Z1BPWE5jLTVOT1cySkFMNmVra3hQLXZlUzBrYUdfZzJVUUN6Skw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T13:15:00.800Z"
+    },
+    {
+     "id": "20261219-russia-has-transferred-most-of-its-forces-from-kal",
+     "ts": "2026-12-19T12:05:00.000Z",
+     "titel": "Russia Has Transferred Most of Its Forces From Kaliningrad to Ukraine, Where They Are Being Destroyed — Lithuanian Foreign Minister",
+     "resume": "",
+     "kilde": "uatv.ua",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkxJcl9DWVRtN2Y3UzU0UEhYQXp3Um5VdFd3cGNKU2trQ2ZzNVgzQnIwdE5ScC1taTIxWWV2YkRraUlMZGZiYXk3bm5tVGV3dmpGMVNIYXV2X1JGY190UE5BWWxDR0FSaS15MW1yS2ZUWkxNeUJCLTBKaUFjSTgxUnBNMlFHcW8xanJDWWhLSTR6TzF4Z2RQaHcxdVhEdTM2VExEc1FJMTY5czFhZ0s1NzB1b2RYOHE4V2NVd19fQWtzVWV2NVA2dGI1aGNGM2xvMk5HaTJqRjFQdzZ0dk5HTHNn?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T13:15:00.796Z"
     }
    ]
   },
