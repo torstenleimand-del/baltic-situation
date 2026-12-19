@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-19T17:32:47.302Z",
+ "opdateret": "2026-12-19T17:47:22.317Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261219-putins-military-manoeuvres-raise-alarm-over-natos-",
@@ -709,6 +708,57 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T15:47:34.380Z"
+    },
+    {
+     "id": "20261219-russia-flies-an124-cargo-into-kaliningrad-amid-mil",
+     "ts": "2026-12-19T17:34:00.000Z",
+     "titel": "Russia Flies An-124 Cargo Into Kaliningrad Amid Military Buildup",
+     "resume": "",
+     "kilde": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RdC11aGdJU2MyNGZ1bnlZcnVoVGlQRzdNVGk4aTlDaDh1M0taSjhiTWNBQXFNNl9aMFp5LWxpZ19uR3RwZEJweTRub1BRU0JQZHFZQWtIck9vNlBEOUxabTBnZnNYTU16RWNTbWRLTUtOUQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T17:47:22.303Z"
+    },
+    {
+     "id": "20261219-russia-flies-an124-cargo-to-kaliningrad-amid-milit",
+     "ts": "2026-12-19T17:36:00.000Z",
+     "titel": "Russia Flies An-124 Cargo to Kaliningrad Amid Military Buildup",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51UG9wQ29fZU1jeThCaTAxQXR3RFRlM29uUHZuRlVBemdsU194VDRsdUxPOEltX1JwVnlFWVJQeFVKQkhiOXFZY2tfVWF1elhxaVkwOFVyQkFmWVY2blNldGdCOEd2dw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T17:47:22.303Z"
+    },
+    {
+     "id": "20261219-russia-sends-an124-cargo-flights-to-reinforce-kali",
+     "ts": "2026-12-19T17:36:00.000Z",
+     "titel": "Russia Sends An-124 Cargo Flights to Reinforce Kaliningrad",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sLURXUHpvODlOVFZwNER5OFk3b1JFdWplOVRvYVc1dG9ycTNoSmVacDRpa2NRU3Y0THRkWTV6Ym5TMXFST0RKWWpGcmJFb0hXalpfVlJKcVFjcFZFOC1Xc1U1a3hhNVJJTHkwSXRyZVhrRkhn?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T17:47:22.303Z"
     }
    ]
   },
