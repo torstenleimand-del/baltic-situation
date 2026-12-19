@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-19T15:33:28.983Z",
+ "opdateret": "2026-12-19T15:47:34.393Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261219-putins-military-manoeuvres-raise-alarm-over-natos-",
@@ -691,6 +690,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T08:27:24.643Z"
+    },
+    {
+     "id": "20261219-russian-ruslan-an124-delivered-unknown-cargo-to-ka",
+     "ts": "2026-12-19T15:23:08.000Z",
+     "titel": "Russian Ruslan An-124 Delivered Unknown Cargo to Kaliningrad Amid Preparations to Increase Troop Deployment",
+     "resume": "",
+     "kilde": "Мілітарний",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaC0xemNlRnE1R1NEZUlGa000dzVvV2ZFM1BzclA1SnBaWUJGbncxYlA0RjhXTDR3VnAzMklpQjY4SnQ1aGJ6OXVPOUppcXU1dENjMkJVS0tRZ19yMTNGWEhYOWs0a1RYMlNPM2JLT0huWDdkN3NDczRTRTNmNlJRbVI5d0pTdTdYeEY2ME5KSFBiQWlzMjVRSWkxMnZ3a0k3VDIyZWwzN1hnTl8yUVRtMlJ1c3NGVFk0bC13alR4S0YzbXh1bUxFYWhmRFhzVkpvRks4RGZ3?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T15:47:34.380Z"
     }
    ]
   },
@@ -724,7 +740,24 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261219-russia-says-neighbouring-countries-are-ready-to-ho",
+     "ts": "2026-12-19T06:41:04.000Z",
+     "titel": "Russia says neighbouring countries are ready to host nuclear weapons",
+     "resume": "",
+     "kilde": "Военное дело",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDZjS1ZBT2NMN1lnTllubHg0MWNabEhZdWdZVDUyM055V3Z5MFNkSUcydUtVbjBvb1RYc2JUVW1LQThkX3ZBWHFRNGROVFVEMERxekM1X200MWpTRDZXOG9iRUt3Y2M5eGo1aVNidEE3a3FxZWluaGs4NDFkTk5Qb0RNRFRiZ0w5Ung4UkZIWC1BRE9Xc2NuX0prQ29TOHhLT1ppVjY2M3pDT3VpNGc?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T15:47:34.378Z"
+    }
+   ]
   },
   {
    "id": "20261218-any-attempts-to-isolate-kaliningrad-region-to-not-",
