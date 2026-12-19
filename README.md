@@ -22,3 +22,20 @@ Læg dem i `data/manual.json` som en liste af objekter med `ts, titel, resume, k
     python3 -m http.server
 
 Bemærk: Googles RSS-vilkår tillader personlig, ikke-kommerciel brug. Sæt `GOOGLE_NEWS = false` i `config.mjs` for at slå kilden fra.
+
+## Ekstern udløser (cron-job.org)
+GitHubs egne faste tider er upålidelige, så cron-job.org starter hentningen hver halve time.
+Nøglen (fine-grained token) må kun have adgang til dette repository med **Actions: Read and write**. Den skrives aldrig ind her.
+
+| Felt | Værdi |
+|---|---|
+| URL | `https://api.github.com/repos/torstenleimand-del/baltic-situation/actions/workflows/update.yml/dispatches` |
+| Tidsplan (custom crontab) | `7,37 * * * *` |
+| Request method | `POST` |
+| Header `Authorization` | `Bearer <nøgle>` |
+| Header `Accept` | `application/vnd.github+json` |
+| Header `X-GitHub-Api-Version` | `2022-11-28` |
+| Header `Content-Type` | `application/json` |
+| Request body | `{"ref":"main"}` |
+
+Svar **204** betyder, at det virker. 401 = forkert nøgle, 403 = mangler Actions-rettighed, 404 = forkert URL eller repository, 422 = forkert body.
