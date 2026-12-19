@@ -2,264 +2,284 @@
 <html lang="da">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Østersøen og Bornholm – situationsbillede</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06121f">
+<title>Østersøen live – situationsbillede</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a2540;--deep:#071a2e;--land:#173f66;--land2:#1d4b78;--ru:#3b1f3d;--ink:#fff;--mut:#a9c3dc;--sky:#8fd3ff;--pink:#ff5c8a;--line:#2a4f78}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#06121f;--panel:#0b1c2e;--line:#1d3a58;--land:#132d47;--land2:#18395a;--ink:#eef5fc;--mut:#8eaac6;--dim:#5b7894;--sky:#8fd3ff;--pink:#ff5c8a;--amber:#f2b84b}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-a{color:var(--sky)}
-.scroll{overflow-x:auto}
-.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
-header{padding:22px 0 14px}
-header .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between}
-h1{font-weight:300;font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin:0}
-.cls{font-size:13px;color:var(--mut);margin:0 0 6px}
-.kpis{display:flex;gap:26px;flex-wrap:wrap}
-.kpi b{display:block;font-size:34px;font-weight:600;line-height:1}
-.kpi span{font-size:13px;color:var(--mut)}
-.kpi.hot b{color:var(--pink)}
-.top{background:var(--deep)}
-.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:0}
-@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
-.mapbox{position:relative;align-self:start}
-svg#map{display:block;width:100%;height:auto;background:var(--deep)}
-.land{fill:var(--land);stroke:#2c5d8c;stroke-width:.6}
-.land.dk,.land.se{fill:var(--land2)}
-.land.ru,.land.by{fill:var(--ru);stroke:#7a3557}
-.cn{fill:#7fa3c6;font-size:13px;pointer-events:none}
-.route{fill:none;stroke:#e8b04a;stroke-width:2;stroke-dasharray:6 6;opacity:.7}
-.cable{stroke:var(--sky);stroke-width:2.5}
-.z circle.ring{fill:none;stroke:#5f86ad;stroke-width:1.2;stroke-dasharray:3 4}
-.z text{fill:#d6e6f5;font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--deep);stroke-width:4px}
-.z.w7 circle.ring{stroke:var(--sky);stroke-dasharray:none;stroke-width:1.6}
-.z.h24 circle.ring{stroke:var(--pink);stroke-dasharray:none;stroke-width:2.4;fill:rgba(255,92,138,.18)}
-.z.h24 text{fill:#fff}
-.z.h24 circle.pulse{fill:none;stroke:var(--pink);stroke-width:2;animation:p 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes p{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.9)}}
-@media(prefers-reduced-motion:reduce){.z.h24 circle.pulse{animation:none;opacity:0}}
-.ev{cursor:pointer}
-.ev circle{fill:var(--pink);stroke:#fff;stroke-width:1.5}
-.ev.old circle{fill:var(--sky);stroke:var(--deep)}
-.ev.sel circle{stroke:#ffe27a;stroke-width:3}
-.legend{position:absolute;left:10px;bottom:8px;font-size:13px;color:var(--mut);display:flex;gap:14px;flex-wrap:wrap;background:rgba(7,26,46,.75);padding:4px 10px;border-radius:6px}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
-aside{padding:16px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:10px;max-height:min(80vh,760px)}
-@media(max-width:900px){aside{border-left:0;border-top:1px solid var(--line);max-height:none}}
-.bar{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-button{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
-button[aria-pressed=true]{background:var(--sky);color:var(--deep);border-color:var(--sky);font-weight:600}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left))}
+
+header{position:sticky;top:0;z-index:5;background:rgba(6,18,31,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.hb{display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap;padding-block:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;margin-right:auto}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:var(--pink);border:1px solid rgba(255,92,138,.45);border-radius:20px;padding:2px 9px 2px 8px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 0 rgba(255,92,138,.7);animation:lv 1.8s infinite}
+@keyframes lv{70%{box-shadow:0 0 0 8px rgba(255,92,138,0)}100%{box-shadow:0 0 0 0 rgba(255,92,138,0)}}
+.upd{font-size:13px;color:var(--mut)}
+.stats{display:flex;gap:22px}
+.st b{display:block;font-size:24px;font-weight:600;line-height:1.05}
+.st span{font-size:12px;color:var(--mut)}
+.st .up{color:var(--pink)}.st .dn{color:var(--sky)}
+@media(max-width:600px){header{position:static}.upd{order:3;width:100%;font-size:12px}.stats{gap:18px;width:100%}.st b{font-size:21px}.brand{font-size:16px}}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 400px;align-items:start;border-bottom:1px solid var(--line)}
+@media(max-width:980px){.hero{grid-template-columns:minmax(0,1fr)}}
+.mapcol{position:relative;background:radial-gradient(120% 90% at 40% 45%,#0a2036 0%,#06121f 70%)}
+svg#map{display:block;width:100%;height:auto}
+.land{fill:var(--land);stroke:#24496f;stroke-width:.7}
+.land.se,.land.dk,.land.fi,.land.no{fill:var(--land2)}
+.land.ru,.land.by{fill:url(#hatch);stroke:#6a2c4c;stroke-width:.9}
+.grat{stroke:#10263c;stroke-width:1;fill:none}
+.cn{fill:#5f7d9b;font-size:12px;pointer-events:none}
+.route{fill:none;stroke:var(--amber);stroke-width:1.6;stroke-dasharray:2 6;stroke-linecap:round;opacity:.65}
+.cable{stroke:var(--sky);stroke-width:2;opacity:.8}
+.z{cursor:pointer}
+.z .hit{fill:transparent}
+.z .dot{fill:#3d5f80}
+.z .lab{fill:#a9c0d6;font-size:13px;font-weight:600;paint-order:stroke;stroke:#06121f;stroke-width:4px;stroke-linejoin:round}
+.z .cnt{fill:#06121f;font-size:13px;font-weight:700;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.z .bub{stroke-width:2}
+.z.h .bub{fill:var(--pink);stroke:rgba(255,255,255,.85)}
+.z.w .bub{fill:var(--sky);stroke:rgba(255,255,255,.5)}
+.z.h .lab{fill:#fff}
+.z .ring{fill:none;stroke:var(--pink);stroke-width:1.5;animation:rg 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes rg{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(2.1)}}
+.z.sel .bub{stroke:#ffe27a;stroke-width:3}
+.z.sel .lab{fill:#ffe27a}
+.z:focus-visible{outline:none}.z:focus-visible .lab{fill:#ffe27a}
+.mlegend{position:absolute;left:12px;bottom:10px;display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
+.mlegend span{display:inline-flex;align-items:center;gap:6px}
+.mlegend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+@media(max-width:600px){.mlegend{position:static;padding:8px 16px 0}}
+@media(prefers-reduced-motion:reduce){.live i,.z .ring{animation:none}.z .ring{opacity:0}}
+
+.act{padding:12px 16px 12px;border-top:1px solid var(--line)}
+.acth{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--mut);margin-bottom:6px}
+.bars{display:flex;align-items:flex-end;gap:2px;height:46px}
+.bars i{flex:1;background:#24486d;border-radius:2px 2px 0 0;min-height:2px}
+.bars i.n{background:var(--pink)}
+.ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);margin-top:4px}
+
+.feed{display:flex;flex-direction:column;border-left:1px solid var(--line);background:var(--panel)}
+@media(max-width:980px){.feed{border-left:0;border-top:1px solid var(--line)}}
+.fh{padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+.fh h2{font-size:15px;font-weight:600;margin:0 0 10px;display:flex;justify-content:space-between;align-items:baseline}
+.fh h2 small{font-weight:400;color:var(--mut);font-size:13px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:18px;min-height:36px;padding:4px 12px;font-size:14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
 button:focus-visible{outline:2px solid #ffe27a;outline-offset:2px}
-#list{list-style:none;margin:0;padding:0;overflow-y:auto;flex:1}
-#list li{padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
-#list li.sel{background:rgba(143,211,255,.08)}
-#list .meta{font-size:13px;color:var(--mut);display:flex;gap:8px;flex-wrap:wrap}
-#list .t{font-weight:600;margin:2px 0}
-#list p{margin:2px 0;font-size:15px;color:#d6e6f5}
-.tag{display:inline-block;font-size:12px;font-weight:700;padding:0 7px;border-radius:9px;background:var(--line);color:#fff}
-.tag.new{background:var(--pink)}
-.tag.u{background:transparent;border:1px solid #e8b04a;color:#e8b04a;font-weight:600}
-.empty{color:var(--mut);padding:20px 4px}
-section{padding:34px 0;border-top:1px solid var(--line)}
-h2{font-weight:300;font-size:30px;line-height:1.1;margin:0 0 6px}
-.sub{color:var(--mut);margin:0 0 18px;max-width:70ch}
-.scen{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.sc{background:var(--bg);padding:14px}
-.sc .l{font-size:40px;font-weight:300;line-height:1}
-.sc .p{font-size:14px;color:var(--mut)}
-.sc .n{font-weight:600;margin:6px 0 4px}
-.sc .pb{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0}
-.sc .pb i{display:block;height:100%;background:var(--sky)}
-.sc .c{font-size:14px}
-.sc.on{background:#122f50}
-.sc.on .c{color:var(--pink);font-weight:700}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:600;color:var(--mut);font-size:13px}
-.st{font-weight:700;white-space:nowrap}
-.st.h{color:var(--pink)}.st.w{color:var(--sky)}.st.r{color:var(--mut);font-weight:400}
-.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-@media(max-width:700px){.tl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-.q h3{margin:0 0 8px;font-size:15px;color:var(--sky);font-weight:600}
-.q div{border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin-bottom:8px;font-size:14px}
-.q div small{display:block;color:var(--mut)}
-footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
-</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+.zf{display:none;background:#ffe27a;color:#06121f;border-color:#ffe27a;font-weight:600}
+.zf.on{display:inline-block}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.seg button{border:0;border-radius:0;min-height:34px}
+#list{list-style:none;margin:0;padding:0 16px;overflow-y:auto;flex:1}
+#list li{padding:13px 0;border-bottom:1px solid var(--line)}
+.meta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut);flex-wrap:wrap}
+.meta .tm{color:var(--ink);font-weight:600}
+.zp{border:0;padding:0;min-height:0;font-size:12px;color:var(--sky);background:none;border-radius:0}
+.zp:hover{text-decoration:underline}
+.sl{display:inline-flex;gap:3px}
+.sl b{font-size:11px;font-weight:700;width:17px;height:17px;display:inline-grid;place-items:center;border-radius:4px;background:#1f3b5a;color:#d9e8f6}
+.new{font-size:11px;font-weight:700;color:#06121f;background:var(--pink);border-radius:4px;padding:0 5px}
+.ttl{display:block;font-weight:600;font-size:15.5px;line-height:1.35;margin:4px 0 3px;text-decoration:none}
+a.ttl:hover{text-decoration:underline}
+.res{font-size:14px;color:#b9cde0;margin:0 0 3px}
+.src{font-size:12px;color:var(--dim)}
+.empty{color:var(--mut);padding:24px 0;font-size:15px}
+
+.lower{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);border-bottom:1px solid var(--line)}
+@media(max-width:860px){.lower{grid-template-columns:minmax(0,1fr)}}
+.pan{padding:26px 16px 28px}
+.pan+.pan{border-left:1px solid var(--line)}
+@media(max-width:860px){.pan+.pan{border-left:0;border-top:1px solid var(--line)}}
+.pan h2{font-size:24px;font-weight:300;margin:0 0 4px;line-height:1.15}
+.pan p.s{font-size:14px;color:var(--mut);margin:0 0 14px}
+.sc{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:3px 12px;align-items:center;padding:10px 6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:4px}
+.sc .L{font-size:26px;font-weight:300;line-height:1;grid-row:span 2}
+.sc .n{font-weight:600;font-size:15px}
+.sc .c{font-size:20px;font-weight:600;text-align:right;grid-row:span 2}
+.sc .c small{display:block;font-size:11px;font-weight:400;color:var(--mut)}
+.sc .bar{display:block;height:5px;background:#16304b;border-radius:3px;overflow:hidden;margin:2px 0 3px}
+.sc .bar i{display:block;height:100%;background:var(--pink);border-radius:3px}
+.sc .p{font-size:12px;color:var(--dim)}
+.sc.off .c,.sc.off .L{color:var(--dim)}
+.sc[aria-pressed=true]{background:rgba(255,226,122,.08)}
+.sc:focus-visible{outline:2px solid #ffe27a}
+.ind{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.ic{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:11px 12px;display:grid;gap:4px;align-content:start}
+.ic .t{display:flex;gap:8px;align-items:flex-start;font-weight:600;font-size:14px;line-height:1.3}
+.ic .t i{flex:none;width:10px;height:10px;border-radius:50%;margin-top:4px;background:#2b4866}
+.ic.h{border-color:rgba(255,92,138,.55)}.ic.h .t i{background:var(--pink);box-shadow:0 0 8px var(--pink)}
+.ic.w .t i{background:var(--sky)}
+.ic .m{font-size:12px;color:var(--mut)}
+.ic .l{font-size:12px;color:#b9cde0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+footer{padding:22px 0 34px;font-size:13px;color:var(--dim)}
+footer p{margin:4px 0;max-width:90ch}
+footer a{color:var(--mut)}
+</style>
 </head>
 <body>
-<header><div class="wrap">
- <div>
-  <p class="cls">UKLASSIFICERET · åbne kilder (OSINT) · opdateres hvert 30. minut</p>
-  <h1 id="headline">Østersøen og Bornholm – de seneste 24 timer</h1>
- </div>
- <div class="kpis">
-  <div class="kpi hot"><b id="k24">–</b><span>hændelser, 24 t</span></div>
-  <div class="kpi"><b id="kz">–</b><span>aktive områder</span></div>
-  <div class="kpi"><b id="kupd">–</b><span id="kupdl">senest opdateret</span></div>
+<header><div class="wrap hb">
+ <div class="brand"><span class="live"><i></i>LIVE</span><span>Østersøen &amp; Bornholm</span></div>
+ <div class="upd" id="upd">Henter …</div>
+ <div class="stats">
+  <div class="st"><b class="num" id="k24">–</b><span>hændelser 24 t</span></div>
+  <div class="st"><b class="num" id="kd">–</b><span>mod døgnet før</span></div>
+  <div class="st"><b class="num" id="kz">–</b><span>aktive områder</span></div>
  </div>
 </div></header>
 
-<div class="top"><div class="wrap grid" style="padding:0">
- <div class="mapbox">
-  <svg id="map" viewBox="0 0 1000 620" role="img" aria-label="Kort over Østersøen med aktive områder"></svg>
-  <div class="legend"><span><i style="background:var(--pink)"></i>Hændelse 24 t</span><span><i style="background:var(--sky)"></i>Hændelse 2–7 døgn</span><span><i style="background:#e8b04a"></i>Skyggeflådens rute</span></div>
- </div>
- <aside>
-  <div class="bar" id="win">
-   <button data-w="24" aria-pressed="true">24 timer</button>
-   <button data-w="168" aria-pressed="false">7 døgn</button>
+<div class="hero">
+ <div id="left">
+  <div class="mapcol">
+   <svg id="map" viewBox="0 0 1000 620" role="img" aria-label="Kort over Østersøen. Bobler viser antal hændelser pr. område."></svg>
+   <div class="mlegend"><span><i style="background:var(--pink)"></i>Seneste 24 t</span><span><i style="background:var(--sky)"></i>2–7 døgn</span><span><i style="background:var(--amber);height:3px;border-radius:2px"></i>Skyggeflådens rute</span></div>
   </div>
-  <div class="bar" id="flt"></div>
+  <div class="act">
+   <div class="acth"><span>Aktivitet pr. time · 48 t</span><span id="peak"></span></div>
+   <div class="bars" id="bars"></div>
+   <div class="ticks"><span>−48 t</span><span>−24 t</span><span>nu</span></div>
+  </div>
+ </div>
+ <aside class="feed">
+  <div class="fh">
+   <h2>Nyheder <small id="fc"></small></h2>
+   <div class="chips">
+    <span class="seg" id="win"><button data-w="24" aria-pressed="true">24 t</button><button data-w="168" aria-pressed="false">7 døgn</button></span>
+    <button class="zf" id="zf" aria-label="Fjern områdefilter"></button>
+   </div>
+   <div class="chips" id="sf" style="margin-top:8px"></div>
+  </div>
   <ul id="list"><li class="empty">Henter hændelser …</li></ul>
  </aside>
-</div></div>
+</div>
 
-<main class="wrap">
- <section>
-  <h2>Scenarier 2027</h2>
-  <p class="sub">Sandsynlighederne er rapportens vurdering af 5. december 2026 og ændres ikke automatisk. Tallet nederst viser, hvor mange hændelser i det valgte tidsvindue der peger mod scenariet.</p>
-  <div class="scen" id="scen"></div>
+<div class="lower">
+ <section class="pan">
+  <h2>Hvad peger nyhederne mod?</h2>
+  <p class="s">Hændelser i tidsvinduet fordelt på scenarierne. Tryk for at filtrere.</p>
+  <div id="scen"></div>
  </section>
- <section>
-  <h2>Indikatorer og varslingstegn</h2>
-  <p class="sub">Fra afsnit 6.2. En indikator er aktiv, når mindst én registreret hændelse er knyttet til den.</p>
-  <div class="scroll"><table class="stack"><thead><tr><th>Indikator</th><th>Peger mod</th><th>Varsel</th><th>Status</th><th>Seneste</th></tr></thead><tbody id="ind"></tbody></table></div>
+ <section class="pan">
+  <h2>Indikatorer</h2>
+  <p class="s">Rød: hændelse de seneste 24 timer. Blå: inden for 7 døgn.</p>
+  <div class="ind" id="ind"></div>
  </section>
- <section>
-  <h2>Kendte beslutningspunkter i 2027</h2>
-  <p class="sub">De fleste ligger i første halvår (afsnit 6.1).</p>
-  <div class="tl" id="tl"></div>
- </section>
-</main>
+</div>
+
 <footer><div class="wrap">
- <p>Grundlag: Operationsscenarier for Østersøen og Bornholm 2027 (rapportdato 5. december 2026). Hændelser hentes automatisk fra Google News, GDELT og RSS fra DR, TV2 Bornholm, ERR, LRT og SVT, sorteres med søgeord og markeres <span class="tag u">ubekræftet</span>, indtil en analytiker har lagt dem i data/manual.json. Kortet er skematisk.</p>
- <p id="srcs"></p>
+ <p>Hændelser hentes automatisk hvert 30. minut fra Google News, GDELT og RSS-feeds fra DR, TV2 Bornholm, ERR, LRT og SVT. De sorteres med søgeord og er ikke kontrolleret af en analytiker. Kortet er skematisk.</p>
+ <p>Scenarier og indikatorer stammer fra rapporten "Operationsscenarier for Østersøen og Bornholm 2027" (5. december 2026), som også har sandsynlighederne.</p>
+ <p><a href="https://github.com/torstenleimand-del/baltic-situation">Kildekode og data på GitHub</a></p>
 </div></footer>
 
 <script>
 {
-const SC=[
- {l:'A',n:'Kronisk gråzone',p:55,b:'Frontlinje i hybridkrigen'},
- {l:'B',n:'Bevidst, begrænset angreb på Nato',p:7,b:'Angreb på afstand og flådedemonstrationer'},
- {l:'C',n:'Våbenhvile og genopbygning',p:20,b:'Et år til at bygge op'},
- {l:'D',n:'Splittet alliance',p:10,b:'Norden og Polen står alene'},
- {l:'E',n:'Hændelse til søs eskalerer',p:5,b:'Centrum for en akut krise',x:'oven i'},
- {l:'F',n:'Afspænding eller russisk svækkelse',p:8,b:'Presset falder'}];
-const IND=[
- ['i1','Russisk styrkeopbygning ved Narva, Pskov eller Kaliningrad','B, C','Måneder'],
- ['i2','Erklæret mobilisering eller stor ny indkaldelsesbølge','B, C','Måneder'],
- ['i3','Aftale om våbenhvile i Ukraine','C, D, F','Uger'],
- ['i4','USA meddeler tilbagetrækning af over 25.000 soldater','B, D','Uger'],
- ['i5','Retorik om "beskyttelse" af russisktalende / "folkerepublik" i Narva','B','Uger'],
- ['i6','Krise om transit til Kaliningrad gennem Litauen','D, E','Uger'],
- ['i7','Atomtrusler eller flytning af Iskander-systemer vestpå','B','Dage til uger'],
- ['i8','Sabotage med dødsofre eller destruktive cyberangreb','A, B','Ingen'],
- ['i9','Tættere russisk eskorte af skyggeflåden og flere nærkontakter','A, E','Ingen'],
- ['i10','Bording/besættelse af skibe fra skyggeflåden','E','Ingen'],
- ['i11','Markant stigning i GPS-jamming ved Bornholm','A, B','Dage'],
- ['i12','Nedskæringer i Ruslands forsvarsbudget, færre hændelser','F','Måneder']];
-const Z={
- bornholm:{n:'Bornholm',ll:[55.13,14.92],r:26},
- kabel:{n:'Strømkablet',ll:[55.3,14.45],r:10,lo:'l'},
- gedser:{n:'Gedser/Femern',ll:[54.55,11.7],r:18},
- straeder:{n:'Danske stræder',ll:[55.7,11.0],r:26},
- gotland:{n:'Gotland',ll:[57.45,18.5],r:30},
- kaliningrad:{n:'Kaliningrad',ll:[54.75,20.9],r:30},
- baltijsk:{n:'Baltijsk',ll:[54.65,19.9],r:14,lo:'l'},
- suwalki:{n:'Suwałki',ll:[54.1,23.2],r:20},
- riga:{n:'Rigabugten',ll:[57.6,23.6],r:22},
- finske:{n:'Finske Bugt',ll:[59.85,25.6],r:26},
- narva:{n:'Narva',ll:[59.38,28.19],r:22},
- ostersoen:{n:'Østersøen',ll:[56.3,17.6],r:22}};
+const SC=[['A','Kronisk gråzone',55],['B','Begrænset angreb på Nato',7],['C','Våbenhvile og genopbygning',20],['D','Splittet alliance',10],['E','Hændelse til søs eskalerer',5],['F','Afspænding',8]];
+const IND=[['i1','Styrkeopbygning','Narva, Pskov, Kaliningrad'],['i2','Mobilisering','Indkaldelsesbølge'],['i3','Våbenhvile i Ukraine','Aftale eller forhandling'],['i4','USA trækker tropper ud','Over 25.000 soldater'],['i5','Narva-retorik','"Beskyttelse", folkerepublik'],['i6','Kaliningrad-transit','Krise via Litauen'],['i7','Atomtrusler','Iskander vestpå'],['i8','Sabotage og cyber','Dødsofre eller ødelæggelse'],['i9','Skyggeflåde-eskorte','Nærkontakter til søs'],['i10','Bording af skyggeflåde','Skibe besat i Østersøen'],['i11','GPS-jamming','Markant stigning ved Bornholm'],['i12','Russisk nedtrapning','Budgetnedskæringer']];
+const Z={bornholm:['Bornholm',[55.13,14.92]],kabel:['Strømkablet',[55.32,14.4],'l'],gedser:['Gedser/Femern',[54.55,11.7]],straeder:['Danske stræder',[55.75,11.0]],gotland:['Gotland',[57.45,18.5]],kaliningrad:['Kaliningrad',[54.75,21.0]],baltijsk:['Baltijsk',[54.65,19.85],'l'],suwalki:['Suwałki',[54.1,23.2]],riga:['Rigabugten',[57.55,23.6]],finske:['Finske Bugt',[59.85,25.4]],narva:['Narva',[59.38,28.19]],ostersoen:['Østersøen',[56.2,17.3]]};
 const ROUTE=[[60.05,29.2],[59.75,26.5],[59.45,23.6],[58.6,21.4],[57.4,19.9],[56.1,18.6],[55.45,16.4],[54.95,14.6],[54.75,13.2],[54.55,11.8],[55.2,10.95],[56.3,11.2],[57.4,11.0]];
-const TL=[
- ['1. kvartal',[['USA\'s styrkegennemgang for Europa','B, D'],['Ruslands rekordbudget træder i kraft','Alle'],['Bornholms Regiment: nye soldater (januar)','Bornholm']]],
- ['2. kvartal',[['Præsidentvalg i Frankrig (forår)','D'],['Estland: forbliver grænsen lukket? (ca. 1. juni)','A, B, D']]],
- ['3. kvartal',[['Ingen kendte, faste begivenheder','']]],
- ['4. kvartal',[['Langtrækkende luftforsvar endnu ikke på plads','Leveres fra 2028']]]];
+const LAB=[['Sverige',58.3,15.2],['Danmark',56.0,9.6],['Tyskland',53.6,11.0],['Polen',53.6,18.5],['Litauen',55.3,24.2],['Letland',56.7,25.6],['Estland',58.7,25.8],['Finland',60.45,24.6],['Rusland',57.9,29.9],['Belarus',53.6,27.0]];
 
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let M=null,EV=[],WIN=24,FS=null,SEL=null,META=null;
-try{WIN=+localStorage.getItem('win')||24}catch(e){}
+let M=null,EV=[],META={},WIN=24,FS=null,FZ=null,SEEN=0;
+try{WIN=+localStorage.getItem('win')||24;SEEN=+localStorage.getItem('seen')||0}catch(e){}
+setTimeout(()=>{try{localStorage.setItem('seen',Date.now())}catch(e){}},8000);
 
 const P=([la,lo])=>{const r=Math.PI/180;return[M.k*lo*r+M.tx,-M.k*Math.log(Math.tan(Math.PI/4+la*r/2))+M.ty]};
 const age=e=>(Date.now()-Date.parse(e.ts))/36e5;
-const inWin=e=>{const a=age(e);return a>=-1&&a<=WIN};
-const fmt=ts=>{const d=new Date(ts);if(isNaN(d))return'';const h=(Date.now()-d)/36e5;
- if(h<1)return Math.max(1,Math.round(h*60))+' min siden';if(h<24)return Math.round(h)+' t siden';
- return d.toLocaleDateString('da-DK',{day:'numeric',month:'short'})+' '+d.toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'})};
+const ok=e=>{const a=age(e);return a>-1&&a<=WIN};
+const rel=ts=>{const h=(Date.now()-Date.parse(ts))/36e5;if(isNaN(h))return'';if(h<1/60)return'lige nu';if(h<1)return Math.round(h*60)+' min';if(h<24)return Math.round(h)+' t';return Math.round(h/24)+' d'};
+const clock=ts=>{const d=new Date(ts);return isNaN(d)?'':d.toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'})};
+const day=ts=>{const d=new Date(ts);return isNaN(d)?'':d.toLocaleDateString('da-DK',{day:'numeric',month:'short'})};
+const list=()=>EV.filter(ok).filter(e=>!FS||(e.scen||[]).includes(FS)).filter(e=>!FZ||e.zone===FZ).sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts));
 
+function grat(){let s='';const L=(a,b)=>`M${a[0].toFixed(1)},${a[1].toFixed(1)}L${b[0].toFixed(1)},${b[1].toFixed(1)}`;
+ for(let lo=10;lo<=30;lo+=2)s+=L(P([53,lo]),P([61,lo]));for(let la=54;la<=60;la++)s+=L(P([la,8]),P([la,32]));return`<path class="grat" d="${s}"/>`}
+
+let BASE='';
 function drawMap(){
  if(!M)return;
- const zs=new Map();EV.filter(e=>age(e)<=168&&age(e)>=-1).forEach(e=>{const z=e.zone;if(!Z[z])return;const a=age(e);zs.set(z,Math.min(zs.get(z)??999,a))});
- let s=M.c.map(c=>`<path class="land ${c.c}" d="${c.d}"/>`).join('');
- const lab=[['Sverige',58.3,15.2],['Danmark',56.0,9.6],['Tyskland',53.6,11.0],['Polen',53.6,18.5],['Litauen',55.3,24.2],['Letland',56.7,25.6],['Estland',58.7,25.8],['Finland',60.45,24.6],['Rusland',58.0,29.8],['Belarus',53.6,27.0]];
- s+=lab.map(([n,a,b])=>{const[x,y]=P([a,b]);return`<text class="cn" x="${x}" y="${y}" text-anchor="middle">${n}</text>`}).join('');
- s+=`<path class="route" d="M${ROUTE.map(p=>P(p).map(v=>v.toFixed(1)).join(',')).join('L')}"/>`;
- const[c1,c2]=[P([55.03,14.73]),P([55.43,14.18])];
- s+=`<line class="cable" x1="${c1[0]}" y1="${c1[1]}" x2="${c2[0]}" y2="${c2[1]}"/>`;
- for(const[k,z]of Object.entries(Z)){const[x,y]=P(z.ll),a=zs.get(k);const cls=a==null?'':a<=24?'h24':'w7';
-  const tx=z.lo==='l'?x-z.r-4:x+z.r+4,an=z.lo==='l'?'end':'start';
-  s+=`<g class="z ${cls}"><circle class="ring" cx="${x}" cy="${y}" r="${z.r}"/>${cls==='h24'?`<circle class="pulse" cx="${x}" cy="${y}" r="${z.r}"/>`:''}<text x="${tx}" y="${y+4}" text-anchor="${an}">${esc(z.n)}</text></g>`}
- const vis=list();
- vis.forEach((e,i)=>{const z=Z[e.zone];let ll=(typeof e.lat==='number'&&typeof e.lon==='number')?[e.lat,e.lon]:z?z.ll:null;if(!ll)return;
-  let[x,y]=P(ll);if(!(typeof e.lat==='number')){const a=i*2.4;x+=Math.cos(a)*8;y+=Math.sin(a)*8}
-  s+=`<g class="ev ${age(e)>24?'old':''} ${SEL===e.id?'sel':''}" data-id="${esc(e.id)}"><title>${esc(e.titel)}</title><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/></g>`});
+ if(!BASE){BASE=`<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#22111f"/><line x1="0" y1="0" x2="0" y2="7" stroke="#4a1d3a" stroke-width="2.2"/></pattern></defs>`+grat()
+  +M.c.map(c=>`<path class="land ${c.c}" d="${c.d}"/>`).join('')
+  +LAB.map(([n,a,b])=>{const[x,y]=P([a,b]);return`<text class="cn" x="${x.toFixed(0)}" y="${y.toFixed(0)}" text-anchor="middle">${n}</text>`}).join('')
+  +`<path class="route" d="M${ROUTE.map(p=>P(p).map(v=>v.toFixed(1)).join(',')).join('L')}"/>`;
+  const[c1,c2]=[P([55.03,14.73]),P([55.43,14.18])];BASE+=`<line class="cable" x1="${c1[0]}" y1="${c1[1]}" x2="${c2[0]}" y2="${c2[1]}"/>`}
+ const c24={},c7={};EV.forEach(e=>{if(!Z[e.zone])return;const a=age(e);if(a<=-1)return;if(a<=24)c24[e.zone]=(c24[e.zone]||0)+1;if(a<=168)c7[e.zone]=(c7[e.zone]||0)+1});
+ let s=BASE;
+ for(const k of Object.keys(Z).sort((a,b)=>(c7[a]||0)-(c7[b]||0))){const[n,ll,side]=Z[k];const[x,y]=P(ll);const h=c24[k]||0,w=c7[k]||0;
+  const show=WIN===24?(h||w):w;const cls=h?'h':w?'w':'';const r=show?Math.min(30,11+Math.sqrt(WIN===24&&h?h:w)*4.5):4;
+  const lx=side==='l'?x-r-6:x+r+6,an=side==='l'?'end':'start';
+  s+=`<g class="z ${cls} ${FZ===k?'sel':''}" data-z="${k}" tabindex="0" role="button" aria-label="${n}: ${h} hændelser 24 t, ${w} på 7 døgn"><circle class="hit" cx="${x}" cy="${y}" r="${Math.max(r,20)}"/>`
+   +(show?`${h?`<circle class="ring" cx="${x}" cy="${y}" r="${r}"/>`:''}<circle class="bub" cx="${x}" cy="${y}" r="${r}"/><text class="cnt num" x="${x}" y="${y}">${WIN===24&&h?h:w}</text>`:`<circle class="dot" cx="${x}" cy="${y}" r="4"/>`)
+   +`<text class="lab" x="${lx}" y="${y+4}" text-anchor="${an}">${n}</text></g>`}
  $('map').innerHTML=s;
- $('kz').textContent=[...zs.values()].filter(a=>a<=24).length;
+ $('kz').textContent=Object.keys(c24).length;
 }
 
-function list(){return EV.filter(inWin).filter(e=>!FS||(e.scen||[]).includes(FS)).sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts))}
+function drawBars(){
+ const now=Date.now(),b=Array(48).fill(0);
+ EV.forEach(e=>{const h=Math.floor((now-Date.parse(e.ts))/36e5);if(h>=0&&h<48)b[47-h]++});
+ const mx=Math.max(1,...b);
+ $('bars').innerHTML=b.map((v,i)=>`<i class="${i>=24?'n':''}" style="height:${Math.max(4,v/mx*100)}%" title="${v} hændelser"></i>`).join('');
+ const pk=b.indexOf(mx);$('peak').textContent=b.some(Boolean)?`Travleste time: ${mx} for ${47-pk} t siden`:'';
+ const d24=b.slice(24).reduce((a,c)=>a+c,0),d48=b.slice(0,24).reduce((a,c)=>a+c,0),df=d24-d48;
+ $('k24').textContent=d24;$('kd').textContent=(df>0?'↑':df<0?'↓':'±')+Math.abs(df);$('kd').className='num '+(df>0?'up':df<0?'dn':'');
+}
 
 function drawList(){
  const L=list();
- $('list').innerHTML=L.length?L.map(e=>{const z=Z[e.zone];const u=e.url&&/^https:\/\//.test(e.url);
-  return`<li data-id="${esc(e.id)}" class="${SEL===e.id?'sel':''}"><div class="meta">${age(e)<=24?'<span class="tag new">24 t</span>':''}<span>${esc(fmt(e.ts))}</span><span>${esc(z?z.n:'')}</span>${(e.scen||[]).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}${e.sikkerhed==='bekræftet'?'':'<span class="tag u">ubekræftet</span>'}</div>
-  <div class="t">${esc(e.titel)}</div><p>${esc(e.resume)}</p><div class="meta">${u?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.kilde||'Kilde')}</a>`:esc(e.kilde)}</div></li>`}).join('')
-  :`<li class="empty">${EV.length?'Ingen registrerede hændelser i vinduet'+(FS?' for scenarie '+FS:'')+'.':'Ingen hændelser endnu.'}</li>`;
- $('k24').textContent=EV.filter(e=>age(e)<=24&&age(e)>=-1).length;
- $('headline').textContent=WIN===24?'Østersøen og Bornholm – de seneste 24 timer':'Østersøen og Bornholm – de seneste 7 døgn';
+ $('fc').textContent=`${L.length} i ${WIN===24?'24 t':'7 døgn'}`;
+ $('zf').classList.toggle('on',!!FZ);$('zf').textContent=FZ?Z[FZ][0]+' ✕':'';
+ $('list').innerHTML=L.length?L.map(e=>{const z=Z[e.zone];const u=/^https:\/\//.test(e.url||'');const isNew=SEEN&&Date.parse(e.tilfoejet||e.ts)>SEEN;
+  return`<li><div class="meta"><span class="tm num">${esc(age(e)<24?clock(e.ts):day(e.ts))}</span><span>${esc(rel(e.ts))}</span>${z?`<button class="zp" data-z="${esc(e.zone)}">${esc(z[0])}</button>`:''}${(e.scen||[]).length?`<span class="sl">${e.scen.map(x=>`<b>${esc(x)}</b>`).join('')}</span>`:''}${isNew?'<span class="new">NY</span>':''}</div>`
+  +(u?`<a class="ttl" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titel)}</a>`:`<span class="ttl">${esc(e.titel)}</span>`)
+  +(e.resume?`<p class="res">${esc(e.resume.length>220?e.resume.slice(0,217)+'…':e.resume)}</p>`:'')+`<div class="src">${esc(e.kilde||'')}${e.sikkerhed==='bekræftet'?' · bekræftet':''}</div></li>`}).join('')
+  :`<li class="empty">${EV.length?'Ingen hændelser med dette filter.':'Ingen hændelser endnu.'}</li>`;
 }
 
 function drawScen(){
- const w=EV.filter(inWin);
- $('scen').innerHTML=SC.map(s=>{const n=w.filter(e=>(e.scen||[]).includes(s.l)).length;
-  return`<div class="sc ${n?'on':''}"><div class="l">${s.l}</div><div class="n">${s.n}</div><div class="p">ca. ${s.p} %${s.x?' '+s.x:''}</div><div class="pb"><i style="width:${s.p/0.55}%"></i></div><div class="p">${s.b}</div><div class="c">${n} hændelse${n===1?'':'r'} i vinduet</div></div>`}).join('');
- $('flt').innerHTML=`<button data-f="" aria-pressed="${!FS}">Alle</button>`+SC.map(s=>`<button data-f="${s.l}" aria-pressed="${FS===s.l}" title="${esc(s.n)}">${s.l}</button>`).join('');
- const st=w=>{const e=EV.filter(x=>x.ind===w&&age(x)>=-1).sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts));return e};
- $('ind').innerHTML=IND.map(([id,t,s,v])=>{const e=st(id),a=e[0]?age(e[0]):null;
-  const[c,l]=a==null||a>168?['r','Rolig']:a<=24?['h','Aktiv 24 t']:['w','Aktiv 7 d'];
-  return`<tr><td>${t}</td><td>${s}</td><td>${v}</td><td class="st ${c}">${l}</td><td>${e[0]&&a<=168?esc(e[0].titel):''}</td></tr>`}).join('');
+ const w=EV.filter(ok).filter(e=>!FZ||e.zone===FZ);const cnt=SC.map(([l])=>w.filter(e=>(e.scen||[]).includes(l)).length);const mx=Math.max(1,...cnt);
+ $('scen').innerHTML=SC.map(([l,n,p],i)=>`<div class="sc ${cnt[i]?'':'off'}" role="button" tabindex="0" data-s="${l}" aria-pressed="${FS===l}"><span class="L">${l}</span><span class="n">${n}</span><span class="c num">${cnt[i]}<small>${WIN===24?'24 t':'7 d'}</small></span><span><span class="bar"><i style="width:${cnt[i]/mx*100}%"></i></span><span class="p">Rapportens vurdering ca. ${p} %${l==='E'?' (oven i)':''}</span></span></div>`).join('');
+ $('sf').innerHTML=`<button data-s="" aria-pressed="${!FS}">Alle</button>`+SC.map(([l,n])=>`<button data-s="${l}" aria-pressed="${FS===l}" title="${n}">${l}</button>`).join('');
 }
 
-function drawAll(){drawMap();drawList();drawScen();
- if(META&&META.opdateret){$('kupd').textContent=fmt(META.opdateret);$('kupdl').textContent='senest opdateret'}
- if(META&&Array.isArray(META.kilder))$('srcs').textContent='Kilder i seneste kørsel: '+META.kilder.join(', ')+'.';
- document.querySelectorAll('#win button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===WIN))}
+function drawInd(){
+ $('ind').innerHTML=IND.map(([id,t,d])=>{const e=EV.filter(x=>x.ind===id&&age(x)>-1&&age(x)<=168).sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts));
+  const a=e[0]?age(e[0]):null;const c=a==null?'':a<=24?'h':'w';const n24=e.filter(x=>age(x)<=24).length;
+  return`<div class="ic ${c}"><div class="t"><i></i>${t}</div><div class="m">${c?`${n24} i dag · ${e.length} på 7 døgn`:esc(d)}</div>${e[0]?`<div class="l">${esc(e[0].titel)}</div>`:''}</div>`}).join('');
+}
 
-$('tl').innerHTML=TL.map(([q,a])=>`<div class="q"><h3>${q}</h3>${a.map(([t,s])=>`<div>${t}${s?`<small>${s}</small>`:''}</div>`).join('')}</div>`).join('');
+function drawUpd(){const o=META.opdateret;if(!o)return;const r=rel(o);$('upd').textContent=`Opdateret ${r==='lige nu'?r:r+' siden'} · kl. ${clock(o)}`}
+function drawAll(){drawMap();drawBars();drawList();drawScen();drawInd();drawUpd();document.querySelectorAll('#win button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===WIN))}
 
+const setZ=z=>{FZ=FZ===z?null:z;drawAll()};
+const setS=s=>{FS=s&&FS!==s?s:null;drawAll()};
+$('map').addEventListener('click',e=>{const g=e.target.closest('.z');g&&setZ(g.dataset.z)});
+$('map').addEventListener('keydown',e=>{const g=e.target.closest('.z');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setZ(g.dataset.z)}});
+$('list').addEventListener('click',e=>{const b=e.target.closest('.zp');b&&setZ(b.dataset.z)});
+$('zf').addEventListener('click',()=>{FZ=null;drawAll()});
 $('win').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;WIN=+b.dataset.w;try{localStorage.setItem('win',WIN)}catch(x){}drawAll()});
-$('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;FS=b.dataset.f||null;drawAll()});
-function pick(id){SEL=SEL===id?null:id;drawMap();drawList();const li=document.querySelector(`#list li[data-id="${CSS.escape(id)}"]`);li&&li.scrollIntoView({block:'nearest',behavior:'smooth'})}
-$('list').addEventListener('click',e=>{if(e.target.closest('a'))return;const li=e.target.closest('li[data-id]');li&&pick(li.dataset.id)});
-$('map').addEventListener('click',e=>{const g=e.target.closest('.ev');g&&pick(g.dataset.id)});
-addEventListener('claude:export',e=>e.detail.setRows('#list',list().map(x=>({Tid:x.ts,Område:Z[x.zone]?.n||'',Overskrift:x.titel,Resumé:x.resume,Scenarier:(x.scen||[]).join(' '),Indikator:x.ind||'',Kilde:x.kilde,Link:x.url||'',Status:x.sikkerhed||'ubekræftet'}))));
-setInterval(drawAll,60000);
-
-fetch('map.json').then(r=>r.json()).then(m=>{M=m;drawMap()});
+$('sf').addEventListener('click',e=>{const b=e.target.closest('button');b&&setS(b.dataset.s)});
+$('scen').addEventListener('click',e=>{const b=e.target.closest('.sc');b&&setS(b.dataset.s)});
+$('scen').addEventListener('keydown',e=>{const b=e.target.closest('.sc');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setS(b.dataset.s)}});
 
 async function load(){
  try{const r=await fetch('data/events.json?t='+Date.now(),{cache:'no-store'});const d=await r.json();
-  EV=(d.events||[]).filter(e=>e&&e.ts);META={opdateret:d.opdateret,kilder:d.kilder};drawAll()}
- catch(e){if(!EV.length)$('list').innerHTML='<li class="empty">Kunne ikke hente hændelser. Prøver igen om 5 minutter.</li>'}}
-load();setInterval(load,300000);
-drawAll();
+  EV=(d.events||[]).filter(e=>e&&e.ts);META={opdateret:d.opdateret};drawAll()}
+ catch(e){if(!EV.length)$('list').innerHTML='<li class="empty">Kunne ikke hente hændelser. Prøver igen om lidt.</li>'}}
+fetch('map.json').then(r=>r.json()).then(m=>{M=m;drawMap()});
+const fit=()=>{const f=document.querySelector('.feed');f.style.height=innerWidth>980?$('left').offsetHeight+'px':''};new ResizeObserver(fit).observe($('left'));addEventListener('resize',fit);
+load();setInterval(load,300000);setInterval(()=>{drawUpd();drawBars()},30000);
 }
 </script>
 </body>
