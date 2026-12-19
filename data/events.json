@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-19T19:17:55.526Z",
+ "opdateret": "2026-12-19T19:32:20.178Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261219-poland-questions-russias-airlift-capacity-in-kalin",
@@ -839,6 +840,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T17:47:22.303Z"
+    },
+    {
+     "id": "20261219-russian-aircraft-deliver-1500-tons-of-cargo-to-kal",
+     "ts": "2026-12-19T18:02:00.000Z",
+     "titel": "Russian Aircraft Deliver 1500 Tons of Cargo to Kaliningrad",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oRkFlZXladmVaVWFsQV85Znh0N3h2ZWJhaHY4S2s2Q2ZBdWlCNU1iMHItSDRscUhURDFncUttQ1NQbklIVzZxSXFhNkM5bUgxUEx2bUVxSWppYzdSUUtTYlFkU2FTeTR6?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T19:32:20.169Z"
     }
    ]
   },
