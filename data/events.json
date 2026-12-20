@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-20T12:01:03.929Z",
+ "opdateret": "2026-12-20T12:17:46.250Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,8 +12,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261220-nato-sees-no-signs-russia-is-preparing-attack-from",
+   "ts": "2026-12-20T12:01:16.000Z",
+   "titel": "NATO sees no signs Russia is preparing attack from Kaliningrad",
+   "resume": "",
+   "kilde": "Operativ Məlumat Mərkəzi",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzNpeXBZdzJQaWxXSU04ZHBRZ2Zxd1Z2ODB6VElPdWExczFxNHB1eHRic2xiVVFUVGdUM1JBWXAwbk9KbVM4ZEV3ZFF4dGlzQkhsX250RDBRd1MwZTBnSV9nVjBSd0VCMmdYNjBEbU9aWXZlTXdGazdVVzg4V0t4TmJtOW5WcXNqRTlYYVRMdUZZVWJGWWVtbkh3b0RIYk0?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T12:17:46.235Z",
+   "ogsaa": []
+  },
   {
    "id": "20261220-insatsstyrkan-i-nattlig-räd-mot-rysskopplat-fartyg",
    "ts": "2026-12-20T09:03:46.000Z",
