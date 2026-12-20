@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-20T18:32:22.903Z",
+ "opdateret": "2026-12-20T18:47:46.084Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -777,6 +776,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T13:15:00.796Z"
+    },
+    {
+     "id": "20261220-nato-has-a-plan-to-neutralize-russian-military-for",
+     "ts": "2026-12-20T10:30:00.000Z",
+     "titel": "NATO has a plan to neutralize Russian military forces in Kaliningrad, said General Tovey",
+     "resume": "",
+     "kilde": "ІА Король Данило",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVPRHBCVHRGNVFDUkM4WGdSMXR1VlVCanZ6VXN3T3JEUzk2c0w4cTdIS0VGdlBybExTUWY5MG5rQzFkWGM0SzdLZXhWVXJxTU5hTGRrNnFfV1ZGQWh6Q3gxT2JHdGYwMEZRLVZQSEJWOWxvSW1nWGJERUdSVEFQdW5xVFhhTDBzWjN1Zk1UWWE0UlFRZEJjYm9zWHRUZWlnemJramtfdGppWDhPeVVuc1ZnRGVvRWJqU1VnSDhxd2lCUERfOGFDR25LVFVfSE5BT3c?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T18:47:46.076Z"
     }
    ]
   },
