@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T09:32:04.259Z",
+ "opdateret": "2026-12-20T10:02:28.766Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261220-insatsstyrkan-i-nattlig-räd-mot-rysskopplat-fartyg",
+   "ts": "2026-12-20T09:03:46.000Z",
+   "titel": "Insatsstyrkan i nattlig räd mot rysskopplat fartyg vid Gotland",
+   "resume": "",
+   "kilde": "TV4 Nyheterna",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkZrdVI0SUxPVEExVnpvb3VfUURNOVYzUUt5aEN3NktxcVlWRjNJX211b0NKUElsdFg3a3BFdlVTZ1oxRkRRRHFSUGNtVklxQXY5TmJNQlZvbi1VbGVFRF8yODVEdXZtQWo3b2NFaWRRLTZTVF94WVBYSGN1TURadnNKSmNqbW1LZGk4bDliclJwNTNLQjRhR2FaMkpCUQ?oc=5",
+   "zone": "gotland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T10:02:28.754Z",
+   "ogsaa": []
+  },
   {
    "id": "20261220-narva-businesses-skeptical-government-aid-measures",
    "ts": "2026-12-20T07:45:00.000Z",
@@ -347,7 +362,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261220-20-russian-heavy-transport-planes-land-in-kalining",
+     "ts": "2026-12-20T09:31:18.000Z",
+     "titel": "20 Russian heavy transport planes land in Kaliningrad in 4 days amid NATO tensions",
+     "resume": "",
+     "kilde": "Bankingnews",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb2VvZlNpODExLWhRUjZpV1JtYWhnaWtjZmZXbFFIVU01WXpMcjkzaDFlRk1ldXVNeEVOaE9qcUdHOHJHYzVEYTNhdU9pclFyeElTQUo0aFFtZDZHY0FiQ3p1SjNOZjdQdFFMaVV2cVY2NzFOUlZTNHY3WU52NjBRUWhSQTIxb05qd2ItU0s0ajRHT21iaUk0VUNBSXA5VzlMenh0elJnNGIzbkRzZER1U3FYenRRRjFkb1VjcmJ1TTZsY05TLWV5V0VSMm9oZw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T10:02:28.753Z"
+    }
+   ]
   },
   {
    "id": "20261219-ryssland-varnar-nato-för-planer-på-att-blockera-li",
