@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-20T18:16:49.016Z",
+ "opdateret": "2026-12-20T18:32:22.903Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261220-danish-intelligence-warns-of-growing-risk-of-escal",
+   "ts": "2026-12-20T18:01:00.000Z",
+   "titel": "Danish Intelligence Warns Of Growing Risk Of Escalation Between Russia And NATO In The Baltic Sea",
+   "resume": "",
+   "kilde": "uatv.ua",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZU02Z0Rkb2pIUjFoNFdJZlhQQ0JqNFhEQlZ5Ql9JWU02WVc5S3hOdUh6ZGp0cnlNRE1Hcm9LaldiVzFySXNKWldZZEdhRzZ3dkQ4bkZ3a2V6RmF0a21QTEVxTHRaNjgzczhEY0xwaXJac2VQZlZsdnNKUTl0MGlNTkdoQWg5LUpKTEtwcnN0WUM4RkM5aE5uTU15dkJlN3RUVldVVzE0R1RRRXE4VlZuZXdOaFVoNFBS?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T18:32:22.886Z",
+   "ogsaa": []
+  },
   {
    "id": "20261220-lithuania-russia-preparing-military-facilities-in-",
    "ts": "2026-12-20T15:19:00.000Z",
