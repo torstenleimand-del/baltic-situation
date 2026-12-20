@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T07:57:28.426Z",
+ "opdateret": "2026-12-20T08:02:28.230Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261220-narva-businesses-skeptical-government-aid-measures",
+   "ts": "2026-12-20T07:45:00.000Z",
+   "titel": "Narva businesses skeptical government aid measures will offset border closure",
+   "resume": "",
+   "kilde": "ERR",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPczhlV2NScVl2Wi0zOXk3bHV5UF85T1lWNk52RzktaVFOMU9IM3RSZ01IX2F3anF2TzlVMGxqaDBkeGNfS1IyS2h6UjVyQ3p5QzVleklOUERhMWZCSjd4Y1NNdktyNlN3RDlsbk9aRkgwZUMxUGpyVDdKVVhDNVRCWS1wX0k0TWZvLXBKSlViaGxCQ2xKMmlrVFBqSlJCTlNKZ0VfVFVSVXRUN2R6?oc=5",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T08:02:28.215Z",
+   "ogsaa": []
+  },
   {
    "id": "20261220-nytt-kabelbrott-i-östersjön-misstänkt-sabotage-frå",
    "ts": "2026-12-20T06:08:39.000Z",
