@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-20T03:18:02.925Z",
+ "opdateret": "2026-12-20T03:32:04.944Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261219-russia-sends-tough-message-on-kaliningrad-territor",
@@ -329,6 +330,20 @@
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.644Z",
    "ogsaa": [
+    {
+     "id": "20261219-russia-warns-nato-about-plans-to-blockade-the-life",
+     "ts": "2026-12-19T05:05:31.000Z",
+     "titel": "Russia warns NATO about plans to blockade the \"lifeline\" Kaliningrad.",
+     "resume": "",
+     "kilde": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXFoNnpyVkw2dUcwbVBhUWpCd0pnbG5QV05QWWVacDVqcHM4RllROHRoc2dtenJvbXpROXpVV2ZUOXJTay1aZWVrdFl1SXozcWxZX2ZwWTB3cWNfVlZhRVVMNHJZZ1pPLTd0VFU4a0tnRmJ4dG54NEo4dmdDOFRYM2dIOWpaUndDX0tpYzFPRUgzUQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T03:32:04.927Z"
+    },
     {
      "id": "20261219-russland-advarer-nato-om-planer-om-å-blokere-livsl",
      "ts": "2026-12-19T06:34:24.000Z",
