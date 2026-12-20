@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T15:28:48.331Z",
+ "opdateret": "2026-12-20T15:33:09.258Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,26 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261220-lithuania-russia-preparing-military-facilities-in-",
+   "ts": "2026-12-20T15:19:00.000Z",
+   "titel": "Lithuania: Russia Preparing Military Facilities In Kaliningrad Region, But Lacks The Forces To Fill Them",
+   "resume": "",
+   "kilde": "uatv.ua",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNC1FYjdjUlZIa0JTRVhvbm5ORHd1MjM2bWtqc0hsb212V3ZMV1MwVGRucE5uTlVNS2F6c1B3d3UwaUdwMkV5ZGtLR1RRZXNrMGVtRlhlUHJabDdFN2hDQ1VkTXlxNU52bUNldkpLWkRnMi1qeDhrcWk3XzRBaTRaS1N6NVFMWU43bWh0ZF9jWi1PSTdCd0dZQUVzeklHcVV1aUV0cUtRcVdCbEVTNDBPZWExNG9Wc1E1UGZ1UXZoOA?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T15:33:09.242Z",
+   "ogsaa": []
+  },
   {
    "id": "20261220-nato-sees-no-signs-russia-is-preparing-attack-from",
    "ts": "2026-12-20T12:01:16.000Z",
