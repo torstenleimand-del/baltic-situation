@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-20T23:32:42.029Z",
+ "opdateret": "2026-12-20T23:48:05.577Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261220-danish-intelligence-warns-of-growing-risk-of-escal",
