@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-20T12:17:46.250Z",
+ "opdateret": "2026-12-20T12:32:19.127Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261220-nato-sees-no-signs-russia-is-preparing-attack-from",
