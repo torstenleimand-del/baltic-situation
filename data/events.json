@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-20T07:16:40.914Z",
+ "opdateret": "2026-12-20T07:32:10.552Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261220-naturen-er-min-medicin",
@@ -28,6 +27,24 @@
    "sikkerhed": "ubekræftet",
    "via": "TV2 Bornholm",
    "tilfoejet": "2026-12-20T07:02:15.294Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261220-nytt-kabelbrott-i-östersjön-misstänkt-sabotage-frå",
+   "ts": "2026-12-20T06:08:39.000Z",
+   "titel": "Nytt kabelbrott i Östersjön – misstänkt sabotage från Ryssland",
+   "resume": "",
+   "kilde": "TV4 Nyheterna",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUTIyWFNGcDA0b082NFVoMThfeGNkTFV0VWdwWWpKaXZ0UnZiNjlXaFJqMlhoVzlKWGRoX1huaEZ4Qjh5UThXa29Yb2loblpsc3ZvaS1DcmFIRnlmeDZJZm5XMk9WSlNnXzc3QUhKZ0JGUzByQjZrOE8yUHo5eEFsYlBxdVBnZHJUcWlzNzk0ZHl3QkRHdUhRNHkxTGRNSkUzUEZsdHRSbHBmTmRsRWc?oc=5",
+   "zone": "ostersoen",
+   "scen": [
+    "A",
+    "B"
+   ],
+   "ind": "i8",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T07:32:10.542Z",
    "ogsaa": []
   },
   {
