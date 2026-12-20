@@ -156,7 +156,13 @@ async function main() {
   const now = Date.now(), cutoff = now - KEEP_DAYS * 864e5;
 
   const seen = new Map();
-  for (const e of flatten(old.events || [])) seen.set(norm(e.titel), e);
+  // Gamle hændelser køres gennem filteret igen, så rettelser i søgeordene også fjerner tidligere fejlfund.
+  let dropped = 0;
+  for (const e of flatten(old.events || [])) {
+    if (!e.type && e.via !== 'Claude' && e.sikkerhed !== 'bekræftet' && !classify(e)) { dropped++; continue; }
+    seen.set(norm(e.titel), e);
+  }
+  if (dropped) log('Fjernet ved genkontrol', dropped);
   let added = 0;
   for (const raw of fetched) {
     const t = Date.parse(raw.ts); if (!(t > now - 864e5 * 2) || t > now + 36e5) continue; // kun friske

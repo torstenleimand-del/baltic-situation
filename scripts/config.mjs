@@ -71,7 +71,7 @@ export const TRANSLATE = true;
 // Områder på kortet. Første match vinder, så de mest specifikke står først.
 export const ZONES = [
   ['kabel', /bornholm.{0,80}(kabel|cable|strøm|elforsyning|blackout)|(kabel|cable|strømafbrud|blackout).{0,80}bornholm/i],
-  ['bornholm', /bornholm|rønne|nexø|almegård|борнхольм/iu],
+  ['bornholm', /bornholm|rønne(?!bær)|nexø|almegård|борнхольм/iu],
   ['baltijsk', /baltiysk|baltijsk|балтийск(?:е|а|у)?(?!\p{L})|балтійськ(?:у|а)?(?!\p{L})/iu],
   ['kaliningrad', /kaliningrad|königsberg|karaliau|калининград|калінінград|кёнигсберг/iu],
   ['suwalki', /suwa[lł]ki|сувалк/iu],
@@ -106,6 +106,6 @@ export const GLOBAL_OK = ['i2', 'i3', 'i4', 'i7'];
 export const NOISE = /flight schedule|flyplan|football|fodbold|fotboll|hockey|cruise holiday|recipe|opskrift|battle of narva|charles xii|1700|weather forecast|vejrudsigt|футбол|хоккей|погода|рецепт|розыгрыш|скидк|дорожного движения|главные новости|обзор мероприятий|дайджест/iu;
 
 // Når et område matcher uden indikator, skal artiklen også handle om sikkerhed.
-export const SECURITY = /milit|forsvar|försvar|defen[cs]|russ|rysk|nato|navy|naval|marine|krigsskib|warship|örlog|drone|troop|soldat|army|\bhær(en)?\b|armé|hybrid|sabotage|cable|kabel|jamming|tanker|tankskib|border|grænse|gräns|threat|trussel|hot mot|beredskab|beredskap|security|sikkerhed|säkerhet|missil|intelligence|efterretning|underrättelse|blockad|fleet|flåde|flott|submarine|ubåd|fighter|jagerfly|kampfly|stridsflyg|airspace|luftrum|espionage|spionage|spion|war\b|krig|воен|військ|войск|армия|флот|дрон|беспилот|ракет|границ|угроз|корабл|подлодк|истребител|шпион|диверс|минобороны|(?:национальн|обеспечени|угроз)\p{L}* безопасност|безопасност\p{L}* (?:россии|калининград|страны|региона|границ)|оборон|фронт|(?<!\p{L})(?:нато|вмф|бпла|пво|вкс|зсу|учени[яйе])(?!\p{L})/iu;
+export const SECURITY = /milit|forsvar|försvar|defen[cs]|rus(?:sisk|sia|sian|land|ser|sere|serne)|ryss|rysk|nato|navy|naval|marine(?!re)|krigsskib|warship|örlog|drone|troop|soldat|army|\bhær(en)?\b|armé|hybrid(?:e)?\s?(?:krig|angreb|trus|hot|warfare|threat|attack)|sabotage|cable|kabel(?!-?tv)|jamming|tanker|tankskib|border|grænse|gräns|threat|trussel|hot mot|beredskab|beredskap|security|sikkerhed|säkerhet|missil|intelligence|efterretning|underrättelse|blockad|fleet|flåde|(?<!\p{L})flott(?:a|an|or|orna|ans)(?!\p{L})|skuggflott|submarine|ubåd|fighter|jagerfly|kampfly|stridsflyg|airspace|luftrum|espionage|spionage|spion|war\b|krig|воен|військ|войск|армия|флот|дрон|беспилот|ракет|границ|угроз|корабл|подлодк|истребител|шпион|диверс|минобороны|(?:национальн|обеспечени|угроз)\p{L}* безопасност|безопасност\p{L}* (?:россии|калининград|страны|региона|границ)|оборон|фронт|(?<!\p{L})(?:нато|вмф|бпла|пво|вкс|зсу|учени[яйе])(?!\p{L})/iu;
 
 export const KEEP_DAYS = 14;
