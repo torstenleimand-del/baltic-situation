@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T02:02:47.397Z",
+ "opdateret": "2026-12-20T02:17:40.061Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261219-russia-sends-tough-message-on-kaliningrad-territor",
@@ -153,7 +153,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T14:47:06.229Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261220-why-is-russia-flying-an124-and-il76-cargo-planes-i",
+     "ts": "2026-12-20T02:08:10.000Z",
+     "titel": "Why is Russia flying An-124 and Il-76 cargo planes into Kaliningrad? What is known about the airlift",
+     "resume": "",
+     "kilde": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkxkbjhwc3lIamZHY01hM2l4SFNaOWt3NW1jczAwcnY2TlZGQ045Z0hEV3hKZGQ4QUptQXpKOXpvRlBuaVFtVlZPckJiczZ5cGtEem1hU0FabjQwbVg0OHJnYWU0dmg3Zm40Z3BPakx5QlBtMFB4WW1tMWZUanBUN2JVcEZhS0w3M1NQOFpKdGl3QVFJd0pXNjB4Qllpa0pENnVuRHBESjVsdlJucFpKWG8tbjFzeU54QkZhcFFB?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T02:17:40.046Z"
+    }
+   ]
   },
   {
    "id": "20261219-kamertonmissilen-rysslands-nya-trumfkort-i-arktis-",
