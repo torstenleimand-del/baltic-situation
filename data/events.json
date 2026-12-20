@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T12:47:37.208Z",
+ "opdateret": "2026-12-20T13:02:33.293Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261220-nato-sees-no-signs-russia-is-preparing-attack-from",
@@ -28,7 +28,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-20T12:17:46.235Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261220-nato-sees-no-signs-russia-is-preparing-to-attack-i",
+     "ts": "2026-12-20T12:45:44.000Z",
+     "titel": "NATO sees no signs Russia is preparing to attack, including from Kaliningrad - RBC-Ukraine",
+     "resume": "",
+     "kilde": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkk2OHZRTWNENDFGWUhYUVpIbWhUTEx1d0x4VjN5VkJXT0lseVNBaDJCWk5sRmRqaEp2NTFpZFdnd2hVZ1gyd3d2Um1iUVRqTXFUSnRVSmg2VTFhSVpMRE9FbVNkazRaZ0lvQ0NubTNYYlRsZ1M2UEhwYUkxeXV3SFVOV1hrVnFDWUhTRDlpTUM0YUk?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T13:02:33.281Z"
+    }
+   ]
   },
   {
    "id": "20261220-insatsstyrkan-i-nattlig-räd-mot-rysskopplat-fartyg",
