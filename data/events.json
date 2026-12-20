@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T02:32:29.420Z",
+ "opdateret": "2026-12-20T02:46:40.574Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261219-russia-sends-tough-message-on-kaliningrad-territor",
@@ -28,6 +28,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T23:16:23.583Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261219-russias-top-general-claims-newer-nato-members-are-",
+   "ts": "2026-12-19T21:43:55.000Z",
+   "titel": "Russia's Top General Claims Newer NATO Members Are Removing Legal Barriers to Nuclear Weapons",
+   "resume": "",
+   "kilde": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGJzY3Z5V1FhQ25LVUktd1JrREdLZkxRRjl1UVFzdUFtUnJzU2RuNlpzVHhsakRPWXJ3OHZZLWFkd284NjFsbmZqZVNXRldjZGx0QWVZbkZuczJSQ29MWXk1VDJZNXpzM1hrQ08wTUR0dmN3R0hYLXc2LXlWTHVnMEVqRTdqZw?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T02:46:40.552Z",
    "ogsaa": []
   },
   {
