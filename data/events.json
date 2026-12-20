@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T07:47:21.636Z",
+ "opdateret": "2026-12-20T07:57:28.426Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -15,21 +15,6 @@
  ],
  "note": "0 nye hændelser",
  "events": [
-  {
-   "id": "20261220-naturen-er-min-medicin",
-   "ts": "2026-12-20T07:00:00.000Z",
-   "titel": "Naturen er min medicin",
-   "resume": "Med deres karakteristiske fjertop, flotte farver og klingende stemmer er silkehalerne et spektakulært syn i vintermånederne. For nylig kunne man opleve flere hundrede af dem i Nexø, hvor de kastede sig over byens rønnebær. Pernille Galsgård var blandt de heldige, der oplevede den store flok. Hun fulgte fuglene gennem byen, indtil de samlede sig ved havnen. Da solen brød frem, viste fuglene sig fra",
-   "kilde": "TV2 Bornholm",
-   "url": "https://www.tv2bornholm.dk/bornholm/naturen-er-min-medicin-92cba",
-   "zone": "bornholm",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "TV2 Bornholm",
-   "tilfoejet": "2026-12-20T07:02:15.294Z",
-   "ogsaa": []
-  },
   {
    "id": "20261220-nytt-kabelbrott-i-östersjön-misstänkt-sabotage-frå",
    "ts": "2026-12-20T06:08:39.000Z",
