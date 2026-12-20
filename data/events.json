@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-20T23:17:03.846Z",
+ "opdateret": "2026-12-20T23:32:42.029Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261220-danish-intelligence-warns-of-growing-risk-of-escal",
@@ -110,24 +109,6 @@
    "ogsaa": []
   },
   {
-   "id": "20261220-pushilin-kaliningrad-blockade-could-trigger-war-wi",
-   "ts": "2026-12-20T07:23:03.000Z",
-   "titel": "Pushilin: Kaliningrad Blockade Could Trigger War With Russia",
-   "resume": "",
-   "kilde": "Военное дело",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPejA3T0Q5akFNWFdkSlFHWHF0MG1FYzZqM0dvMEc1ZXBGM3NuaDZlWVVvTG9xNWVubXJITmZYaGZCc1VleVZTb2ZZdUh5NTdhSXpzdm5iUV9zR0ZjUmhuelBWaDRVUXJPcUViczJDZFJ5U1QxN3FoWGtEMHgzU0lXRk94TkxILUtpeVctMzZjN011Q29FczdJWmYtZURJQW1haEE?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "D",
-    "E"
-   ],
-   "ind": "i6",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-20T15:47:35.499Z",
-   "ogsaa": []
-  },
-  {
    "id": "20261220-nytt-kabelbrott-i-östersjön-misstänkt-sabotage-frå",
    "ts": "2026-12-20T06:08:39.000Z",
    "titel": "Nytt kabelbrott i Östersjön – misstänkt sabotage från Ryssland",
@@ -144,6 +125,42 @@
    "via": "Google News",
    "tilfoejet": "2026-12-20T07:32:10.542Z",
    "ogsaa": []
+  },
+  {
+   "id": "20261220-a-blockade-of-kaliningrad-could-spark-a-war-with-r",
+   "ts": "2026-12-20T02:42:59.000Z",
+   "titel": "A blockade of Kaliningrad could spark a war with Russia.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXI4U21OQ3JPV3FIeGtWWFo1Y2dBMk8yLTc0TXMwZFBoTkZHTHhtWElWTjRZYk14dWlvbXRUVTktVFJzQXhzT2VzTFJ3WUVwUFdPUnpWOUFNYnFERzRjQlRzZHNPZmlkeEJXZi1UTFVUWFlFSGRhMkFPeGlNLXU2eEFKcy1iYWkwZ2JkdGxkWUM?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T23:32:42.015Z",
+   "ogsaa": [
+    {
+     "id": "20261220-pushilin-kaliningrad-blockade-could-trigger-war-wi",
+     "ts": "2026-12-20T07:23:03.000Z",
+     "titel": "Pushilin: Kaliningrad Blockade Could Trigger War With Russia",
+     "resume": "",
+     "kilde": "Военное дело",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPejA3T0Q5akFNWFdkSlFHWHF0MG1FYzZqM0dvMEc1ZXBGM3NuaDZlWVVvTG9xNWVubXJITmZYaGZCc1VleVZTb2ZZdUh5NTdhSXpzdm5iUV9zR0ZjUmhuelBWaDRVUXJPcUViczJDZFJ5U1QxN3FoWGtEMHgzU0lXRk94TkxILUtpeVctMzZjN011Q29FczdJWmYtZURJQW1haEE?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "D",
+      "E"
+     ],
+     "ind": "i6",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T15:47:35.499Z"
+    }
+   ]
   },
   {
    "id": "20261219-russia-sends-tough-message-on-kaliningrad-territor",
