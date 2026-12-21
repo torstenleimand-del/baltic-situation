@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-21T18:02:47.761Z",
+ "opdateret": "2026-12-21T18:17:09.301Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261221-russia-continues-military-buildup-around-kaliningr",
@@ -46,6 +47,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-21T16:47:05.861Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261221-russia-is-whipping-up-hysteria-around-kaliningrad-",
+   "ts": "2026-12-21T15:22:00.000Z",
+   "titel": "Russia Is Whipping Up Hysteria Around Kaliningrad To Justify Possible Provocations Against The Baltic States",
+   "resume": "",
+   "kilde": "uatv.ua",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHR4bmRDaFVZczFZRXVLSnY5R1paZkJ6dnNsaFhXM2RuTGZtOVQtbjhyNTJRakJRSkQ2VDJtS1RPck1KOWdlNWpzSlc2a2NIdk9mUVlpVlprSFNLTnV0S3V6VEdYdUxYZ0hHUGx4enAyYVo3WW1FQkVOUzl5aUwwTkU1bzNqdGNWU1lGVWd2QkZXQWZITHBTUnNuZmxHTnY0dklCNFJZZ3NBR1h6QlNIWXpCbThIX0lMWnVna3VfdjRHUTBIR09v?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T18:17:09.287Z",
    "ogsaa": []
   },
   {
