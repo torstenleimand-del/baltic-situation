@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-21T20:32:14.471Z",
+ "opdateret": "2026-12-21T20:47:15.508Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261221-poland-prepares-to-mine-the-kaliningrad-border-in-",
@@ -106,7 +107,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-21T15:32:39.929Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261221-sweden-may-use-gotland-to-block-russias-access-to-",
+     "ts": "2026-12-21T19:51:51.000Z",
+     "titel": "Sweden May Use Gotland to Block Russia's Access to Baltic Sea in Conflict - Reports",
+     "resume": "",
+     "kilde": "www.nampa.org",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pMmVhYlQxWlJjTlZyNmstYXZTLWFvazdheVBiTTg0N3F1RGEtNnY2dXdzam9SWWtqeG14ZU5leDZFRVJRaHZJWWJHSQ?oc=5",
+     "zone": "gotland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T20:47:15.493Z"
+    }
+   ]
   },
   {
    "id": "20261221-beof-vinder-lang-kontrakt-om-reserveforsyning",
