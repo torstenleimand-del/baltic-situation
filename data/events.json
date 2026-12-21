@@ -1,10 +1,12 @@
 {
- "opdateret": "2026-12-21T21:32:39.774Z",
+ "opdateret": "2026-12-21T21:47:02.506Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261221-poland-prepares-to-mine-the-kaliningrad-border-in-",
@@ -55,6 +57,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-21T21:32:39.754Z"
+    },
+    {
+     "id": "20261221-poland-strengthens-defenses-along-russias-kalining",
+     "ts": "2026-12-21T21:23:00.000Z",
+     "titel": "Poland Strengthens Defenses Along Russia's Kaliningrad Border",
+     "resume": "",
+     "kilde": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44c3o1RTZIWm5QTm8xMEFfWTB2RXVONnd2dnNUNWcxNEhfa3RZRWQtRGNaNlB6MEVSZ2pRUTRPN3otUC1FUDU5Y0JMak9vak1yRVZCcXpTb2dJT2FpSkdiWDVveHpUVUk?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T21:47:02.489Z"
+    },
+    {
+     "id": "20261221-poland-strengthens-kaliningrad-border-defenses-aga",
+     "ts": "2026-12-21T21:29:00.000Z",
+     "titel": "Poland Strengthens Kaliningrad Border Defenses Against Russia",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yMFV6UTNndl9rZUtnZHk1cnJpMU1oa2RBSGNWTFNUdEV4OHJScVpTdWZUdWpSQTFiMGEzdHUtUkstQ1dhcUg3R0xXbWVTbGxrZ05MNk5yS0FCMGE4X3VDQUdybERLX3NWSFkxM1pDTQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T21:47:02.489Z"
     }
    ]
   },
