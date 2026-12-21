@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-21T04:47:43.849Z",
+ "opdateret": "2026-12-21T05:03:06.262Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,27 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261221-mobiliseringsofficer-till-logistikenhetens-stab-vi",
+   "ts": "2026-12-21T03:12:30.000Z",
+   "titel": "Mobiliseringsofficer till Logistikenhetens stab vid I21 Sollefteå Garnison",
+   "resume": "",
+   "kilde": "Försvarsmakten",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaVVpSlpXb2JEZ3JONURGN2JVUDBfVHExQ2xPOUVDS3Z6Tmc0LUVnOVpaMWtSOXlQTkw5dk4zeUl3aU0tZkFtVVFUMXVvanVka0JCd21GV202X2VkYmRJejN2RmZLX3VFdFp6TEtrVXNNYUMteUgwX3NuU3A2TDhucWVVMjFYQUpraGo4ODZVaTJJMVk5Q2ZFZktZUmFocVlKd0pXUFN1ejZyRVBURXlDdVV5LXFoamtJbDZncmZUSTRadXlPT3dRQ1Q2SXdqMWdvZVFSUjVn?oc=5",
+   "zone": "",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i2",
+   "sikkerhed": "ubekræftet",
+   "via": "Militær kilde",
+   "tilfoejet": "2026-12-21T05:03:06.255Z",
+   "type": "mil",
+   "ogsaa": []
+  },
   {
    "id": "20261220-danish-intelligence-warns-of-growing-risk-of-escal",
    "ts": "2026-12-20T18:01:00.000Z",
