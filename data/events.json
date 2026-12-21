@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-21T23:02:36.917Z",
+ "opdateret": "2026-12-21T23:17:06.697Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261221-poland-prepares-to-mine-the-kaliningrad-border-in-",
@@ -255,6 +256,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-21T21:47:02.489Z"
+    },
+    {
+     "id": "20261221-russianato-tensions-rise-as-poland-strengthens-def",
+     "ts": "2026-12-21T23:05:49.000Z",
+     "titel": "Russia-NATO tensions rise as Poland strengthens defenses on Kaliningrad border",
+     "resume": "",
+     "kilde": "International Business Times",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hOEk5ZU54QkRnbFJmQlphWXlUT3RGNDRnb0ZQbmdYZGIzeTZXbV8yUElzMXV3elI0U05BUlRsZ05yLWthMFpJUFBoMHU5ZVZEb3E4OXRDbTdTQVV2LUpuN25UX0tZeF91Z0hMSENzYw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T23:17:06.682Z"
     }
    ]
   },
