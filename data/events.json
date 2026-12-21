@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-21T12:03:17.797Z",
+ "opdateret": "2026-12-21T12:17:24.038Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,8 +13,25 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261221-rosatom-and-iaea-reach-consensus-on-safety-of-zapo",
+   "ts": "2026-12-21T12:01:00.000Z",
+   "titel": "Rosatom and IAEA reach consensus on safety of Zaporizhzhia Nuclear Power Plant",
+   "resume": "",
+   "kilde": "Apa.az",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnQ4ZTFZZGdRS3QwNnptRnZvRUxtamxGd3lnRG1VRU84bkM4TEVMMG1HblFVMTh4OHNETk1nbkdTVFh5QlFUd1Jndlk5LWswZEYxVlBBdW0yel9RaUNDbVUxMEhiRUNVNUpfZmJTVi0wTGV6b0RtM19RSnE2OTdPV0dDTkR0T3RWcFY3LTZSNUxCUG11bGE5dm1LblB3eE1SQWhMa2RsalQyUHVjaVZIRGtDaWc0UUZ3?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T12:17:24.022Z",
+   "ogsaa": []
+  },
   {
    "id": "20261221-military-shoots-down-onshore-wind-on-baltic-seas-l",
    "ts": "2026-12-21T11:11:39.000Z",
