@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-21T15:02:39.905Z",
+ "opdateret": "2026-12-21T15:17:05.255Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,8 +14,41 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261221-beof-vinder-lang-kontrakt-om-reserveforsyning",
+   "ts": "2026-12-21T15:05:00.000Z",
+   "titel": "Beof vinder lang kontrakt om reserveforsyning",
+   "resume": "Hvis der skulle ske noget med søkablet til Sverige, er Bornholm afhængig af lokal forsyning af el. Derfor er det vigtigt at have en aftale om reserveforsyning, hvis det skulle blive nødvendigt. Aftalerne plejer at løbe over fem år, men i år er aftalen anderledes. - Det er fantastisk, at vi nu har en plan for ti år frem for fem. Det giver os en sikkerhed i blandt andet fremtidige investeringer i væ",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/beof-vinder-lang-kontrakt-om-reserveforsyning-09cc2",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2026-12-21T15:17:05.238Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261221-the-baltics-are-ours-putin-orders-troops-into-kali",
+   "ts": "2026-12-21T14:48:22.000Z",
+   "titel": "“THE BALTICS ARE OURS!” Putin Orders Troops into Kaliningrad - YouTube",
+   "resume": "",
+   "kilde": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xakFLZndfak1zWUN6SXNLeml1dmkwR19RMF9ZZXF1eWFQV0ZOeXYxOXZSTUV2WkFsdThr?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T15:17:05.237Z",
+   "ogsaa": []
+  },
   {
    "id": "20261221-estonias-border-closure-hits-narva-as-finlands-los",
    "ts": "2026-12-21T12:26:57.000Z",
