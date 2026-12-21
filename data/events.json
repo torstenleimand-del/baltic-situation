@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-21T20:02:57.221Z",
+ "opdateret": "2026-12-21T20:17:29.990Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261221-poland-prepares-to-mine-the-kaliningrad-border-in-",
@@ -838,8 +837,11 @@
    "kilde": "Envanter Medya",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeGtqclVTYXR5VUxNTG5NbHJjMVZpN0lkRElLT1cwUU9VVEpHUkdRMHk5TE1ZbHo3LWRMSEJqNzhoSDlEdUxsQ2FQSVZlWkQ4M29lZG1Nb212ZVdHa09aSEdDSHVSSG9XcUNlU1hhNFZrazg3eXhFY2ZMb3NPYmwwbFN6a18zMlE?oc=5",
    "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.643Z",
@@ -857,6 +859,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-20T10:02:28.753Z"
+    },
+    {
+     "id": "20261221-russian-military-flights-to-kaliningrad-surge-amid",
+     "ts": "2026-12-21T20:04:23.000Z",
+     "titel": "Russian Military Flights to Kaliningrad Surge Amid Buildup Plans",
+     "resume": "",
+     "kilde": "Kyiv Post",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLTnk1cEd1dVEwbVJwWmF3ZjM3YUJiMmo3U1hwcEEzejZWN0VGWDhTSVBJRTd3QlB1ODBtSkRIWU9GT2Nsb3U5U2tsVQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T20:17:29.977Z"
     }
    ]
   },
