@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-21T16:32:12.249Z",
+ "opdateret": "2026-12-21T16:47:05.876Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261221-poland-races-to-fortify-nato-border-with-russias-k",
+   "ts": "2026-12-21T16:10:00.000Z",
+   "titel": "Poland races to fortify NATO border with Russia's Kaliningrad exclave",
+   "resume": "",
+   "kilde": "The News International",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHBrVF9qYkhYYzVtZkV0VHF1MkdkLWR1bVJRUmxmNGdWZzZTOGtyT0tNb05lOTRWazBmeVpFNG5mVFRidk5nQ2FPaU5CTzdKX0dKeWduN3V1N3NRQ0RiZWpHT0FtdkJxelRJdDNWNFpZZjRtemt4THlUeUJRTUd3YmJRZDRieGRBT1F0T2lRLVhhRTk0dEpmOC05TFE5Q3VvckVHNkppRlF0SXdEamhV0gGrAUFVX3lxTE1kOVlpZmxMdTdEZnZLUUE4bUNsYWxmM2ZwNjg4dHlvR1JjekdYME1YcHNHZDVTOVBRM0pIZWdUR0tkZ0ZNSWlFeTlFMmZnMW9KdFpxWHpWWThEcmMyaHFoNjdNVjZyNmMtaUR2MHZLR3RRYkxMWGNEeGdFd1VNMHctblRsajQ3OC1mZXVwSFdBOW5BYnNtbGQxT1BDNjQxZ1RYT1VpdnZ3S0ZUUQ?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T16:47:05.861Z",
+   "ogsaa": []
+  },
   {
    "id": "20261221-swedish-military-vetoes-almost-all-wind-power-deve",
    "ts": "2026-12-21T15:15:00.000Z",
