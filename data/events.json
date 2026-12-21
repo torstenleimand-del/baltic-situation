@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-21T09:03:14.508Z",
+ "opdateret": "2026-12-21T09:16:35.548Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261221-nato-kveler-kaliningrad-russland-forbereder-en-pla",
@@ -44,6 +45,21 @@
    "via": "NAVTEX",
    "tilfoejet": "2026-12-21T06:03:22.563Z",
    "type": "data",
+   "ogsaa": []
+  },
+  {
+   "id": "20261221-nato-bóp-nghẹt-kaliningrad-nga-chuẩn-bị-phương-án-",
+   "ts": "2026-12-21T06:57:12.000Z",
+   "titel": "NATO bóp nghẹt Kaliningrad, Nga chuẩn bị phương án phá vây",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGJSN3RCc0hfU05RUHoyN3BES1JfUWdrSXBqc3YyUjllWjdrS05OMl9QcVlVd0VKM1h0UXlkc291UG5rNURkYjdEaHZ2RjBmcTRDdXViaVhWTGdkcXNtdEZqaVNPckhNNXljS1p2amkyd2tVOVVJWWxicHFKaEZmWjIzbHJoVDZaOVlj?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T09:16:35.530Z",
    "ogsaa": []
   },
   {
@@ -78,6 +94,23 @@
    "via": "Militær kilde",
    "tilfoejet": "2026-12-21T05:03:06.255Z",
    "type": "mil",
+   "ogsaa": []
+  },
+  {
+   "id": "20261220-russia-says-moves-nuclearcapable-missiles-into-kal",
+   "ts": "2026-12-20T18:01:59.000Z",
+   "titel": "Russia says moves nuclear-capable missiles into Kaliningrad for drills",
+   "resume": "",
+   "kilde": "Yeni Safak English",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSk52amF6dllWSU9XOGg5a19SeGNDLXRwNjd5V3dIZ0s3U25wU0NtWlZzT2U2SVRaMEtvQlVpaEZBS0tXX0RUbjh3cE5DVGJPdHlydVdOWDJpZVR1U2dLN2Y5ZG5oSTExeTJGOTd1SnZoUE5YbE5YRGJ4bzNNTm04SU1HSWlSamdtbDJkQ21oZUplRno2RzhjVldLeEFpSHo4SnNPWmJYdjFLbUdpMHc?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T09:16:35.530Z",
    "ogsaa": []
   },
   {
