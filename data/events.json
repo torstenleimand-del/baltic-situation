@@ -1,12 +1,10 @@
 {
- "opdateret": "2026-12-21T18:17:09.301Z",
+ "opdateret": "2026-12-21T18:32:13.304Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -125,6 +123,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-21T15:17:05.237Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261221-plane-possibly-carrying-grossi-departs-russias-kal",
+   "ts": "2026-12-21T13:41:40.000Z",
+   "titel": "Plane Possibly Carrying Grossi Departs Russia's Kaliningrad",
+   "resume": "",
+   "kilde": "www.nampa.org",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCX2cySFdXY1ROZm4zbGplbW5hd0poUTIzbDZYb0ZyLXIxU25CckNySnhjWnJDb25CTi1zZndtUXpDSF84aWVrVjBTcw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T18:32:13.292Z",
    "ogsaa": []
   },
   {
