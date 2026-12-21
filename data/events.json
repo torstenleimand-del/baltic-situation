@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-21T10:17:27.768Z",
+ "opdateret": "2026-12-21T10:32:30.735Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261221-nato-kveler-kaliningrad-russland-forbereder-en-pla",
@@ -93,6 +93,23 @@
    "via": "Militær kilde",
    "tilfoejet": "2026-12-21T05:03:06.255Z",
    "type": "mil",
+   "ogsaa": []
+  },
+  {
+   "id": "20261220-putins-hawk-no-concessions-yes-to-the-nuclear-opti",
+   "ts": "2026-12-20T19:39:25.000Z",
+   "titel": "Putin’s hawk: “No concessions; yes to the nuclear option to defeat Europe”",
+   "resume": "",
+   "kilde": "la Repubblica",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU1gyc1FxdzdacTdIQ3d4dnFKdG9FbjJmUXlKemhSUlJGT3k3SloxZ3ZXa1Z1LTFZeUNVc3ZQdDc3ZjIzUzBSc2FKV0N0SS1mWG1fWkNDWGtxUzV6MGw5UEdWcjdyZTV5Umo0T0dzTURIRUxMZXAwNDJqNWotYW92N0dGVm5CbkxYVWMtWURPeWJnVXMyUDhJWDFhcy1SbHdQbV9LcnFhRWI3RThkb2ozTHcxTzZxaGV1ZTN4SGdvaTVGRlRNX0hYQVdDdnJrdmNSOWh4R0NvTkp0NzBySzVWaTFzUQ?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T10:32:30.724Z",
    "ogsaa": []
   },
   {
