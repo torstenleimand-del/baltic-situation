@@ -1,12 +1,10 @@
 {
- "opdateret": "2026-12-21T21:16:46.091Z",
+ "opdateret": "2026-12-21T21:32:39.774Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -43,6 +41,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-21T21:16:46.075Z"
+    },
+    {
+     "id": "20261221-poland-expands-defenses-along-russias-kaliningrad-",
+     "ts": "2026-12-21T21:22:00.000Z",
+     "titel": "Poland Expands Defenses Along Russia's Kaliningrad Border",
+     "resume": "",
+     "kilde": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OZjRzY2tVdFlad0lpdlladG9QUTVZa0dUSE1CUk5OVG1aZWhBdmVxQnJweXo3TW45SF9WUWdwLVNUYm9jXzc4UjFZS0phSnlsTF85RVFubFB5dnR4QTZRSE15WmVyZVk2SFQ0YmhhaGY2ZHRT?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T21:32:39.754Z"
     }
    ]
   },
