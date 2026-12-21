@@ -1,16 +1,19 @@
 {
- "opdateret": "2026-12-21T16:03:02.047Z",
+ "opdateret": "2026-12-21T16:04:57.508Z",
  "kilder": [
   "Google News",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261221-swedish-military-vetoes-almost-all-wind-power-deve",
@@ -217,6 +220,24 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-21T10:32:30.724Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261220-ukraines-drone-chief-says-russia-has-quietly-resta",
+   "ts": "2026-12-20T19:19:41.000Z",
+   "titel": "Ukraine’s drone chief says Russia has quietly restarted forced mobilisation",
+   "resume": "",
+   "kilde": "IntelliNews",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0pqa3B6SS1qRnJCR1MydmtfZlBoZ0JKclVhNUF3Yk41dG00SE9FOUtIaG1nU0xwQWh0cnIzczduRFVFV1JJV1JidHpvdjB1TEJzN2g5M09tTXRxSE02RTlVSEs0TlptcXJLT25FUG9GQk9aVmhFWXpBQlVwYTNKcmVKVUw2ZmtCS3RlWHJfeEtBMm51d0hmaGUyLWNrcExXVGFrd1l3?oc=5",
+   "zone": "",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i2",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T16:04:57.495Z",
    "ogsaa": []
   },
   {
