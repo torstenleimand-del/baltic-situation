@@ -1,12 +1,10 @@
 {
- "opdateret": "2026-12-21T15:17:05.255Z",
+ "opdateret": "2026-12-21T15:32:39.943Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -16,6 +14,21 @@
  ],
  "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261221-swedish-military-vetoes-almost-all-wind-power-deve",
+   "ts": "2026-12-21T15:15:00.000Z",
+   "titel": "Swedish military vetoes almost all wind power development on Gotland",
+   "resume": "",
+   "kilde": "EnergyWatch",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94OHVyaHNwQzVjMVU2S1pQWlhDTnBZczZHclQ2WUNsSVJNNUxtS0NSUmRaUVQtRXlhR1VJeV9kTjBzdXBPbnBvYm83WjBMaE9kVXAyZFZ1ME03NXlhcFgtQS1jWnIzc3dPZWtR?oc=5",
+   "zone": "gotland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T15:32:39.929Z",
+   "ogsaa": []
+  },
   {
    "id": "20261221-beof-vinder-lang-kontrakt-om-reserveforsyning",
    "ts": "2026-12-21T15:05:00.000Z",
@@ -29,6 +42,21 @@
    "sikkerhed": "ubekræftet",
    "via": "TV2 Bornholm",
    "tilfoejet": "2026-12-21T15:17:05.238Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261221-kaliningrad-the-exclave-from-which-russia-puts-pre",
+   "ts": "2026-12-21T14:49:41.000Z",
+   "titel": "Kaliningrad, the exclave from which Russia puts pressure on NATO",
+   "resume": "",
+   "kilde": "EL PAÍS English",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM2V4RVhxYVpBU0I0SDlON0tGbTlRLTViODFKaE44bjk2dE1vQ2tiZ1dqbmZjZFRzR1BFVWxEWmpjVHk3MFdONm1sWVJDODAwZmdoTnNmQ2I2LVpWcXBvRTdTeHhUbjJBOVFXRzJEQVRpQ0cyT3lhVGEyaTZDZkg4TmRxSjhySk9VamV0bjdiQUpUOGxLbGQ4UG5QMS1ZTGt6TGhvdDF3bmJydEVEQjBqM0owSlFScWQyaUd1d9IB0AFBVV95cUxNWGxKY3BKLXl5ZzdnMmZkeHpCZzQwYUtnSV9MM3JnV2xiMzBxQVgzMlVGcmFTQk5KN0szbk84RldxUEhXQW05RWlNaDBhY1hROWRyUXM1dWc3U2xvZFQ5ZHotcHZsMGFiMEtucjlNWVpUSWt2UEV4Y1FNVHpiLVZHY1JueWM5RmV6Vm1obHhzbWQ1dGZ3YjdnQXlrQXliaXZwdjZ0QzEyaXZiM1IyRUNwbzhERG1vN2VqMEVGTEFJNmU3Z2liS0hyMl9wMGQ0dXBl?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T15:32:39.929Z",
    "ogsaa": []
   },
   {
