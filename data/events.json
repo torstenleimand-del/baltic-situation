@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-21T21:02:41.796Z",
+ "opdateret": "2026-12-21T21:16:46.091Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261221-poland-prepares-to-mine-the-kaliningrad-border-in-",
@@ -28,7 +29,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-21T19:03:08.501Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261221-threat-from-russia-poland-prepares-minefields-alon",
+     "ts": "2026-12-21T20:53:00.000Z",
+     "titel": "Threat from Russia: Poland prepares minefields along border with Kaliningrad region",
+     "resume": "",
+     "kilde": "Цензор.НЕТ",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTUdBeDBDc3BhNEo5STVoN29YV3lRRjNzWm5EWnNOUy03c3BzQ05wVTRFSTVyZ1VfclJUOVU3U3pxRnpVTnpSUC1jLTRqNlhldDl3VmZreGxoT1BfdTJKblpacWVUdURPbUIxckFiSjFneE1KUS1KaFdnTk5Od3hDTDdjR3dKVURLQjBzQ2ZKQ0RUc0xoMlctWXBTSGlQWEJnSWFPOXA0TmNKTzVOdWlMakthLWFDYzJO?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T21:16:46.075Z"
+    }
+   ]
   },
   {
    "id": "20261221-poland-builds-antitank-defenses-near-kaliningrad-a",
