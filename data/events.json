@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-21T17:48:09.092Z",
+ "opdateret": "2026-12-21T18:02:47.761Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +13,26 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261221-russia-continues-military-buildup-around-kaliningr",
+   "ts": "2026-12-21T16:35:40.000Z",
+   "titel": "Russia continues military build-up around Kaliningrad region",
+   "resume": "",
+   "kilde": "Warsaw Business Journal",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjVoQzJLRV8yWUtFVzBleTZLU2RtbklOcmNpNVlYdWI0TkdWWUstZnZGcXBsaU5WZENIQ21PSy1HMDJpS0ZQYkdiakRXd0tKM1N5VFR2VWsxRG5HT0hGNXJtRnI2QlpJbG9PbThJcDQ5eUgyaXJzWkFWbHJiaFJlRF82eTFBTnA5LXctcF8wMWMwcGlaM2hqYnNPV0w0dw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T18:02:47.745Z",
+   "ogsaa": []
+  },
   {
    "id": "20261221-poland-races-to-fortify-nato-border-with-russias-k",
    "ts": "2026-12-21T16:10:00.000Z",
@@ -217,6 +234,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-21T05:47:37.111Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261221-kaliningrad-vladimir-putins-obsession-at-the-heart",
+   "ts": "2026-12-21T03:30:09.000Z",
+   "titel": "Kaliningrad, Vladimir Putin's obsession at the heart of rising tensions between Russia and Europe",
+   "resume": "",
+   "kilde": "Le Temps",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUw5bDZtRkN4SzNVN3dOYkRnN3ZVUTAycUwzOHlFczRTazlZZjZRLWl0S2ZMc092b21BV1E2ZWN6NTI5U0FyUDEwS21POVB4Wk1Mb3ozeHhDTTBCQnpEdGFLMVpCenRtQ2tuZnNUbVE0WmtqV291RkZubzhqbHdPbEhrYWFXQU04ODJ1c2UtRThwNXVGc1paMm1hcUN3UjBrUEs0VUNlc2xkcmJaeDdaeFpsdFBXRE1TcjlTdklZY3M3VGNUbTF4OUxfVkhCaVBS?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T18:02:47.745Z",
    "ogsaa": []
   },
   {
