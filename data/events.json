@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-21T12:32:31.191Z",
+ "opdateret": "2026-12-21T12:47:20.952Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261221-estonias-border-closure-hits-narva-as-finlands-los",
+   "ts": "2026-12-21T12:26:57.000Z",
+   "titel": "Estonia’s border closure hits Narva as Finland’s lost Russia trade offers warning",
+   "resume": "",
+   "kilde": "IntelliNews",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHNSWnJlZlNhYkJiWXpvZU5ZZ1M5TzVNdnpZak9vR2ZYYjNHdU9tRGlaTWlhZzFVOWRUaXpDMzlMRm1DZm1hd01sR1N2cGFiNjdndXB3SmoxWVdaWXhmaDN1bEVFRTM4QXVBZkZmMnBrVFVMbnV0RlZrUFlCSnJEUW9QN0JISkMyZkxPei1JakxRSzlnaE5abnRpamoyZndyU1FzQW5MZ1R5OW5R?oc=5",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T12:47:20.934Z",
+   "ogsaa": []
+  },
   {
    "id": "20261221-rosatom-and-iaea-reach-consensus-on-safety-of-zapo",
    "ts": "2026-12-21T12:01:00.000Z",
