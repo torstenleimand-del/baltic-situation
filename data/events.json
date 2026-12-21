@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-21T23:32:31.412Z",
+ "opdateret": "2026-12-21T23:47:23.696Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261221-poland-prepares-to-mine-the-kaliningrad-border-in-",
@@ -70,6 +70,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-21T21:47:02.489Z"
+    },
+    {
+     "id": "20261221-poland-prepares-to-lay-mines-along-kaliningrad-bor",
+     "ts": "2026-12-21T23:30:14.000Z",
+     "titel": "Poland Prepares to Lay Mines Along Kaliningrad Border Within Hours of a Threat",
+     "resume": "",
+     "kilde": "SSBCrack",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVB1QnRSbzFncGkzbC1VcEE2Y3FoQ0IyelJHeWRsbkFoSlFMc1pvX1lYMDlXNXFLdzlkbFR5djVQSktCbWhzNmtwYWNObVpGUlRPcTliZmVXV0tPNENOWG9jTmNTYlhrREtLeHlwRnkwVmZqQWQwcU1QZ0dnN0dtdk1icjA4Q2xvTzlrYUNwU0ZQVFMyNUNTMXlNU3JiS2gxRmpTcWNFY0Y?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T23:47:23.677Z"
     }
    ]
   },
