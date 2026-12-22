@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-22T20:32:17.712Z",
+ "opdateret": "2026-12-22T20:47:04.007Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261222-russia-condemns-talk-of-kaliningrad-takeover",
@@ -416,6 +417,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T08:47:19.862Z"
+    },
+    {
+     "id": "20261222-poland-rushes-to-protect-border-with-kaliningrad-a",
+     "ts": "2026-12-22T17:06:00.000Z",
+     "titel": "Poland rushes to protect border with Kaliningrad amid growing Russian threat | GRAVITAS",
+     "resume": "",
+     "kilde": "WION",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnBOWlRlZnlHMWdvN3Q3UnJmV1RYV1phQ192RTE0OEdEZmY2RWhKUUZ2RlJTX3lLdTlDWFFKRTlrRnBRRk5JOGZLTW15eURvVmpCOFhvTnZnUUpkS2RzeFFvLWo1Q3V1b2J1OVZLdkpXWi1fZXFfVmE0dTJhbUEzaU9yZzdqNHRsSTBteUNlLXczb1pIY0hEMWtFcDJwVE91a29OUFNFMjdzUHluZHJaYjJ4X21ZMllldTNmQ0RXRTFNZWhHajRnX1k1QjLSAdIBQVVfeXFMTUhpVy1qRkF4MlBIRE44ZnV6R19Ndm9nZHRPQkowVm5BS2hWazNOM3pSMzAyenVqdU9heE5DNjByTEZvN01LeFlQN1JVYUdNQmpGRVFnU3BuMzVZS2oxbUpybUlOdVY4YUxYMXkzLUp0SmJ5LWNsa2lHdXh3aEx4Q0Y2Tk85MkwyaVZHUUhnRVowX2Vrc0ZMSTVWa0hkZXVkU00tVEZRSS1xVW41R3NoOTFGbUlzUEV6dEdOSmh4WXVTaDFWb2dyTmZ1TlZ2c3BRMEx3?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T20:47:03.982Z"
     }
    ]
   },
