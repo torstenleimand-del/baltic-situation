@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-22T10:32:07.321Z",
+ "opdateret": "2026-12-22T10:46:59.403Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261222-kaliningrad-military-flights-hit-at-least-24-in-de",
@@ -220,6 +220,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T01:16:47.914Z"
+    },
+    {
+     "id": "20261222-poland-is-establishing-three-lines-of-defense-alon",
+     "ts": "2026-12-22T03:41:39.000Z",
+     "titel": "Poland is establishing three lines of defense along its border with Russia’s Kaliningrad Region.",
+     "resume": "",
+     "kilde": "open.kg",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQal8wbXNCN0c1ODRhV2ZVNF9icHhJTHlvdUk5QUpTN1NvcDY0ZkpEWDZBckJMY242eUU0SnEzUy1RaWc0ZkNQMFp1YlNfcVZRV3Nqc1llZjZHTWtGNGszWkVhLS1zNFBIODRUZHV4TXdTYWYtdkZkR2FtZ3pUR1poaFdBVXBGOTUxTlYwaDJXeExkTVQ2ZW5LcWttX25uUEVQamJuM2dYLXg2d1ZLY0Z1bnVJOVd2djVhME1IZjg3U2ZYQQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T10:46:59.390Z"
     },
     {
      "id": "20261222-poland-fortifies-border-with-russias-kaliningrad-r",
