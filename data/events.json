@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-22T07:02:28.464Z",
+ "opdateret": "2026-12-22T07:17:26.400Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,8 +12,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261222-its-making-us-laugh-russians-raise-soviet-flag-on-",
+   "ts": "2026-12-22T07:06:00.000Z",
+   "titel": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
+   "resume": "",
+   "kilde": "LRT",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONTQxVDAwNHU2bU9hS0JKbE5IeUtVLW53TFFMbER5ejhXSmR2WkpXRTVLcHRwUHRmREtvN2ZGZ3pzUUYxMVNZV0FTdFVvVUJlVERPbGpxbU9BU1FBWExhYTBQYV9YSTI4VUhETDZ5S0s0RFhCR2p5ZWY2TG8zR0ZUUVBSUURmWXNJY0JFT1FNdS1kMUM3NTFlUFk5TndITnpLbWhUSDFtcnNCdDQ1ZFBKeWpBQ1ZuZFBsMWl6Q0hVZ3loYnNMZmxQOEJUc0hrbEJR?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-22T07:17:26.386Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-кордон-польщі-з-росією-як-варшава-посилює-оборону-",
    "ts": "2026-12-22T04:00:00Z",
