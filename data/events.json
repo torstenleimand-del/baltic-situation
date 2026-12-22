@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-22T15:17:00.434Z",
+ "opdateret": "2026-12-22T15:32:23.446Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,26 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261222-the-baltic-sea-sabotage-that-wasnt",
+   "ts": "2026-12-22T15:14:58.000Z",
+   "titel": "The Baltic Sea Sabotage That Wasn’t",
+   "resume": "",
+   "kilde": "Foreign Policy",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVVFEYVVuV1J2eFNDRkZSWnNWcEhwak1SNDZqV2drMDJVWi1iZWhwaHN6RjdzaHpTR3F0OUE2Mm50MFlaOUFCYjluWlViY2FvaFVXMFFaVFdyZTFkbDRVRkxHRUVROERNejFqVHhWVkRYY1dsODRqR0cwOHRDTjA0VzlsYzNqYkdtYktJcFFfaEZjRE1QU1JkeWROM2lXYU1WU2U0dVhuU2hTSFI3UE5J?oc=5",
+   "zone": "ostersoen",
+   "scen": [
+    "A",
+    "B"
+   ],
+   "ind": "i8",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-22T15:32:23.430Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-estonias-defense-ministry-mulling-lowering-age-of-",
    "ts": "2026-12-22T11:01:00.000Z",
