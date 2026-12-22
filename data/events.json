@@ -1,11 +1,12 @@
 {
- "opdateret": "2026-12-22T12:33:20.352Z",
+ "opdateret": "2026-12-22T12:47:32.577Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -584,6 +585,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-21T17:48:09.078Z"
+    },
+    {
+     "id": "20261221-rosatom-head-accuses-kiev-of-nuclear-terrorism-ove",
+     "ts": "2026-12-21T21:12:42.000Z",
+     "titel": "Rosatom head accuses Kiev of ‘nuclear terrorism’ over attacks on Europe’s biggest nuclear power plant",
+     "resume": "",
+     "kilde": "RT International",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nemo5T2FFd2xDT2Z4ZkJIWGJ5Ukw1VG9HQ3B1bEFxTUJkS2ZEYWRPWVMyQi1yWHFmR0ZNR1cxVGhEbi1tQkxFMktFd2w3RWNSWUJ1cWRMTUpuTGJOV0Raa3kzMl80a2RCb3h3WXZJTFR2NU40YjlCZXFKQWXSAYIBQVVfeXFMTUpJaWstVGZKMXExMDNZRGRrWU52dVFWM05CS3B3WmVzN0prcExacTdDREpGUGJRM3VQR1c3RGhZeVFJUGcwN2xrbzNLZWg3YzY0ZjBVRjE0Uk5Uekoxb05SR1Y5eG1EZEsyWUFac1JHMFlMUnFneGpwUk05RTBVcUZUZw?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T12:47:32.559Z"
     }
    ]
   },
