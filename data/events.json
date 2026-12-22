@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-22T14:47:31.420Z",
+ "opdateret": "2026-12-22T15:02:21.029Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261222-estonias-defense-ministry-mulling-lowering-age-of-",
@@ -119,7 +120,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-22T07:17:26.386Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261222-lithuanians-raise-ukrainian-flags-in-response-to-s",
+     "ts": "2026-12-22T13:53:08.000Z",
+     "titel": "Lithuanians raise Ukrainian flags in response to Soviet flag near Kaliningrad border",
+     "resume": "",
+     "kilde": "Рубрика",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yM3FkejZMTDB2Mkw2ZThiRnZPUlJDT29hQWtCSmFPLVpiRFBSTzhoa0Ywc3lDUnVZVHlsN01rcFE2REliLTkxempwZG82OFM5ODI0dF9zWXZVcm5RQzVkNW1nYkpyQ0I5QVE?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T15:02:21.007Z"
+    }
+   ]
   },
   {
    "id": "20261222-польша-возводит-линию-укреплений-у-границы-с-калин",
