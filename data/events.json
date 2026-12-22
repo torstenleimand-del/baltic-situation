@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-22T08:32:25.968Z",
+ "opdateret": "2026-12-22T08:47:19.877Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -190,6 +189,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T08:32:25.946Z"
+    },
+    {
+     "id": "20261222-poland-builds-three-lines-of-defenses-along-kalini",
+     "ts": "2026-12-22T08:37:00.000Z",
+     "titel": "Poland builds three lines of defenses along Kaliningrad border — photo",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSldPOWlNUHZuVkhuU1BpTGN2QnFJZjdSSVpPeDRtdE1nNTlLMTJCbzI2UTd4QXZjS0NsSm16cHVBUkNuMXF1cHZRWkt1blNGRjltZFZLUGg0NWxsMEdrUFhoRUQ2LUQ3REpON3JQLTF2bXpkbEZ4N1ZSUzNQcVhPZTRvVFdtRFk5TVZBMzZkdnVBNmFRYjF1TkEyU1VHcEx6Z2VF0gGfAUFVX3lxTE9XUl9XZHFQSGFZNnY3Sm5GanFFWjgzdTZjQUVvY3JVNWFMNEVaTjEteDJPRVg2WmZkNlhsNmRJTjdteklpOGdGNVJzaGxuT3BHX2J6S0lFNDYzMnd3X2E0blY0S2NiWklvamdCQmNyXzNMaHk3S19SbkU5bjluS05sTHhfckJOQTZHbXNVd3ZkR25vXzE2Z2ZITHBCWmw5RQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T08:47:19.862Z"
     }
    ]
   },
