@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-22T09:17:43.935Z",
+ "opdateret": "2026-12-22T09:32:14.024Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261222-kaliningrad-military-flights-hit-at-least-24-in-de",
@@ -42,6 +42,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T09:02:57.332Z"
+    },
+    {
+     "id": "20261222-afp-russia-intensified-military-transport-flights-",
+     "ts": "2026-12-22T09:25:02.000Z",
+     "titel": "AFP: Russia intensified military transport flights to Kaliningrad in December",
+     "resume": "",
+     "kilde": "Informat.ro",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY21MMjFwbTdrZlRKZkNJM243YzVZSEdHUXBCSE1tR1hsLWZUVHExZmJ5bGlIcWxiUU1jb3VJWWVKVDUtLWJBVENncF9KYklmQmstcW15WXpjdFB4MkxTU0ZEZkd2d1QtZENMYlVfMGhscXJMNmcwZlNBa1ltTHROb0dDR1JOT1BoRkViWlY0azZiekppdDNONzltOGxLaTBGcmFzd3h0TnBkUQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T09:32:14.002Z"
     }
    ]
   },
