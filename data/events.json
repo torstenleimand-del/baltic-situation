@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-22T18:32:40.713Z",
+ "opdateret": "2026-12-22T18:47:04.581Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,8 +14,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261222-russia-condemns-talk-of-kaliningrad-takeover",
+   "ts": "2026-12-22T18:38:26.000Z",
+   "titel": "Russia condemns talk of Kaliningrad takeover",
+   "resume": "",
+   "kilde": "RT International",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMm04eURUX2lzaG9oYkNIcDgzUXhVRFBrTl8wNFh2X3Z1dl85bEhBMHlKUU5Ob2t0TXB5dEktSkw1NHJLakFxRWJUVDM2NWNNQjIxaWZkX0NmZlRnalZXYXdfNU9yRGpaQkxOVXo5VnBzUy1KZzNydFZxUURraGVtb2V3YnVjVXPSAYwBQVVfeXFMTnN6cC10STAtc2pib2FtcUw1dkNycXlZZ3dROG13Vl9FZEl0OHJsX1VidzdHVWhneXFrdktqU2F5Ny1RY1JJMGZ6aC1Eb3RnYlF0eHdMQzFXTE5PNjQyOWVaR1NuWjd0RjV4OGFUR3NRN2FSOWlITFAyVVhmNUNhYlBJbFZxQ3IxVGhxMTU?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-22T18:47:04.557Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-what-kaliningrad-sees-when-it-looks-at-nato",
    "ts": "2026-12-22T17:27:49.000Z",
@@ -137,6 +153,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T09:32:14.002Z"
+    },
+    {
+     "id": "20261222-polonia-își-consolidează-apărarea-la-granița-nato-",
+     "ts": "2026-12-22T18:15:00Z",
+     "titel": "Polonia își consolidează apărarea la granița NATO cu regiunea rusă Kaliningrad . Moscova intensifică transporturile aeriene militare către enclavă",
+     "resume": "",
+     "kilde": "ziare.com",
+     "url": "https://ziare.com/polonia/aparare-granita-rusia-kaliningrad-2055125",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-22T18:47:04.558Z"
     }
    ]
   },
