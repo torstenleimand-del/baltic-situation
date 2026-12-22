@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-22T07:32:13.552Z",
+ "opdateret": "2026-12-22T07:47:20.483Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,6 +15,21 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261222-kaliningrad-military-flights-hit-at-least-24-in-de",
+   "ts": "2026-12-22T07:39:59.000Z",
+   "titel": "Kaliningrad Military Flights Hit at Least 24 in December, AFP Finds",
+   "resume": "",
+   "kilde": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONUZ6bWhNdXROelJ1UnNFcGp1M01EX2dTRnZiM2tuRFJRdzRSZjNNamxscVZ4V1RIa1RuMDNzcGsyM3h4RXNTMmQ2bWNvZzFDbjhVOTNKRkt2QVBkbERxVHJSMENXNnY3WkZoakIzdzM3cUtvU19qUkhiaWRIcnRuOHBOVnlIMGtVNWt3YnpTVkhleG1ZYS15N294bTZJMkhoYWxQdjlMU2FJVW9xRV8zU3hJWGk4eEh2Y2IyYTlGbw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-22T07:47:20.466Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-gotlandstrafiken-efter-2035-här-är-trafikverkets-t",
    "ts": "2026-12-22T07:21:45.000Z",
