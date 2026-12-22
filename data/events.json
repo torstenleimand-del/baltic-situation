@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-22T07:17:26.400Z",
+ "opdateret": "2026-12-22T07:32:13.552Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,6 +14,21 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261222-gotlandstrafiken-efter-2035-här-är-trafikverkets-t",
+   "ts": "2026-12-22T07:21:45.000Z",
+   "titel": "Gotlandstrafiken efter 2035 – här är Trafikverkets två förslag",
+   "resume": "Trafikverket presenterar två alternativa modeller för färjetrafiken till och från Gotland när nästa avtalsperiod inleds 2035. Förslagen handlar om privat eller statligt ägande av fartygen – med beredskap och stabil trafik som viktiga utgångspunkter.",
+   "kilde": "SVT Nyheter",
+   "url": "https://www.svt.se/nyheter/lokalt/ost/gotlandstrafiken-efter-2035-har-ar-trafikverkets-tva-forslag",
+   "zone": "gotland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "SVT Nyheter",
+   "tilfoejet": "2026-12-22T07:32:13.540Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-its-making-us-laugh-russians-raise-soviet-flag-on-",
    "ts": "2026-12-22T07:06:00.000Z",
