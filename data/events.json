@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-22T23:03:40.582Z",
+ "opdateret": "2026-12-22T23:16:56.648Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261222-russia-condemns-talk-of-kaliningrad-takeover",
@@ -430,6 +430,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T20:47:03.982Z"
+    },
+    {
+     "id": "20261222-poland-boosts-border-defenses-along-border-with-ru",
+     "ts": "2026-12-22T22:50:00.000Z",
+     "titel": "Poland boosts border defenses along border with Russia's Kaliningrad | DW News",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QYkFUcEkxMDNaalRhSExPMG50SHMyQ3c5ZkRmWF9QdThCN0ZNb2hhbnFFR0h2MUE4UjU4T0xLaGRwbUNRSkxoc1g0WndoWVgzTDJqcmJrRnBWaUtoX3fSAVxBVV95cUxONERCYUZvQVZEdzkta3hhMzNxakdrZ2l2Z2UzUjF0VHdfR29uLWt3eEdPbE1OaW5rRnlQeUtjNDhSTk41VHB3TjhtdWpmeTdScWxTM2ZhWGtGaGRMMw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T23:16:56.630Z"
     }
    ]
   },
