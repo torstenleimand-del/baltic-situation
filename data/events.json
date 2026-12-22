@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-22T10:46:59.403Z",
+ "opdateret": "2026-12-22T11:02:51.579Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -15,6 +15,24 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261222-estonias-defense-ministry-mulling-lowering-age-of-",
+   "ts": "2026-12-22T11:01:00.000Z",
+   "titel": "Estonia's defense ministry mulling lowering age of conscription to 16",
+   "resume": "The Ministry of Defense has proposed considering lowering the minimum conscription age to 16 and extending military service obligations to women.",
+   "kilde": "ERR News",
+   "url": "https://news.err.ee/1610231587/estonia-s-defense-ministry-mulling-lowering-age-of-conscription-to-16",
+   "zone": "",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i2",
+   "sikkerhed": "ubekræftet",
+   "via": "ERR News",
+   "tilfoejet": "2026-12-22T11:02:51.558Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-kaliningrad-military-flights-hit-at-least-24-in-de",
    "ts": "2026-12-22T07:39:59.000Z",
