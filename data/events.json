@@ -1,19 +1,18 @@
 {
- "opdateret": "2026-12-22T12:17:25.111Z",
+ "opdateret": "2026-12-22T12:33:20.352Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261222-estonias-defense-ministry-mulling-lowering-age-of-",
@@ -401,6 +400,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T10:17:05.770Z"
+    },
+    {
+     "id": "20261222-sweden-prepares-for-a-possible-war-with-russia-and",
+     "ts": "2026-12-22T12:14:17.000Z",
+     "titel": "Sweden prepares for a possible war with Russia and strengthens the defenses of the strategic island of Gotland – The Times",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOWlOcUtOMUs1NkZWVWxoY1hpc3FDSm1XaW02X0phMXpqZTQ4bm0xZGpUYnNwTmNRdnJ6cFk4V0RVd3FvWmRXZ0ktS2hMTXhpQ2hsS05CQ1BNSkpNUFhlNFJFLUhPbmdaaGU4Tkh6UEdfcG5LSm1nbnRnM18xZG5NNWw3eVZNN1g4X0t6UGhmd240RnZjbnVtTXBqTmpFQzF6dG4xeW95b0IwMV9VcmJkZ2dIeHkwcFpXczlJOVdrU1Z5YkVJZG5OdnNkQWtfbEFhdWFRNlktNDJRX03SAdoBQVVfeXFMUGRtV0g0Ukw0N0VHZXhqdkhwZ2h5SUt3ZUpROWgyMG1NTzV4WksyU0NvYmpUaDNVYnpsbVJTbXdRWWhzVUV0WUJESTFyYUVSNTV3YWd1cjY0WlJ4SFk2U2NIMGk3Y2lQalJUeXc1WnhMSDM4NDlqNjJibHluMmFHalhPeE9LdTVQeDJnanM2cmZYLWtZS0RFQTlNcUZKTHQ2VndSTWdYbmFGRVdIQ3d3RWswV1RaUEM1ZEJCcmczeDJqVUJyLUF1SUhBUmZqaHhoZTZRMkU2ZVlRc1E?oc=5",
+     "zone": "gotland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T12:33:20.336Z"
     }
    ]
   },
