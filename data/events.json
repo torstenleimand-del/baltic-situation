@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-22T17:16:47.923Z",
+ "opdateret": "2026-12-22T17:32:11.750Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261222-what-kaliningrad-sees-when-it-looks-at-nato",
+   "ts": "2026-12-22T17:27:49.000Z",
+   "titel": "What Kaliningrad Sees When It Looks at NATO",
+   "resume": "",
+   "kilde": "The Dispatch",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU3otUC0tU25BVEhQUDdrOVFjRlg1WFc0eC1tOVpybXBUVUVWSlhsRHN6UkpYNkJfVWZ2WUN4V1M2UmxuVWRnNWdlRGZpM0JrRzBCTmk2aEIwZGN1QjJCd1cxN3BvSGF6T1BXOHlHdi14NWNDdElGb0t6SUZVSkRndU1ZLVVRbDcyalRYT2cyZmp2djFzQ1RPcmZvaFdkc2hjcHpnTTV3aUVQc0ZnYjZONQ?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-22T17:32:11.727Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-the-baltic-sea-sabotage-that-wasnt",
    "ts": "2026-12-22T15:14:58.000Z",
