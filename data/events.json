@@ -1,20 +1,35 @@
 {
- "opdateret": "2026-12-22T04:32:27.345Z",
+ "opdateret": "2026-12-22T04:46:47.915Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261222-кордон-польщі-з-росією-як-варшава-посилює-оборону-",
+   "ts": "2026-12-22T04:00:00Z",
+   "titel": "Кордон Польщі з Росією - як Варшава посилює оборону біля Калінінграда",
+   "resume": "",
+   "kilde": "zn.ua",
+   "url": "https://zn.ua/ukr/europe/polshcha-zmitsnjuje-kordon-nato-z-kalininhradskoju-oblastju-rosiji-reuters.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-22T04:46:47.900Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-baltic-buildup-putins-kaliningrad-army-threat-or-b",
    "ts": "2026-12-22T02:05:07.000Z",
