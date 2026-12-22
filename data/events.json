@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-22T02:03:12.021Z",
+ "opdateret": "2026-12-22T02:17:20.095Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,8 +13,26 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261222-baltic-buildup-putins-kaliningrad-army-threat-or-b",
+   "ts": "2026-12-22T02:05:07.000Z",
+   "titel": "Baltic buildup: Putin’s Kaliningrad army: Threat or bluff?",
+   "resume": "",
+   "kilde": "DT Next",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSS13YkdpY2Z3Vk52V0JLcjZLcG9lNy1OSGg5UkI4VDh1V3A1TnBobWhpbDdPQ1JCdWxlTlVJSXFRdTJnbGlzU1pScDl5cHdQUUd3SVlSWS1ZZlFZcGQycHJWakREa1pYdnh6ZE9iNnNKeGNRajhPYi15M2pBR2Q1RkFvRWNjai0y0gGWAUFVX3lxTE9vSHV1eU95OWRjUk00Y1pLQkdYREc3UG1HMDNRUXRjNzZDdGwzWUdTUE1pZ29NTVdZYVJ2RU9RVzZwZ1VLZjU0M1ZnejJsNHJVZHo0Z3QxSmp3NWdZdFA4ZWRvX3VXZ196NE01ZjNMUWdCUmduaTJqcHFYemZfR3Z6WFNRcG1nUFktQUVwMklNWWx3ZHFGZw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-22T02:17:20.082Z",
+   "ogsaa": []
+  },
   {
    "id": "20261221-poland-prepares-to-mine-the-kaliningrad-border-in-",
    "ts": "2026-12-21T18:45:40.000Z",
