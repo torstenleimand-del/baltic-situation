@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-22T08:47:19.877Z",
+ "opdateret": "2026-12-22T09:02:57.349Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261222-kaliningrad-military-flights-hit-at-least-24-in-de",
@@ -27,7 +28,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-22T07:47:20.466Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261222-russia-steps-up-kaliningrad-air-traffic-to-at-leas",
+     "ts": "2026-12-22T08:23:07.000Z",
+     "titel": "Russia Steps Up Kaliningrad Air Traffic to At Least 24 Flights, AFP Finds: 7 outlets compared",
+     "resume": "",
+     "kilde": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWlZYUjhjVURGZ3RTOEhmZG1vOHUxeXNNU3BIR1BORTlZXzVVWWlFRDlZSmxxdjM4Z0o4SWpPTW5XRmRlTmJieVNlWFZHb0hSRWtiYlBmTXZuam5HTlpiUUEzNTJPZVpQNTdNWFNTSVhiNWNzc1Bzdk1YVEdMalBfVHpOQTJ5SnZUdHotVHpORU1YTlNxVlhrNFMyR25wUm1ZRjBBNlhncGFWVXJscWhwbzdyakllbHdiSERVb0plS1kyVUJzVFQ2NmpqRmRsdGtLc2FQSTFNVndFR0NqOE0w?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T09:02:57.332Z"
+    }
+   ]
   },
   {
    "id": "20261222-gotlandstrafiken-efter-2035-här-är-trafikverkets-t",
@@ -296,6 +312,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-21T20:47:15.493Z"
+    },
+    {
+     "id": "20261222-sweden-fortifies-gotland-as-nato-eyes-russia-confl",
+     "ts": "2026-12-22T05:18:04.000Z",
+     "titel": "Sweden Fortifies Gotland as NATO Eyes Russia Conflict",
+     "resume": "",
+     "kilde": "Военное дело",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdVpJb2lRd25kQUNidGVkQURrc045SEVMcFNmaHNvY213bjljb0NZZlQ0RFBTdFhkUHlkWHpTUXlxd3Zubnd2Z3dDV3JPZXZaLWlVWnlDay1HNWgxSXcxTVhLaEFIME8xV1h6aHN5eFFKTFdaNnE5SmpfcXEtMjgtZE9HNGQySzNuTU5iZWdFUy04OEVDdnMwSzN3?oc=5",
+     "zone": "gotland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T09:02:57.332Z"
     }
    ]
   },
