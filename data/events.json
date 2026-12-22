@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-22T19:02:45.849Z",
+ "opdateret": "2026-12-22T19:18:16.385Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261222-russia-condemns-talk-of-kaliningrad-takeover",
@@ -551,6 +551,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T12:33:20.336Z"
+    },
+    {
+     "id": "20261222-swedish-military-assessment-finds-little-scope-for",
+     "ts": "2026-12-22T12:59:36.000Z",
+     "titel": "Swedish military assessment finds little scope for wind power on Gotland",
+     "resume": "",
+     "kilde": "Windtech International",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRDA1S0REU1l3S0xfbUR6emhLQ0phd1NFNkdmRjNudGduQmRWalNTWHFubTQ1Z3dkZUtoZWR5Wk1YUml3aGk0R0loOUx2Q2ZRenFyWEZMSktBdmNWVDNHOFVBWUlNYkJwZmlmNUxzcVJPTDRuWHRka3YwS0FsQWNHRFU0eVh5S0lIbkI0ZVFnbG55ZUtQT2VuaTY1b0pOOGtGM0pKN21Tdi1SNGNydUJIWXB4Wnc4dmRYNDVsbmhWdXl5VzlwcFh0bnFMVFdXWHM?oc=5",
+     "zone": "gotland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-22T19:18:16.365Z"
     }
    ]
   },
