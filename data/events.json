@@ -1,17 +1,18 @@
 {
- "opdateret": "2026-12-23T23:02:58.159Z",
+ "opdateret": "2026-12-23T23:17:53.112Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261223-the-sbu-was-preparing-a-strike-on-the-baltic-fleet",
@@ -41,6 +42,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T21:17:26.093Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261223-russia-moves-iskanderm-missiles-to-the-polish-bord",
+   "ts": "2026-12-23T20:19:40.000Z",
+   "titel": "Russia Moves Iskander-M Missiles to the Polish Border",
+   "resume": "",
+   "kilde": "www.hobbymiliter.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUERUY3RjbXRVUHpES3lZcldXYURRZ2EyeE5TVHFuTzlMWG9CaU9XQVZlbUJ6UEJqejVFcF9mSVVFN0dvZFlpandjaUxMRUNQOW51STh0NGN6OG9JZkJ5b0RqTHd0dDNRVEMwQzVsNmlibVZ4Z3ByTEpkY05OX0FVVTNjSGJlQUE0QjVTZWp2dk04QmJJcWNn?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T23:17:53.093Z",
    "ogsaa": []
   },
   {
