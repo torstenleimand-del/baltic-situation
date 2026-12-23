@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T13:32:20.705Z",
+ "opdateret": "2026-12-23T13:47:37.692Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,7 +12,7 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261223-expert-putins-public-ceasefire-promise-likely-mean",
@@ -46,6 +46,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T11:17:09.925Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261223-tensions-over-kaliningrad-escalate-polands-3-lines",
+   "ts": "2026-12-23T09:44:00.000Z",
+   "titel": "Tensions over Kaliningrad escalate: Poland's 3 lines of defence to combat Russia",
+   "resume": "",
+   "kilde": "WION",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVW5tYjBmRjlTTGtSczVHX2FVYnFTVEVYVGZ6anl2SUVacndENEJsVU81czdEN09mcDhtOG1KUlU1a0lqUE05Nk0zaVliQnhaSGZ0a1UtdTZBQlB5VnhNM2VSNDAtZFFfbDZfaXBXRmJncGl0MUt5clpoT29CZmtGZkx3RGJMMGYtN0pnWUhTcW5UNHpDWjJIZlpxc1ZXamlNYkRXamFPS0NRVHdBdElQNkl2MVc0Sl93R0lMQ0p4RlZjUdIBxwFBVV95cUxQd0dfaklpNEJBeHZjZXN1MXgtdTBaQy1ZWV83YUx1ellnVy1nTzhuTFBLOGdmcUNnV1dQN1JObWFtWWdWR2Jhdmk3OEF5WHR0SW1YSUFpRTU0RHl1dE12Qk9yMDU5NmpuZEJXZnloWDBRVzR1ZmtOZHhPN0gxcTVTUDhfUEJWcnlHYnhQaThjbThBSGIwR3RKZk1Ga2pROWpDd0RYOTRMLVBtRmhfWWJIVEp6M19ka2tLMmpTQXpWWTd4ckFtajRN?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T13:47:37.678Z",
    "ogsaa": []
   },
   {
