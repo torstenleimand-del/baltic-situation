@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T17:03:27.374Z",
+ "opdateret": "2026-12-23T17:17:29.494Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,27 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261223-19-meldes-dræbt-i-russiske-angreb-på-ukraine-op-ti",
+   "ts": "2026-12-23T17:14:42.000Z",
+   "titel": "19 meldes dræbt i russiske angreb på Ukraine op til julevåbenhvile",
+   "resume": "Alene i Zaporizjzja er ni personer onsdag blevet dræbt. Angreb har også ramt Ukraines hovedstad, Kyiv.",
+   "kilde": "DR Udland",
+   "url": "https://www.dr.dk/nyheder/udland/19-meldes-draebt-i-russiske-angreb-paa-ukraine-op-til-julevaabenhvile",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "DR Udland",
+   "tilfoejet": "2026-12-23T17:17:29.477Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-russia-is-baring-its-teeth-over-kaliningrad-dont-m",
    "ts": "2026-12-23T15:00:00.000Z",
@@ -664,6 +683,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-22T23:16:56.630Z"
+    },
+    {
+     "id": "20261223-poland-is-building-three-lines-of-defense-on-the-b",
+     "ts": "2026-12-23T09:01:00.000Z",
+     "titel": "Poland is Building Three Lines of Defense on the Border with Kaliningrad Region",
+     "resume": "",
+     "kilde": "News.by",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUdzaWZVenZEcExReGJQdXBJWmlaRkdua0pVbmF2MmZCLUw0LXhWeXV4R0c2MjFPOWJCU3B6VnY1NW02S0lOYURDS3BIQUpyOFdLYjBXaWJJWWZDeVRWendvczh3SUgzWE1kZUxaQUZYUlpSVEd0RWEtYm83WlVwdmRJVm53UFR3R1BHTDEtYkpENE1jRnJBMkxheG00VWtjQ3pTU05DMXRsZTRCYy1NTg?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-23T17:17:29.476Z"
     }
    ]
   },
