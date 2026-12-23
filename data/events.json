@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T18:02:47.750Z",
+ "opdateret": "2026-12-23T18:16:58.114Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,23 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-polish-fighter-jets-intercept-russian-su24mr-over-",
+   "ts": "2026-12-23T18:10:57.000Z",
+   "titel": "Polish fighter jets intercept Russian Su-24MR over Baltic Sea — RMF24",
+   "resume": "",
+   "kilde": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMlQzUGpCMEQ2SmhpQU93ZFlsZTRaZ2RSTkU3MHU2RzVHU0kwQUFoQ1NwT0hhb1pqMVBld0tZTW9kN3dNRElUZVk5MXB1N0FnTGlQYS0tOGFtYmQ1TW5JS2NwSVBkZXpsdDRydjhORVZPbjRFZnRUZG8zelNJdDZQMlNTaDJkV0llMndTUHV3Qk1tT051SnZDSl8tNWtnZw?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T18:16:58.087Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-19-meldes-dræbt-i-russiske-angreb-på-ukraine-op-ti",
    "ts": "2026-12-23T17:14:42.000Z",
