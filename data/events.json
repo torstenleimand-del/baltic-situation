@@ -1,18 +1,38 @@
 {
- "opdateret": "2026-12-23T14:32:30.953Z",
+ "opdateret": "2026-12-23T14:47:36.725Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-arakhamia-announced-the-dates-and-times-for-a-fest",
+   "ts": "2026-12-23T14:31:00.000Z",
+   "titel": "Arakhamia announced the dates and times for a festive ceasefire with Russia",
+   "resume": "",
+   "kilde": "LIGA.net",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjNwX2JfbDA1dllETng4blByWkVDbGhBODlHY09wNTdtMVk4aGZQY3lIMnUtU055QmxVQUZkZ2dRU2NkSW5BUlFfU21UTVVXZnhINnhydm1RYjdtbU9ic3RuVnVYdl9kSUtpQUVrOTM4SWxZc0s5WVNQOThWX1AwdzRoNnh3VXE4V2RjVU03U1VGcjYyakwtc01EcHIzOUN1aXRabWQ5LUswNDJVZlHSAbMBQVVfeXFMTjJoRzlVZGxSNnJUajlfZEpTRVlMd0RrSlhUX1JTam5rM2JJN2hzU3dYWDBMbjlJLWdfY0t6VGlxMjdJWnhaOWtFQnItVU9yeVVvb253ZE9XdVU5eHR1X2NHdzM4a1psNEpaMmVaRnB5bG01VFd3QllCZEdvWTA1aTdyQTZKYUJvX19mMlhyX0FVN1hQX29LQTg0M1U1YzJnTkV3eTN4MDkybmxyS3lHWExiNDA?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T14:47:36.710Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-expert-putins-public-ceasefire-promise-likely-mean",
    "ts": "2026-12-23T12:03:00.000Z",
