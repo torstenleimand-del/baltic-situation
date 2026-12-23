@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T08:17:29.856Z",
+ "opdateret": "2026-12-23T08:32:26.692Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,7 +12,7 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261223-ubåtar-i-östersjön-stor-utmaning-för-nato-därför-ä",
@@ -150,6 +150,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-22T15:32:23.430Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261222-there-is-every-reason-to-believe-that-putin-is-pre",
+   "ts": "2026-12-22T15:00:00.000Z",
+   "titel": "\"There is every reason to believe that Putin is preparing a hybrid operation\": An interview with Berezovets on the threat to NATO, nuclear blackmail, and the Crimean Bridge",
+   "resume": "",
+   "kilde": "24 Канал",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONWU5aThpaW9OOHh3YXh0dTVtQ1lFemdCM0N2V2s1T3paNjhWNF9VWk1ieDh1NDVQbHhSRGx3SWdId1J2M3gzc3d1Qml0cm9RSXdXOVdzWEhCMmZiNml3WVc1MUFlTGo4cHJMaWI3MVAwYVF6aTNHbjgycTJXb0FIX2JqWFoyWWhvY2Q0TFRtY0RxUkRvbG9R0gGcAUFVX3lxTE44WWJXTERPZzZoSUpYVi1XN0tqYnkwYTA5d1JxYVNueV9OdFNGVk00YUs1VDYyM0RjY0NrT1IyZ09fREpIdTQwbWctZjdJVVY5aGRYb3VfN1dEMFB0aVZYb0ctempKbnpQeHBDU3N4MVJSdmxfS0E5VW1kWFNmSTBncXNsNVBiQWxJSXVSZVNDUHB1THRSMWxpdVRLSw?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T08:32:26.666Z",
    "ogsaa": []
   },
   {
