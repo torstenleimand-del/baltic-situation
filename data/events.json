@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T22:17:33.351Z",
+ "opdateret": "2026-12-23T22:32:19.499Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,23 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-the-sbu-was-preparing-a-strike-on-the-baltic-fleet",
+   "ts": "2026-12-23T22:15:00.000Z",
+   "titel": "The SBU was preparing a strike on the Baltic Fleet in Kaliningrad",
+   "resume": "",
+   "kilde": "EADaily",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGZjNmxlWms4V2RxUWdtaVJyT0x3ZlFEZGRGN3dPMWZpVV9wSVFRSjhCUU94c1dXWEgtbjNvbFJKZlZ4WWhMSThleXR3NVJYQ1UzeC0tUFVEUjNtc0pQczVvQzZBaW5kT19BVlV6bDNORUJWenhoVE1sVTBHdlpRNDRwUG9PRTVVQ0Y1blJkX0RKNGFSeURMYUhxSVRDSzVnQVN6VnNwONIBqwFBVV95cUxNQ1JzYnFZUkFDUTBQdFctMlF0WWZxVVNfZGI2S3lrNE9VNS1lSGstM05JNE9RekVCSEJOT0VRcVM2ZUltWmQ4aFJsRmFRSWkxMDhxOXpXQXFnNExuS3hndUdmQ19PRUtqMUJ5Zzh0ZEVKYWtrSEpkN1F2NWpuSGR1YVpacE1vcTVtakpPRklJMU5tNV9wRXNiYm1YYkxja3lTaEpwWEh6TXB3a3c?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T22:32:19.474Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-kaliningrad-is-russia-creating-a-new-front-against",
    "ts": "2026-12-23T21:00:00.000Z",
