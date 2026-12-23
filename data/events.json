@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T06:47:38.895Z",
+ "opdateret": "2026-12-23T07:03:30.061Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -10,10 +10,9 @@
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
-  "Analyse",
-  "NAVTEX"
+  "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261223-ubåtar-i-östersjön-stor-utmaning-för-nato-därför-ä",
@@ -43,6 +42,36 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T06:32:35.218Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261223-utopia-without-russia-kaliningrad-and-ukrainian-eg",
+   "ts": "2026-12-23T05:12:00.000Z",
+   "titel": "Utopia without Russia, Kaliningrad and Ukrainian eggs: morning coffee with EADaily",
+   "resume": "",
+   "kilde": "EADaily",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYTZtRTQ1cFN0OXR0VjBCTGt2WXhzeERsWEQtS3ZSRDdTSzdkWC1QTDh6bVR2WkRmSUdrSEpySzdiYVVFNzFXSm5BazI0RUxaRHNpZVotQTd6dnpZMlM5T0pwaHNCejE5a3BFTXluT2JNYXliT09PWTE5dEI3dE5nTkptQzJ1Y2RldEpROEFlRGVZR1V0TDNBMU8zOWJ0MnVhT1NhZ2JtenF5ZFlnZ2c2NldzTFBlbGl2WE1R0gG_AUFVX3lxTFBHZWNKbHVxZUstWFZmOUxjMlF1RGMyLVVpTjVlUjlMcFcyaGN5SGRvcmpLaTVpRFVxUlIzTVZOSUNGTFdNLU5fc0NHN1RZVEhHdmxzR1ZDRTJPWTdQRTVNZmkySVQxRXdSaE9abGN4eHBObkl3blJHWm5paTl1TUF5cDhQSXZTbElfMEVSSHdxak1qalRBbTE0M1oyMzdIZU1zd2Nlc0FYM0dKMTVNSEVmQzMya3BzcUFZMjBXWEs4?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T07:03:30.032Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261223-så-har-finland-nytta-av-gotlands-militära-närvaro",
+   "ts": "2026-12-23T03:00:00.000Z",
+   "titel": "Så har Finland nytta av Gotlands militära närvaro",
+   "resume": "",
+   "kilde": "Hufvudstadsbladet – HBL",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdFp0MW1mM296MklrUFdnaXBvQXRaZzZjOFlsMVo2QUpUQ2lJMDlxTzZyTUdjOGV1cWxndHNuQmFzT0RuZV9NbFAyazBhZ0RTWm42WDVkQXZzRWZWbjRUQ3QyNFJrSmhpLVNtYm9vRThkVDUyeUpXRVBHVTd4OUpRcThVWQ?oc=5",
+   "zone": "gotland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T07:03:30.033Z",
    "ogsaa": []
   },
   {
