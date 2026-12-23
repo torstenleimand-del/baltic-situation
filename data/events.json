@@ -1,18 +1,17 @@
 {
- "opdateret": "2026-12-23T08:47:40.042Z",
+ "opdateret": "2026-12-23T09:02:26.707Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261223-ubåtar-i-östersjön-stor-utmaning-för-nato-därför-ä",
@@ -87,6 +86,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T02:47:21.381Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261223-russia-sends-a-message-to-europe-warning-of-the-co",
+   "ts": "2026-12-23T00:14:25.000Z",
+   "titel": "Russia sends a message to Europe, warning of the consequences of nuclear war.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUUtUEczSXd6QVBsUHUwT3c0TWtmTEZ3WkJfVnpmOXlzWFNpdmY2bVJPMzhCRjUzUDlJVEdYTERrRGtSTVZObjRiMHNObG4ybzdRSDN6ZVcyMVFMb1g0ZTdyaTVGYUYySUtTOWg2RW56eXMyMTYxT2M0bmJwVjdpcDlwZExjYjkxT1ctRUNDSGltXzMyZ1lIeWJhRnBBSDA?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T09:02:26.688Z",
    "ogsaa": []
   },
   {
