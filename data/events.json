@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T02:32:52.615Z",
+ "opdateret": "2026-12-23T02:47:21.396Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-russia-warns-poland-not-to-be-delusional-about-occ",
+   "ts": "2026-12-23T02:28:04.000Z",
+   "titel": "Russia warns Poland not to be delusional about occupying Kaliningrad",
+   "resume": "",
+   "kilde": "Laodong.vn",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0pqZ1BpSWdfNGNkWUdoanVaSUZWUl9tOWpOa0IyblZ3OFUzV2VCMFdXOEI3OEI3TFBCUmNZUFJmOF8xUmdmNGlYYUZiNnRPYWptQXZ6bVlESGZOOTBRVEpJRTc5dHBFcnNyeEVYa0oyM254U2JJaXIybVB2Mlg3alRSdFFCUGppTXJuc1p1bjF1Zmd3ZURrbXlrcHd6LU5HYmF3R2o4N1I?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T02:47:21.381Z",
+   "ogsaa": []
+  },
   {
    "id": "20261222-russia-condemns-talk-of-kaliningrad-takeover",
    "ts": "2026-12-22T18:38:26.000Z",
