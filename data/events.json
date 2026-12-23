@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T06:03:28.641Z",
+ "opdateret": "2026-12-23T06:16:56.969Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-ubåtar-i-östersjön-stor-utmaning-för-nato-därför-ä",
+   "ts": "2026-12-23T06:12:22.000Z",
+   "titel": "Ubåtar i Östersjön stor utmaning för Nato – därför är de svåra att upptäcka",
+   "resume": "Nato har ett militärt övertag i Östersjön – men en enda fientlig ubåt kan fortfarande utgöra ett betydande hot. Och trots avancerad teknik är det mycket svårt att upptäcka en ubåt just här.",
+   "kilde": "SVT Nyheter",
+   "url": "https://www.svt.se/nyheter/inrikes/ubatar-i-ostersjon-stor-utmaning-for-nato-darfor-ar-de-svara-att-upptacka",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "SVT Nyheter",
+   "tilfoejet": "2026-12-23T06:16:56.949Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-russia-warns-poland-not-to-be-delusional-about-occ",
    "ts": "2026-12-23T02:28:04.000Z",
