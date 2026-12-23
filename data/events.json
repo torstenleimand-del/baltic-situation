@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-23T11:03:11.714Z",
+ "opdateret": "2026-12-23T11:17:09.944Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -12,8 +13,23 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-us-army-artemis-ii-aircraft-reaches-the-baltic-reg",
+   "ts": "2026-12-23T11:04:21.000Z",
+   "titel": "US Army Artemis II aircraft reaches the Baltic region after departing Romania, operating near Kaliningrad",
+   "resume": "",
+   "kilde": "itamilradar",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVN5bzd1dk9vb212LThlZG9uNEc4SjY5ZllMRmdLWDJ1QlV6V0l2NkxDMmE2Wnp5NGVTNmsxMml1RU12dWR5X3VxNFAxVThyTGwwb0RFeF9NOWlZY283ODBfT2lydUkwMzZDa3dVQUUxVks5MUtWcU00QmxRQ1VpSndiQzJaVzN6SHdoaFNMOTBYYTU2dVBmN09ZUG5qY2s3czBfVW91c19DVDJYNVoxX3BrczhXQ3dVNG9EOUg1aTRveHdTY2FvRFpHMzc5SzNVXzBtdTFyTFQ4ZVVn?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T11:17:09.925Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-west-using-media-to-promote-idea-of-attacking-kali",
    "ts": "2026-12-23T08:36:09.000Z",
