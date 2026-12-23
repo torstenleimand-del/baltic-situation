@@ -1,18 +1,33 @@
 {
- "opdateret": "2026-12-23T23:34:15.946Z",
+ "opdateret": "2026-12-23T23:48:48.352Z",
  "kilder": [
   "Google News",
-  "DR Indland",
-  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "SVT Nyheter",
+  "LRT English",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-iaea-head-satisfied-with-diesel-supplies-at-ukrain",
+   "ts": "2026-12-23T23:38:00.000Z",
+   "titel": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
+   "resume": "",
+   "kilde": "The Straits Times",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWnpZRUtBMW5ubVg1bkxDVGhZa3JUYTJuai1ZNEJVSWxVVklaQ0dYWHpuZDNkTng2YzJrMHIyWXhEVTBkb0RWTVB6MWQ1b05kNldkSzdmSVdHZnJXNERmUk1neS1KRXQzQVh1eVhJV0liVllpbkJFVk1FSHY2SjlJLUw2aUFReEV6cTZZMnBfVlBpdWNHNjFoTzg0eGRhTjNWRXU3YWx2dllNdG5jUEFMdGZjeGl2ZEtWNkhLT2trbzJoaERiRHlZd0xnZ3hoWXc?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T23:48:48.335Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-the-sbu-was-preparing-a-strike-on-the-baltic-fleet",
    "ts": "2026-12-23T22:15:00.000Z",
