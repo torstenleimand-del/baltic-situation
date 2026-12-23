@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T12:02:51.729Z",
+ "opdateret": "2026-12-23T12:17:04.081Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,27 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-expert-putins-public-ceasefire-promise-likely-mean",
+   "ts": "2026-12-23T12:03:00.000Z",
+   "titel": "Expert: Putin's public ceasefire promise likely means it will be observed",
+   "resume": "The six-day Christmas ceasefire between Russia and Ukraine is likely to hold this time, as the Russian president personally promised to observe it, Rainer Saks said.",
+   "kilde": "ERR News",
+   "url": "https://news.err.ee/1610232808/expert-putin-s-public-ceasefire-promise-likely-means-it-will-be-observed",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "ERR News",
+   "tilfoejet": "2026-12-23T12:17:04.059Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-us-army-artemis-ii-aircraft-reaches-the-baltic-reg",
    "ts": "2026-12-23T11:04:21.000Z",
