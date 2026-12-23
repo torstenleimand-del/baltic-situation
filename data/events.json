@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T10:02:27.864Z",
+ "opdateret": "2026-12-23T10:17:00.087Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,23 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-west-using-media-to-promote-idea-of-attacking-kali",
+   "ts": "2026-12-23T08:36:09.000Z",
+   "titel": "West Using Media to Promote Idea of Attacking Kaliningrad - Russia's Zakharova",
+   "resume": "",
+   "kilde": "www.nampa.org",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiR3NJWHdjY0w0a0NaQVA5ZVNFZXFTMXd0VlhXODF3ZUlXNlB6RFdubXFLMzV5UEk0b21VSmh1Qk1tVDZORkdkcS1idw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T10:17:00.063Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-ubåtar-i-östersjön-stor-utmaning-för-nato-därför-ä",
    "ts": "2026-12-23T06:12:22.000Z",
