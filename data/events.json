@@ -1,19 +1,33 @@
 {
- "opdateret": "2026-12-23T21:03:08.500Z",
+ "opdateret": "2026-12-23T21:17:26.109Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-kaliningrad-is-russia-creating-a-new-front-against",
+   "ts": "2026-12-23T21:00:00.000Z",
+   "titel": "Kaliningrad: Is Russia creating a new front against NATO?",
+   "resume": "",
+   "kilde": "The Straits Times",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVdIUXlUcGUtdVJ0Rk1QWlU2N1hnbHRxMElDbVdlTHZFaE1EZ1o1aktTWVdBb1ZzUURkMzBOcFJkLUdCZ3hxLUJQNTFCZjZIdHdqX2F1aGQxWjlaVVVDOGpURVNDdmxpekxkcEFoQ0RkUmVGbXp2OWpRN2IxN09ld1B1QnJpeVpaT3E0U0pqdm53aHVQbmZj?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T21:17:26.093Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-polish-fighter-jets-intercept-russian-su24mr-over-",
    "ts": "2026-12-23T18:10:57.000Z",
