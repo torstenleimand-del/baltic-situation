@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T15:02:28.342Z",
+ "opdateret": "2026-12-23T15:17:16.663Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,23 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-russia-is-baring-its-teeth-over-kaliningrad-dont-m",
+   "ts": "2026-12-23T15:00:00.000Z",
+   "titel": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
+   "resume": "",
+   "kilde": "LRT",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaVdpZVFoOGN6SFBzTFRncS1PSW9TbVF6SW1zajJRY0ZHQTRWS1dqWExXa1ZRT0FQUThTV1ZXMGZERklEaEEyR2lEU0NSWUh3TU12bEVfN1JrRDU2MWhQSEJfR2hGWVp6MWpLdmprc2lnY1Faci10bV9BX3d1V0RWeWpMUGk4QUZTYmxYUWJKR1JqU1pkYlRsamtQdTVZckI0SlFwWVhkQ2pIaG9wTXhCMFZYSmMzc1JaTVFUSlRqYWszbzBCNFhDclN3?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-23T15:17:16.633Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-arakhamia-announced-the-dates-and-times-for-a-fest",
    "ts": "2026-12-23T14:31:00.000Z",
