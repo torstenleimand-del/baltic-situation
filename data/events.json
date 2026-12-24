@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-24T05:47:06.455Z",
+ "opdateret": "2026-12-24T06:03:30.807Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,8 +12,23 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261224-ryssland-bryter-belägringen-av-kaliningrad-och-utö",
+   "ts": "2026-12-24T03:58:26.000Z",
+   "titel": "Ryssland bryter belägringen av Kaliningrad och utökar sina utposter vid Östersjön.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXRIVXhUTnlJR0djZmM5OVZ1am9IclpaWjVwOWF6cUxfRWhUQnhHZ0p4RGEzQkFNM1VQMU9Fa09XZDZJOFpybnNFYm5BWWlqMFZveTlydHZmWVFrXzk3RjRpdFR0bGZLeHljb05Ra1BKRzYtMk1VLXBUcjhuSlZaSGJTTHVEcEVWVF9rdm4wSS0?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-24T06:03:30.779Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-usa-og-kina-forlænger-handelsvåbenhvile",
    "ts": "2026-12-23T23:45:30.000Z",
