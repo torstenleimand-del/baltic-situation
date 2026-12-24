@@ -1,19 +1,36 @@
 {
- "opdateret": "2026-12-24T09:02:40.797Z",
+ "opdateret": "2026-12-24T09:16:54.475Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
-  "Analyse"
+  "Analyse",
+  "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261224-polen-varsler-militærøvelse-til-30-dec",
+   "ts": "2026-12-24T09:12:00.000Z",
+   "titel": "Polen varsler militærøvelse til 30. dec.",
+   "resume": "SOUTHERN BALTIC. POLISH COAST DUE TO MILITARY EXERCISES ZONE IS CLOSED FOR SHIPPING AND FISHERY:  S-6 CENTERED 54-39.3N 016-37.0E DAILY 28-30 DEC 0700-1300 UTC ZONE IS CLOSED CANCEL THIS MSG 301300 UTC DEC",
+   "kilde": "Navigationsvarsel POLISH NAV WARN 349/26",
+   "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#POLISH%20NAV%20WARN%20349%2F26",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "NAVTEX",
+   "tilfoejet": "2026-12-24T09:16:54.458Z",
+   "type": "data",
+   "ogsaa": []
+  },
   {
    "id": "20261224-finland-prevented-cable-cut-attempt-in-baltic-sea-",
    "ts": "2026-12-24T08:07:33.000Z",
