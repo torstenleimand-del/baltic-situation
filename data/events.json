@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-24T20:03:03.369Z",
+ "opdateret": "2026-12-24T20:17:39.939Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261224-militär-närvaro-på-gotland-allt-viktigare-för-öste",
@@ -47,6 +48,24 @@
    "sikkerhed": "ubekræftet",
    "via": "DR Udland",
    "tilfoejet": "2026-12-24T16:46:58.423Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261224-захарова-рф-ответит-в-случае-посягательства-литвой",
+   "ts": "2026-12-24T16:00:00Z",
+   "titel": "Захарова : РФ ответит в случае посягательства Литвой на калининградский транзит",
+   "resume": "",
+   "kilde": "vesti.ru",
+   "url": "https://www.vesti.ru/ns/zakharova-rf-otvetit-v-sluchae-posyagatelstva-litvoj-na-kaliningradskij-tranzit",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-24T20:17:39.921Z",
    "ogsaa": []
   },
   {
