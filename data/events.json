@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-24T12:03:14.936Z",
+ "opdateret": "2026-12-24T12:17:42.586Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,8 +13,39 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261224-rusland-kaliningrad-varsler-flådeøvelser-i-område-",
+   "ts": "2026-12-24T12:13:00.000Z",
+   "titel": "Rusland (Kaliningrad) varsler flådeøvelser i område BR-42",
+   "resume": "SOUTHEASTERN BALTIC 1. SHIPS EXERCISES 312100 UTC DEC THRU 312100 UTC JAN 2027 IN AREA TEMPORARILY DANGEROUS TO SHIPPING BR-42 55-20.00N 020-08.00E 55-20.00N 020-25.00E 55-07.60N 020-25.00E 55-07.60N 020-08.00E 2. CANCEL THIS MESSAGE 312200 UTC JAN 2027",
+   "kilde": "Navigationsvarsel KALININGRAD NAV WARN 310",
+   "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#KALININGRAD%20NAV%20WARN%20310",
+   "zone": "baltijsk",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "NAVTEX",
+   "tilfoejet": "2026-12-24T12:17:42.565Z",
+   "type": "data",
+   "ogsaa": []
+  },
+  {
+   "id": "20261224-russia-has-withdrawn-nearly-all-of-its-ground-forc",
+   "ts": "2026-12-24T11:57:00.000Z",
+   "titel": "Russia has withdrawn nearly all of its ground forces from the Kaliningrad Oblast: what is known about the situation in the enclave",
+   "resume": "",
+   "kilde": "www.unian.info",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRjZpaVhkbmlwWW1vT2dxR0dZaDdmYWJGMHk3Y1FSY21GZzBGT2NUMkVNVGppcHVQWFVQdzFhWVlYMXpZYXRBeTZrZUhDdGpjZU1tS1JlazhVZlNRSHFzTTFIeTJ5T2xNUHptb3YzTDlDMktzaTlJWWtJVHZBaUM0bDV1RndIajBFaGI0U2ZsVDBYVXZiTXpVYU0tZw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-24T12:17:42.559Z",
+   "ogsaa": []
+  },
   {
    "id": "20261224-polen-varsler-militærøvelse-til-30-dec",
    "ts": "2026-12-24T09:12:00.000Z",
