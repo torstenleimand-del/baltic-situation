@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T18:48:02.375Z",
+ "opdateret": "2026-12-24T19:03:04.038Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261224-militär-närvaro-på-gotland-allt-viktigare-för-öste",
+   "ts": "2026-12-24T18:47:39.000Z",
+   "titel": "Militär närvaro på Gotland allt viktigare för Östersjön",
+   "resume": "",
+   "kilde": "Dagens Nyheter",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHJNMVV2MGFsTkJyZVFPSjNHbXpQbEE5Um93OG5PczRVdE9SdXNTckF6SEFtZ3RFSVpQbXFPbG9JeS1HTWxBYWhyXzVwMW4xSHpZNmRLVlhzTXV5N0Fjbi13cTN1Q2lHdVJFNlpfMXRKYjNNUWRYeFhNTlNGSDJZOW1VdlZRRkdjMEE?oc=5",
+   "zone": "gotland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-24T19:03:04.022Z",
+   "ogsaa": []
+  },
   {
    "id": "20261224-der-sker-noget-uhyggeligt-i-ukrainsk-storby-alarme",
    "ts": "2026-12-24T16:34:00.000Z",
