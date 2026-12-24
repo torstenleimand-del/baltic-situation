@@ -1,18 +1,20 @@
 {
- "opdateret": "2026-12-24T10:48:43.178Z",
+ "opdateret": "2026-12-24T10:52:59.006Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261224-polen-varsler-militærøvelse-til-30-dec",
