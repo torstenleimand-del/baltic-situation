@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-24T17:47:20.877Z",
+ "opdateret": "2026-12-24T18:02:26.593Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261224-der-sker-noget-uhyggeligt-i-ukrainsk-storby-alarme",
@@ -32,6 +31,21 @@
    "sikkerhed": "ubekræftet",
    "via": "DR Udland",
    "tilfoejet": "2026-12-24T16:46:58.423Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261224-poles-complained-about-the-devastation-of-villages",
+   "ts": "2026-12-24T15:43:00.000Z",
+   "titel": "Poles complained about the devastation of villages near the border with Kaliningrad",
+   "resume": "",
+   "kilde": "EADaily",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEREenNuOWZBcFNGNVJuM0tscmVZWE1nTU5UZW1KdllIVnBOaHBBeWs1cFVnWGlSdGdReHh0MWNDMHBrMlZCQm1pbVpxaUJoU2pKWmhLZWxydm1Vc05NNXZZcjNFSTNLWlg5VERSWkw3NmRkTF9Za1ZjSzhBVXpCX0VQTW9UQ0J0WXV6bl9Hc0s3MkFETFItZUZNU3d1cW1aZ0NwSEQ0S0FDSWxRWkllWmVkUXdqNFpwaWlDMlhLZ9IBwwFBVV95cUxQS1FTTVVEZmNfUTRPdXc1a3N0dnRNa1czaFZ6VW9RMXRFVHpfa1Q4ck1nc3JpbktUSWkxdGQ0MVFOektHU2xPYjRPTExXcnlqd3U4RzU0S2x2VFFPUHpLeDg2eXBfdWY3eU1PaUxTMndiN1RMMXNodUhaa3QxX0J6VHdoYVRISFN4OTNqSzI2Z3hMbllDQVlPclQwU0pVT3Y1dHNsbFFKQWhOWWxaYzBZbnF5VVRpVFktTzFENFlfRzRpXzg?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-24T18:02:26.566Z",
    "ogsaa": []
   },
   {
