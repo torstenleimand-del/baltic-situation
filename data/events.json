@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-24T05:03:20.757Z",
+ "opdateret": "2026-12-24T05:17:01.207Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -12,7 +13,7 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261223-usa-og-kina-forlænger-handelsvåbenhvile",
@@ -48,7 +49,24 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T23:48:48.335Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261224-russian-blogger-calls-for-nuclear-strike-on-ukrain",
+     "ts": "2026-12-24T02:01:03.000Z",
+     "titel": "Russian Blogger Calls for Nuclear Strike on Ukraine",
+     "resume": "",
+     "kilde": "Военное дело",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNDhkZzV0UWtxczV6ZmxiZEVESFJEQ0txb1hUc0lvUThGdnBHdTcyTXlhQ18xNkJzdjFpdjRKY25RX0wxRTFPdjZ6eVc2dFlKUUtJQVE4NndpOUxnVktHa3dwVThOOXdhcFRVVEtRb1NtWXg1VHNWdm5RVk9NUkxpRDZGS0FfVTRFOTRlRnFfdTRrUmFHVXZZ?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-24T05:17:01.183Z"
+    }
+   ]
   },
   {
    "id": "20261223-us-spy-aircraft-patrols-russias-kaliningrad-region",
