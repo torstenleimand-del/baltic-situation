@@ -1,19 +1,36 @@
 {
- "opdateret": "2026-12-24T08:02:59.833Z",
+ "opdateret": "2026-12-24T08:17:22.765Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261224-finland-prevented-cable-cut-attempt-in-baltic-sea-",
+   "ts": "2026-12-24T08:07:33.000Z",
+   "titel": "Finland prevented cable cut attempt in Baltic Sea, magazine reports",
+   "resume": "",
+   "kilde": "Yle",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLdE0zbUNxRXBnY2V4YTZMZThXcG9FSklWc0gycGxOUEtDa0JEcEt3UTJaaGNBU2VibUtqMUZDSWM4UQ?oc=5",
+   "zone": "ostersoen",
+   "scen": [
+    "A",
+    "B"
+   ],
+   "ind": "i8",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-24T08:17:22.736Z",
+   "ogsaa": []
+  },
   {
    "id": "20261224-ryssland-bryter-belägringen-av-kaliningrad-och-utö",
    "ts": "2026-12-24T03:58:26.000Z",
