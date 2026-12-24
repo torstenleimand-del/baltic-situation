@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-24T05:17:01.207Z",
+ "opdateret": "2026-12-24T05:32:12.930Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +12,7 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261223-usa-og-kina-forlænger-handelsvåbenhvile",
