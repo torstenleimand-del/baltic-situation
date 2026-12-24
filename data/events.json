@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-24T03:16:38.314Z",
+ "opdateret": "2026-12-24T03:32:13.733Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +12,7 @@
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261223-iaea-head-satisfied-with-diesel-supplies-at-ukrain",
@@ -147,7 +146,26 @@
    "sikkerhed": "ubekræftet",
    "via": "DR Udland",
    "tilfoejet": "2026-12-23T17:17:29.477Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261224-trump-forventer-at-våbenhvilen-i-ukraine-holder",
+     "ts": "2026-12-24T03:28:03.000Z",
+     "titel": "Trump forventer, at våbenhvilen i Ukraine holder",
+     "resume": "48 timers våbenhvile mellem Ukraine og Rusland trådte i kraft i går aftes. Ifølge USA's præsident Trump markerer det et 'vigtigt skridt'.",
+     "kilde": "DR Udland",
+     "url": "https://www.dr.dk/nyheder/udland/trump-forventer-vaabenhvilen-i-ukraine-holder",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "DR Udland",
+     "tilfoejet": "2026-12-24T03:32:13.706Z"
+    }
+   ]
   },
   {
    "id": "20261223-russia-is-baring-its-teeth-over-kaliningrad-dont-m",
