@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T12:32:51.528Z",
+ "opdateret": "2026-12-24T12:47:21.989Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,27 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261224-finland-thwarted-a-suspected-act-of-sabotage-by-ru",
+   "ts": "2026-12-24T12:31:33.000Z",
+   "titel": "Finland thwarted a suspected act of sabotage by Russia’s “shadow fleet” in the Baltic Sea",
+   "resume": "",
+   "kilde": "Українські Національні Новини (УНН)",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ08zcTUtUHcwa292MVd4NTgtZm9saUpqRHUxNk11bjNVWG8zd1NLZ0lXWTdfN2dQcld5WXNmaGJkYTdmWUNEXzZTdXlHcmM3N2VicXNEZm9UN1gzSXp0clc0OTV0S1NTTktRaTJOYnViN2k3Nm5VY3A1U2tpVHVxLWpaT2tBWFRacWN3WjI5M21hMTVBT21xQnVlNTVLVVM3V092Sk9HQ0UyWXdTNlHSAawBQVVfeXFMUG42SThSSzNwMmdFR2lISGhDLWctWGxDXzRLaE93LWJwV21jNlZqSGVzeHZaQmZOV19XTmVnZEt2cXI1dXFUd0ZDX09pZDR2X081X3BYSkhOTnQzM0JFYi1iQUplY2xUeUp0VkxSaVJTRmoydHZEdG1TV1dZRWFheE14N1hBd0c2RnRfUDA2NmhoenhVQmliTVhLWEUydUhwTVB6TDlITDVEdWRUUA?oc=5",
+   "zone": "ostersoen",
+   "scen": [
+    "A",
+    "B",
+    "E"
+   ],
+   "ind": "i9",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-24T12:47:21.961Z",
+   "ogsaa": []
+  },
   {
    "id": "20261224-rusland-kaliningrad-varsler-flådeøvelser-i-område-",
    "ts": "2026-12-24T12:13:00.000Z",
