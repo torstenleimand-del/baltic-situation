@@ -1,15 +1,18 @@
 {
- "opdateret": "2026-12-24T06:47:38.443Z",
+ "opdateret": "2026-12-24T07:03:37.952Z",
  "kilder": [
   "Google News",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261224-ryssland-bryter-belägringen-av-kaliningrad-och-utö",
@@ -92,21 +95,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-24T01:02:36.466Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261223-the-sbu-was-preparing-a-strike-on-the-baltic-fleet",
-   "ts": "2026-12-23T22:15:00.000Z",
-   "titel": "The SBU was preparing a strike on the Baltic Fleet in Kaliningrad",
-   "resume": "",
-   "kilde": "EADaily",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGZjNmxlWms4V2RxUWdtaVJyT0x3ZlFEZGRGN3dPMWZpVV9wSVFRSjhCUU94c1dXWEgtbjNvbFJKZlZ4WWhMSThleXR3NVJYQ1UzeC0tUFVEUjNtc0pQczVvQzZBaW5kT19BVlV6bDNORUJWenhoVE1sVTBHdlpRNDRwUG9PRTVVQ0Y1blJkX0RKNGFSeURMYUhxSVRDSzVnQVN6VnNwONIBqwFBVV95cUxNQ1JzYnFZUkFDUTBQdFctMlF0WWZxVVNfZGI2S3lrNE9VNS1lSGstM05JNE9RekVCSEJOT0VRcVM2ZUltWmQ4aFJsRmFRSWkxMDhxOXpXQXFnNExuS3hndUdmQ19PRUtqMUJ5Zzh0ZEVKYWtrSEpkN1F2NWpuSGR1YVpacE1vcTVtakpPRklJMU5tNV9wRXNiYm1YYkxja3lTaEpwWEh6TXB3a3c?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-23T22:32:19.474Z",
    "ogsaa": []
   },
   {
@@ -490,7 +478,7 @@
    "resume": "",
    "kilde": "24 Канал",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONWU5aThpaW9OOHh3YXh0dTVtQ1lFemdCM0N2V2s1T3paNjhWNF9VWk1ieDh1NDVQbHhSRGx3SWdId1J2M3gzc3d1Qml0cm9RSXdXOVdzWEhCMmZiNml3WVc1MUFlTGo4cHJMaWI3MVAwYVF6aTNHbjgycTJXb0FIX2JqWFoyWWhvY2Q0TFRtY0RxUkRvbG9R0gGcAUFVX3lxTE44WWJXTERPZzZoSUpYVi1XN0tqYnkwYTA5d1JxYVNueV9OdFNGVk00YUs1VDYyM0RjY0NrT1IyZ09fREpIdTQwbWctZjdJVVY5aGRYb3VfN1dEMFB0aVZYb0ctempKbnpQeHBDU3N4MVJSdmxfS0E5VW1kWFNmSTBncXNsNVBiQWxJSXVSZVNDUHB1THRSMWxpdVRLSw?oc=5",
-   "zone": "",
+   "zone": "kaliningrad",
    "scen": [
     "B"
    ],
@@ -498,7 +486,36 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T08:32:26.666Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261223-the-ssu-was-preparing-an-operation-against-the-rus",
+     "ts": "2026-12-23T19:45:00.000Z",
+     "titel": "The SSU was preparing an operation against the Russian Baltic Fleet near Kaliningrad, but it was disrupted",
+     "resume": "",
+     "kilde": "АНТИКОР",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZ4bTlNZkFCb0pGYWlZcjhLN3pqSXo3d1g1V2VfVlYxYmxLeTV3SHBpUXVOMHdmRzM0MUxfUVV4QjFQS0Jtdk9INXlRRURvNGllejVBejdWZ25heHZPbW1heEI2TmFyc3VOMGxYTFNlb21TT0luSC1iaC1zTjBJM21mczNtUkVzbjc4cVEweGo0OFdyVWxUTVFhREN0ZDcxcnVlWV9IbW5KUTQteEYxdTdMaDFEdzllY2VkaW5nT1NXQQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-24T07:03:37.929Z"
+    },
+    {
+     "id": "20261223-the-sbu-was-preparing-a-strike-on-the-baltic-fleet",
+     "ts": "2026-12-23T22:15:00.000Z",
+     "titel": "The SBU was preparing a strike on the Baltic Fleet in Kaliningrad",
+     "resume": "",
+     "kilde": "EADaily",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGZjNmxlWms4V2RxUWdtaVJyT0x3ZlFEZGRGN3dPMWZpVV9wSVFRSjhCUU94c1dXWEgtbjNvbFJKZlZ4WWhMSThleXR3NVJYQ1UzeC0tUFVEUjNtc0pQczVvQzZBaW5kT19BVlV6bDNORUJWenhoVE1sVTBHdlpRNDRwUG9PRTVVQ0Y1blJkX0RKNGFSeURMYUhxSVRDSzVnQVN6VnNwONIBqwFBVV95cUxNQ1JzYnFZUkFDUTBQdFctMlF0WWZxVVNfZGI2S3lrNE9VNS1lSGstM05JNE9RekVCSEJOT0VRcVM2ZUltWmQ4aFJsRmFRSWkxMDhxOXpXQXFnNExuS3hndUdmQ19PRUtqMUJ5Zzh0ZEVKYWtrSEpkN1F2NWpuSGR1YVpacE1vcTVtakpPRklJMU5tNV9wRXNiYm1YYkxja3lTaEpwWEh6TXB3a3c?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-23T22:32:19.474Z"
+    }
+   ]
   },
   {
    "id": "20261222-estonias-defense-ministry-mulling-lowering-age-of-",
