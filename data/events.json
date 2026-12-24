@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T16:32:21.466Z",
+ "opdateret": "2026-12-24T16:46:58.452Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,27 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261224-der-sker-noget-uhyggeligt-i-ukrainsk-storby-alarme",
+   "ts": "2026-12-24T16:34:00.000Z",
+   "titel": "Der sker noget uhyggeligt i ukrainsk storby: 'Alarmerende eskalering' af angreb",
+   "resume": "I det sydøstlige Zaporizjzja har de civile brug for de kommende våbenhviler henover helligdagene, for russiske styrker har gang i en 'alarmerende eskalering' fra luften og på fronten, lyder advarslen.",
+   "kilde": "DR Udland",
+   "url": "https://www.dr.dk/nyheder/udland/der-sker-noget-uhyggeligt-i-ukrainsk-storby-alarmerende-eskalering-af-angreb",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "DR Udland",
+   "tilfoejet": "2026-12-24T16:46:58.423Z",
+   "ogsaa": []
+  },
   {
    "id": "20261224-finland-thwarted-a-suspected-act-of-sabotage-by-ru",
    "ts": "2026-12-24T12:31:33.000Z",
