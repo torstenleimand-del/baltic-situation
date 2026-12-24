@@ -1,15 +1,18 @@
 {
- "opdateret": "2026-12-24T00:46:48.418Z",
+ "opdateret": "2026-12-24T01:02:36.493Z",
  "kilder": [
   "Google News",
-  "GDELT",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261223-iaea-head-satisfied-with-diesel-supplies-at-ukrain",
@@ -26,6 +29,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T23:48:48.335Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261223-us-spy-aircraft-patrols-russias-kaliningrad-region",
+   "ts": "2026-12-23T22:38:33.000Z",
+   "titel": "US Spy Aircraft Patrols Russia's Kaliningrad Region Borders for Over 3 Hours - Flight Data",
+   "resume": "",
+   "kilde": "www.nampa.org",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81NldnYTdvWGV2NHBjd0NiRUdDY1pIMFlSX1NhRm43RUVIdGNYXzgtMHU3QktVRU1FcHJMa2pmX1VkczhIaHVMMU5FYw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-24T01:02:36.466Z",
    "ogsaa": []
   },
   {
