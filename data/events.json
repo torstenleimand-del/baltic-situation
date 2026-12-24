@@ -1,19 +1,37 @@
 {
- "opdateret": "2026-12-24T03:47:32.616Z",
+ "opdateret": "2026-12-24T04:02:48.722Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261223-usa-og-kina-forlænger-handelsvåbenhvile",
+   "ts": "2026-12-23T23:45:30.000Z",
+   "titel": "USA og Kina forlænger handelsvåbenhvile",
+   "resume": "Handelsvåbenhvilen mellem USA og Kina er forlænget med seks måneder.",
+   "kilde": "DR Udland",
+   "url": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "DR Udland",
+   "tilfoejet": "2026-12-24T04:02:48.705Z",
+   "ogsaa": []
+  },
   {
    "id": "20261223-iaea-head-satisfied-with-diesel-supplies-at-ukrain",
    "ts": "2026-12-23T23:38:00.000Z",
