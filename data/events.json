@@ -1,20 +1,18 @@
 {
- "opdateret": "2026-12-24T10:32:52.528Z",
+ "opdateret": "2026-12-24T10:48:43.178Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261224-polen-varsler-militærøvelse-til-30-dec",
@@ -66,7 +64,25 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-24T08:17:22.736Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261224-did-finland-stop-a-baltic-sea-cable-sabotage-a-rep",
+     "ts": "2026-12-24T10:31:11.000Z",
+     "titel": "Did Finland stop a Baltic Sea cable sabotage? A report says a tip-off foiled a tanker plot",
+     "resume": "",
+     "kilde": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmc2eGR4bmN6WXpKR1Bsb0R4Q2dEVmRlTElsbFRrUnRCVTVmZlJidVBQMGt5ZTlLaFU2Y0hRbG9Rd2ZERzI2YXhCNkdQMElqbWtOdXJzU1FzS0w4aXoyYTZOOElfRzNEOUtMTnk0RnR1ODMxRVlWRHUyQUd0cDBld0VCXzl0RFh5THRtWWlvQmg2ZHhNcWJzRlBwWkEtRFBRSU80c184emNWT1R2?oc=5",
+     "zone": "ostersoen",
+     "scen": [
+      "A",
+      "B"
+     ],
+     "ind": "i8",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-24T10:48:43.158Z"
+    }
+   ]
   },
   {
    "id": "20261224-ryssland-bryter-belägringen-av-kaliningrad-och-utö",
