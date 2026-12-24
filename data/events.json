@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T13:03:13.658Z",
+ "opdateret": "2026-12-24T13:17:50.192Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261224-finland-thwarted-a-suspected-act-of-sabotage-by-ru",
@@ -367,6 +367,24 @@
      "sikkerhed": "ubekræftet",
      "via": "DR Udland",
      "tilfoejet": "2026-12-24T03:32:13.706Z"
+    },
+    {
+     "id": "20261224-dr-i-ukraine-våbenhvile-giver-et-tiltrængt-pusteru",
+     "ts": "2026-12-24T13:08:14.000Z",
+     "titel": "DR i Ukraine: Våbenhvile giver et tiltrængt pusterum i julen",
+     "resume": "Efter voldsomme angreb kan ukrainere fejre jul, men gårsdagens angreb gør det svært at nyde freden.",
+     "kilde": "DR Udland",
+     "url": "https://www.dr.dk/nyheder/udland/dr-i-ukraine-vaabenhvile-giver-et-tiltraengt-pusterum-i-julen",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "DR Udland",
+     "tilfoejet": "2026-12-24T13:17:50.159Z"
     }
    ]
   },
