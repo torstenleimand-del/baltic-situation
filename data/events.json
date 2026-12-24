@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T12:17:42.586Z",
+ "opdateret": "2026-12-24T12:32:51.528Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261224-rusland-kaliningrad-varsler-flådeøvelser-i-område-",
@@ -29,7 +29,53 @@
    "via": "NAVTEX",
    "tilfoejet": "2026-12-24T12:17:42.565Z",
    "type": "data",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261224-rusland-kaliningrad-varsler-flådeøvelser",
+     "ts": "2026-12-24T12:16:00.000Z",
+     "titel": "Rusland (Kaliningrad) varsler flådeøvelser",
+     "resume": "SOUTHEASTERN BALTIC 1. SHIPS EXERCISES 312100 UTC DEC THRU 312100 UTC JAN 2027 IN AREA TEMPORARILY DANGEROUS TO SHIPPING 55-32.00N 019-01.60E 55-32.00N 019-50.00E 55-03.00N 019-35.00E 54-46.40N 019-35.00E 54-50.30N 019-20.30E 55-11.50N 019-09.20E 55-20.00N 019-04.60E 2. CANCEL THIS MESSAGE 312200 UT",
+     "kilde": "Navigationsvarsel KALININGRAD NAV WARN 311",
+     "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#KALININGRAD%20NAV%20WARN%20311",
+     "zone": "baltijsk",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "NAVTEX",
+     "tilfoejet": "2026-12-24T12:32:51.511Z",
+     "type": "data"
+    },
+    {
+     "id": "20261224-rusland-kaliningrad-varsler-flådeøvelser-i-område-",
+     "ts": "2026-12-24T12:18:00.000Z",
+     "titel": "Rusland (Kaliningrad) varsler flådeøvelser i område BR-117",
+     "resume": "1. SHIPS EXERCISES 312100 UTC DEC THRU 312100 UTC JAN 2027 IN AREA TEMPORARILY DANGEROUS TO SHIPPING BR-117 55-54.00N 019-03.00E 55-30.00N 020-15.00E 55-04.00N 020-15.00E 54-57.50N 020-06.00E 54-57.50N 019-55.00E 54-50.00N 019-50.00E 54-50.00N 019-25.00E 2. CANCEL THIS MESSAGE 312200 UTC JAN 2027",
+     "kilde": "Navigationsvarsel KALININGRAD NAV WARN 312",
+     "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#KALININGRAD%20NAV%20WARN%20312",
+     "zone": "baltijsk",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "NAVTEX",
+     "tilfoejet": "2026-12-24T12:32:51.511Z",
+     "type": "data"
+    },
+    {
+     "id": "20261224-rusland-kaliningrad-varsler-flådeøvelser-i-område-",
+     "ts": "2026-12-24T12:21:00.000Z",
+     "titel": "Rusland (Kaliningrad) varsler flådeøvelser i område BR-161",
+     "resume": "SOUTHEASTERN BALTIC 1. SHIPS EXERCISES 312100 UTC DEC THRU 312100 UTC JAN 2027 IN AREA TEMPORARILY DANGEROUS TO SHIPPING BR-161 55-09.50N 019-45.30E 55-09.50N 020-00.00E 55-02.00N 020-00.00E 55-02.00N 019-39.60E 2. CANCEL THIS MESSAGE 312200 UTC JAN 2027",
+     "kilde": "Navigationsvarsel KALININGRAD NAV WARN 313",
+     "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#KALININGRAD%20NAV%20WARN%20313",
+     "zone": "baltijsk",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "NAVTEX",
+     "tilfoejet": "2026-12-24T12:32:51.511Z",
+     "type": "data"
+    }
+   ]
   },
   {
    "id": "20261224-russia-has-withdrawn-nearly-all-of-its-ground-forc",
