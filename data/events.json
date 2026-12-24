@@ -1,18 +1,17 @@
 {
- "opdateret": "2026-12-24T03:02:50.638Z",
+ "opdateret": "2026-12-24T03:10:43.480Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261223-iaea-head-satisfied-with-diesel-supplies-at-ukrain",
@@ -101,12 +100,33 @@
    "kilde": "UA.NEWS",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMlQzUGpCMEQ2SmhpQU93ZFlsZTRaZ2RSTkU3MHU2RzVHU0kwQUFoQ1NwT0hhb1pqMVBld0tZTW9kN3dNRElUZVk5MXB1N0FnTGlQYS0tOGFtYmQ1TW5JS2NwSVBkZXpsdDRydjhORVZPbjRFZnRUZG8zelNJdDZQMlNTaDJkV0llMndTUHV3Qk1tT051SnZDSl8tNWtnZw?oc=5",
    "zone": "ostersoen",
-   "scen": [],
-   "ind": "",
+   "scen": [
+    "A",
+    "E"
+   ],
+   "ind": "i9",
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T18:16:58.087Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261224-polish-defense-minister-says-polish-fighter-jets-e",
+     "ts": "2026-12-24T02:12:53.000Z",
+     "titel": "Polish Defense Minister Says Polish Fighter Jets Escorted Russian Aircraft Over Baltic Sea",
+     "resume": "",
+     "kilde": "www.nampa.org",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wZzF1Vi1wOWRHSTN3ZEI2QzNoNkM0Z3ZzTGRENllWTjR5bnBHWF9FUU4yS2lxR19HeTZNUXZJNkNLYlVTcVY1UzFHVQ?oc=5",
+     "zone": "ostersoen",
+     "scen": [
+      "A",
+      "E"
+     ],
+     "ind": "i9",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-24T03:10:43.461Z"
+    }
+   ]
   },
   {
    "id": "20261223-19-meldes-dræbt-i-russiske-angreb-på-ukraine-op-ti",
@@ -193,6 +213,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-23T11:17:09.925Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261223-the-prewar-königsberg-firefighters-house-was-demol",
+   "ts": "2026-12-23T09:46:31.000Z",
+   "titel": "The pre-war Königsberg \"Firefighters' House\" was demolished in Kaliningrad.",
+   "resume": "",
+   "kilde": "Говорит НеМосква",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44elExRUJQbUlfMDFZM19BSXRYWjVTLUFOSV9tQUZNME5OVWJxMVBWRktOemYwWWljUXhrQUc5YWpYaVZyakxnb3NTSG1GQnVPUjV6OXRjUU93MjVrY3AyOVRjd01ZcVJRUktwc2VR?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-24T03:10:43.461Z",
    "ogsaa": []
   },
   {
