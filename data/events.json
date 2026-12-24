@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-24T18:02:26.593Z",
+ "opdateret": "2026-12-24T18:17:02.900Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261224-der-sker-noget-uhyggeligt-i-ukrainsk-storby-alarme",
