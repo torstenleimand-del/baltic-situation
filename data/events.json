@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-25T14:03:06.550Z",
+ "opdateret": "2026-12-25T14:16:30.007Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261225-europe-faces-13-trillion-postwar-ukraine-bill-amid",
@@ -28,6 +29,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-25T13:32:20.067Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261225-мэр-нарвы-призвал-открыть-пункты-пропуска-на-грани",
+   "ts": "2026-12-25T12:00:00Z",
+   "titel": "Мэр Нарвы призвал открыть пункты пропуска на границе с Россией",
+   "resume": "",
+   "kilde": "life.ru",
+   "url": "https://life.ru/p/sosedi-cherez-reku-no-ne-cherez-kpp-mer-narvy-prosit-otkryt-granitsu-s-rossiey",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-25T14:16:29.972Z",
    "ogsaa": []
   },
   {
