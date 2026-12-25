@@ -1,10 +1,12 @@
 {
- "opdateret": "2026-12-25T19:32:37.114Z",
+ "opdateret": "2026-12-25T19:46:46.544Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261225-putin-raises-russias-2027-conscription-target-to-2",
