@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-25T07:02:26.688Z",
+ "opdateret": "2026-12-25T07:16:43.735Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261225-russia-warns-of-comprehensive-response-if-transit-",
@@ -429,6 +430,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-25T06:32:35.121Z"
+    },
+    {
+     "id": "20261225-occupied-zaporizhzhia-nuclear-plant-has-20-days-of",
+     "ts": "2026-12-25T07:06:36.000Z",
+     "titel": "Occupied Zaporizhzhia Nuclear Plant Has 20 Days of Diesel Left, IAEA Warns Winter Needs May Spike",
+     "resume": "",
+     "kilde": "Kyiv Post",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTQU5veTVFSXpuVGktcnE0VTVpRzFUQXlxT1pORHFjOUs1MjBISERSMG56VlFtVW10ZWw2dV8tWE8wbXU2S2ZISm1ZSQ?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-25T07:16:43.715Z"
     }
    ]
   },
