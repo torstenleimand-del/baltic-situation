@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-25T15:17:52.675Z",
+ "opdateret": "2026-12-25T15:32:51.177Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261225-putin-raises-russias-2027-conscription-target-to-2",
@@ -443,6 +442,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-24T10:48:43.158Z"
+    },
+    {
+     "id": "20261224-finland-prevents-fresh-baltic-sea-cable-damage",
+     "ts": "2026-12-24T19:12:29.000Z",
+     "titel": "Finland Prevents Fresh Baltic Sea Cable Damage",
+     "resume": "",
+     "kilde": "MY.UA",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFphSl9tbVZDUVlJRnpKVWM5bTFOcG11M012VmstRE1mdWdHNlFqOWNnNURPQkZtN1hHSkV5U3V3ejRCX3BKUUlHOHhHNWJib3d3UEVLN0tkUS1uRm16OG1adkdCSHlhclR0RDlab0xzaG9ILWxVcXJfaVAxRGx5NnIzZEI1ajFpRlFqaFcxcXXSAZIBQVVfeXFMUDMwYWZWRDBodnFHamE2NXc1emJjVkZBZkdtYzdiNk5nbURpZmdObUtEaWQ4emxzb2UtcWJCNmNXTFZKRVJkZTFhY2Z0ZjlhZU9QSkZyTEJxT0VIQlh5cU5yTGM5RnRldXBMbTEzNlpjc2N4QlRPbWR6R3czWExrQmZXaDQ2dldpbUZyVktvOGxfMmc?oc=5",
+     "zone": "ostersoen",
+     "scen": [
+      "A",
+      "B"
+     ],
+     "ind": "i8",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-25T15:32:51.143Z"
     }
    ]
   },
