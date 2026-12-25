@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-25T06:17:03.181Z",
+ "opdateret": "2026-12-25T06:32:35.156Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261225-russia-warns-of-comprehensive-response-if-transit-",
@@ -66,6 +65,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-25T03:17:21.135Z"
+    },
+    {
+     "id": "20261225-russia-threatens-decisive-response-if-lithuania-re",
+     "ts": "2026-12-25T06:14:40.000Z",
+     "titel": "Russia threatens 'decisive response' if Lithuania restricts Kaliningrad transit",
+     "resume": "",
+     "kilde": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSm5kNFl1ZEV3MDMwdFRNNExZcFFVYXpDTUxWZE5KOWY5akU5WVZ0MEZ1NGd1djFtTG1Qbkd2RVJGOU5wN1VLbmlGZTlfd29MZ2RxTGo4d0N6R1FJRFlXbndBcmtUV0ZCOHhadEhJTWVrOGJPQU5rQUdQWUxoQ2lhU1BiVmZ6RzBDNGlleURLMVJtRzNkNGdYY3ZNcjBiXzcwTGJYZGF6WkU2OXFSTmM4Yi05cFlzcm50a2dvQg?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "D",
+      "E"
+     ],
+     "ind": "i6",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-25T06:32:35.121Z"
     }
    ]
   },
@@ -373,7 +389,7 @@
    "resume": "",
    "kilde": "The Straits Times",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWnpZRUtBMW5ubVg1bkxDVGhZa3JUYTJuai1ZNEJVSWxVVklaQ0dYWHpuZDNkTng2YzJrMHIyWXhEVTBkb0RWTVB6MWQ1b05kNldkSzdmSVdHZnJXNERmUk1neS1KRXQzQVh1eVhJV0liVllpbkJFVk1FSHY2SjlJLUw2aUFReEV6cTZZMnBfVlBpdWNHNjFoTzg0eGRhTjNWRXU3YWx2dllNdG5jUEFMdGZjeGl2ZEtWNkhLT2trbzJoaERiRHlZd0xnZ3hoWXc?oc=5",
-   "zone": "",
+   "zone": "kaliningrad",
    "scen": [
     "B"
    ],
@@ -397,6 +413,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-24T05:17:01.183Z"
+    },
+    {
+     "id": "20261225-russia-exposes-ukraines-second-front-in-africa-iss",
+     "ts": "2026-12-25T06:20:53.000Z",
+     "titel": "Russia exposes Ukraine's 'second front' in Africa, issues nuclear warning to NATO over Kaliningrad? | Videos",
+     "resume": "",
+     "kilde": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeVE1dzgyME1WWXgtM3RUeWlNYmQ0YWp4anFjWGtBSnNweVpaY3ZaZ2p2dTY0dndHOWVEaW95c2hlWGRCLXlrOHVISXBTQXNrSXlVTU8yMnkwMVFiV2Z4S29GMEJzTmJGNUd5MUNyY1dfUGF5ZmtkTzVnU09FS1locFVwbVNHYWdGeVBubm03bzAyMV9WcUIwWDYxbTNpZklrMEdHT3VNY3RJbUowS1cwdFhjOW9tVWxGcC0yT3lraDBOdWpUaWZISDRUVmRRN1ltVjNnLTlvbEwtLXNZOTJJYnVvaWp4d0Nv0gHuAUFVX3lxTE5QNUdld1hudWlIYmtyMUI1Y2dGLW9PZ3JZSHZqaE1NUE14bERFTDJNbGtzdHJkX1cwSXdkUVdHVldfZHpXX3g1UmFESlk4cEdDWHRYLW9TcHZWd2ppYlctemlBOWN2RHJVVFVDT3M1d1llQTEzUjRicUNSMFhxVFhLbG05SFZRX1pGWEU5WTRsZnU1NzV1X29LZ1FIdV9VQXFMVEZBYjBiVW5UbFR3dl94MnF6S0s0X3AwVmZ5VjZTZGI1cVdqSzRSUG9uMmh1bGZBMEpFaDdLb095WjFiZzhTa1JsR1VYemtpajBRSUE?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-25T06:32:35.121Z"
     }
    ]
   },
