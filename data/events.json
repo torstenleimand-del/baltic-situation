@@ -1,12 +1,10 @@
 {
- "opdateret": "2026-12-25T14:16:30.007Z",
+ "opdateret": "2026-12-25T14:33:30.624Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261225-europe-faces-13-trillion-postwar-ukraine-bill-amid",
