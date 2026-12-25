@@ -1,12 +1,10 @@
 {
- "opdateret": "2026-12-25T02:17:40.353Z",
+ "opdateret": "2026-12-25T02:32:18.036Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,8 +12,26 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261225-russia-warns-of-comprehensive-response-if-transit-",
+   "ts": "2026-12-25T02:10:37.000Z",
+   "titel": "Russia warns of comprehensive response if transit to Kaliningrad is hindered",
+   "resume": "",
+   "kilde": "Laodong.vn",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWZoVUpUWFotSzFFQmZlTVVPYV9lbnhWVGpQampWR0s2Z3dZYXVsSXRzdkpIOVF0MVJjVlhERTNOdmVhZXhrX3dqNk5tV2JKbTh1YlhOcjNoVFM4cHhVaWNfSEtLMC1zWl9vcjZOVUtOMFhUdmI0Yno2ZmZ5YjNTemdaR2R3dDZoOHdYRTdtSkozN2JybHJ2VmVNd0RvWW1fNGY3SWlhSEdwZzRTbHp5Z2d4YzdYOVhQYlNsQmJUU2hDcWtGTVBVRw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-25T02:32:18.017Z",
+   "ogsaa": []
+  },
   {
    "id": "20261225-russiske-tjenestemenn-utstedte-en-streng-advarsel-",
    "ts": "2026-12-25T01:53:56.000Z",
