@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-25T02:47:37.705Z",
+ "opdateret": "2026-12-25T02:59:49.314Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261225-russia-warns-of-comprehensive-response-if-transit-",
@@ -31,7 +32,25 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-25T02:32:18.017Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261225-russia-warns-lithuania-of-decisive-response-to-any",
+     "ts": "2026-12-25T02:47:21.000Z",
+     "titel": "Russia warns Lithuania of 'decisive’ response to any restrictions on transit to Kaliningrad",
+     "resume": "",
+     "kilde": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU1lpMDllVHFadHBvWEhBa2ZudEhldjJzamtfemZKM0NzT0lfeXk1M20yLTh0ZmhJWWJPTm1HbXhmQkJORDVDblJWM2t1MnNlbjlfc3Z3VVlDTzJSNXRnRXAzdXB2dGJzNmc2MkVuRTVYNXFnd2dUaFBTS1lzUS1LTGhhX2daaXlJdXpaVWhTbVlpX1NXalI0T1RvUzd0T1g0UlR3Q2cwR29mQ3ZRN2FNRlZOa0NiZjJ6OWFRcndEMUU1WnZEQ3RfZHRR?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "D",
+      "E"
+     ],
+     "ind": "i6",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-25T02:59:49.297Z"
+    }
+   ]
   },
   {
    "id": "20261225-russiske-tjenestemenn-utstedte-en-streng-advarsel-",
