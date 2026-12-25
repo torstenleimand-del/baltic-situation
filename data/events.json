@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-25T10:32:39.941Z",
+ "opdateret": "2026-12-25T10:47:32.017Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,8 +14,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261225-мэр-нарвы-назвал-открытие-границы-с-россией-приори",
+   "ts": "2026-12-25T10:15:00Z",
+   "titel": "Мэр Нарвы назвал открытие границы с Россией приоритетом на 2027 год :: Новости дня / ВЗГЛЯД",
+   "resume": "",
+   "kilde": "vz.ru",
+   "url": "https://vz.ru/news/2026/12/25/1493837.html",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-25T10:47:31.995Z",
+   "ogsaa": []
+  },
   {
    "id": "20261225-russia-wants-britain-and-france-at-the-nuclear-tab",
    "ts": "2026-12-25T09:40:04.000Z",
