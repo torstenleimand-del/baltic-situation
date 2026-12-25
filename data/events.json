@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-25T14:33:30.624Z",
+ "opdateret": "2026-12-25T14:48:02.411Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,8 +13,44 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261225-putin-raises-russias-2027-conscription-target-to-2",
+   "ts": "2026-12-25T14:36:04.000Z",
+   "titel": "Putin Raises Russia's 2027 Conscription Target to 286000",
+   "resume": "",
+   "kilde": "Limapagi",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NLUZOYnlMSE5ZSTd1RjBiMWROeDNFMGdTY0dWMW1CM2lBNGE3MWVxeGhMMVBYdlBHZ0d1dEZoYkpnZ2pCZmVkVW9ldDEyZHdsbUNyV0djUlBhRjRkNW9wZGs1a0Y2UEUtdGI5c2RiNFZ2QQ?oc=5",
+   "zone": "",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i2",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-25T14:48:02.386Z",
+   "ogsaa": [
+    {
+     "id": "20261225-putin-increases-russias-2027-conscription-target-t",
+     "ts": "2026-12-25T14:39:15.000Z",
+     "titel": "Putin Increases Russia's 2027 Conscription Target to 286000",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PNDJhbjNFUUhrWjlqangycWd0UVN4OWdiMmIyRXJfWFF6ZDVudk56eXBrcHF2c2VDdmpGMFRUcThYejRpNVVsdG9DUFU2c0lnNWVud0xWTmZuYjRvcXBDWlNmR0lhTm42bHdQQVhUOWdueW8?oc=5",
+     "zone": "",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i2",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-25T14:48:02.386Z"
+    }
+   ]
+  },
   {
    "id": "20261225-europe-faces-13-trillion-postwar-ukraine-bill-amid",
    "ts": "2026-12-25T13:23:39.000Z",
