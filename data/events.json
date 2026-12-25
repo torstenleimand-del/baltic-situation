@@ -1,12 +1,10 @@
 {
- "opdateret": "2026-12-25T19:16:50.482Z",
+ "opdateret": "2026-12-25T19:32:37.114Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261225-putin-raises-russias-2027-conscription-target-to-2",
@@ -575,6 +573,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-25T07:16:43.715Z"
+    },
+    {
+     "id": "20261225-russia-issues-horror-nuclear-ww3-threat-to-nato-st",
+     "ts": "2026-12-25T19:16:09.000Z",
+     "titel": "Russia issues horror nuclear WW3 threat to NATO 'Strike them'",
+     "resume": "",
+     "kilde": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXVvZnI2dmxjS1JyRnZBa0d4M1h4YlBMbnRvWTlqWFRiVkZBNjFoOFhVMDAxbHVFdzhEVjRzVjhNVWg0MUczUE05TTN1enVCTGhvV3o0VnJwY2pycEM4YUhDY1NqM0pqRnBGU1hYaTAxcUFpdmRFYk1Fd2tKX1JwelZ1R0o?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-25T19:32:37.097Z"
     }
    ]
   },
