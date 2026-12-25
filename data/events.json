@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-25T20:32:25.383Z",
+ "opdateret": "2026-12-25T20:47:14.811Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,41 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261225-finland-rysk-kränkning-av-luftrummet-över-finska-v",
+   "ts": "2026-12-25T20:34:38.000Z",
+   "titel": "Finland: Rysk kränkning av luftrummet över Finska viken",
+   "resume": "Finlands försvarsdepartement uppger att en rysk kränkning av finskt luftrum upptäckts över Finska viken på fredagskvällen.",
+   "kilde": "SVT Nyheter",
+   "url": "https://www.svt.se/nyheter/utrikes/finland-rysk-krankning-av-luftrummet-over-finska-viken",
+   "zone": "finske",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "SVT Nyheter",
+   "tilfoejet": "2026-12-25T20:47:14.791Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261225-russia-may-take-tough-measures-for-kaliningrad-tra",
+   "ts": "2026-12-25T16:26:37.000Z",
+   "titel": "Russia may take 'tough' measures for Kaliningrad transit - World Today News",
+   "resume": "",
+   "kilde": "Bota Sot",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkpTM0FQQnZCZWJfZ1pZYlpBZVdXQU5tN0RpSi1vd1JwN2tDOFJweUtmU2Zpc01GT0xRNGd2aTNmS3BRaDZRemEwaWtwUHpJVms3UHgyQ0Z6MTBGcmpFTGhESjZsOTV0MkJ0a0pxa25nX1gzV0kzNDdLN01uQllYcWV6VVNKaXVDMndhdUFDZlA3M0pLbzVFVEJXMjVSRkMzN3NobndjTnFJdw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-25T20:47:14.789Z",
+   "ogsaa": []
+  },
   {
    "id": "20261225-putin-raises-russias-2027-conscription-target-to-2",
    "ts": "2026-12-25T14:36:04.000Z",
