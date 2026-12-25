@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-25T13:17:05.845Z",
+ "opdateret": "2026-12-25T13:32:20.099Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261225-europe-faces-13-trillion-postwar-ukraine-bill-amid",
+   "ts": "2026-12-25T13:23:39.000Z",
+   "titel": "Europe faces $1.3 trillion postwar Ukraine bill amid Kaliningrad warnings",
+   "resume": "",
+   "kilde": "Bankingnews",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHZXTlpVRlZnbkdULTNRaGdoZ2NadGFZaDNEQTJ0cms1bkpmRmJSSU5Bay00S0MyRlNTdUgxeVliT3VhaVBRaXBQOXhqMFVheTMtNXVtTFc2eHk3NS1KWnVNSGkxWF9IbklodGx6bnVSQ2hvZzAyOVY0aGEwUDVFbEJrZHRsVVgyQXQySjlLdi1PVFpjQkJPSC1udUhILUw3MEI1RGIwT25Gc1puVUI0Y0pwTWdVMkE2SFZCSWo5dHU?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-25T13:32:20.067Z",
+   "ogsaa": []
+  },
   {
    "id": "20261225-мэр-нарвы-назвал-открытие-границы-с-россией-приори",
    "ts": "2026-12-25T10:15:00Z",
