@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-25T09:32:44.400Z",
+ "opdateret": "2026-12-25T09:47:40.747Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,25 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261225-russia-wants-britain-and-france-at-the-nuclear-tab",
+   "ts": "2026-12-25T09:40:04.000Z",
+   "titel": "Russia wants Britain and France at the nuclear table. Italy? Not invited",
+   "resume": "",
+   "kilde": "Il Politico Web",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS0ZTYWdzVGZHZFZRLXhVQk9yNHdxVE5ScVNwR1lWdVU3eFItV1ViQ1g0Ui0ySFktZXRDZWkxV04wT3RlUGZoQUtfTjJ2WExySXZmV0VaeXQ3VVU4RzZtM19CSUw2RndKVDZVeUlobUVFTlI0NDFQdEdZbHFmUTU0Rw?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-25T09:47:40.715Z",
+   "ogsaa": []
+  },
   {
    "id": "20261225-russia-warns-of-comprehensive-response-if-transit-",
    "ts": "2026-12-25T02:10:37.000Z",
