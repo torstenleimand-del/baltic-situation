@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-25T16:18:10.897Z",
+ "opdateret": "2026-12-25T16:32:32.967Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261225-putin-raises-russias-2027-conscription-target-to-2",
@@ -179,6 +180,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-25T06:32:35.121Z"
+    },
+    {
+     "id": "20261225-russia-warns-of-immediate-response-to-any-attempt-",
+     "ts": "2026-12-25T13:19:03.000Z",
+     "titel": "Russia Warns of Immediate Response to Any Attempt to Seize Kaliningrad",
+     "resume": "",
+     "kilde": "Военное дело",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUJpV0VUOFd0MTFCeGNqQXA5MVN6N2RneVdDNXdnU1pTVFB3bW5TanRzdjkwR2NxWW1CaFlWTElfbDlaYTJvX0ZnNjd3U0N0d3RETWkyT09JRlJlOE1NbUd1cDlmNjVZZDJ1LXB4VXludHhsTEIzZmp0Y1plLWFvMThJMGo2SFdkWWRMTDlfVkJUT29WTTBDQkFmYTBJVE5hYXl2U1ppVU1wSnBKOEFaRQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-25T16:32:32.940Z"
     }
    ]
   },
