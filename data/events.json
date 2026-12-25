@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-25T01:46:47.940Z",
+ "opdateret": "2026-12-25T02:02:43.569Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +13,38 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261225-russiske-tjenestemenn-utstedte-en-streng-advarsel-",
+   "ts": "2026-12-25T01:53:56.000Z",
+   "titel": "Russiske tjenestemenn utstedte en streng advarsel til NATO dersom Kaliningrad blir isolert.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3ctbnZCZ2dYaEp4cGRfcHMwWG02bUVCeXlUdU1aSE5VMGJfUXNGNUNSdzN3X1hvaFFzVE1fbmdMcEdIMWc3MFkzMnhERXZ6NnFQZ090ZGZwUURBMG1fOGpQTXhYczZhaThKNUpPcjNxVTNuNjNPZk5tdi15Y2hNdTdHVjRMUGZ3dHlhbWpkTElydw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-25T02:02:43.542Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261225-ryska-tjänstemän-utfärdade-en-sträng-varning-till-",
+   "ts": "2026-12-25T01:53:50.000Z",
+   "titel": "Ryska tjänstemän utfärdade en sträng varning till Nato om Kaliningrad isoleras.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdVMyQ0RJZDYwUkdNMUVEV3ZuM21vRm4wNkJoQ2RieVBtWFdtTVBBbUhUSnVaNDctYngxOHRxUDZRcVlFYmpLc3FQcGRRMmU0OGJCbk91QjBMTkpYNzR5a2lZNDhXMWhrSVlBUTNSbHNsUWhjaG1USWc0c0g3NFNwNjA5Q3ROaHdKWkJRc0gwbjR1Zw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-25T02:02:43.542Z",
+   "ogsaa": []
+  },
   {
    "id": "20261224-militär-närvaro-på-gotland-allt-viktigare-för-öste",
    "ts": "2026-12-24T18:47:39.000Z",
