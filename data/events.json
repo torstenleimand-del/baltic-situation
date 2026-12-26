@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-26T19:03:29.176Z",
+ "opdateret": "2026-12-26T19:16:48.075Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -12,7 +13,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261226-estonias-conscription-reform-to-adopt-ukraine-less",
