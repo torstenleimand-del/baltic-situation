@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-26T18:03:16.134Z",
+ "opdateret": "2026-12-26T18:17:30.216Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,7 +12,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261226-estonias-conscription-reform-to-adopt-ukraine-less",
@@ -236,6 +236,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T16:47:50.536Z"
+    },
+    {
+     "id": "20261226-polish-fighter-jets-intercept-russian-reconnaissan",
+     "ts": "2026-12-26T17:00:00.000Z",
+     "titel": "Polish fighter jets intercept Russian reconnaissance aircraft over Baltic Sea",
+     "resume": "",
+     "kilde": "Ukrinform",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTGRKcE8tc2VOUGVSTU42ZElGc1lTalQ5bnpmVG1VYWhkQ0ZmWEtoTXd0YnNFS0s0Q2preU9ockU2Uld2alRjZEI1UjVNUzdBNUtZb0dlNUY2VVh3RVdhWFd2R21KZ2xaZnUzcWQxeU1DU3VTU21aWGlnTG1XVndZclhSWFl3RDFhY3E0eTBMejNQd3NKQ241Uy1BLXN5Qkw4NE9xa3Zwd2V5S1ZMNS1nak82R2k0M21ZcUVxWDZUQ2FGQ3ptUHZuTmJJcFPSAdIBQVVfeXFMTnpYU0tLdjhhdnFiMVVscGozVDl2VUJxQmJ0RmcySkVJNzFhNHg3WDhvMHRGNmZLZjVEa0VMRjRzSUYwRTMtTFN6WmRpSHpJZ015LTdyZ3FsSFIzRGlWeHVRd09vOEZqa25EeFFpQUtMMEE3aFBxbmxJQnl0dndrazVSTUlCQzIzZUxqeXE2T0lOLW92cWZSa0l4eVlUdDZZZVhHUlpRM0k5QXZEamZuajI4SFlna01rN0xzcUV6cFpFck95WTc3UlB4R05BbVFHbE53?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T18:17:30.187Z"
     },
     {
      "id": "20261226-polish-fighter-jets-intercept-russian-aircraft-ove",
