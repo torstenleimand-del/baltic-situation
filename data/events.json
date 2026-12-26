@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-26T13:46:52.407Z",
+ "opdateret": "2026-12-26T14:02:40.026Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +12,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261226-russia-warns-lithuania-over-plan-for-mandatory-kal",
@@ -90,7 +89,36 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-26T08:03:23.602Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261226-poland-says-jets-intercepted-russian-reconnaissanc",
+     "ts": "2026-12-26T13:45:36.000Z",
+     "titel": "Poland says jets intercepted Russian reconnaissance aircraft over Baltic Sea",
+     "resume": "",
+     "kilde": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFVMNHp2SDdJaGZETVVTV2ozOXhUVFdla3hBejlJZ1JQMjM5em12dG9kSWNJOFJJNE5ZWFZUNE9QSDFEai1QRkdGMV82dkIweTlmT0g5QlFrSFN4X25xdnRVZC1GU3J1R1E4dy1fQXk3ZDk5ZF9tV29VbUNfdWxBbUhtQnFyYVIxbHlWVl9tWU5BeFI0SUVLZGF6WTM2anZaSURVUF96X2ZrREE1NmxOaEcyN05XaUU?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T14:02:40.002Z"
+    },
+    {
+     "id": "20261226-poland-says-it-intercepted-russian-reconnaissance-",
+     "ts": "2026-12-26T13:51:55.000Z",
+     "titel": "Poland says it intercepted Russian reconnaissance aircraft over Baltic Sea — Anadolu",
+     "resume": "",
+     "kilde": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREpYSnlSN0ZVMU1IQjNwX192VW9uSWQxelQtQ3FnRzFZMzF1eXc4NGR4YktjWktYZ1lhYUs4allrOFgtazJQNElSOU04eVJfRHlVS3U1MTZ6eWNNem12TzF6N0tFQ0VnLWZBeWpnRTN2X1pZRDNVRGxFbVdTV25nMWxuc0o3Mk9tVm5CanRpLVFRdURqbTVUaHE4LWlSSTliNUxWalNlaVNlc2ozWkszS2Rwa0FvR2FhcmlBaA?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T14:02:40.002Z"
+    }
+   ]
   },
   {
    "id": "20261226-александр-кирш-почти-вся-европа-включая-лондон-и-п",
