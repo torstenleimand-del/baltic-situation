@@ -1,17 +1,18 @@
 {
- "opdateret": "2026-12-26T11:02:37.021Z",
+ "opdateret": "2026-12-26T11:17:22.498Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261226-finland-downs-russian-kh101-30-km-from-arms-depot-",
@@ -26,6 +27,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-26T10:47:42.005Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261226-russian-official-possibility-of-nuclear-war-exists",
+   "ts": "2026-12-26T09:04:52.000Z",
+   "titel": "Russian Official: Possibility of Nuclear War Exists",
+   "resume": "",
+   "kilde": "خبرگزاری صدای افغان(آوا)",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEFxRy1OOFVmNXNIUW52dmczcVlib2FUQTZ6bDc3aE50dG1uMS1DZmdFVHg3Ui1RM3A5VWlXTFJBaFFNV2NER0xsWGZwYjNOVHpJVGhqUlEyVG1PUWttOGpGOWlxNWl0MkF2X0R5Tml0S3J5NWFxd1IxR1JFSDJwcTBkYmlORHB1Ni1MbDVSbU1YNHNH?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T11:17:22.469Z",
    "ogsaa": []
   },
   {
