@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-26T13:03:00.871Z",
+ "opdateret": "2026-12-26T13:18:01.382Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,23 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261226-russian-an124s-leave-kaliningrad-empty-tracker-say",
+   "ts": "2026-12-26T12:45:51.000Z",
+   "titel": "Russian An-124s leave Kaliningrad empty, tracker says",
+   "resume": "",
+   "kilde": "The Defence Blog",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZXRBNGt3Q2pZVEhRNC1rUzlPd1I3SF9VQWlhcEs3VHBmNVFBSWkwNGlPZk5RUkUzUmxrbGs5TVNNNUg0SnhCQlByNnBQR3llR0ZzT0Z5RWxUdzJoYUU1TmxxOXFvQnI4S0tiWExJT1NHaGdOWDdkMjNhVFVXMDlkZ1pMR1rSAYoBQVVfeXFMT2JOSEdmdy1pY3lGdWN3QXAzeW5LMV9NNF9UUGw5NzBSVVhST09yQjgzdlRBYlJrZzZ2bzVEOTFhTmNXZEd1YmhYbms1dUFYME5iTTlrUC1QZjdydEh5XzRGRldwalVrRXlZWGNmZ3BMZS15R2pyWTM5blpsV3NyMHZkZ0lBUUpnNE5n?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T13:18:01.360Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-finland-downs-russian-kh101-30-km-from-arms-depot-",
    "ts": "2026-12-26T10:22:45.000Z",
