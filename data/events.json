@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-26T15:47:43.522Z",
+ "opdateret": "2026-12-26T16:02:41.497Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,7 +12,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261226-why-is-kaliningrad-russian-how-a-prussian-city-bec",
@@ -30,12 +30,12 @@
    "ogsaa": []
   },
   {
-   "id": "20261226-ukrainians-sing-dance-on-streets-in-kyiv-to-celebr",
+   "id": "20261226-timmar-efter-vapenvilan-dödliga-attacker-i-ukraina",
    "ts": "2026-12-26T14:29:54.000Z",
-   "titel": "Ukrainians Sing, Dance on Streets in Kyiv to Celebrate Christmas amid Ceasefire with Russia",
-   "resume": "",
-   "kilde": "Military.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelgzdElaVmJhMTVWVVhGQWRHaHJ1WTJkTVpBWk9NRUN2TkVOMjFIdHU1NDlySDZLaTJCT2NDNEFmQW1kbXVaWmtYQmNBZlhJa0FLT2JPclZERzBrZEx6cnotNERNRmt0WlBCaW51VWJjV3AzcnZndGdZUmNyN2xQV3d5V3ZyLVY5VUFwWVBCUGgtSlZPOFRNVVo2M1VEcUptVFVqVGoxVnFtS2tsdi1tTzhPYnhFOE1aNWhQMG53?oc=5",
+   "titel": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
+   "resume": "Kort efter att julens vapenvila löpt ut ljöd explosionerna över Ukraina. Minst två personer har dödats och flera skadats. – Underrättelsetjänsten säger att Ryssland förbereder en ny stor attack, uppger president Zelenskyj på X.",
+   "kilde": "SVT Nyheter",
+   "url": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina",
    "zone": "",
    "scen": [
     "C",
@@ -44,9 +44,28 @@
    ],
    "ind": "i3",
    "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-26T14:47:36.901Z",
-   "ogsaa": []
+   "via": "SVT Nyheter",
+   "tilfoejet": "2026-12-26T16:02:41.464Z",
+   "ogsaa": [
+    {
+     "id": "20261226-ukrainians-sing-dance-on-streets-in-kyiv-to-celebr",
+     "ts": "2026-12-26T14:29:54.000Z",
+     "titel": "Ukrainians Sing, Dance on Streets in Kyiv to Celebrate Christmas amid Ceasefire with Russia",
+     "resume": "",
+     "kilde": "Military.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelgzdElaVmJhMTVWVVhGQWRHaHJ1WTJkTVpBWk9NRUN2TkVOMjFIdHU1NDlySDZLaTJCT2NDNEFmQW1kbXVaWmtYQmNBZlhJa0FLT2JPclZERzBrZEx6cnotNERNRmt0WlBCaW51VWJjV3AzcnZndGdZUmNyN2xQV3d5V3ZyLVY5VUFwWVBCUGgtSlZPOFRNVVo2M1VEcUptVFVqVGoxVnFtS2tsdi1tTzhPYnhFOE1aNWhQMG53?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T14:47:36.901Z"
+    }
+   ]
   },
   {
    "id": "20261226-russia-warns-lithuania-over-plan-for-mandatory-kal",
