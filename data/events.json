@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-26T14:32:31.197Z",
+ "opdateret": "2026-12-26T14:47:36.934Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,42 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261226-why-is-kaliningrad-russian-how-a-prussian-city-bec",
+   "ts": "2026-12-26T14:36:49.000Z",
+   "titel": "Why is Kaliningrad Russian? How a Prussian City Became Moscow’s Outpost Surrounded by NATO",
+   "resume": "",
+   "kilde": "Kyiv Post",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tT1NSVGp0Mm9idTVNWS1pWVNfSGlsT19abTRfMnROb055ek9qRmR0VVN6X2NTZFF1c0ZzRlkxUXJQajc2cWYwRGNVVQ?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T14:47:36.900Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261226-ukrainians-sing-dance-on-streets-in-kyiv-to-celebr",
+   "ts": "2026-12-26T14:29:54.000Z",
+   "titel": "Ukrainians Sing, Dance on Streets in Kyiv to Celebrate Christmas amid Ceasefire with Russia",
+   "resume": "",
+   "kilde": "Military.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelgzdElaVmJhMTVWVVhGQWRHaHJ1WTJkTVpBWk9NRUN2TkVOMjFIdHU1NDlySDZLaTJCT2NDNEFmQW1kbXVaWmtYQmNBZlhJa0FLT2JPclZERzBrZEx6cnotNERNRmt0WlBCaW51VWJjV3AzcnZndGdZUmNyN2xQV3d5V3ZyLVY5VUFwWVBCUGgtSlZPOFRNVVo2M1VEcUptVFVqVGoxVnFtS2tsdi1tTzhPYnhFOE1aNWhQMG53?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T14:47:36.901Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-russia-warns-lithuania-over-plan-for-mandatory-kal",
    "ts": "2026-12-26T13:38:00.000Z",
@@ -117,6 +151,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T14:02:40.002Z"
+    },
+    {
+     "id": "20261226-poland-says-its-jets-intercepted-russian-il20-spy-",
+     "ts": "2026-12-26T14:39:02.000Z",
+     "titel": "Poland Says Its Jets Intercepted Russian Il-20 Spy Plane Over Baltic Sea",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZjIzdXFFRjM3N0g0d0x4MGVGMl9OeG5TcHc0RHZJcEdRamtEQ194SnJHNWc2U2FYeVBRdGFmZUdoZUVHSE1ZcUJqSjFfWXg1UVFVSEdZQXExM2pBa1Q5YXlxVjR4TnhwTGpxaHNMbWR1VmFjTXc0RkVWOExCN0JrX0I3NVVqMHZITHp5M0JiZV90c09YRUpld0I3OFlpS2x3UkFZNUI0NkxsV0o4SVJCSg?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T14:47:36.900Z"
     }
    ]
   },
