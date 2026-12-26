@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-26T17:03:13.150Z",
+ "opdateret": "2026-12-26T17:17:16.742Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -76,6 +75,36 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-26T13:18:01.360Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261226-nato-demonstrates-its-digital-backbone-again-in-la",
+   "ts": "2026-12-26T11:28:08.000Z",
+   "titel": "NATO demonstrates its 'digital backbone' again in Latvia / Article",
+   "resume": "",
+   "kilde": "Latvian Public Service Media",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjZUUTJKRDh6SnpUaEY4RXdhX25NS19TemhLbTFVZGl0RDczT3VLVWw0ckFVaWg1aEVGOVpZXzRUMjg4SXpRWFYxRDhjM19hb09kdWtueDhHZWhiUkllMDkzUTh0MXFrVnZObHdrMWxrS3pSb3lvcDJodHluVnVFdFdhUFVHcnlwQjdoVzdoRldOLWVBakZ3N2Y4eTJ6RXN2ZDhIRXo1d2luVEhWUTZrUE9HdVdsRFBEQU1N?oc=5",
+   "zone": "riga",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T17:17:16.703Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261226-kabelbrottet-i-östersjön-sjömän-går-fria",
+   "ts": "2026-12-26T11:05:23.000Z",
+   "titel": "Kabelbrottet i Östersjön: Sjömän går fria",
+   "resume": "",
+   "kilde": "TV4 Nyheterna",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmk1RWhqaDFldTBHYTBJU0JldGNPNy1WVTJLczkza2dtQ0Nibks2aHlBbV83Nl9jLU95WnF4Mm1lZkt3Z1FHUEtHUjN4MHVSSDhrZXJ5TUM0YTJZc0V4bklpZzdVYWNKeDkzZUZSYWNJcnBSUFNBVFVsLVVjdERKYldxYWhnVFYtcjRwU1hjVVVLZE0?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T17:17:16.704Z",
    "ogsaa": []
   },
   {
@@ -207,6 +236,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T16:47:50.536Z"
+    },
+    {
+     "id": "20261226-polish-fighter-jets-intercept-russian-aircraft-ove",
+     "ts": "2026-12-26T17:04:43.000Z",
+     "titel": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
+     "resume": "",
+     "kilde": "The Kyiv Independent",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc1VTdGxua0pnczV4TE5LeVM2cmZ1VFdMdlVJNHUtU3VBQ1gzVHE4cVVlblZpazZqWHoxOTBtdzR0TUFMMk52RzB5MmN3YlE5VlBCWEFUY253RmhRS2ZxQUZiX3JSWkFqMzR6WXFIOXdvVkdXTGF3T1dMSzViYkxkbmp4cEpxdWJTbFBYOE5SVXVBSlV5dGc?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T17:17:16.702Z"
     }
    ]
   },
