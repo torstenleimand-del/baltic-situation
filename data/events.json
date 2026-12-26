@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-26T07:46:59.833Z",
+ "opdateret": "2026-12-26T08:03:23.630Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,8 +12,23 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261226-does-the-video-show-polish-fighter-jets-intercepti",
+   "ts": "2026-12-26T07:00:28.000Z",
+   "titel": "Does the Video Show Polish Fighter Jets Intercepting a Russian Spy Plane Over the Baltic Sea?",
+   "resume": "",
+   "kilde": "موقع مسبار",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYURuYXBqYXpmUm9Iclh3TC1mVWplMWpqeUxacVdfZ3Zsb2FpSGNFZE1ieXZ2MjVIQlhNMDVkWnhkR1N0azkxX1lnWUwzcURISGZZbzBwY191ak5ieVNBMFJXQXF4cGd3NVBNUmdMQ29ORjZ3LUV5OFJQOHZGNU9vOWg0WnRVUmNYQkVER2pVSG8yR3FQV25kUnBELUE1bmN2MU9JSVdWdldKMElfT3BBTXgtR3NrSEJZOTJjblJycUJJVVVzOFJYdQ?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T08:03:23.602Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-александр-кирш-почти-вся-европа-включая-лондон-и-п",
    "ts": "2026-12-26T06:30:00Z",
