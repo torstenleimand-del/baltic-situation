@@ -1,19 +1,33 @@
 {
- "opdateret": "2026-12-26T10:32:34.711Z",
+ "opdateret": "2026-12-26T10:47:42.033Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261226-finland-downs-russian-kh101-30-km-from-arms-depot-",
+   "ts": "2026-12-26T10:22:45.000Z",
+   "titel": "Finland downs Russian KH-101 30 km from arms depot, NATO & EU rush in: spark for Kaliningrad war? | Videos",
+   "resume": "",
+   "kilde": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUUp5S3RqWDV2LUpSQ1VaMnFnYTVobk1CZUYwUUNkREljOElCLTJseTVIdEZIX2NqZjl6OHJNQ0xBakRTNE92bjIzYk45QzBVc3dxSExtSVY3UWk5TWdkQTBtMHJrWFFXbGo4bTVXNkxid3JFQVpTRHhEVkFCZDE1UGxzdHNPbG1lOU00bU50RF9iWFZRcGRrXzNjM2FLdlZ3TkVaQ2NhWHYzNU9zbDJBb2dSRmNJaFk0eGVLdnFCR3BaZmstZ2kzVlcxU3NWLWtuYnRWQTJGWVJTWHh5aVFiTzExWkZ3Z9IB6wFBVV95cUxQLUc3OEY1MDJVSi1VM1pYYldyQ1FORFdaSlFnRmdaVXBkeU1YZGlJNDFoRjBkS0R3WWpaTzN1LVR2bWtHdTVEYlRPVzAzVUlMeGctSWFQM0YyZmlnaEw1enBqdEdWcDMtcU9yTW1YXzVzVmFYaWp6SVRlVEdYaXJkQW43WFYza0xUWnVYN1BzNGRCY2x1MDRoLVEtNjNCVW5GTTBmb1V5SkVydXhGUGp4OHRFb1pTWlZKd2tKa3FOUVlOOURrZ2REcnZjMmY2V0hULWg4R2VobnktVmRNMGNpVkhBaFEybnVUc3J3?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T10:47:42.005Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-does-the-video-show-polish-fighter-jets-intercepti",
    "ts": "2026-12-26T07:00:28.000Z",
