@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-26T06:03:18.517Z",
+ "opdateret": "2026-12-26T06:17:25.570Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -12,8 +13,23 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261226-77-of-aircraft-over-lithuania-face-gps-trouble-is-",
+   "ts": "2026-12-26T06:01:01.000Z",
+   "titel": "77% of aircraft over Lithuania face GPS trouble: Is Russia shielding Kaliningrad from NATO's eyes? | Videos",
+   "resume": "",
+   "kilde": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOE55TWNzYWNuUTRPTjg3Nzc0cnVFT1VwQmZiRVVPWWdCclRhakhYZlg0ZGljYlhTN1QyRTJyR201UzllbjlYdERjU3JHOFFMUW9aSWR0ZFFKcHZuc3NTdF9mVUdtX1A2NGpoZFd2MjVJUUY0M0M5X3cyY2VoZUJ2ZWpvdWJ3NWp1R2lJRGVsY0ZuQmJGYUNONFFXd1JEd1BqSmpyT1dmdnJxakZBaHVpbnFwQ1FHaU9vd1Y1bW5QaXhEQ0FBSVM3QmlsQzhHbXRibm4wZjBTd1BKNU5rRVZJN0RGRVVqeUNp0gHuAUFVX3lxTFBqa252cl9WSWRzTlA2cDJIY2V4Q0Q3aHJoMS1aQW8zWmZGM1NWNGNKbXF0YklQUGVyWFdGNXBKQ1d4akM2UDdIOE5EekFGaklJYklUSEhYaTJuVTcxSVJiZGN4Rm5SaTRhN0h0VndBelV0SksxVUpHQVZLLXBnN0NFWWkydFBzSjlOczZkdzB0LTFBVmRuUk5CNWFya0xmaW9kLW4wV2hlYzc1U0EySXB3eGRUY0hTTDZEQmV3TXNKdzNZUFFzODV0Y0IwclZ0d0NUa1I1WmRfS25UQUxBQ3ZZUUhET1JrYVlwX2lDREE?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T06:17:25.538Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-russia-considers-the-danger-to-kaliningrad-as-a-th",
    "ts": "2026-12-26T02:22:52.000Z",
