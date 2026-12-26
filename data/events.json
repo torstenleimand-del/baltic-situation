@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-26T19:46:39.539Z",
+ "opdateret": "2026-12-26T20:02:35.800Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -321,6 +320,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T19:46:39.502Z"
+    },
+    {
+     "id": "20261226-poland-scrambled-two-fighter-jets-to-intercept-a-r",
+     "ts": "2026-12-26T19:54:56.000Z",
+     "titel": "Poland scrambled two fighter jets to intercept a Russian Il-20 aircraft detected over the Baltic Sea",
+     "resume": "",
+     "kilde": "Informat.ro",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1pud1hEM19pUU4xY1NIeUtoYXIxb0JsalQ5Y1p5UlRKVkliMVNZS3hOOHY4Z0dQVUpxam80UG0wRHpFYWh0QnpldmtsVDFncF9UbTBfY2NNVmRLTEo5R2V3OGJjVE5IRmFnQUFib2I2blNwSUhUbmVjZUUyZUh1UkZ2RFNBalFsdy1oU3B3NVV4NVliR01RNjJ1RzYxSUpBdTVyZWlNTDVVa3c?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T20:02:35.767Z"
     }
    ]
   },
