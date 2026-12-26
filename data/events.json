@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-26T19:16:48.075Z",
+ "opdateret": "2026-12-26T19:32:33.810Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +12,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261226-estonias-conscription-reform-to-adopt-ukraine-less",
@@ -239,6 +238,20 @@
      "tilfoejet": "2026-12-26T16:47:50.536Z"
     },
     {
+     "id": "20261226-polish-jets-intercept-russian-il20-spy-plane-over-",
+     "ts": "2026-12-26T16:13:34.000Z",
+     "titel": "Polish Jets Intercept Russian Il-20 Spy Plane Over the Baltic Sea",
+     "resume": "",
+     "kilde": "upday News",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbl9uWHFsb1pNYXAySDdUQkEwV2xuM19UZ2RFMVJQdDNrVkw5ajh4U1NjNlZMalN0M0l4a19SWGg0UGFhZnc4RXZoYnFxMnlQcUM0TVkxTExqbWt2WEt1N055d0Q4NkJxb2JELXc3NUNEMDhabWhlTnptSjVMc2tod2hZb1p2SFpmQ3BxQWMxM24wZGt6RERHQWpwc0hIV1E?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T19:32:33.791Z"
+    },
+    {
      "id": "20261226-polish-fighter-jets-intercept-russian-reconnaissan",
      "ts": "2026-12-26T17:00:00.000Z",
      "titel": "Polish fighter jets intercept Russian reconnaissance aircraft over Baltic Sea",
@@ -279,6 +292,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T19:03:29.152Z"
+    },
+    {
+     "id": "20261226-polish-fighter-jets-intercept-russian-spy-plane-ov",
+     "ts": "2026-12-26T19:12:23.000Z",
+     "titel": "Polish Fighter Jets Intercept Russian Spy Plane Over Baltic Sea",
+     "resume": "",
+     "kilde": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGZtUTkyTmI5aU5PWmZFdFJrWlMtV1lReDR0eFQ1QkRaSEh2U3hEUGViMDhEOWlsRzFUSXRKVEIySDN0VVEzeXRYNy05aGE4UnZnX1A2VGhnWFZYY0RoWlhTTXMzN0hmUTA0UVNlTXhRTDZYTERxWDFGVmg5NGpucFkyZnJQNmVWUUpLWHVKaURVZHUwN0ZLRmwxbWZXSTJCYUhUMlZTalplOGhiUHg0QTZZX2o4bWvSAbwBQVVfeXFMTVV0YXFJd0p1RHl1YXRhMDlNLUczZ0lFemFRRllXLVg4bjBvbmNmY0tPVlVwUVZuOVR4ajdKNWhqZTMwNnNUWjMzTVNqSzhJeGs5c3lHUUNxTkIzZkJ1bW54bUU4N1lNcUpzTUpwTUVNU0Z0RUZ1TVB1YWlYX09ZemNMS3BfZVpFTWZfV2t2dU4ybkQzQWszbDY4ODBURmZTRS1fOGUxRlY0SG1ERHdPT0dRT19fOGctNWpiWWg?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T19:32:33.791Z"
     }
    ]
   },
