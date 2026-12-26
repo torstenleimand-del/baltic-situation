@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-26T21:02:36.433Z",
+ "opdateret": "2026-12-26T21:16:54.546Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -12,8 +13,27 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261226-hizbollahs-militære-stabschef-meldes-dræbt",
+   "ts": "2026-12-26T21:08:47.000Z",
+   "titel": "Hizbollahs militære stabschef meldes dræbt",
+   "resume": "Israel har angrebet tættere på hovedstaden Beirut, end landet tidligere har gjort under våbenhvile.",
+   "kilde": "DR Udland",
+   "url": "https://www.dr.dk/nyheder/udland/hizbollahs-militaere-stabschef-meldes-draebt",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "DR Udland",
+   "tilfoejet": "2026-12-26T21:16:54.514Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-estonias-conscription-reform-to-adopt-ukraine-less",
    "ts": "2026-12-26T16:34:00.000Z",
