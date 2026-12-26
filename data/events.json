@@ -1,10 +1,12 @@
 {
- "opdateret": "2026-12-26T16:32:18.245Z",
+ "opdateret": "2026-12-26T16:47:50.569Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -159,6 +161,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T16:17:28.237Z"
+    },
+    {
+     "id": "20261226-polish-jets-intercept-russian-il20-over-baltic-sea",
+     "ts": "2026-12-26T16:13:23.000Z",
+     "titel": "Polish jets intercept Russian Il-20 over Baltic Sea in second reported encounter that week",
+     "resume": "",
+     "kilde": "Periskopi",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDdnei1EekE2MGNkdkpJQ0lxWDlFSm1hYzJ5dG5xajdBT28zU29oMHQ4cmllR3AwZjFiSGtnWUNCM0FIdXUyM19DMHM3ZXZrNWdjdVRkV0JMVnpvTnlLSXJhLWdYRGY3WGlKUW1ib1hFanFHLWJZMEhhVjdKcWVlc0lZT2NYVFg5cmNvNnlIVTJGZG9NWWhDS1dlRk8?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T16:47:50.536Z"
     }
    ]
   },
