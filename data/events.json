@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-26T16:47:50.569Z",
+ "opdateret": "2026-12-26T17:03:13.150Z",
  "kilder": [
   "Google News",
   "GDELT",
@@ -13,8 +13,26 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261226-estonias-conscription-reform-to-adopt-ukraine-less",
+   "ts": "2026-12-26T16:34:00.000Z",
+   "titel": "Estonia's conscription reform to adopt Ukraine lessons, 12-month model",
+   "resume": "The Estonian Defense Forces (EDF) is rolling out a 12-month conscription model next year, with revamped training incorporating lessons from Ukraine and modern warfare.",
+   "kilde": "ERR News",
+   "url": "https://news.err.ee/1610234095/estonia-s-conscription-reform-to-adopt-ukraine-lessons-12-month-model",
+   "zone": "",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i2",
+   "sikkerhed": "ubekræftet",
+   "via": "ERR News",
+   "tilfoejet": "2026-12-26T17:03:13.126Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-why-is-kaliningrad-russian-how-a-prussian-city-bec",
    "ts": "2026-12-26T14:36:49.000Z",
@@ -149,6 +167,20 @@
      "tilfoejet": "2026-12-26T14:47:36.900Z"
     },
     {
+     "id": "20261226-polish-fighter-jets-intercept-russian-il20-reconna",
+     "ts": "2026-12-26T15:05:54.000Z",
+     "titel": "Polish fighter jets intercept Russian Il-20 reconnaissance aircraft over Baltic Sea",
+     "resume": "",
+     "kilde": "UkrMedia News",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mSVJ2dmZxRTRUUzVfeTRGUEVfazFFbFVWdDN3QVl6YTlyRnhPdFhFNWE3clNTVzFNRFFwOUlRRlFWZFdXM0NFVU5OQ1VhZWpadFlEZjVUNm52MHJSOGY3NVVBRlZ2dEtQRVNkRXZhVVlzMldmQWRoUXp0QWRRVDQ?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T17:03:13.124Z"
+    },
+    {
      "id": "20261226-polish-fighter-jets-intercept-russian-il20-spy-pla",
      "ts": "2026-12-26T16:03:00.000Z",
      "titel": "Polish Fighter Jets Intercept Russian Il-20 Spy Plane Over Baltic Sea",
@@ -230,7 +262,7 @@
    "resume": "Kort efter att julens vapenvila löpt ut ljöd explosionerna över Ukraina. Minst två personer har dödats och flera skadats. – Underrättelsetjänsten säger att Ryssland förbereder en ny stor attack, uppger president Zelenskyj på X.",
    "kilde": "SVT Nyheter",
    "url": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina",
-   "zone": "",
+   "zone": "kaliningrad",
    "scen": [
     "C",
     "D",
@@ -276,6 +308,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T14:47:36.901Z"
+    },
+    {
+     "id": "20261226-moscow-rejects-longer-christmas-truce-with-ukraine",
+     "ts": "2026-12-26T16:40:00.000Z",
+     "titel": "Moscow rejects longer Christmas truce with Ukraine as Russia’s Kaliningrad locals reflect on peace",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54V2ZhazdseFp1WnUyUzFoR21DbHBWY3ZuenhObGNGLVFBZThlVnJTZWZCV094NGt2TTZkZGR2dG91Q2ZEMjBnVjA1Q3Q3Q2k3WlgtUkRvLVZqaHZCMUZzZ3FFMTV4QlnSAVxBVV95cUxNMmhtcGJOb2JHbVFwdGc2S1ZwdzRtVi1qYlJka3hKRVo1WFhCQVRPLTZxblpNTzBRRDdJTGlHODF1SWdlQzN1Vi1lTEtCZUFUbXE4R2dYUmdtR1NPYQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T17:03:13.125Z"
     }
    ]
   },
