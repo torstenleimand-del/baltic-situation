@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-26T06:17:25.570Z",
+ "opdateret": "2026-12-26T06:32:25.699Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +12,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261226-77-of-aircraft-over-lithuania-face-gps-trouble-is-",
