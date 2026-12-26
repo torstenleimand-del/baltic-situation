@@ -1,16 +1,35 @@
 {
- "opdateret": "2026-12-26T02:32:51.352Z",
+ "opdateret": "2026-12-26T02:36:43.854Z",
  "kilder": [
   "Google News",
+  "GDELT",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261226-russia-considers-the-danger-to-kaliningrad-as-a-th",
+   "ts": "2026-12-26T02:22:52.000Z",
+   "titel": "Russia considers the danger to Kaliningrad as a threat to survival",
+   "resume": "",
+   "kilde": "Laodong.vn",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRTh4QUJTUG9MSXgxdmNXUzE5UW1FME5jUkxKTk9NNDlybzhhdnNiTVItOEllNjJnUFoxSkRPX2xKRWpka2lzLU5WX3d0RkZjYVVpV2E3YlZncndRSUhjYzZNczYxZHdsQWt1RWp0VGZKdHhzUndmaEJBRGRVb2U3enNkQ2hkVHppV3FyNU9qM3hJc2F0djFBUUV1alByUkE?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-26T02:36:43.835Z",
+   "ogsaa": []
+  },
   {
    "id": "20261225-finland-rysk-kränkning-av-luftrummet-över-finska-v",
    "ts": "2026-12-25T20:34:38.000Z",
