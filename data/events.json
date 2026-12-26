@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-26T19:32:33.810Z",
+ "opdateret": "2026-12-26T19:46:39.539Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -12,7 +13,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261226-estonias-conscription-reform-to-adopt-ukraine-less",
@@ -306,6 +307,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T19:32:33.791Z"
+    },
+    {
+     "id": "20261226-polish-jets-intercept-russian-il20-spy-plane-over-",
+     "ts": "2026-12-26T19:28:55.000Z",
+     "titel": "Polish jets intercept Russian Il-20 spy plane over Baltic Sea",
+     "resume": "",
+     "kilde": "NewsBytes",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkJqRW9mbXlzbFRaaHEteXJmMU85d2VIYkdCSGtYRC1DLWEzbXlucVlaQl9ka1ZyWnhmUlN4cDlqb1BJVEZtYTBWNFh4bEVTUmM1Z1N4T3h0SFdzUlpIZk1CN184M05kT3VhU2R1cEYwOXFMRFhLWWRoM215ejNlVXRLUWhNMHFGZC1XYlBTZm0yWkZIQnZZbzAxR2RJem9hQ2djaWpteGxWUQ?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T19:46:39.502Z"
     }
    ]
   },
