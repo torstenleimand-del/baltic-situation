@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-26T16:17:28.265Z",
+ "opdateret": "2026-12-26T16:32:18.245Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -28,44 +27,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-26T14:47:36.900Z",
    "ogsaa": []
-  },
-  {
-   "id": "20261226-timmar-efter-vapenvilan-dödliga-attacker-i-ukraina",
-   "ts": "2026-12-26T14:29:54.000Z",
-   "titel": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
-   "resume": "Kort efter att julens vapenvila löpt ut ljöd explosionerna över Ukraina. Minst två personer har dödats och flera skadats. – Underrättelsetjänsten säger att Ryssland förbereder en ny stor attack, uppger president Zelenskyj på X.",
-   "kilde": "SVT Nyheter",
-   "url": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina",
-   "zone": "",
-   "scen": [
-    "C",
-    "D",
-    "F"
-   ],
-   "ind": "i3",
-   "sikkerhed": "ubekræftet",
-   "via": "SVT Nyheter",
-   "tilfoejet": "2026-12-26T16:02:41.464Z",
-   "ogsaa": [
-    {
-     "id": "20261226-ukrainians-sing-dance-on-streets-in-kyiv-to-celebr",
-     "ts": "2026-12-26T14:29:54.000Z",
-     "titel": "Ukrainians Sing, Dance on Streets in Kyiv to Celebrate Christmas amid Ceasefire with Russia",
-     "resume": "",
-     "kilde": "Military.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelgzdElaVmJhMTVWVVhGQWRHaHJ1WTJkTVpBWk9NRUN2TkVOMjFIdHU1NDlySDZLaTJCT2NDNEFmQW1kbXVaWmtYQmNBZlhJa0FLT2JPclZERzBrZEx6cnotNERNRmt0WlBCaW51VWJjV3AzcnZndGdZUmNyN2xQV3d5V3ZyLVY5VUFwWVBCUGgtSlZPOFRNVVo2M1VEcUptVFVqVGoxVnFtS2tsdi1tTzhPYnhFOE1aNWhQMG53?oc=5",
-     "zone": "",
-     "scen": [
-      "C",
-      "D",
-      "F"
-     ],
-     "ind": "i3",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-26T14:47:36.901Z"
-    }
-   ]
   },
   {
    "id": "20261226-russia-warns-lithuania-over-plan-for-mandatory-kal",
@@ -245,6 +206,62 @@
    "via": "Google News",
    "tilfoejet": "2026-12-26T06:17:25.538Z",
    "ogsaa": []
+  },
+  {
+   "id": "20261226-timmar-efter-vapenvilan-dödliga-attacker-i-ukraina",
+   "ts": "2026-12-26T04:17:02.000Z",
+   "titel": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
+   "resume": "Kort efter att julens vapenvila löpt ut ljöd explosionerna över Ukraina. Minst två personer har dödats och flera skadats. – Underrättelsetjänsten säger att Ryssland förbereder en ny stor attack, uppger president Zelenskyj på X.",
+   "kilde": "SVT Nyheter",
+   "url": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "SVT Nyheter",
+   "tilfoejet": "2026-12-26T16:02:41.464Z",
+   "ogsaa": [
+    {
+     "id": "20261226-ukraine-says-russian-ballistic-missiles-hit-kyiv-h",
+     "ts": "2026-12-26T04:17:02.000Z",
+     "titel": "Ukraine Says Russian Ballistic Missiles Hit Kyiv Hour After Christmas Truce",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVURtNW0zVktqYTNIQ1JtbnU0RElyQkVac2xCTktTRTg2Tm1fUGhCYnNKMzlFc2ctVDhOTWdPcXFxajJZZGpVcWF0SmlWTmdGNi1kd2xwMVcxVTFTUjVDWXdBSW14aGpzRDEwZUxpTGdYV3FHci0zYlEzMHN6Y3hETVFZaklPR01EMTJHcWVYdFoyamEyanRfRmdQSmRCX1VyNGNqME9nNHpjVV9pQUo1NFdGdjA?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T16:32:18.214Z"
+    },
+    {
+     "id": "20261226-ukrainians-sing-dance-on-streets-in-kyiv-to-celebr",
+     "ts": "2026-12-26T14:29:54.000Z",
+     "titel": "Ukrainians Sing, Dance on Streets in Kyiv to Celebrate Christmas amid Ceasefire with Russia",
+     "resume": "",
+     "kilde": "Military.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelgzdElaVmJhMTVWVVhGQWRHaHJ1WTJkTVpBWk9NRUN2TkVOMjFIdHU1NDlySDZLaTJCT2NDNEFmQW1kbXVaWmtYQmNBZlhJa0FLT2JPclZERzBrZEx6cnotNERNRmt0WlBCaW51VWJjV3AzcnZndGdZUmNyN2xQV3d5V3ZyLVY5VUFwWVBCUGgtSlZPOFRNVVo2M1VEcUptVFVqVGoxVnFtS2tsdi1tTzhPYnhFOE1aNWhQMG53?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T14:47:36.901Z"
+    }
+   ]
   },
   {
    "id": "20261226-russia-considers-the-danger-to-kaliningrad-as-a-th",
