@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-26T07:02:50.091Z",
+ "opdateret": "2026-12-26T07:16:27.371Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -12,8 +13,38 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261226-александр-кирш-почти-вся-европа-включая-лондон-и-п",
+   "ts": "2026-12-26T06:30:00Z",
+   "titel": "Александр Кирш : Почти вся Европа , включая Лондон и Париж , – под угрозой атаки из Калининграда Блоги",
+   "resume": "",
+   "kilde": "obozrevatel.com",
+   "url": "https://www.obozrevatel.com/section-politics-news/news-mayzhe-vsya-yevropa-vklyuchayuchy-london-i-paryzh-pid-zahrozoyu-ataky-z-kalininhrada-26-12-2026.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-26T07:16:27.342Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261226-livsstil-simon-nielsen-begyndte-sin-militære-karri",
+   "ts": "2026-12-26T06:30:00Z",
+   "titel": "Livsstil » Simon Nielsen begyndte sin militære karriere på Bornholm , men endte med fem år i den franske Fremmedlegion : Fra Bornholm til Fremmedlegionen » Bornholm . nu",
+   "resume": "",
+   "kilde": "bornholm.nu",
+   "url": "https://bornholm.nu/livsstil/fra-bornholm-til-fremmedlegionen/145023",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-26T07:16:27.342Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-77-of-aircraft-over-lithuania-face-gps-trouble-is-",
    "ts": "2026-12-26T06:01:01.000Z",
