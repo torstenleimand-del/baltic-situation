@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T09:02:55.745Z",
+ "opdateret": "2026-12-27T09:17:11.961Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-bz-отели-и-рестораны-нарвы-начали-увольнять-сотруд",
@@ -154,6 +155,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T01:16:52.190Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261226-nato-trappar-upp-bevakningen-i-östersjön",
+   "ts": "2026-12-26T22:40:56.000Z",
+   "titel": "Nato trappar upp bevakningen i Östersjön",
+   "resume": "",
+   "kilde": "TV4 Nyheterna",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN1Zsd044UGJRanh6QUgwemlSa0dTbG83SHFkWmEwbmxYNHhPbklVV1dnTlJxNVpZQkIxUElGSE5HdUR5X0xJblRQTExETU1uQ29lLTc4d3lMTi13dkNnTHpRci1vQWJESThFQWlTVDBoWVdVdTVSbmJGOEZSWTY4bGxwUFVQX2phY09OTS1vSUlOb0E?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T09:17:11.934Z",
    "ogsaa": []
   },
   {
