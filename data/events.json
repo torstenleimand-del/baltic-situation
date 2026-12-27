@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-27T12:47:03.920Z",
+ "opdateret": "2026-12-27T12:50:42.667Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -12,9 +11,10 @@
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
-  "NAVTEX"
+  "NAVTEX",
+  "AIS"
  ],
- "note": "53 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-militær-tænketank-usandsynligt-at-russisk-missil-v",
@@ -96,7 +96,7 @@
   {
    "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
    "ts": "2026-12-27T05:30:00Z",
-   "titel": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
+   "titel": "Politologen Isjtjenko: Kaliningrad trues af blokade, også uden at den bliver erklæret",
    "resume": "",
    "kilde": "u-f.ru",
    "url": "https://u-f.ru/news/politics/u9/2026/12/27/432157",
@@ -110,6 +110,7 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T12:46:56.829Z",
    "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -361,6 +362,21 @@
      "tilfoejet": "2026-12-27T12:46:56.826Z"
     }
    ]
+  },
+  {
+   "id": "20261226-polish-f16s-intercept-russian-su24mr-as-moscow-cla",
+   "ts": "2026-12-26T15:46:52.000Z",
+   "titel": "Polish F-16s intercept Russian Su-24MR as Moscow claims Flamingo missile in Finland",
+   "resume": "",
+   "kilde": "Bankingnews",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMWplNGNmUEN1TDFwRHRKQ2pQOURNTm00aWRWQkJFUUxlc2xhZkpqMklOWFR2WTdfTGRSUVpiX1NFbjlPTU1kWXFzYUZjOFBYZ2tKamNXVHVWVXFhUnQ2TmpFZGVIS2RxbmRCWFlCY2FtTERmTFhjaWdDUy1jQzFpZVFWVndGQ2tlQUh2eWJXMFpqVUVPV04xWDRRUk03Q3h4aEszTU9jTldMcFJBMEhEdEhMcjdjOHFRV2VDODdZQ0tjcm1zd29laDZYOU12XzMyV0twc0N0TGtyeHdwLTRKcWZhZlZEZFlzTVh5UHJB?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T12:50:40.937Z",
+   "ogsaa": []
   },
   {
    "id": "20261226-why-is-kaliningrad-russian-how-a-prussian-city-bec",
