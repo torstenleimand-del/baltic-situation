@@ -14,6 +14,9 @@ export const GN_QUERIES = [
   ['Bornholm forsvar OR beredskab OR russisk', 'da'],
   ['Østersøen russisk OR skyggeflåde OR søkabel', 'da'],
   ['Östersjön rysk OR skuggflottan OR Gotland', 'sv'],
+  ['Finland Russia airspace OR missile OR drone OR border', 'en'],
+  ['Venäjä ilmatila OR ohjus OR drooni OR rajavartiolaitos', 'fi'],
+  ['Russia airspace violation Estonia OR Latvia OR Lithuania OR Poland OR Sweden OR Denmark', 'en'],
   ['site:news.err.ee', 'en'], // ERR blokerer GitHubs servere, så vi henter via Google News
 ];
 
@@ -82,6 +85,7 @@ export const ZONES = [
   ['finske', /gulf of finland|finske bugt|finska viken|soomelaht|финск(?:ий|ого|ом) залив|фінськ(?:а|ій) заток/iu],
   ['riga', /\briga\b|latvia|letland|lettland|рижск(?:ий|ом) залив|латви/iu],
   ['ostersoen', /baltic sea|østersø|östersjö|ostsee|itämer|балтийск(?:ое|ом|ого) мор|балтійськ(?:е|ому|ого) мор|балтфлот|балтийск(?:ий|ого|ом) флот/iu],
+  ['finland', /finland|finnish|finsk|suomi|suomen|helsinki|helsingfors|ilmavoimat|puolustusvoimat|pyhäjärv|haapajärv|parikkala|финлянд|фінлянд/iu],
 ];
 
 // Indikatorer fra rapportens afsnit 6.2: [id, regex, scenarier]
@@ -102,6 +106,8 @@ export const INDICATORS = [
 
 // Skal mindst matche et af disse for at komme med, når intet område matcher.
 export const GLOBAL_OK = ['i2', 'i3', 'i4', 'i7'];
+// Luftrumskrænkelser og nedskydninger i nabolandene kommer med, selvom de sker uden for kortets områder.
+export const AIRSPACE = /airspace|luftrum|ilmatila|õhuruum|gaisa telp|oro erdv|przestrze[nń] powietrzn|shot down|skudt ned|sköts ned|ammuttiin alas|intercept|opsnappe|kh-101|cruise missile|krydsermissil|воздушн\p{L}* пространств|сбит/iu;
 // Støj, der altid filtreres fra.
 export const NOISE = /flight schedule|flyplan|football|fodbold|fotboll|hockey|cruise holiday|recipe|opskrift|battle of narva|charles xii|1700|weather forecast|vejrudsigt|футбол|хоккей|погода|рецепт|розыгрыш|скидк|дорожного движения|главные новости|обзор мероприятий|дайджест/iu;
 

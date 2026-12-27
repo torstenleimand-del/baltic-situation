@@ -10,8 +10,8 @@ const UA = { 'user-agent': 'baltic-situation-bot/1.0 (+github actions)' };
 const log = (...a) => console.log(...a);
 
 // Områdernes midtpunkter [lat, lon] (samme som kortet).
-const ZP = { bornholm: [55.13, 14.92], gedser: [54.55, 11.7], straeder: [55.75, 11.0], gotland: [57.45, 18.5], kaliningrad: [54.75, 21.0], baltijsk: [54.65, 19.85], suwalki: [54.1, 23.2], riga: [57.55, 23.6], finske: [59.85, 25.4], narva: [59.38, 28.19], ostersoen: [56.2, 17.3] };
-const ZN = { bornholm: 'Bornholm', gedser: 'Gedser/Femern', straeder: 'De danske stræder', gotland: 'Gotland', kaliningrad: 'Kaliningrad', baltijsk: 'Baltijsk', suwalki: 'Suwałki', riga: 'Rigabugten', finske: 'Den Finske Bugt', narva: 'Narva', ostersoen: 'Østersøen' };
+const ZP = { bornholm: [55.13, 14.92], gedser: [54.55, 11.7], straeder: [55.75, 11.0], gotland: [57.45, 18.5], kaliningrad: [54.75, 21.0], baltijsk: [54.65, 19.85], suwalki: [54.1, 23.2], riga: [57.55, 23.6], finske: [59.85, 25.4], finland: [60.3, 23.4], narva: [59.38, 28.19], ostersoen: [56.2, 17.3] };
+const ZN = { bornholm: 'Bornholm', gedser: 'Gedser/Femern', straeder: 'De danske stræder', gotland: 'Gotland', kaliningrad: 'Kaliningrad', baltijsk: 'Baltijsk', suwalki: 'Suwałki', riga: 'Rigabugten', finske: 'Den Finske Bugt', finland: 'Finland', narva: 'Narva', ostersoen: 'Østersøen' };
 const km = ([la1, lo1], [la2, lo2]) => { const r = Math.PI / 180, a = Math.sin((la2 - la1) * r / 2) ** 2 + Math.cos(la1 * r) * Math.cos(la2 * r) * Math.sin((lo2 - lo1) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(a)); };
 const nearest = ll => { let best = ['ostersoen', 1e9]; for (const [k, p] of Object.entries(ZP)) { const d = km(ll, p); if (d < best[1]) best = [k, d]; } return best[1] < 250 ? best[0] : 'ostersoen'; };
 

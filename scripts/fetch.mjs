@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import { cluster, flatten } from './cluster.mjs';
 import { signals } from './signals.mjs';
-import { GOOGLE_NEWS, GN_QUERIES, GDELT_QUERY, RSS, MIL_RSS, MIL_SITES, TELEGRAM, TG_CHANNELS, TRANSLATE, ZONES, INDICATORS, GLOBAL_OK, NOISE, SECURITY, KEEP_DAYS } from './config.mjs';
+import { GOOGLE_NEWS, GN_QUERIES, GDELT_QUERY, RSS, MIL_RSS, MIL_SITES, TELEGRAM, TG_CHANNELS, TRANSLATE, ZONES, INDICATORS, GLOBAL_OK, AIRSPACE, NOISE, SECURITY, KEEP_DAYS } from './config.mjs';
 
 const OUT = new URL('../data/events.json', import.meta.url);
 const MANUAL = new URL('../data/manual.json', import.meta.url);
@@ -45,10 +45,10 @@ function parseRss(xml, source) {
 async function googleNews() {
   if (!GOOGLE_NEWS) return [];
   const out = [];
-  const loc = { en: 'hl=en-US&gl=US&ceid=US:en', da: 'hl=da&gl=DK&ceid=DK:da', sv: 'hl=sv&gl=SE&ceid=SE:sv' };
+  const loc = { fi: 'hl=fi&gl=FI&ceid=FI:fi', en: 'hl=en-US&gl=US&ceid=US:en', da: 'hl=da&gl=DK&ceid=DK:da', sv: 'hl=sv&gl=SE&ceid=SE:sv' };
   for (const [q, l] of GN_QUERIES) {
     try {
-      const xml = await get(`https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:1d')}&${loc[l]}`);
+      const xml = await get(`https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:' + (process.env.GN_WINDOW || '1d'))}&${loc[l]}`);
       const items = parseRss(xml, 'Google News'); out.push(...items); log('GN', q, items.length);
     } catch (e) { log('GN fejl', q, e.message); }
     await sleep(1200);
@@ -84,7 +84,7 @@ async function military() {
     try { const items = parseRss(await get(url), name).map(e => ({ ...e, type: 'mil' })); out.push(...items); log('MIL', name, items.length); }
     catch (e) { log('MIL fejl', name, e.message); }
   }
-  const loc = { en: 'hl=en-US&gl=US&ceid=US:en', da: 'hl=da&gl=DK&ceid=DK:da', sv: 'hl=sv&gl=SE&ceid=SE:sv' };
+  const loc = { fi: 'hl=fi&gl=FI&ceid=FI:fi', en: 'hl=en-US&gl=US&ceid=US:en', da: 'hl=da&gl=DK&ceid=DK:da', sv: 'hl=sv&gl=SE&ceid=SE:sv' };
   for (const [name, site, l, type = 'mil'] of MIL_SITES) {
     try {
       const xml = await get(`https://news.google.com/rss/search?q=${encodeURIComponent(`site:${site} when:1d`)}&${loc[l]}`);
@@ -139,7 +139,7 @@ function classify(e) {
   const zone = (ZONES.find(([, re]) => re.test(text)) || [''])[0];
   const hits = INDICATORS.filter(([, re]) => re.test(text));
   const ind = hits[0]?.[0] || '';
-  if (!zone && !hits.some(([id]) => GLOBAL_OK.includes(id))) return null;
+  if (!zone && !hits.some(([id]) => GLOBAL_OK.includes(id)) && !AIRSPACE.test(text)) return null;
   // Uden område skal artiklen handle om Rusland/Ukraine/Nato (ellers fanges fx våbenhviler i Mellemøsten).
   if (!zone && !/ukrain|russ|rusland|ryssland|kreml|putin|zelensk|moskva|moscow|nato|eston|estland|eesti|latvi|letland|lettland|lithuan|litau|liettu|balti|finland|finnish|finsk|suomi|sverige|sweden|swedish|svensk|danmark|denmark|danish|dansk|poland|polen|polish|polsk|россi|росси|украин|україн|кремл|путин/iu.test(text)) return null;
   if (zone && !hits.length && !SECURITY.test(text)) return null;
