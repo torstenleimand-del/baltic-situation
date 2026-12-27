@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T17:33:35.119Z",
+ "opdateret": "2026-12-27T17:47:17.912Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -3656,6 +3656,24 @@
      "tilfoejet": "2026-12-27T16:57:23.037Z"
     },
     {
+     "id": "20261227-russia-and-ukraine-exchange-strikes-as-ceasefire-e",
+     "ts": "2026-12-27T16:57:05.000Z",
+     "titel": "Russia and Ukraine exchange strikes as ceasefire ends",
+     "resume": "",
+     "kilde": "https://aapnews.aap.com.au/",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcXE5UU5NX2hEMjN4cktvRVlfdGNkQkY1VnhNOTJMT1NLN0FvN3M2RlN1M1pPS0ZYWmdTVHk1LTdqVUd2VjNCWlFCOUVSLVFhWExtRXBQT3RVbGx0clVvYjRycGpTcVdhZEYyZjVsQjl6NnhITDVWdEU3NGtlUXg4bm1mOHBMbUJwU043Wjh3?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T17:47:17.858Z"
+    },
+    {
      "id": "20261227-finland-confirms-downed-cruise-missile-was-russian",
      "ts": "2026-12-27T17:01:57.000Z",
      "titel": "Finland confirms downed cruise missile was Russian",
@@ -3668,6 +3686,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T17:16:49.011Z"
+    },
+    {
+     "id": "20261227-russian-airspace-incursions-rattle-europe-as-suspe",
+     "ts": "2026-12-27T17:29:56.000Z",
+     "titel": "Russian Airspace Incursions Rattle Europe As Suspected Drone Crashes In Moldova",
+     "resume": "",
+     "kilde": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMHZmVWxidjRnOTlKOTFPZDNrRV9FN2lHdzBPbWhyaW1qY3RjbWRrQmVISXl5ZmVERjIxZHhTSmE4eFlQci10aG9XTTV1dk1ONmFWaXRLM0hYN1AwQmdHSUZrRjcyZkZsZWVhTEtKS0RqYVdLNEdkQ3lCM3VWVm56RW5GdDVxWnNVMU54LUFqTkVGS04ySWJCR3N3TW9jamhZNk9CWDZmX2FQWUo1V05wVnN2RzBnVDc0UWthbTlSb21FZ3FoWGZLakVYMzVSTnlwYWJEcNIB2gFBVV95cUxQX3JHS3BpbTU2NFRlcFdFQUdXN3oyd2FoVlhXcUlEdWtjTXZtVXpnQWd4aS16T1lva09uSHMtams3VENSWW9Da1l6RDlObUk3QWJXVzUyT0NTX2dqNWRpQmdDOEthUlBES1gxUVJkV1ZCc1JSaHVUZ3pCVVRRMTNNMDNhbEtoTnB3TTZUSUhzSXVHSEozLTJDdVF6Zjc4OTFjUU1WM1FlMkFYZ3VEVExtbFBGSkdkM0pudnUwdmRockNfenFzTU4xVnl1cWtmbHh5bjRvNGdmMHZJUQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T17:47:17.859Z"
     }
    ]
   },
