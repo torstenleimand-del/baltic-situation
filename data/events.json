@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T02:02:20.781Z",
+ "opdateret": "2026-12-27T02:17:19.088Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,8 +12,23 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261227-the-baltic-sea-a-border-under-pressure",
+   "ts": "2026-12-27T01:21:12.000Z",
+   "titel": "The Baltic Sea, a Border Under Pressure",
+   "resume": "",
+   "kilde": "Atalayar",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb3pzaUZNdkRrRHZBY2hsVG5jQ3VqMlpoQWwtbXJqZkRLRVlUbnZhTWlwdV9kUzUxYnJ2SWZ2RTdBeGZ2R2RDbUYzVDNISHdMdkotSGxYcUowX2t4bzNWdlAzZ3dsNGxrcDdhWU04bWZUNFA3enhCN0RhVG1WMTNnRlJrNnpfYWd6Y3dqYllySXpVTWxEdkZ4QXJYZTJyVHNlYmhVN2gzRlh1OHYwN1pLTjZB?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T02:17:19.065Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-polska-stridsflygplan-avlyssnar-ryska-spaningsflyg",
    "ts": "2026-12-26T23:53:29.000Z",
