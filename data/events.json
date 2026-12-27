@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-27T18:48:17.311Z",
+ "opdateret": "2026-12-27T19:02:54.010Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
@@ -2606,6 +2605,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261226-russian-missile-shot-down-by-finland-was-heading-t",
+     "ts": "2026-12-26T21:02:19.000Z",
+     "titel": "Russian missile shot down by Finland was heading towards major ammunition depot, Washington Post reveals",
+     "resume": "",
+     "kilde": "ProtoThema English",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNzRvdmRzaUFRWjhVLWdiTHgyR1ZoZkNNdDkwNUpLZlRmbUlrUk50NmdCX1pTbVRZU3VhSE5mWXBTSVFrTUhmRXFOenVhZjZfLWt3X3VNanVOamp2QVlCNkxla19nWE9QWnd1SGk0VzI5SzNPbFdfUm9NM3M2SElCX1QtTk84MlZFWDZTeWtZR1VGamZ1b2lTX0s1dmhvU0dobVJYa2dnV01neUdQZWZQZUFXNlZJdFo5MlRyR2gzdUZ1TzhiU0o2Sm8xQjg5SFBmSEFpVnVNaw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T19:02:53.962Z"
     },
     {
      "id": "20261226-poland-calls-russian-missile-over-finland-a-signal",
