@@ -1,10 +1,12 @@
 {
- "opdateret": "2026-12-27T19:02:54.010Z",
+ "opdateret": "2026-12-27T19:16:45.187Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,8 +15,44 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "6 nye hændelser",
  "events": [
+  {
+   "id": "20261227-что-если-завтра-киев-откажется-от-нато-ответ-на-гр",
+   "ts": "2026-12-27T17:45:00Z",
+   "titel": "Hvad hvis Kiev i morgen siger nej til NATO? Svaret ligger ved grænsen til Finland",
+   "resume": "",
+   "kilde": "runews24.ru",
+   "url": "https://runews24.ru/articles/27/12/2026/chto-esli-zavtra-kiev-otkazhetsya-ot-nato-otvet-na-granicze-s-finlyandiej",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T19:16:42.196Z",
+   "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
+   "ts": "2026-12-27T14:45:00Z",
+   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo have ødelagt alt\"",
+   "resume": "",
+   "kilde": "lrt.lt",
+   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T19:16:42.196Z",
+   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
    "ts": "2026-12-27T14:30:00Z",
@@ -2459,6 +2497,20 @@
      "tilfoejet": "2026-12-27T12:36:13.366Z"
     },
     {
+     "id": "20261226-finland-says-it-detected-new-suspected-airspace-vi",
+     "ts": "2026-12-26T19:30:14.000Z",
+     "titel": "Finland says it detected new suspected airspace violation by Russia",
+     "resume": "",
+     "kilde": "BreakingNews.ie",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ09zZ1llcm90MkVHQ3ZKYTZ5R2RCWXE4Vi1xRlRoWnd4NjBJRzduU2RwWjRzYnlnQnh0V3hoaUlfRDRQLUl3OGRQSlBmaGdXVHdCVk4wZUtNOWJtVXRlMjlPeWZBendLaVhqQ2JFLUxZSS03M2pRa19PanpUWmtCZ0xwdng4dnhXMzFSd1Uwei1hdko1VWJaUDhMRW16aFRqTDNjTm9BVXEyNW1vRHY2OFVDZ0c5WHlq?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T19:16:42.194Z"
+    },
+    {
      "id": "20261226-eu-nato-leaders-stand-behind-finland-after-shootin",
      "ts": "2026-12-26T19:39:00.000Z",
      "titel": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
@@ -2591,6 +2643,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261226-polish-airspace-breached-by-russian-drone-army-say",
+     "ts": "2026-12-26T20:33:41.000Z",
+     "titel": "Polish airspace breached by Russian drone, army says",
+     "resume": "",
+     "kilde": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXYyYlIyaW8zUU9jaFpMSDVvN3lHMGttalc4cF95YjZsdHJMMlkzci1IRENzLWM1c281TTg0cmJ5UTBMNU5xNjcwZU5ucjlwbHhESU5Lcm1DY3FPNG14a0NhQzA4c3FsMlpOU0NrblZlemVjMTMxY2NxczhuTE9DcTBLMnlYN2hYUmw3RGZxcXRuSzhJaUNYREU3aFJ4b3M?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T19:16:42.194Z"
     },
     {
      "id": "20261226-rzeszów-airport-suspended-operations-tonight-after",
@@ -3033,6 +3099,24 @@
      "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
+     "id": "20261227-russia-hits-kyiv-with-missiles-after-christmas-tru",
+     "ts": "2026-12-27T03:52:05.000Z",
+     "titel": "Russia hits Kyiv with missiles after Christmas truce",
+     "resume": "",
+     "kilde": "The Korea Herald",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IWFNKY2JEMExfenpTVmZvWmhTR29QZnIwbG0yankybHdtTEk0LVpxMlQ0UEo2YVpKZGd1SlNUdzhzbXlYdEVFaTBpVlRxZzBmaFh3Sm12VQ?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T19:16:42.194Z"
+    },
+    {
      "id": "20261227-poland-says-russian-drone-flew-20-kilometers-into-",
      "ts": "2026-12-27T04:07:02.000Z",
      "titel": "Poland Says Russian Drone Flew 20 Kilometers Into Its Airspace Before Crashing",
@@ -3115,6 +3199,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-a-russian-drone-entered-polish-airspace-the-army-l",
+     "ts": "2026-12-27T05:07:54.000Z",
+     "titel": "A Russian drone entered Polish airspace, the army launched a search",
+     "resume": "",
+     "kilde": "Portal.hr",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0E0QjhLTHhrbnFRWEJrbC1QakFMU1JPeG9VME5YRWpuMHNKNDg3NlZxZ253YzV0d0lKaEtKOW9UZFFsSzlPRk5pdFEwN2tSc0p5aVJxRUR3ZlUtWG5SQkh5RFdBeWxobWJBaV9tdjRPSzM4RThYQ2dINWtXOXdUZDNXUUh4QmdPcUdlZWpITjU0SWh6Q1QtTVg5Rm9Td2NOcFRN?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T19:16:42.194Z"
     },
     {
      "id": "20261227-stubb-calls-russia-the-main-threat-to-finland-but-",
