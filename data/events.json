@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-27T19:16:45.187Z",
+ "opdateret": "2026-12-27T19:33:17.233Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "6 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261227-что-если-завтра-киев-откажется-от-нато-ответ-на-гр",
@@ -31,25 +30,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T19:16:42.196Z",
    "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
-   "oversat": true,
-   "ogsaa": []
-  },
-  {
-   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
-   "ts": "2026-12-27T14:45:00Z",
-   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo have ødelagt alt\"",
-   "resume": "",
-   "kilde": "lrt.lt",
-   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-27T19:16:42.196Z",
-   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "oversat": true,
    "ogsaa": []
   },
@@ -3313,6 +3293,20 @@
      "tilfoejet": "2026-12-27T12:46:56.828Z"
     },
     {
+     "id": "20261227-watch-9news-latest-stories-season-2026-russia-brea",
+     "ts": "2026-12-27T07:42:29.000Z",
+     "titel": "Watch 9News Latest Stories - Season 2026 - Russia breaches Finnish airspace as Ukraine fears large-scale attack",
+     "resume": "",
+     "kilde": "9Now",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMXJqSDU1R1hRdlVjME5WTEc0Nnhra2l0ZmUxT2Z0c3hFODJlcEZWbXB6OHNoSE1fRU5qak9iQVNnRE1mR0xRcG5OamNyNVpYdHh5OXpTRmRyOXpSR2xMOEV6NUNob2pVc2ZocENUZVFLeHlWd1hrTzBOM2xfZGttVHUzcFBjQXlYc3NMYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T19:33:17.168Z"
+    },
+    {
      "id": "20261227-washington-post-missile-that-violated-finlands-air",
      "ts": "2026-12-27T07:56:20.000Z",
      "titel": "Washington Post: Missile that violated Finland's airspace was heading towards ammunition depot",
@@ -3869,6 +3863,20 @@
      "tilfoejet": "2026-12-27T18:17:10.455Z"
     },
     {
+     "id": "20261227-finland-confirms-that-kh101-missile-violated-its-a",
+     "ts": "2026-12-27T18:16:00.000Z",
+     "titel": "Finland confirms that Kh-101 missile violated its airspace",
+     "resume": "",
+     "kilde": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwZGlCd2cwOFp6c1FuY3huUVBqdUxWMEN3eF9EbUltVURXdElRN09HTjJwRkliYldVTHEwSnhta0IySXlaYzZha1RCc0VVU1pNVmJzY3dmX0NfRlJiVTlfYkNGdFbSAXBBVV95cUxOSmlobVNYekp4SVMyMERLTnBvWmpOUW1udENoVWNtRHpkcDM4bU5abGZlaVJEcFVQZlcxV2U4MFhKUktpMFpYcXBiOGpuZFJKaldKMG9sc1JYQmxMTDlSQ0FSZVhrSmdyMmNPQ0FwNzJt?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T19:33:17.167Z"
+    },
+    {
      "id": "20261227-russian-attacks-on-ukraine-kill-12-people-amid-air",
      "ts": "2026-12-27T18:38:51.000Z",
      "titel": "Russian attacks on Ukraine kill 12 people amid air tensions with Moldova, Poland, and Finland",
@@ -3881,6 +3889,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T18:48:17.248Z"
+    },
+    {
+     "id": "20261227-finland-has-officially-confirmed-that-it-shot-down",
+     "ts": "2026-12-27T19:05:00.000Z",
+     "titel": "Finland has officially confirmed that it shot down a Russian Kh-101. The investigation is determining the missile's target",
+     "resume": "",
+     "kilde": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOckpuS0R2cGc3LWV1dTBuUzV6b29LcmloajFnT3A1ekh5Uk4wc3VWOVRzT3NVMXpTTHloaHNTanozN3VtNGpwMElheXE3T0s4d0FNOVVrNVdHSlhrdU9wRW5ZeElhQXBkS3FNQ2RIWDBDbEFSSDczYURpQVg2aUlLM29UMjM3OWpyaXIwQzZQYUNjeXJ6Y1hfWERWbUFBWTFjS0lWcHVFVlk0YklZNkgyV2JqblBQLWdNRmtoQ3dDM1RucVpZSVBZS0F0cF9LQmM3NjA3S3poaDl3dVlWZkNMb0czNW5ZQlllaXfSAe8BQVVfeXFMT0JJV0V5Y3dXOVBqMFBkVmcwT3c0VXJ3N1B1Wmlva041UjJjSWdTcXE3eUNyRWhqYWVmV2pFcmpGZ0N2NGVhTXhCbFB3WVp3aXZ4LUczQlhDU2swTlRjN1pwQkRfRC1wMXlCZVNmQk1LM29VWlNkTFotN1E2Y3c1NVhXZUdCRXEwNlZsZUk3cFBGQ09VZmY0RGNrdVNNNVFNNFdJX1lwXzdYZUhwdC14bHFpd2p6SVhYbG1telRRNnN6Nl9VMFFBd1U1NmV1Y0xsOE0zeUNOWXZITlY0RU9CWTlLeVhMX3VyVXV4bC15RjQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T19:33:17.167Z"
     }
    ]
   },
