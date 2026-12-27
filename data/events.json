@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-27T10:02:24.978Z",
+ "opdateret": "2026-12-27T10:04:35.816Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261227-russian-drone-crashes-in-poland-days-after-finland",
