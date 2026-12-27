@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-27T03:47:15.007Z",
+ "opdateret": "2026-12-27T04:02:57.180Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,8 +12,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261227-why-the-suwałki-gap-matters-to-nato",
+   "ts": "2026-12-27T03:50:02.000Z",
+   "titel": "Why the Suwałki Gap Matters to NATO",
+   "resume": "",
+   "kilde": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vZXVhMDNfcExHTW1kUUFXYzZjRDFzd1M0Sko2emJVa2dXd1lOZ2NzNE1hZ0s0WkFIbXdZM0drZFZtNURjMl95azc1cWV6QjBFbVhRYXp6aDhiRHNCc0NpQmhQM01hVTh3aEpTeFJiUk5lLXE1VG15TDNaOEUtRmM?oc=5",
+   "zone": "suwalki",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T04:02:57.147Z",
+   "ogsaa": []
+  },
   {
    "id": "20261227-bz-сообщил-о-проблемах-бизнеса-нарвы-после-закрыти",
    "ts": "2026-12-27T02:00:00Z",
