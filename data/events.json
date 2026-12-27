@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-27T12:17:21.930Z",
+ "opdateret": "2026-12-27T12:32:31.909Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -34,7 +33,7 @@
   {
    "id": "20261227-bz-отели-и-рестораны-нарвы-начали-увольнять-сотруд",
    "ts": "2026-12-27T07:00:00Z",
-   "titel": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
+   "titel": "BZ: Hoteller og restauranter i Narva er begyndt at afskedige medarbejdere på grund af grænselukningen",
    "resume": "",
    "kilde": "rg.ru",
    "url": "https://rg.ru/2026/12/27/bz-oteli-i-restorany-narvy-nachali-uvolniat-sotrudnikov-iz-za-zakrytiia-granicy.html",
@@ -44,12 +43,14 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-27T08:17:47.096Z",
+   "orig": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
+   "oversat": true,
    "ogsaa": []
   },
   {
    "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
    "ts": "2026-12-27T05:30:00Z",
-   "titel": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
+   "titel": "Politologen Isjtjenko: Kaliningrad trues af blokade, også uden at den bliver erklæret",
    "resume": "",
    "kilde": "u-f.ru",
    "url": "https://u-f.ru/news/politics/u9/2026/12/27/432157",
@@ -62,6 +63,8 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-27T06:46:41.656Z",
+   "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -98,24 +101,9 @@
    "ogsaa": []
   },
   {
-   "id": "20261227-berliner-zeitung-закрытие-границы-с-россией-ударил",
-   "ts": "2026-12-27T02:45:00Z",
-   "titel": "Berliner Zeitung : закрытие границы с Россией ударило по экономике Нарвы",
-   "resume": "",
-   "kilde": "tvzvezda.ru",
-   "url": "https://tvzvezda.ru/news/20261227030-4vX1Z.html",
-   "zone": "narva",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-27T04:17:33.885Z",
-   "ogsaa": []
-  },
-  {
    "id": "20261227-bz-сообщил-о-проблемах-бизнеса-нарвы-после-закрыти",
    "ts": "2026-12-27T02:00:00Z",
-   "titel": "BZ сообщил о проблемах бизнеса Нарвы после закрытия границы с Россией",
+   "titel": "BZ har berettet om Narvas erhvervsproblemer efter lukningen af grænsen til Rusland",
    "resume": "",
    "kilde": "rbc.ru",
    "url": "https://www.rbc.ru/rbcfreenews/6b30590b931ed39271612c16",
@@ -125,7 +113,26 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-27T02:49:29.426Z",
-   "ogsaa": []
+   "orig": "BZ сообщил о проблемах бизнеса Нарвы после закрытия границы с Россией",
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20261227-berliner-zeitung-закрытие-границы-с-россией-ударил",
+     "ts": "2026-12-27T02:45:00Z",
+     "titel": "Berliner Zeitung: Lukningen af grænsen til Rusland har ramt økonomien i Narva",
+     "resume": "",
+     "kilde": "tvzvezda.ru",
+     "url": "https://tvzvezda.ru/news/20261227030-4vX1Z.html",
+     "zone": "narva",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-27T04:17:33.885Z",
+     "orig": "Berliner Zeitung : закрытие границы с Россией ударило по экономике Нарвы",
+     "oversat": true
+    }
+   ]
   },
   {
    "id": "20261227-the-baltic-sea-a-border-under-pressure",
@@ -185,25 +192,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T09:17:11.934Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261226-hizbollahs-militære-stabschef-meldes-dræbt",
-   "ts": "2026-12-26T21:08:47.000Z",
-   "titel": "Hizbollahs militære stabschef meldes dræbt",
-   "resume": "Israel har angrebet tættere på hovedstaden Beirut, end landet tidligere har gjort under våbenhvile.",
-   "kilde": "DR Udland",
-   "url": "https://www.dr.dk/nyheder/udland/hizbollahs-militaere-stabschef-meldes-draebt",
-   "zone": "",
-   "scen": [
-    "C",
-    "D",
-    "F"
-   ],
-   "ind": "i3",
-   "sikkerhed": "ubekræftet",
-   "via": "DR Udland",
-   "tilfoejet": "2026-12-26T21:16:54.514Z",
    "ogsaa": []
   },
   {
@@ -616,7 +604,7 @@
   {
    "id": "20261226-александр-кирш-почти-вся-европа-включая-лондон-и-п",
    "ts": "2026-12-26T06:30:00Z",
-   "titel": "Александр Кирш : Почти вся Европа , включая Лондон и Париж , – под угрозой атаки из Калининграда Блоги",
+   "titel": "Alexander Kirsch: Næsten hele Europa, herunder London og Paris, er truet af et angreb fra Kaliningrad Blogs",
    "resume": "",
    "kilde": "obozrevatel.com",
    "url": "https://www.obozrevatel.com/section-politics-news/news-mayzhe-vsya-yevropa-vklyuchayuchy-london-i-paryzh-pid-zahrozoyu-ataky-z-kalininhrada-26-12-2026.html",
@@ -626,6 +614,8 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-26T07:16:27.342Z",
+   "orig": "Александр Кирш : Почти вся Европа , включая Лондон и Париж , – под угрозой атаки из Калининграда Блоги",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -844,6 +834,7 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-25T14:16:29.972Z",
+   "orig": "Мэр Нарвы призвал открыть пункты пропуска на границе с Россией",
    "ogsaa": []
   },
   {
@@ -859,6 +850,7 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-25T10:47:31.995Z",
+   "orig": "Мэр Нарвы назвал открытие границы с Россией приоритетом на 2027 год :: Новости дня / ВЗГЛЯД",
    "ogsaa": []
   },
   {
@@ -1042,6 +1034,7 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-24T20:17:39.921Z",
+   "orig": "Захарова : РФ ответит в случае посягательства Литвой на калининградский транзит",
    "ogsaa": []
   },
   {
@@ -1258,25 +1251,6 @@
    "ogsaa": []
   },
   {
-   "id": "20261223-usa-og-kina-forlænger-handelsvåbenhvile",
-   "ts": "2026-12-23T23:45:30.000Z",
-   "titel": "USA og Kina forlænger handelsvåbenhvile",
-   "resume": "Handelsvåbenhvilen mellem USA og Kina er forlænget med seks måneder.",
-   "kilde": "DR Udland",
-   "url": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
-   "zone": "",
-   "scen": [
-    "C",
-    "D",
-    "F"
-   ],
-   "ind": "i3",
-   "sikkerhed": "ubekræftet",
-   "via": "DR Udland",
-   "tilfoejet": "2026-12-24T04:02:48.705Z",
-   "ogsaa": []
-  },
-  {
    "id": "20261223-iaea-head-satisfied-with-diesel-supplies-at-ukrain",
    "ts": "2026-12-23T23:38:00.000Z",
    "titel": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
@@ -1323,22 +1297,6 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-25T06:32:35.121Z"
-    },
-    {
-     "id": "20261225-occupied-zaporizhzhia-nuclear-plant-has-20-days-of",
-     "ts": "2026-12-25T07:06:36.000Z",
-     "titel": "Occupied Zaporizhzhia Nuclear Plant Has 20 Days of Diesel Left, IAEA Warns Winter Needs May Spike",
-     "resume": "",
-     "kilde": "Kyiv Post",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTQU5veTVFSXpuVGktcnE0VTVpRzFUQXlxT1pORHFjOUs1MjBISERSMG56VlFtVW10ZWw2dV8tWE8wbXU2S2ZISm1ZSQ?oc=5",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-25T07:16:43.715Z"
     },
     {
      "id": "20261225-russia-issues-horror-nuclear-ww3-threat-to-nato-st",
@@ -1988,6 +1946,7 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-22T10:17:05.771Z",
+   "orig": "Польша возводит линию укреплений у границы с Калининградской областью . Новости . Первый канал",
    "ogsaa": []
   },
   {
@@ -2003,6 +1962,7 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-22T04:46:47.900Z",
+   "orig": "Кордон Польщі з Росією - як Варшава посилює оборону біля Калінінграда",
    "ogsaa": []
   },
   {
@@ -2221,6 +2181,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-21T18:46:54.399Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261221-russia-iaea-start-interagency-nuclear-talks-in-kal",
+   "ts": "2026-12-21T17:29:54.000Z",
+   "titel": "Russia, IAEA Start Interagency Nuclear Talks in Kaliningrad",
+   "resume": "",
+   "kilde": "Military.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcFdPeldUSmJSM0tjd04yTkFocDJPQUJPVjBKanpQNmZCZ20zSUNHNWFsQ3hnYnJxM2RLamhpMU55ZFBuT1Jkc2NVN0hkdVlBalVkNTAyUUtEajFzaVlHSkhCbkRCanVmc1hjellMeWNWSndIS0xQV2JQTDR0WG9ySzgydFZDUGl0Wk5TZTJyR1IzQ0U?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-21T17:48:09.078Z",
    "ogsaa": []
   },
   {
@@ -2492,56 +2469,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-21T12:47:20.934Z",
    "ogsaa": []
-  },
-  {
-   "id": "20261221-rosatom-and-iaea-reach-consensus-on-safety-of-zapo",
-   "ts": "2026-12-21T12:01:00.000Z",
-   "titel": "Rosatom and IAEA reach consensus on safety of Zaporizhzhia Nuclear Power Plant",
-   "resume": "",
-   "kilde": "Apa.az",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnQ4ZTFZZGdRS3QwNnptRnZvRUxtamxGd3lnRG1VRU84bkM4TEVMMG1HblFVMTh4OHNETk1nbkdTVFh5QlFUd1Jndlk5LWswZEYxVlBBdW0yel9RaUNDbVUxMEhiRUNVNUpfZmJTVi0wTGV6b0RtM19RSnE2OTdPV0dDTkR0T3RWcFY3LTZSNUxCUG11bGE5dm1LblB3eE1SQWhMa2RsalQyUHVjaVZIRGtDaWc0UUZ3?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-21T12:17:24.022Z",
-   "ogsaa": [
-    {
-     "id": "20261221-russia-iaea-start-interagency-nuclear-talks-in-kal",
-     "ts": "2026-12-21T17:29:54.000Z",
-     "titel": "Russia, IAEA Start Interagency Nuclear Talks in Kaliningrad",
-     "resume": "",
-     "kilde": "Military.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcFdPeldUSmJSM0tjd04yTkFocDJPQUJPVjBKanpQNmZCZ20zSUNHNWFsQ3hnYnJxM2RLamhpMU55ZFBuT1Jkc2NVN0hkdVlBalVkNTAyUUtEajFzaVlHSkhCbkRCanVmc1hjellMeWNWSndIS0xQV2JQTDR0WG9ySzgydFZDUGl0Wk5TZTJyR1IzQ0U?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-21T17:48:09.078Z"
-    },
-    {
-     "id": "20261221-rosatom-head-accuses-kiev-of-nuclear-terrorism-ove",
-     "ts": "2026-12-21T21:12:42.000Z",
-     "titel": "Rosatom head accuses Kiev of ‘nuclear terrorism’ over attacks on Europe’s biggest nuclear power plant",
-     "resume": "",
-     "kilde": "RT International",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nemo5T2FFd2xDT2Z4ZkJIWGJ5Ukw1VG9HQ3B1bEFxTUJkS2ZEYWRPWVMyQi1yWHFmR0ZNR1cxVGhEbi1tQkxFMktFd2w3RWNSWUJ1cWRMTUpuTGJOV0Raa3kzMl80a2RCb3h3WXZJTFR2NU40YjlCZXFKQWXSAYIBQVVfeXFMTUpJaWstVGZKMXExMDNZRGRrWU52dVFWM05CS3B3WmVzN0prcExacTdDREpGUGJRM3VQR1c3RGhZeVFJUGcwN2xrbzNLZWg3YzY0ZjBVRjE0Uk5Uekoxb05SR1Y5eG1EZEsyWUFac1JHMFlMUnFneGpwUk05RTBVcUZUZw?oc=5",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-22T12:47:32.559Z"
-    }
-   ]
   },
   {
    "id": "20261221-military-shoots-down-onshore-wind-on-baltic-seas-l",
