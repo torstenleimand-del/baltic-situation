@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T09:32:18.537Z",
+ "opdateret": "2026-12-27T09:47:20.728Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261227-russian-drone-crashes-in-poland-days-after-finland",
+   "ts": "2026-12-27T09:30:05.000Z",
+   "titel": "Russian drone crashes in Poland days after Finland missile shootdown: Putin protecting Kaliningrad?",
+   "resume": "",
+   "kilde": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMWVjODdGejdhbTNzUld2RV9hWDNkVzhKWndhRmpGZ0NpdUhxNFZiY2k2YW4xV09nR1l6MlgzSTFUQUJoblpRMDNXYmUxQVVFbUtJRUk1YXlVbjRNMmRMZWRzNF95S1pXTlhxS3p0cy12UTVQQzY3VDBwRUQ1NVBWY1BnSUNET0dNeHNWQ3FUMmNRUFJnbVZicnJoYnY0ZDQ4STNKYzFzWmUwa1JaeElNY1VEVDgwb2pqMW4wb0V5WV9tUW1FV1NZdnd4eHpFb080SmQ0eHdIbGFubUhxYlV1NlRZRl9oWlNzTkpVNA?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T09:47:20.700Z",
+   "ogsaa": []
+  },
   {
    "id": "20261227-bz-отели-и-рестораны-нарвы-начали-увольнять-сотруд",
    "ts": "2026-12-27T07:00:00Z",
