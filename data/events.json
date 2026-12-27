@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T00:17:21.152Z",
+ "opdateret": "2026-12-27T00:33:51.471Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,7 +12,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261226-hizbollahs-militære-stabschef-meldes-dræbt",
@@ -199,6 +199,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T14:02:40.002Z"
+    },
+    {
+     "id": "20261226-polish-fighter-jets-intercept-russian-spy-plane-ov",
+     "ts": "2026-12-26T14:30:00.000Z",
+     "titel": "Polish fighter jets intercept Russian spy plane over Baltic Sea: defence minister",
+     "resume": "",
+     "kilde": "Polskie Radio",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQWpPa3ZqQWxuUGZzdE5OdWJrMndSXzgwOE8wSEJDTC0tSkJrNWJZM1pNYUg1anAyclpyeF8zVEE0b3JScUh2WE5XR3k4MUFpbFRZWl81M21YakJrTTRjZngyRUhDS05rWUhsdzQyVy1OZ1NwdDhsbVBkcWJITnMxblhDQW1UZkRBYjB4UFRlUUd1bk1XN19pczNENE5BUjF6dEFuNFZvU1JHQ3Nja25KT2RJWEtJMU9vNmdsRDVoMGduaGZBYlJSa0Vpcm9DdE5FU2tacQ?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T00:33:51.445Z"
     },
     {
      "id": "20261226-poland-says-its-jets-intercepted-russian-il20-spy-",
