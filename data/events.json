@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T11:02:33.418Z",
+ "opdateret": "2026-12-27T11:16:47.714Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-russian-drone-crashes-in-poland-days-after-finland",
@@ -581,6 +582,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T10:02:24.944Z"
+    },
+    {
+     "id": "20261227-poland-intercepts-russian-spy-plane-over-baltic-se",
+     "ts": "2026-12-27T10:22:37.000Z",
+     "titel": "Poland intercepts Russian spy plane over Baltic Sea, Defense Minister: They are provoking our airspace again",
+     "resume": "",
+     "kilde": "Balkanweb.com",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRDh6bThBcVBjTG1VeVdVX09oczNiOTN3SFlJcVFoUHpWb2RFbm01NG85R1VvVGd3WHp2c0ZGd1NobUw4Zm9NZGd5YWQ0QXUzeE9fSHFUZjFzVkcxQ1VvRG9NN3ljSW95c01lSG4yQmlkS3ZHZE1RdzNTRzhrVnk0aHZjU3JhalZJLXhxcWc5cE1FOTdDRlJpZUNNdnRKbkRiZVBkaDJJdlZFLUZxWVhPWWdzazh3NnI3aTl1QVFfX1VrZXNweGI0VTh4M00tdllIMmNkNGg3OTRpZw?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T11:16:47.683Z"
     },
     {
      "id": "20261227-polish-jets-intercept-russian-il20-over-baltic-sea",
