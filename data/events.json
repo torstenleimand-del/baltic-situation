@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T13:32:26.338Z",
+ "opdateret": "2026-12-27T13:46:29.546Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,25 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261227-самолёт-разведчик-нато-вновь-заметили-у-калинингра",
+   "ts": "2026-12-27T13:15:00Z",
+   "titel": "Et NATO-rekognosceringsfly er igen blevet set over Kaliningrad-regionen",
+   "resume": "",
+   "kilde": "life.ru",
+   "url": "https://life.ru/p/amerikanskiy-samolet-razvedchik-bombardier-artemis-ii-vnov-poyavilsya-u-granits",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T13:46:26.709Z",
+   "orig": "Самолёт - разведчик НАТО вновь заметили у Калининградской области",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20261227-militær-tænketank-usandsynligt-at-russisk-missil-v",
    "ts": "2026-12-27T12:00:00.000Z",
@@ -90,6 +108,26 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T08:17:47.096Z",
    "orig": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
+   "ts": "2026-12-27T05:30:00Z",
+   "titel": "Politologen Isjtjenko: Kaliningrad trues af blokade, også uden at den bliver erklæret",
+   "resume": "",
+   "kilde": "u-f.ru",
+   "url": "https://u-f.ru/news/politics/u9/2026/12/27/432157",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T13:46:26.709Z",
+   "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
    "oversat": true,
    "ogsaa": []
   },
@@ -2937,6 +2975,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-poland-intercepted-a-russian-aircraft-over-the-bal",
+     "ts": "2026-12-27T06:10:49.000Z",
+     "titel": "Poland intercepted a Russian aircraft over the Baltic, and a drone crashed on its territory",
+     "resume": "",
+     "kilde": "Наша Ніва",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WUXRjZmtPLUUwWHlLMWttd3gtTDByWk5jMk5hSkc4Qk5mME1vWWc4a0hjOC1TV3RqalBTTUtqMmJ6X21BeFHSAUtBVV95cUxOSldJdThPTUV4YU10aHB4cVd4RzQ4LU9BOUdNaUdkMTlFcE9IZkNQRG4zckt0QUdmN29hLVlad3lHNVZTSHBqWmxyU1U?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T13:46:26.705Z"
     },
     {
      "id": "20261227-poland-says-drone-likely-russian-breached-its-airs",
