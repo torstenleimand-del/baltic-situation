@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T03:17:16.526Z",
+ "opdateret": "2026-12-27T03:32:12.299Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -10,9 +10,10 @@
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
+  "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-bz-сообщил-о-проблемах-бизнеса-нарвы-после-закрыти",
@@ -42,6 +43,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T02:17:19.065Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-nato-forces-preparing-for-possible-conflict-around",
+   "ts": "2026-12-27T00:03:02.000Z",
+   "titel": "NATO Forces Preparing for Possible Conflict Around Kaliningrad, British Analyst Says",
+   "resume": "",
+   "kilde": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdWp4NldDSjBGS3FyRWZRamVySEJlT0VTMmdONFJQcW10LXRNZG1zRDVLeXUxOHBTQlVSRmltcEc3SEFPQmtJY1B1LXhLc0NfWkJMVFJtRV9vOW1RU1E4ZTBMSjNjYmlRT0J6THpnMnJwS1ZpOW1mVDFoZk5qamw1RDdiV0ZHMG9Galc0SWRXbDFNdjE3QkExdC1NcGhGUmk4R2pLcEx2UGQzZV9WTFVuX3JkU1c4V081bnBJSDZFSXpwdw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T03:32:12.264Z",
    "ogsaa": []
   },
   {
