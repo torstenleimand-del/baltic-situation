@@ -1,10 +1,12 @@
 {
- "opdateret": "2026-12-27T04:02:57.180Z",
+ "opdateret": "2026-12-27T04:17:33.919Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261227-why-the-suwałki-gap-matters-to-nato",
@@ -27,6 +29,39 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T04:02:57.147Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-kaliningrad-russia-plan-for-military-buildup-needs",
+   "ts": "2026-12-27T03:30:00Z",
+   "titel": "Kaliningrad : Russia plan for military buildup needs to be taken with a pinch of salt",
+   "resume": "",
+   "kilde": "cyprus-mail.com",
+   "url": "https://cyprus-mail.com/2026/12/27/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T04:17:33.885Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-berliner-zeitung-закрытие-границы-с-россией-ударил",
+   "ts": "2026-12-27T02:45:00Z",
+   "titel": "Berliner Zeitung : закрытие границы с Россией ударило по экономике Нарвы",
+   "resume": "",
+   "kilde": "tvzvezda.ru",
+   "url": "https://tvzvezda.ru/news/20261227030-4vX1Z.html",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T04:17:33.885Z",
    "ogsaa": []
   },
   {
