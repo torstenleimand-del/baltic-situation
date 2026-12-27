@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T15:32:30.630Z",
+ "opdateret": "2026-12-27T15:47:48.544Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,44 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "7 nye hændelser",
  "events": [
+  {
+   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
+   "ts": "2026-12-27T14:45:00Z",
+   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo have ødelagt alt\"",
+   "resume": "",
+   "kilde": "lrt.lt",
+   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T15:47:44.316Z",
+   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
+   "ts": "2026-12-27T14:30:00Z",
+   "titel": "Polen har skærpet kontrollen ved grænsen til Kaliningrad-regionen",
+   "resume": "",
+   "kilde": "news.mail.ru",
+   "url": "https://news.mail.ru/politics/73631372/",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T15:47:44.316Z",
+   "orig": "Польша усилила контроль на границе с Калининградской областью",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20261227-us-artemis-ii-tracks-kaliningrad-as-50-russian-car",
    "ts": "2026-12-27T13:59:29.000Z",
@@ -125,6 +162,26 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T08:17:47.096Z",
    "orig": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
+   "ts": "2026-12-27T05:30:00Z",
+   "titel": "Statistikeren Isjtjenko: Kaliningrad trues af blokade, også uden at den bliver erklæret",
+   "resume": "",
+   "kilde": "u-f.ru",
+   "url": "https://u-f.ru/news/politics/u9/2026/12/27/432157",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T15:47:44.317Z",
+   "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
    "oversat": true,
    "ogsaa": []
   },
@@ -2846,6 +2903,20 @@
      "tilfoejet": "2026-12-27T12:36:13.366Z"
     },
     {
+     "id": "20261227-suspected-russian-drone-crashes-in-poland-after-en",
+     "ts": "2026-12-27T00:43:21.000Z",
+     "titel": "Suspected Russian Drone Crashes in Poland After Entering Airspace; Polish Military Suspects Ukrainian Electronic Warfare Interference",
+     "resume": "",
+     "kilde": "VOCO News",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZR3JfLUtxUmg5MWVIWFZyam8wb19MT3cxRXNwUlI4eDg3MThkSHNiXzI1UVJQamIxUUJNSXMweWc2T2RtR296eFFCWlNxU3BPOFZiQUswLW5PSE5yaTc0ZjVqZmU3Y0NSbzBnSzhqU0RvUjBrdTJBeno2WQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T15:47:44.315Z"
+    },
+    {
      "id": "20261227-finland-contacted-russia-after-the-fall-of-an-unkn",
      "ts": "2026-12-27T01:43:41.000Z",
      "titel": "Finland contacted Russia after the fall of an unknown object · EIA",
@@ -3425,6 +3496,20 @@
      "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
+     "id": "20261227-russian-drone-violates-polish-airspace-near-ukrain",
+     "ts": "2026-12-27T11:33:14.000Z",
+     "titel": "Russian Drone Violates Polish Airspace Near Ukraine Border",
+     "resume": "",
+     "kilde": "Times of Islamabad",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdG9VSkxYVUxVdVpQWk96Wm5lNEdGSFE4WnRmUzdlZEMxTm1Fd0xESzY3eGpUSUhkVElLLTFLMmNxQlI4YmFTNTVSVUpmUzJPUncxaEhXVGh4NjlIYUhMakotTTdiSEt4aFA5dHZNN0ZrcTVySlk0bHlUN2FtM0YtZ0N5UlZWR1Y5SjZxRC1JZEF3bFlWTURiQl9xX1VZZ0ox?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T15:47:44.315Z"
+    },
+    {
      "id": "20261227-russian-drone-crashes-in-poland-hours-after-aircra",
      "ts": "2026-12-27T11:40:00.000Z",
      "titel": "Russian drone crashes in Poland hours after aircraft intercepted",
@@ -3498,6 +3583,20 @@
      "tilfoejet": "2026-12-27T14:03:28.188Z"
     },
     {
+     "id": "20261227-finlands-stubb-defends-putin-call-war-wont-end-wit",
+     "ts": "2026-12-27T12:11:42.000Z",
+     "titel": "Finland's Stubb Defends Putin Call: War Won't End Without Direct Talks",
+     "resume": "",
+     "kilde": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSXB1QTJxSy1fU1pENWRpRU40VWs2dWZfY0NfZmJhcGpsb2M0MVZFeDJjeVlhWjR5bzBCeE9SMVpGdlFlejBaOS1PVkdaR3NiWVRXc1hMSEpKbnpYU2VzNl9Pc19VMUI2OWZwSWUydTJuSEtFRGJ5Ykpfc0YzbDg2Q3pmOVM3X0NveS10RkRNWlYybDY3WEJkS25GV1VwaUhMMjg2RTBQY243U00?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T15:47:44.314Z"
+    },
+    {
      "id": "20261227-finnish-authorities-are-analyzing-the-electronic-c",
      "ts": "2026-12-27T15:25:26.000Z",
      "titel": "Finnish authorities are analyzing the electronic components of a Russian missile that was downed after violating Finnish airspace.",
@@ -3510,6 +3609,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T15:32:30.577Z"
+    },
+    {
+     "id": "20261227-russian-missile-shot-down-over-finland-then-transp",
+     "ts": "2026-12-27T15:43:14.000Z",
+     "titel": "Russian Missile Shot Down Over Finland, Then Transport Plane Violates Airspace",
+     "resume": "",
+     "kilde": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzdROUZ5YmNBRzNsMWJ3bTRnUUxhZ0NETDJHRmZ5RHl3TTVSV01SUk8wZ0RiZWEtTmxDNXA1b1ppdGFBS21VdHdGMDd5TGRLNTNqVlZFdVFZOU5tejVGVTBZNWhiRFRKWGxGUGt4bEtZS01iSl9EU0VoR0JFd19sMGowMG0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T15:47:44.312Z"
     }
    ]
   },
