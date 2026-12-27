@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T16:32:43.844Z",
+ "opdateret": "2026-12-27T16:47:36.673Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
@@ -877,6 +877,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T01:02:19.687Z"
+    },
+    {
+     "id": "20261227-poland-reports-suspected-russian-drone-incursion-a",
+     "ts": "2026-12-27T00:16:21.000Z",
+     "titel": "Poland reports suspected Russian drone incursion after Baltic interception",
+     "resume": "",
+     "kilde": "www.dukagjini.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWM4MVVJLUVwSFBQQ2R3S0doR1VIRTN3NC1TWUI1b05NRHhleWZ3RXVXcjhPWkNnQ2xwTjNIbGJ0eWVZdUQ0MGxlUjdFRlllR0RrVDNmeEZEd21jS1FQX2p4V21BbVBTelp4MGo3ZklGdGZGNzZPNmlnSEg2dXl1OXNLcDdrcWxMUmgtb0hSTXFKNXBOOXF3Y0tNT01UbUk5VENzbWl1SEN4UQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T16:47:36.595Z"
     },
     {
      "id": "20261227-poland-scrambles-fighter-jets-as-russian-spy-plane",
@@ -2369,6 +2383,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261226-finland-probes-russian-an124-airspace-breach-near-",
+     "ts": "2026-12-26T18:50:19.000Z",
+     "titel": "Finland Probes Russian An-124 Airspace Breach Near Porvoo",
+     "resume": "",
+     "kilde": "TechnoSports Media Group",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVdHczh0dERpNlpmM1VUM09GU3o1eUxJYnNPVTcxRkQ1ZzRUMUFpOEZpZGJwYWEwWXd5UGRHRXg0MWl4VUk4WmRNWEo0QkN3SGRmbnc0ZjQ1dmZMRGMySzdKUHdnazdhcW9raDF3Y09idTBYVXZKbWxoTnRqa2xfY0tOXzlkcmdVVzgyMTI2UzFVTGtB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T16:47:36.593Z"
     },
     {
      "id": "20261226-finland-probes-suspected-russian-military-plane-in",
