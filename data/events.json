@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-27T09:47:20.728Z",
+ "opdateret": "2026-12-27T10:02:24.978Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -567,6 +566,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T08:47:45.867Z"
+    },
+    {
+     "id": "20261227-polish-jets-intercept-russian-spy-plane-over-balti",
+     "ts": "2026-12-27T09:46:13.000Z",
+     "titel": "Polish Jets Intercept Russian Spy Plane Over Baltic Sea",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uVXpaNE1lMW1tT3BvdURWaGJpc0RadHNsLTJzODVrcXlDNTBZSUFtQkUxazE1S2E0d29ibGpER0FobzV2Y09ZYVowbnRUMW1mT01xbGNyZFFsSk8wM0dRRFFwcHAwa1JSTk5mUQ?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T10:02:24.944Z"
     }
    ]
   },
