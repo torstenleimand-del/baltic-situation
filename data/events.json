@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T00:47:56.009Z",
+ "opdateret": "2026-12-27T01:02:19.709Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -12,7 +12,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261226-hizbollahs-militære-stabschef-meldes-dræbt",
@@ -367,6 +367,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T20:02:35.767Z"
+    },
+    {
+     "id": "20261226-polish-fighter-jets-intercept-russian-reconnaissan",
+     "ts": "2026-12-26T23:52:45.000Z",
+     "titel": "Polish fighter jets intercept Russian reconnaissance aircraft over the Baltic Sea.",
+     "resume": "",
+     "kilde": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYXpIQlRPeXktWExKQ1ZNUjMxVC15YjZIVHAtRnRNTlJ4NkJhSmgwSW5jQW53b1hYUUVWSUpMRGpIMDYwb1pDamk1dWFiR25aeXF1XzFJR3cxLUM3NjZHMS1CaXRBdUVFUUtxcl9TQURFZTh2bW1iZWJXTlliUXY5RFR0a29TQXVNTUs1bVdzZw?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T01:02:19.687Z"
     }
    ]
   },
