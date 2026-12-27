@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T12:50:42.667Z",
+ "opdateret": "2026-12-27T12:57:44.805Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +15,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261227-militær-tænketank-usandsynligt-at-russisk-missil-v",
@@ -108,7 +109,7 @@
    "ind": "i6",
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
-   "tilfoejet": "2026-12-27T12:46:56.829Z",
+   "tilfoejet": "2026-12-27T12:57:43.103Z",
    "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
    "oversat": true,
    "ogsaa": []
@@ -2899,6 +2900,20 @@
      "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
+     "id": "20261227-stubb-calls-russia-the-main-threat-to-finland-but-",
+     "ts": "2026-12-27T05:51:12.000Z",
+     "titel": "Stubb calls Russia the main threat to Finland, but says the war cannot be stopped without talks with Putin",
+     "resume": "",
+     "kilde": "Наша Ніва",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xeG5VaV9SaDRnRVFuYWhUaWN1dVY2RTRzejY0bHdLSm1rT0lkZXJsd1Z3LW95bzBnQmlZZkxLQ2EwQll6NVHSAUtBVV95cUxOQ291UDd1R1BWbTVXREtzZ0NQRHdaRjRxUXdFWEg4MkllRWNxTXV4eHQxR2hNeEJ5Z1BzclpDSk1ZelVocUZwU2hEd0E?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:57:43.101Z"
+    },
+    {
      "id": "20261227-poland-says-russian-drone-violated-its-airspace-be",
      "ts": "2026-12-27T05:56:15.000Z",
      "titel": "Poland Says Russian Drone Violated Its Airspace Before Crashing Near Hrubieszow",
@@ -3207,6 +3222,20 @@
      "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
+     "id": "20261227-the-first-few-miles-of-finland-can-finland-defend-",
+     "ts": "2026-12-27T10:43:00.000Z",
+     "titel": "The first few miles of Finland: Can Finland defend her frontier with Russia?",
+     "resume": "",
+     "kilde": "www.lvivherald.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzNIMzJHWVJVMHhHWld6VmJoTGNBVGhleW9MaDFQNFhCU3VIbzRyMmMtTDUwaGVFM0NXM3ZFM0lXR0lPQklsRUJVVjBzaVJIV1MwZmVLMVNtSGFJWlVMMFpNbjhaSWNRM2o2TGpORmR1QzZreEpXNEdtb3hwWl9xdGJnUjgwd050cGI3cWpzb2dlM1hUWUhfdUlvMVQ3SmQ2a0J5Tjl2aXVVdw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:57:43.101Z"
+    },
+    {
      "id": "20261227-poland-prime-minister-says-drone-probably-russian-",
      "ts": "2026-12-27T11:00:25.000Z",
      "titel": "Poland Prime Minister Says “Drone, Probably Russian, Violated Polish Airspace”",
@@ -3504,6 +3533,25 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-25T02:02:43.542Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261224-4-skibe-fra-skyggeflåden-eller-sanktionslisterne-p",
+   "ts": "2026-12-24T22:59:00Z",
+   "titel": "4 skibe fra skyggeflåden eller sanktionslisterne passerede Bornholm 24. december",
+   "resume": "SKIRON (Ækvatorialguinea, 31 km fra øen, mod GULF OF FINLAND FODS); EVKLAZ (Rusland, 38 km fra øen, mod EG PSD); YVIKA (Sierra Leone, 38 km fra øen, mod EG PSD); MIKHAIL BRITNEV (Rusland, 39 km fra øen, mod LYTOB). I alt 14 skibe fra listerne i danske farvande. Fra Søfartsstyrelsens AIS-data, ca. 3 døgn forsinket.",
+   "kilde": "Søfartsstyrelsen AIS (måling)",
+   "url": "https://www.opensanctions.org/#dma-bornholm-2026-12-24",
+   "zone": "bornholm",
+   "scen": [
+    "A",
+    "E"
+   ],
+   "ind": "i9",
+   "sikkerhed": "ubekræftet",
+   "via": "AIS",
+   "tilfoejet": "2026-12-27T12:57:43.105Z",
+   "type": "data",
    "ogsaa": []
   },
   {
