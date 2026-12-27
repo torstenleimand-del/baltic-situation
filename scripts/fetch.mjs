@@ -167,7 +167,7 @@ async function main() {
   if (dropped) log('Fjernet ved genkontrol', dropped);
   let added = 0;
   for (const raw of fetched) {
-    const t = Date.parse(raw.ts); if (!(t > now - 864e5 * 2) || t > now + 36e5) continue; // kun friske
+    const t = Date.parse(raw.ts); if (!(t > now - 864e5 * (raw.type === 'data' ? 7 : 2)) || t > now + 36e5) continue; // kun friske (målinger må være op til en uge gamle, fx Søfartsstyrelsens forsinkede AIS)
     const e = raw.type === 'data' ? raw : classify(raw); if (!e) continue; // målte data er allerede sorteret
     const k = norm(e.titel); if (seen.has(k)) continue;
     if ([...seen.values()].some(x => x.url && x.url === e.url)) continue;

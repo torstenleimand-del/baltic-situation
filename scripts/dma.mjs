@@ -75,7 +75,7 @@ export async function dma(prev, list, flagOf, ISO) {
 // og et særskilt indlæg for hvert skib, der lå stille inden for 15 km af strømkablet.
 const art = s => s.status === 'sanktioneret' ? 'sanktioneret skib' : 'mistænkt skyggeflådeskib';
 export function dmaEvents(d) {
-  if (!d?.ny) return [];
+  if (!d?.flagged) return []; // samme titel genbruges, så gentagne kørsler ikke giver dubletter
   const dag = new Date(d.dato).toLocaleDateString('da-DK', { day: 'numeric', month: 'long' });
   const near = d.flagged.filter(s => s.kmBornholm < 40);
   const url = s => `${s.os || 'https://www.opensanctions.org/'}#dma-${s.mmsi}-${d.dato}`;
