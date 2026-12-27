@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T12:36:13.420Z",
+ "opdateret": "2026-12-27T12:47:03.920Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "129 nye hændelser",
+ "note": "53 nye hændelser",
  "events": [
   {
    "id": "20261227-militær-tænketank-usandsynligt-at-russisk-missil-v",
@@ -28,6 +29,21 @@
    "sikkerhed": "ubekræftet",
    "via": "DR Udland",
    "tilfoejet": "2026-12-27T12:36:13.367Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-finland-lifts-missile-crash-site-cordon-as-investi",
+   "ts": "2026-12-27T10:36:43.000Z",
+   "titel": "Finland lifts missile crash site cordon as investigators examine recovered electronics",
+   "resume": "",
+   "kilde": "Helsinki Times",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUw5TU0wSWMzLWp3Ui1xWG5hTWtoSExaVnJLeGd6ZjBydXpXLVhkS2lta1N6b1VCSUo4a05qR3ZrTzZTdkJSa21PV0hhWDlVcVh0VVVWLURUc29QRUMzZEhIVGhRMVZ5NUhLNE85MllDbjQzVXRMSHU2ZFZfN3VEWnRya25QRDEzdlpZTnQyTC1obHpKYm1uZzh5UlkyY1JnZDdQbGxzUVdRck5jdTU3aUY5aGxtejg1eEp4M2ZrQ2twLUdyeXJyM0lrMkpRSWw1Rm9MVkhPNXdHMDdlZDF0N0RRUFVlaklaLVVFbWZn?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T12:46:56.826Z",
    "ogsaa": []
   },
   {
@@ -46,6 +62,21 @@
    "ogsaa": []
   },
   {
+   "id": "20261227-russia-is-finlands-biggest-security-threat-preside",
+   "ts": "2026-12-27T07:50:13.000Z",
+   "titel": "Russia is Finland's biggest security threat, President Stubb says - RBC-Ukraine",
+   "resume": "",
+   "kilde": "RBC-Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDc2OVVReWs2eFh3UG5zZEpNeVIzbTUwRUtvRVphcEFjMTloSExJclRKSGstdmlLZnhSeFRZR0UyVkZibUI4WURMdC1Jc2lJWWlzOExLTnNEOFB3Ty1YZ3JuRklFcXhucVZ3OEd0bGdkWjBjN29HRE1uMXc3M0ZQMHY0dGo5RW5KeEVfZVhXWjBEaXBfLWc?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T12:46:56.827Z",
+   "ogsaa": []
+  },
+  {
    "id": "20261227-bz-отели-и-рестораны-нарвы-начали-увольнять-сотруд",
    "ts": "2026-12-27T07:00:00Z",
    "titel": "BZ: Hoteller og restauranter i Narva er begyndt at afskedige medarbejdere på grund af grænselukningen",
@@ -60,6 +91,25 @@
    "tilfoejet": "2026-12-27T08:17:47.096Z",
    "orig": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
    "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
+   "ts": "2026-12-27T05:30:00Z",
+   "titel": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
+   "resume": "",
+   "kilde": "u-f.ru",
+   "url": "https://u-f.ru/news/politics/u9/2026/12/27/432157",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T12:46:56.829Z",
+   "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
    "ogsaa": []
   },
   {
@@ -93,6 +143,21 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-27T04:17:33.885Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-unless-you-engage-directly-with-putin-this-war-is-",
+   "ts": "2026-12-27T03:25:00.000Z",
+   "titel": "\"Unless you engage directly with Putin, this war is not going to end\": Finnish president explains why he called Putin in autumn",
+   "resume": "",
+   "kilde": "Українська правда",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EMkhKWVNpQ2VhdFdSN2s3a2Utd0gzQmdyU2lvR0duSXV2VHhoekhtRm1rY0NObGVxTURYOWZMNGRmak9SSnNPelBkTkhxZl9xNHhGc0w1TGdjMjBiaENoaFdDVDfSAXBBVV95cUxQd05RTTFfU3VQWmNIRHR4ai1PV0E0ZTAwQS1vX3hwNll3UmoyRW9XczNuWFRWS05McENpUm1tT0t6WGVoWDl5N3RmREhjOEFfQVNRdEt2UUVCQnBlWUxCckVIMHljYXQtYmM4WnhmZmdi?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T12:46:56.828Z",
    "ogsaa": []
   },
   {
@@ -235,6 +300,21 @@
    "ogsaa": []
   },
   {
+   "id": "20261226-the-world-in-brief-finland-accuses-russia-of-anoth",
+   "ts": "2026-12-26T18:47:06.000Z",
+   "titel": "The World in Brief: Finland accuses Russia of another incursion; snowstorms threaten holidays",
+   "resume": "",
+   "kilde": "The Economist",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZk9Tc0xZNWtEd3RaQTVMVTNUVS0zUlAzTFlJamlnT3hSNHRpZGRTQ1otWVZSYzEzWEltZER1V3hEY0lGdVpGc2JXVHMyckVEQXpHWUNIV3FOMEJzMFp2ckN1QWVGWGlFVDRYSmUtNEdDZVJjazY0blhLRzl1Z2FUTjlBeVZuMGkydzhCc2JWZVBXQ1JidnRF?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T12:46:56.827Z",
+   "ogsaa": []
+  },
+  {
    "id": "20261226-estonias-conscription-reform-to-adopt-ukraine-less",
    "ts": "2026-12-26T16:34:00.000Z",
    "titel": "Estonia's conscription reform to adopt Ukraine lessons, 12-month model",
@@ -265,7 +345,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T12:36:13.366Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261227-germany-calls-for-stronger-nato-eastern-flank-afte",
+     "ts": "2026-12-27T01:30:00.000Z",
+     "titel": "Germany calls for stronger NATO eastern flank after Russian missile incident in Finland",
+     "resume": "",
+     "kilde": "Ukrinform",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOEhZbFJqNnNKdmNFLUc4TmprUVpJb0JmZkpTMld5OVlUSGdITGd0c0ZSelV0ZHZ0RzQ4OU1VREE2QXA2bVdVVWFqbTVhMXY2V192bjN2RTNsSW1VbUlKXzd3d0JKdVF0OU1PbVY2QUJkb19ZdHlYYU5JeXV5bWZVd2MxdUJxejBvNmozWHNkS1JsSF80aHlfSXotRnJZQjI5dmRpNTZyeDZURnpwZWhWcUZhaGlHVGFPN0ozNWFIQ3o1SlpJeXpRQzhBeWQ1ZVl0Wlhz0gHYAUFVX3lxTE9COXIzWVdqVE1lUjN1ZTU4TVQxaDhMNmFUNEp5enhEbWVSRzhIcmNfNElUVndNd3FxdmJXVHd0TjRYaFhaaUsycUwyZUVWX0NzOXdsZEktVU14MklhS2RYTnBnMmplQ3NkNk5HS1ZyRWp3X1hORDFBanBQclZnZHRMOHZDWlFzXzdGVWFCbXVBU3BLZklwUm5jSVpNNjJPWDhDQXU5NHFUNnlSZmRsc1M2eGp0ZXhnOGlWMXE3bDU3VGVjaFJCV3dVY2lPRHNmM1htWTE0WnZfbg?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.826Z"
+    }
+   ]
   },
   {
    "id": "20261226-why-is-kaliningrad-russian-how-a-prussian-city-bec",
@@ -296,6 +391,44 @@
    "via": "Google News",
    "tilfoejet": "2026-12-26T13:46:52.379Z",
    "ogsaa": []
+  },
+  {
+   "id": "20261226-zelensky-warns-of-potential-massive-russian-strike",
+   "ts": "2026-12-26T13:05:14.000Z",
+   "titel": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "resume": "",
+   "kilde": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T12:46:56.828Z",
+   "ogsaa": [
+    {
+     "id": "20261227-ukrainerussia-war-latest-zelensky-warns-of-possibl",
+     "ts": "2026-12-27T05:54:00.000Z",
+     "titel": "Ukraine-Russia war latest: Zelensky warns of possible ‘massive’ Russian attacks before New Year ceasefire",
+     "resume": "",
+     "kilde": "Yahoo News UK",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13d3QzQUltUXhtcWpMUmRYRURIMWY5QVFwODhaZDdKQnpPOGV1YzNHSS05NE1NbkNhZU9PcGdaYlF2NFJKaE1yRE5EaWRSdjYzQ3Q4YXhSaEc1Q3hyMUhwZk5reDF6eHVsakIweDFlWnQ2blZESWVyZ0RZVQ?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:36:13.366Z"
+    }
+   ]
   },
   {
    "id": "20261226-russian-an124s-leave-kaliningrad-empty-tracker-say",
@@ -500,6 +633,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.359Z"
+    },
+    {
+     "id": "20261226-16-interceptions-in-one-year-russia-steps-up-its-a",
+     "ts": "2026-12-26T15:00:05.000Z",
+     "titel": "16 Interceptions in One Year: Russia Steps Up Its Aerial Spying Near Poland",
+     "resume": "",
+     "kilde": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNktCbUVJcnBXd05wTVpFdkJQYjNTMEJiVTJZN0hPT0tPV1lPYlNzMzNTRU0ycEZSU1lpVHB2YmhZR1o5bnR4MmczbFFBQjJudE5PakZqa3RweUhTZXA1dlc4dlE4NEg5bHplRjFLSkxTZmtsYVZwX01Rc3BtWmRMYWtFTHRVMTlSM1ZrLTRUS3I4d2dTcGNFQWh6ZkFQZ3N6REg0WjB0endRSGp4RTQ4MXRB?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.826Z"
     },
     {
      "id": "20261226-polish-fighter-jets-intercept-russian-il20-reconna",
@@ -712,6 +859,20 @@
      "tilfoejet": "2026-12-27T12:36:13.358Z"
     },
     {
+     "id": "20261227-russian-il-20-intercepted-over-baltic-by-polish-je",
+     "ts": "2026-12-27T07:15:00Z",
+     "titel": "Russian Il - 20 intercepted over Baltic by Polish jets from Malbork",
+     "resume": "",
+     "kilde": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/27/russian-il-20-intercepted-over-baltic-by-polish-jets-from-malbork",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-27T12:46:56.829Z"
+    },
+    {
      "id": "20261227-polish-jets-intercept-russian-il20-reconnaissance-",
      "ts": "2026-12-27T08:11:00.000Z",
      "titel": "Polish jets intercept Russian Il-20 reconnaissance plane over Baltic Sea, here's what is suspected",
@@ -841,116 +1002,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-26T02:36:43.835Z",
    "ogsaa": []
-  },
-  {
-   "id": "20261226-timmar-efter-vapenvilan-dödliga-attacker-i-ukraina",
-   "ts": "2026-12-25T23:07:13.000Z",
-   "titel": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
-   "resume": "Kort efter att julens vapenvila löpt ut ljöd explosionerna över Ukraina. Minst två personer har dödats och flera skadats. – Underrättelsetjänsten säger att Ryssland förbereder en ny stor attack, uppger president Zelenskyj på X.",
-   "kilde": "SVT Nyheter",
-   "url": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina",
-   "zone": "kaliningrad",
-   "scen": [
-    "C",
-    "D",
-    "F"
-   ],
-   "ind": "i3",
-   "sikkerhed": "ubekræftet",
-   "via": "SVT Nyheter",
-   "tilfoejet": "2026-12-26T16:02:41.464Z",
-   "ogsaa": [
-    {
-     "id": "20261225-russian-attacks-kill-2-injure-at-least-19-across-u",
-     "ts": "2026-12-25T23:07:13.000Z",
-     "titel": "Russian Attacks Kill 2, Injure At Least 19 Across Ukraine After Christmas Truce Expires",
-     "resume": "",
-     "kilde": "Radio Free Europe/Radio Liberty",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1hZYklscFZ6TVlZeVltcldHYWlHVDlvbFBzRmc3U0FJYkRQNkU4YUJJVEF0ZE5ORjRUWjJXVEhLSTZtQnZpd2gtMzVHTXh3WDdHWHZUbnZfLWdtSmcxbl8tTksxWmZPSkNORUlOMURiaW5DTlN3TDhCLWVhaXQzR01ua2EwTUVvSjlJV1lRWWJyR0lXelFSOXhB0gGcAUFVX3lxTE9DMkk4UnZvLVBZRWE2Z0ZGY3ZGdU9NaEtza3ZSRFJjX3R3MDJNZUdVMEl4UmQ2dl9xSFc5T0Y0WjYzcy15Q2hpTFNhYWdTR3ozMlltNjVzclZhR2t2S1BIdHZycHpLcmxrTDY2MzV5NlRBWGdSVVIxRC00a0tNWkRfMDRnTHhzbGw5N0V5eVhUZkNyQmhkR2xzRnA0Zg?oc=5",
-     "zone": "",
-     "scen": [
-      "C",
-      "D",
-      "F"
-     ],
-     "ind": "i3",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-27T12:36:13.363Z"
-    },
-    {
-     "id": "20261226-ukraine-says-russian-ballistic-missiles-hit-kyiv-h",
-     "ts": "2026-12-26T04:17:02.000Z",
-     "titel": "Ukraine Says Russian Ballistic Missiles Hit Kyiv Hour After Christmas Truce",
-     "resume": "",
-     "kilde": "The Defense Post",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVURtNW0zVktqYTNIQ1JtbnU0RElyQkVac2xCTktTRTg2Tm1fUGhCYnNKMzlFc2ctVDhOTWdPcXFxajJZZGpVcWF0SmlWTmdGNi1kd2xwMVcxVTFTUjVDWXdBSW14aGpzRDEwZUxpTGdYV3FHci0zYlEzMHN6Y3hETVFZaklPR01EMTJHcWVYdFoyamEyanRfRmdQSmRCX1VyNGNqME9nNHpjVV9pQUo1NFdGdjA?oc=5",
-     "zone": "",
-     "scen": [
-      "C",
-      "D",
-      "F"
-     ],
-     "ind": "i3",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-26T16:32:18.214Z"
-    },
-    {
-     "id": "20261226-ukrainians-sing-dance-on-streets-in-kyiv-to-celebr",
-     "ts": "2026-12-26T14:29:54.000Z",
-     "titel": "Ukrainians Sing, Dance on Streets in Kyiv to Celebrate Christmas amid Ceasefire with Russia",
-     "resume": "",
-     "kilde": "Military.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelgzdElaVmJhMTVWVVhGQWRHaHJ1WTJkTVpBWk9NRUN2TkVOMjFIdHU1NDlySDZLaTJCT2NDNEFmQW1kbXVaWmtYQmNBZlhJa0FLT2JPclZERzBrZEx6cnotNERNRmt0WlBCaW51VWJjV3AzcnZndGdZUmNyN2xQV3d5V3ZyLVY5VUFwWVBCUGgtSlZPOFRNVVo2M1VEcUptVFVqVGoxVnFtS2tsdi1tTzhPYnhFOE1aNWhQMG53?oc=5",
-     "zone": "",
-     "scen": [
-      "C",
-      "D",
-      "F"
-     ],
-     "ind": "i3",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-26T14:47:36.901Z"
-    },
-    {
-     "id": "20261226-moscow-rejects-longer-christmas-truce-with-ukraine",
-     "ts": "2026-12-26T16:40:00.000Z",
-     "titel": "Moscow rejects longer Christmas truce with Ukraine as Russia’s Kaliningrad locals reflect on peace",
-     "resume": "",
-     "kilde": "Modern Ghana",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54V2ZhazdseFp1WnUyUzFoR21DbHBWY3ZuenhObGNGLVFBZThlVnJTZWZCV094NGt2TTZkZGR2dG91Q2ZEMjBnVjA1Q3Q3Q2k3WlgtUkRvLVZqaHZCMUZzZ3FFMTV4QlnSAVxBVV95cUxNMmhtcGJOb2JHbVFwdGc2S1ZwdzRtVi1qYlJka3hKRVo1WFhCQVRPLTZxblpNTzBRRDdJTGlHODF1SWdlQzN1Vi1lTEtCZUFUbXE4R2dYUmdtR1NPYQ?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "C",
-      "D",
-      "F"
-     ],
-     "ind": "i3",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-26T17:03:13.125Z"
-    },
-    {
-     "id": "20261227-ukrainerussia-war-latest-zelensky-warns-of-possibl",
-     "ts": "2026-12-27T05:54:00.000Z",
-     "titel": "Ukraine-Russia war latest: Zelensky warns of possible ‘massive’ Russian attacks before New Year ceasefire",
-     "resume": "",
-     "kilde": "Yahoo News UK",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13d3QzQUltUXhtcWpMUmRYRURIMWY5QVFwODhaZDdKQnpPOGV1YzNHSS05NE1NbkNhZU9PcGdaYlF2NFJKaE1yRE5EaWRSdjYzQ3Q4YXhSaEc1Q3hyMUhwZk5reDF6eHVsakIweDFlWnQ2blZESWVyZ0RZVQ?oc=5",
-     "zone": "",
-     "scen": [
-      "C",
-      "D",
-      "F"
-     ],
-     "ind": "i3",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-27T12:36:13.366Z"
-    }
-   ]
   },
   {
    "id": "20261225-hsanalyysi-venäjä-provosoi-natoa-kiihtyvällä-tahdi",
@@ -1111,21 +1162,6 @@
    ]
   },
   {
-   "id": "20261225-poland-shows-solidarity-with-finland-after-russian",
-   "ts": "2026-12-25T14:21:45.000Z",
-   "titel": "Poland shows ‘solidarity’ with Finland after ‘Russian missile’ incident",
-   "resume": "",
-   "kilde": "TVP World",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYkNxNHBqM0VkRjBVNFNfdzU5MVRkQ3JBREtZZTI5Um52bDV1TlloNGxHaVI0Q2NpX2xBN3ZpVlowdWhVN090Y0FqaHoxems5SHVJTEJDdnFOMFI5R2I5Y1BYTWx3MkZYNEJWamFkWVNkUFRhVE1uRUZ6WGw3MmpVREN4Yy1VX2N0T2c?oc=5",
-   "zone": "finland",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-27T12:36:13.363Z",
-   "ogsaa": []
-  },
-  {
    "id": "20261225-europe-faces-13-trillion-postwar-ukraine-bill-amid",
    "ts": "2026-12-25T13:23:39.000Z",
    "titel": "Europe faces $1.3 trillion postwar Ukraine bill amid Kaliningrad warnings",
@@ -1139,36 +1175,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-25T13:32:20.067Z",
    "ogsaa": []
-  },
-  {
-   "id": "20261225-finland-downed-a-very-likely-russian-cruise-missil",
-   "ts": "2026-12-25T12:45:27.000Z",
-   "titel": "Finland downed a very likely Russian cruise missile near its own explosives depot, but so far sees no deliberate attack",
-   "resume": "",
-   "kilde": "Euromaidan Press",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNzN4bndrSTVSRGxXeWJ3NmlkMXM2Z0N5V2pUTHRZVUJ6VDMwODFFWDN5RVBMRk1ONEcxOE9aY3BOdUZPU3ZLV0tLdF9RM0JVckVaVXJMZHN1aVFwM0VZMW02ZEZJaFpaLVNmLUpKUGlQVjg5bDBMSjF1aXhkdTlRbllNSkZVcWJxa3h5ZkNIbkQxLUFaNmY4ODlTbXlJS0dpODFCQjNPS0ttM09MbFFjbXJfTFJNUDk1OG1BME1uLW5CN09iS2JVWFgyMXJZek1sQU5OdWxXbTdULWRhdk9zZllKUi1FX2M5N2h6UWpobw?oc=5",
-   "zone": "finland",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-27T12:36:13.364Z",
-   "ogsaa": [
-    {
-     "id": "20261225-finland-says-downed-object-highly-likely-russian-m",
-     "ts": "2026-12-25T12:49:39.000Z",
-     "titel": "Finland says downed object 'highly likely' Russian missile",
-     "resume": "",
-     "kilde": "France 24",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWmRvM1F6SkZFc0doZlZFR2g3VGVKcko2TkJSYTNRZHdPdVJWQllSYVpncnZ1Tl9LMHY5NGxxOGQ5OVdnSC12Tmg2cWdnY2x0cjFmb2hraWctU3J0aGpqOU1Dc1FlUFlTUzdmUDBjSEtEMW84MVp4Qk81d1h5NjJSU28xaWl3ZklQWURFT2lENDQ0ZWx6dFgtd1dteU5qY0RBcEdkRk93?oc=5",
-     "zone": "finland",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-27T12:36:13.362Z"
-    }
-   ]
   },
   {
    "id": "20261225-missilet-over-finland-var-russisk-og-på-avveie",
@@ -1203,6 +1209,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.363Z"
+    },
+    {
+     "id": "20261225-finland-downed-a-very-likely-russian-cruise-missil",
+     "ts": "2026-12-25T12:45:27.000Z",
+     "titel": "Finland downed a very likely Russian cruise missile near its own explosives depot, but so far sees no deliberate attack",
+     "resume": "",
+     "kilde": "Euromaidan Press",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNzN4bndrSTVSRGxXeWJ3NmlkMXM2Z0N5V2pUTHRZVUJ6VDMwODFFWDN5RVBMRk1ONEcxOE9aY3BOdUZPU3ZLV0tLdF9RM0JVckVaVXJMZHN1aVFwM0VZMW02ZEZJaFpaLVNmLUpKUGlQVjg5bDBMSjF1aXhkdTlRbllNSkZVcWJxa3h5ZkNIbkQxLUFaNmY4ODlTbXlJS0dpODFCQjNPS0ttM09MbFFjbXJfTFJNUDk1OG1BME1uLW5CN09iS2JVWFgyMXJZek1sQU5OdWxXbTdULWRhdk9zZllKUi1FX2M5N2h6UWpobw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:36:13.364Z"
+    },
+    {
+     "id": "20261225-finland-says-downed-object-highly-likely-russian-m",
+     "ts": "2026-12-25T12:49:39.000Z",
+     "titel": "Finland says downed object 'highly likely' Russian missile",
+     "resume": "",
+     "kilde": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWmRvM1F6SkZFc0doZlZFR2g3VGVKcko2TkJSYTNRZHdPdVJWQllSYVpncnZ1Tl9LMHY5NGxxOGQ5OVdnSC12Tmg2cWdnY2x0cjFmb2hraWctU3J0aGpqOU1Dc1FlUFlTUzdmUDBjSEtEMW84MVp4Qk81d1h5NjJSU28xaWl3ZklQWURFT2lENDQ0ZWx6dFgtd1dteU5qY0RBcEdkRk93?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:36:13.362Z"
     },
     {
      "id": "20261225-finland-says-it-shot-down-a-russian-cruise-missile",
@@ -1259,6 +1293,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.362Z"
+    },
+    {
+     "id": "20261225-poland-shows-solidarity-with-finland-after-russian",
+     "ts": "2026-12-25T14:21:45.000Z",
+     "titel": "Poland shows ‘solidarity’ with Finland after ‘Russian missile’ incident",
+     "resume": "",
+     "kilde": "TVP World",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYkNxNHBqM0VkRjBVNFNfdzU5MVRkQ3JBREtZZTI5Um52bDV1TlloNGxHaVI0Q2NpX2xBN3ZpVlowdWhVN090Y0FqaHoxems5SHVJTEJDdnFOMFI5R2I5Y1BYTWx3MkZYNEJWamFkWVNkUFRhVE1uRUZ6WGw3MmpVREN4Yy1VX2N0T2c?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:36:13.363Z"
     },
     {
      "id": "20261225-finland-says-downed-object-was-likely-a-russian-kh",
@@ -1965,6 +2013,34 @@
      "tilfoejet": "2026-12-27T12:36:13.361Z"
     },
     {
+     "id": "20261226-finland-summoned-the-russian-ambassador-for-the-se",
+     "ts": "2026-12-26T13:46:42.000Z",
+     "titel": "Finland summoned the Russian ambassador for the second time over a suspected airspace violation",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSTdha3MxMDNiVmFTUHZ4WS1VWUZza0dqNURpRDB1ZHRGVGtvUVFZRnJDaTZlUjFRb1RkNkdoX0hmVXdfXzZibk5tc1RyYmRjV2tTMW1TNmtWVWVGeVROcnk4bDdMQ0FlbFVZbjRWMFRiYmhEc045YkdOZHBKQ2FUVUJackY1ZjVMM0xxaGRHNV9JUHJLZl94eWVpLVh4QkxGSnJiMzdDTWJnaDBONEZ1T0hVN1dYM3JLTGfSAbgBQVVfeXFMT1hIRllwTjVoNnNGUG5TNlVhQXJLTGJINEFzR25LUHJfYk8zeFEyQVNULTFRdjFad3paT2RxSFptS0l4ZHdZOWgzdXZjY2picXRQVHY0QUpBdFdqT0lZaDdxTGlNczloRzFfb1lUWjFSWENyT1ZNNjVYU1ZQUjVYaVNKamU1b1JTRXFBR1lDLVdfSVdUMHFTdThYcDB5Y1lNRjhtSG9PcWk0Mkh4UnFpeEM1UkRmQjdncA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261226-finland-shoots-down-suspected-russian-missile-in-h",
+     "ts": "2026-12-26T14:02:25.000Z",
+     "titel": "Finland Shoots Down Suspected Russian Missile in Historic First",
+     "resume": "",
+     "kilde": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjFWVUVaVWhyeXZIRFFZNHROWGVBMGxEcVU0azJabFZmVVFsaFZkZTM1LXREUW4zazBYbjhBTC1tbHVDWmtydkN2YThmRGhhbE9kSThhN2xUNGU3dUdwUlducVRyRU5PeC1IcjBTc3JCS1NFVDhDcEE1SFYxa2luNGIxTEM?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
      "id": "20261226-finland-probes-suspected-russian-military-aircraft",
      "ts": "2026-12-26T14:39:02.000Z",
      "titel": "Finland Probes Suspected Russian Military Aircraft Airspace Violation Off Porvoo",
@@ -2025,6 +2101,66 @@
      "tilfoejet": "2026-12-27T12:36:13.364Z"
     },
     {
+     "id": "20261226-finland-reports-new-russian-airspace-violation",
+     "ts": "2026-12-26T16:05:13.000Z",
+     "titel": "Finland reports new Russian airspace violation",
+     "resume": "",
+     "kilde": "Ink.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX1pBb0ppYldVanRZYkUyUUZTdXNMRll5QmtMamVhWW9icGxRQi0zRUFzRTZ4ei1JbUlrVnlUVFhzd05XR2tUUkEwRFZTUzBSOUFBT2VPOWk0NUk5QjRObVhsZU81dkNlMXJ0TWlKVnBXS2xhWlZsNUg2SUhkeU1uSGxMbi1FbjRD?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261226-russia-hits-kyiv-after-christmas-truce-ends-finlan",
+     "ts": "2026-12-26T16:14:30.000Z",
+     "titel": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach",
+     "resume": "",
+     "kilde": "WAVY.com",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTDdTSHBjVnJDRWt5YVlwaExWaDJjOWJfdFY2alktcUVubnBfMlotd0U5dVU5dHI0Z1dVdUlZeUs4VDZkdDB1ckFtQmlTZHNlOWdYZDFTMjdFdGNKdDVfSE1HR1lIOWEwakhUZXVycnR6N2Z4aEJJY3dwanJSZWl0MlNwbFFtZjg3MTRYbGJ1QTlUeDBrQUFkZ2VUczhueE1fYWs3QzR6Y2llSW01dk9maDNxMVVXSWdibklkTmtkU2dUQUNKazVOZkpVeUppSDh2YkHSAdcBQVVfeXFMTlczZWlDNEF6WjFqS2p2N24tRGVwOGZSVm45dEY2NVB1VVNsSTl1RzhlM3ljeHV6U2ZMYml3a3A3bEZLMXNvaURZMFRTR3BlbVRpVnlPZVVITGFNWjVOXzEyUnF0Rjc3bldsTWM0YVhNbG1PMHllUl9yTEUxT0s5ZmhPRzdRRzc1S1VrWlFOX3M1NWtiX1pIVFhVMURNN05RZlJnSVlfUkdYZ0pyZjZxbm1CN0tialBXbzJzVy02YWthanU4QWNSNUpWTTZCVmhsbXhlU2UyZ3M?oc=5",
+     "zone": "finland",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261226-greece-condemns-violation-of-finnish-airspace",
+     "ts": "2026-12-26T16:15:24.000Z",
+     "titel": "Greece Condemns Violation of Finnish Airspace",
+     "resume": "",
+     "kilde": "tovima.com",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPckJHLWQ0ZHdxQ3Z6SWR3eWhvVUl1VEtQSGtoVHNtVjl2NHhkYVl3cEg0UXJoWkFHYXlYV3ZsbjdsdVNyMmhNeW9yOVpTamR4eV9UZDlkazFkZVBVcDhLZEFCOG1iUWRNeUw3SEtET1QzQUh6Qk9rUkhwN0hXQ2pwekxDdFk?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261226-finland-suspects-new-russian-airspace-violation-tw",
+     "ts": "2026-12-26T16:24:08.000Z",
+     "titel": "Finland suspects new Russian airspace violation two days after shooting down possible Russian missile",
+     "resume": "",
+     "kilde": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0dldFBnNXQ1RkdLSGlNQ1I1Wlh6bVRSc2x1SEpVc1lPRDdYM2xUWXFaMUhPVl9BemtpcVdIcUlxdExvanZVbWJaVmJuQ3RpNGtEZkpqVlFkV3U3SEppZ0RNT05LNGpfQUU2VW5SSFpsZDEwbHczaWFrTG9uT1JwZG12NGRGWm1EbWxONXZsVmVfcURwcnhfcWtkOVRCdmMzcnR5bjdwOWtpTmdhTWc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261226-finland-investigates-suspected-russian-aircraft-ai",
      "ts": "2026-12-26T16:39:15.000Z",
      "titel": "Finland Investigates Suspected Russian Aircraft Airspace Breach Near Porvoo: how 53 outlets framed it",
@@ -2081,6 +2217,24 @@
      "tilfoejet": "2026-12-27T12:36:13.363Z"
     },
     {
+     "id": "20261226-russia-hits-kyiv-with-missiles-after-christmas-tru",
+     "ts": "2026-12-26T17:06:30.000Z",
+     "titel": "Russia hits Kyiv with missiles after Christmas truce ends, killing one, injuring several",
+     "resume": "",
+     "kilde": "Los Angeles Times",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXgtR01oNkc4MWhiU0RwckM0SVdHZUF4bzZ1X2tydi1zMUs5LXRGclY5SnBILW51WFZCTG16Y3owREUzRU94QVRFcWxnN2hWV2tFX0ZmeUNuaGJvX19SMm5XQXpVV3cyUTU2RThDQngyaFJQa3VTZlpiMEx5OFMyak1hUGNnSEZqeDB2aW13bDY3QzhFaDhkMTg0LWhhY2tjUFh0NV91S1M3VjJsLXZVT0pMRXNLM0taQTZpZEFB?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261226-russia-sparks-fresh-nato-alarm-as-aircraft-breache",
      "ts": "2026-12-26T17:23:00.000Z",
      "titel": "Russia Sparks Fresh NATO Alarm as Aircraft Breaches Airspace",
@@ -2095,6 +2249,24 @@
      "tilfoejet": "2026-12-27T12:36:13.362Z"
     },
     {
+     "id": "20261226-kyiv-hit-by-russia-after-truce-ends-finland-probes",
+     "ts": "2026-12-26T17:43:44.000Z",
+     "titel": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
+     "resume": "",
+     "kilde": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGdvajBNX0RrRU1ITnJxZjNvOC1XR2FLSW41cU0zMW1GVG1aUU1RZld1QXlwR2Z3UTFfRzRrREk2Z2cyaXktZEFWVFRCMV9wc3hpSzBVNWNNUHBkME1FZXVKY3FhQkhEb1l0WlBSRDBtVHJiNjV0bV90eXdHb2FBcGdOc3Rzdw?oc=5",
+     "zone": "finland",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.826Z"
+    },
+    {
      "id": "20261226-russian-aircraft-incidents-over-baltic-put-poland-",
      "ts": "2026-12-26T17:54:15.000Z",
      "titel": "Russian aircraft incidents over Baltic put Poland and Finland on alert",
@@ -2107,6 +2279,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.359Z"
+    },
+    {
+     "id": "20261226-uk-vows-solidarity-with-finland-after-suspected-ru",
+     "ts": "2026-12-26T18:48:59.000Z",
+     "titel": "UK vows solidarity with Finland after suspected Russian missile shot down | The Independent - newspaper",
+     "resume": "",
+     "kilde": "Magzter",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ2JXcnAzdTlfZjlTLWVxTDRlaVhvRElhMHVmWXd0REtzVDNuZUV0VzdyZE83YW5vbENOSW1WU1dwRXlubWlDU1hjRW1kYnVaM09odlU3Mi1CU2N4QU4wZU1xb19sS1RtaEZRWWV6M2VVcW44RklhN05nRWk5eEMxTEtJUVlJcm96OTNSOFN3dVZRbWp5WFlsNkhxQzUtN244MWRMSkJlRnJFMC10SDJDX0R6LTZxU0RleWF3UjlSNy1CSHBNdlE0WWw2bw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
     },
     {
      "id": "20261226-russia-hits-kyiv-with-missiles-after-christmas-tru",
@@ -2153,6 +2339,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.361Z"
+    },
+    {
+     "id": "20261226-finland-probes-possible-airspace-violation-by-russ",
+     "ts": "2026-12-26T20:15:05.000Z",
+     "titel": "Finland probes possible airspace violation by Russian An-124",
+     "resume": "",
+     "kilde": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFFOQm0wc2NZNllGZU1NRDJ6LTRtWWJRMS1EaDQwSm95TEt1MnlsU3N2N3pGZU9wUFZvbjJMQzFYRENxdllGTmgzTUxwdlRiSzAydWQ5azVUUzAwZlJ2YmFDdVJ2UjdURUlYRUwwVzgzX0J5dUU5bUg3V3BsZ3RqcGxTMXpxX2VOdGxKNDcweGRiSGJmdTFzQlQzcVNRTUxfLVUxWlVvcXFwZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
     },
     {
      "id": "20261226-russian-drone-violates-polish-airspace-before-cras",
@@ -2225,6 +2425,24 @@
      "tilfoejet": "2026-12-27T12:36:13.365Z"
     },
     {
+     "id": "20261226-russia-hits-kyiv-with-missiles-one-hour-after-chri",
+     "ts": "2026-12-26T20:33:00.000Z",
+     "titel": "Russia hits Kyiv with missiles one hour after Christmas truce ends",
+     "resume": "",
+     "kilde": "Japan Today",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQXY2Z0FCMTlUZlhHWnRTek9GRm1FSGpPemxhVS1ERF9JeDlFYS15TVRMV1hJMHZLcjI5VWlLaFhjNjdEeFdUTmRfTG9MY3NiUFJFZHd4bi12WDBXdk9HOTFkZ1hwNmRXMFVtSEJIVUp2ejFhX19oVXB5b2Iydk5WMFNjaFNpM015V0dmMWdyVFNGWmJPemVWMnNyb3lMMUVZRnRHNmlyMEhYRHVfTzBHSVVnS1hIbFNFU2VYXzFHWlhUM0ppVGU1SVZfalpfX05oVHVhaXJ4aHJ4eUk?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261226-rzeszów-airport-suspended-operations-tonight-after",
      "ts": "2026-12-26T20:49:20.000Z",
      "titel": "Rzeszów Airport suspended operations tonight after Russian drone crashed in eastern Poland after violating airspace",
@@ -2267,6 +2485,52 @@
      "tilfoejet": "2026-12-27T12:36:13.366Z"
     },
     {
+     "id": "20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-chri",
+     "ts": "2026-12-26T21:11:33.000Z",
+     "titel": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+     "resume": "",
+     "kilde": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb215TXpZYTBBV3lSbnpSVWI4dGtvLWZpRVBrcFpDaVNKMTBtb3pINkk2d0N6SUkzc1hreHNkcWhjZG55RG9IT3ZJZ2VYYWNCUVFQd3p2OTF6dGFQSFpOUU52NjdlZ3VFUmNHVzB5WDQzUkhoaFlBN0MzTXJYZ3N0Q0R0RTB6UkZ0S0s1RFFPdURfazdyZ25COTRWaDFZaFFzZW9NOFRTc2U0Q3JPVUtrQ3J6WUs?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261226-finland-calls-russia-top-security-threat-says-dire",
+     "ts": "2026-12-26T21:16:36.000Z",
+     "titel": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
+     "resume": "",
+     "kilde": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPME40V1owXzNQV0h5TF9ZUHNvdzU4enM4cXUtVVdpSGdMZm10RUxRT25RZEdzNGFnTlhNTDlpb0FBS3NKRE93Y2gyNkVrczBYVURYa0czMHRsakozNlEyVmVCbnJPQ3lDUlFLU0hnei1QQjRHWG1MTW90NHlwVldhNG9kM1RRX0kzOVJLU3lVN0dsZ0JCV1NNd3VLZzRjeXF2cFRaV0xNSFVjR0ptNXV3MElB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261226-fury-as-nato-member-accuses-russia-of-airspace-vio",
+     "ts": "2026-12-26T21:18:31.000Z",
+     "titel": "Fury as NATO member accuses Russia of airspace violation as WW3 fears soar",
+     "resume": "",
+     "kilde": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdjEtNWlranp2SXg1blZSSVhTdUJucklxV3Y4d1JJdUhEdG9XM2xka1gxRUdEbzlKWWxfd1ZNZEN6ejN4cVJDWlJlajJ4R0RnV1ZUOFdmUUliMTVPSXI1SmJLNGJTQ3NKYkY4UUpZVngwN3FMajdxWHFaZFVMa0lhaw?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261226-poland-and-finland-report-new-russian-military-air",
      "ts": "2026-12-26T21:32:58.000Z",
      "titel": "Poland and Finland report new Russian military airspace violations",
@@ -2281,6 +2545,20 @@
      "tilfoejet": "2026-12-27T12:36:13.361Z"
     },
     {
+     "id": "20261226-finland-reports-suspected-russian-airspace-breach-",
+     "ts": "2026-12-26T21:33:40.000Z",
+     "titel": "Finland reports suspected Russian airspace breach as Moscow strikes Kyiv",
+     "resume": "",
+     "kilde": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZRmxnYXRmWU1KeXFua211MS1SZzJtWWlJVU1VSGdfSWNZUUxoWjhkMEpRMkhCQzJmVnBDRGUzMmJkZE4zWk1QUU45MTJlcWR5N2MtSGRsOFRvQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
      "id": "20261226-russian-drone-crashes-in-poland-after-entering-the",
      "ts": "2026-12-26T22:01:34.000Z",
      "titel": "Russian drone crashes in Poland after entering the country's airspace | World News",
@@ -2293,6 +2571,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261226-russian-drone-crashes-in-poland-after-a-missile-wa",
+     "ts": "2026-12-26T22:13:17.000Z",
+     "titel": "Russian drone crashes in Poland after a missile was shot down in Finland",
+     "resume": "",
+     "kilde": "NZ Herald",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcE5rc2FaLUQ2WFlfelFPWHlIRVlnZ0xFd083R0ZkdlJYejJrNnhqcjY1eVdRdnBibklWR1VvQ29nbWVYNmlVa19YX1B5TzZvd3ZkaXQ1dERyWWhzRERSWWllZXJfTUVxQjVLeFhUREo3OXBMckhpaDFSVWhWNlFTZ01ORlhVcFM0cGtaY0VWUzJJNUl1eVgwYUlFQlctbXhWaUs5RXgzbjlMWjROVmJ1ekt1SS04U0RkM3AyWFJ4TzRSTWg4ODZMdkR3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
     },
     {
      "id": "20261226-poland-says-russian-drone-crashed-near-hrubieszów-",
@@ -2323,6 +2615,20 @@
      "tilfoejet": "2026-12-27T12:36:13.366Z"
     },
     {
+     "id": "20261226-türkiye-expresses-full-solidarity-with-finland-aft",
+     "ts": "2026-12-26T22:36:41.000Z",
+     "titel": "Türkiye expresses 'full solidarity' with Finland after airspace violation",
+     "resume": "",
+     "kilde": "TRT World",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LTnFSdXc5TU0zY1drZmM2bUcxYmZlNjdyaEhWaF9MdkFuZFRJRlRQSHVUX1FVUXptaUl4NjEyWDZqd3c3cWFsdmlscTd3OU9IeE5TU2Fka1c?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261226-trump-responded-to-the-finnish-presidents-appeal-r",
      "ts": "2026-12-26T22:55:27.000Z",
      "titel": "Trump responded to the Finnish president’s appeal regarding the downed Russian missile",
@@ -2335,6 +2641,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.364Z"
+    },
+    {
+     "id": "20261226-another-russian-drone-enters-nato-airspace-poland-",
+     "ts": "2026-12-26T23:06:33.000Z",
+     "titel": "Another Russian drone enters NATO airspace, Poland says",
+     "resume": "",
+     "kilde": "Washington Examiner",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1pGUFZDa2w2cW9WTk9kek1ScWxiNGo1SHlsTE4zcFlkSVRoaFJCNzZqREZsdVlrX0ttWXJ5NFhiWUtJV3lneTZIUTVndXhHeDNhb2NOdVFhbUREM0haRDQzT1h1WWt1NUFsQ3R4bHBNcHh6Tmdac1VvQTZvU3llY0ZBWmZCdWY2cG0tU1Z6U3Jrcmw2cl9CZF84aVozNXdiYkNvbFNmY1NWQV9qOGc?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
      "id": "20261226-suspected-russian-drones-and-missiles-enter-nato-a",
@@ -2351,6 +2671,20 @@
      "tilfoejet": "2026-12-27T12:36:13.366Z"
     },
     {
+     "id": "20261226-russian-aircraft-in-finland-and-drones-in-poland-r",
+     "ts": "2026-12-26T23:54:55.000Z",
+     "titel": "Russian aircraft in Finland and drones in Poland: Russia continues its war on Ukraine and Europe",
+     "resume": "",
+     "kilde": "The Maltese Herald",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWVh6OHNMSUl2THMxYnFHTTBiWkVCUGtaeVVOeDYyMGtRTnIwZzdfZVRPeDdoNWNCR1BBZWJ4YmJsY2NqRXRaS1M5bWlXcHFITFJ4al94cGhkSlZxVFlucm0yV3l2LUJTYmdBVlpQNDB0bkF4NGlZOVVKanZaTnkwVzkyUGlIOTdTY3cyd1NENi1UWkhjYXRCa1lHRDZDS1dHbVRhZnM0b3FNSEFBTUZRbS04cmtuLXY2eWMwa3QwNjhqb0RPT2h6LTB6bWVpUTNFRmc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
      "id": "20261227-russian-missile-that-finland-shot-down-was-likely-",
      "ts": "2026-12-27T00:10:42.000Z",
      "titel": "Russian missile that Finland shot down was likely sent on purpose, analysts believe. After launch, it turned and headed straight for ammunition depots",
@@ -2363,6 +2697,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.364Z"
+    },
+    {
+     "id": "20261227-russian-missile-over-nato-territory-what-actions-g",
+     "ts": "2026-12-27T00:16:16.000Z",
+     "titel": "Russian missile over NATO territory – what actions Germany is calling for after the incident in Finland",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUHlSbGQwUnJmb1Utc25rbGFwbnNkYlhtZVpGU3pSYV9mdGRvT0hydzJCekc1MThRa0dOYTFobHloT2laV0ZBd1BLR054YVV4akM1WUZwb0tsQWdPdXd1UHhvdFhrZS1LTFI4b242UmQ3OXJSdFdqYWNTLUo4SjJtYkJzTlFaMF9Gdm0yZUFsWlAxemV2aHlZYmVjenJlYl9raVlnUU9DN1JDSTZVQTJwaHB0YzdFbllvbnhGQm5aaGJGd9IBwAFBVV95cUxOeXB1V3QzNzdjYUJ6Q1ZuTTFaMVBFbmRROU1HaUFkcERqdERnTmJ3NE5ub0c3ZktzLS1zT29wbU1fbUxza2UyaTVVMHBwdF9reDhrZTcyN29VTzQ2VFFzVXVraEQ2V2lBZ0J0T2Yyc2Y0ZUgtanpvYkRmMHJ1TXdIdmhTMFpxN0d4eS05MmQ5Y2syT3Fpc25obFJTZEktS1NCYllOVmpNQ1Y3VHFzWnVSdVlWb0ZYOFNIQWJxTDFiNnI?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
      "id": "20261227-russian-drone-violates-polish-airspace-crashes-nea",
@@ -2379,6 +2727,20 @@
      "tilfoejet": "2026-12-27T12:36:13.366Z"
     },
     {
+     "id": "20261227-finland-contacted-russia-after-the-fall-of-an-unkn",
+     "ts": "2026-12-27T01:43:41.000Z",
+     "titel": "Finland contacted Russia after the fall of an unknown object · EIA",
+     "resume": "",
+     "kilde": "eia.media",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRndOVW55Q3hqR2hsbjlhb3Jsb29hQnRLdTd2ZzlFRDZ3UThJelZXX0dqYVM5Sjk0Wm1hMWt5eElqWFI3VlpIV2VsNVBUbmdwcjJVTTZUdWdoeEo3SVU2a0FkekV0SzFocVZUY2tySlBKSEp2dXAzc1BuYWdiY2xNaldvNzNINU5lTWJpRHZFTGZlR3d0T2htV3NjeHVJX1dBN2VsRg?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261227-russian-drone-crashes-in-poland-after-violating-it",
      "ts": "2026-12-27T01:48:00.000Z",
      "titel": "Russian drone crashes in Poland after violating its airspace",
@@ -2391,6 +2753,64 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-russian-kh101-cruise-missile-enters-nato-airspace-",
+     "ts": "2026-12-27T01:57:00.000Z",
+     "titel": "Russian Kh-101 Cruise Missile Enters NATO Airspace, Shot Down By Finnish F-18s",
+     "resume": "",
+     "kilde": "Military Watch Magazine",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeE9BMEtCMy03eUVkR2ZVa09Lcm5UQV9rRTN5NmpTaXBGRjRUWEVXT1Z2XzhHaEJWRGZERXVWRUZMQXI3ZFJOa2ktRndrdGZEN2FSZnVYeVdZNHNUWXBBaDkwMjVKNW9Fc0xHbUFidXRhcDZoTERta1FCeHJSUmg2R2ppY0s3YUhRNWN4cmFsSFRDVnNsVlRLR05OUDI?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-a-russian-missile-shot-down-in-finland-helsinki-su",
+     "ts": "2026-12-27T02:20:00.000Z",
+     "titel": "A Russian missile shot down in Finland: Helsinki summons ambassador and demands explanations",
+     "resume": "",
+     "kilde": "Entrevue.fr",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXFUTFByT3R3azZPX3NQcDA2UEp2UDhITGkxbDBDb2FpVGNIbkduU3BONkMzVmI4R3ZQcUNkb3RjWk10cmlxZEhBSzJaT1g0NE9jZG40VXpTdHVOc3dVdjd4bVRBYmgzOFZocnhmVnlLVjhrMDNqRmVPUkdVUVJwT2NvWms2djdBNUZuU09pcVdudllaYVRreFQ4SVY?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261227-how-far-can-russias-burevestnik-nuclear-cruise-mis",
+     "ts": "2026-12-27T03:50:02.000Z",
+     "titel": "How Far Can Russia’s Burevestnik Nuclear Cruise Missile Fly?",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOE5aQzVfRUFId1B6STJ5YlMyVUw5VWZhR0VXVkh2bzJ1MVlDdmNvQXlEcTcyN1plN3Bva0RKY2c2QllYSHc5bk15b0hJbUx2N1c0YjQ1M0wtMm5ndXlZYlJMdkozRm13YXVqN1NocEFVUGpPZjBJa19ZVG83SFVpTG04YlVzLTJxUmFLbkJZaElyZ0V0Um5KRlhHZFhTdw?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-poland-says-russian-drone-flew-20-kilometers-into-",
+     "ts": "2026-12-27T04:07:02.000Z",
+     "titel": "Poland Says Russian Drone Flew 20 Kilometers Into Its Airspace Before Crashing",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWVXZlZST2tId2s3NTlnUGFsMWZIUHRadkNaWlFtT0llWnk5cDJrOUE5SUlWLUVYZ2RXX0ljRTRnZDc2RW83NjJYZUstWUtlWUQtOHl2TzlZaGlKRmpuek95R2V4SVBXQ21hN0VUek0wUTV3b01IVTY4emFuWktTSFhrVGlqRDJjbjJNdnN1ZllPclB5d3F0V1pScHliLVIxeGdEQzhuVXczVEpWVHNBenpRYjl1LUFx?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
      "id": "20261227-finland-sees-signs-russia-misfired-cruise-missile-",
@@ -2407,6 +2827,20 @@
      "tilfoejet": "2026-12-27T12:36:13.363Z"
     },
     {
+     "id": "20261227-finland-accuses-russia-of-airspace-breach-after-su",
+     "ts": "2026-12-27T04:39:20.000Z",
+     "titel": "Finland accuses Russia of airspace breach after suspected missile incident",
+     "resume": "",
+     "kilde": "The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMEc5dWI4WnlDUlRMMFpxTWFxX2JCZUlfRHJfeGVkWmR0My01WVBURWMyQ2JGSzdyLVQ2cmEyQ2lpc2dlY29VQlJEVEtEMnR3YnhlemxFQ3lsQmtTSnNvNzRMVkNqbFFCOFprODNIZ2w5c3dqU2ZiaUNzVFBNS2ZjR0duZ3RobkszOXotN1ZRTzBILUFJZkkzeFh5OXFzaEhEMnhLblBLM3FCd1ZYenc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261227-russian-drone-breaches-polish-airspace-amid-growin",
      "ts": "2026-12-27T04:55:00.000Z",
      "titel": "Russian drone breaches Polish airspace amid growing tensions on NATO’s eastern flank",
@@ -2419,6 +2853,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-finland-probes-fresh-russian-airspace-violation-ov",
+     "ts": "2026-12-27T05:01:18.000Z",
+     "titel": "Finland probes fresh Russian airspace violation over Gulf",
+     "resume": "",
+     "kilde": "Daily Voice Of Asia",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3pfQWJ3RTUtVnVaX0NrQ29TZDJVWTZnclVtZ3ZIb1MtYlVtS1d2NmtSNFZEZFNGTEc5V1ZTXzFTTGZvY2FnNU1MSDJBMzdQMUZDSFhvY3VCR25wRVNSUnFZLUZYVWNXUTZxSVNBYVhEMG1mN2RSY2NESlRiTm9vU0o4bmFEOXkwbVAtcVFVTkt2dw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-finland-shoots-down-russian-kh101-missile-in-its-a",
+     "ts": "2026-12-27T05:07:45.000Z",
+     "titel": "Finland Shoots Down Russian Kh-101 Missile in Its Airspace",
+     "resume": "",
+     "kilde": "Envanter Medya",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRG84ejVKeHlKMU8td1ZXX29QUDNodF85UkdpSzlxWlcwTGpsQWJpMkFpT3ZEZ21RS0tYR09wYlRxMEplblc4MHhUc3l6Y2NUTFFvSzNLcnQ2TTdHdUJmTnhfLWZ1T2piTmt1RnMtcms2RWFtZ081R1pabmM3cUE4VWFlcDFEaXM4bnlzMXNqQVdFZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
      "id": "20261227-poland-says-russian-drone-violated-its-airspace-be",
@@ -2463,6 +2925,34 @@
      "tilfoejet": "2026-12-27T12:36:13.367Z"
     },
     {
+     "id": "20261227-finland-suspects-russian-military-plane-entered-it",
+     "ts": "2026-12-27T06:45:04.000Z",
+     "titel": "Finland suspects Russian military plane entered its airspace two days after missile",
+     "resume": "",
+     "kilde": "3News",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1gwVng4VUlGQ2drV0F6QUhUYlVWZHFRUFFPSG9RVW5HbDY4a0N4MzBiZ3lMVTYwZDBCTXcwZk9nU3VWSUtycVJGMjY3VkdKVm9xSjJVb3BzVEFqY09iOVVfUlk2c0dwSFVfeFRJajZHN3B5QUhSdUpJRDYtTE9Kdm9yQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261227-washington-post-missile-that-violated-finlands-air",
+     "ts": "2026-12-27T07:56:20.000Z",
+     "titel": "Washington Post: Missile that violated Finland's airspace was heading towards ammunition depot",
+     "resume": "",
+     "kilde": "Ink.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXhqb2oxTHVuQ3BzNnR4a2E3ZmF5bUxRTENKQ2EzQVMzcWd6cmFxbm8yWmNpZWhDQVNmWkhpU3lSa3FMbmZad1ZFcFo4ZmVWdTlETmI1a2hVaDhXWkpHRll4MlZQZ3VqUXF2ZmZna3M4aUM2engyd3RUc1VKZ0FicEpuVjlBMkxuN2NPVzA1TXpLTGlRZTk4bmFfVlNqbUNDNmhrekFsM3ppOFVIekx4T2NZRlphY1RFZFRPT3c0WQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261227-poland-russian-drone-crashes-after-airspace-violat",
      "ts": "2026-12-27T07:58:22.000Z",
      "titel": "Poland: Russian drone crashes after airspace violation",
@@ -2491,6 +2981,62 @@
      "tilfoejet": "2026-12-27T12:36:13.367Z"
     },
     {
+     "id": "20261227-russian-missiles-and-drones-breach-nato-airspace-r",
+     "ts": "2026-12-27T08:29:41.000Z",
+     "titel": "Russian Missiles and Drones Breach NATO Airspace, Rattling Europe",
+     "resume": "",
+     "kilde": "Seoul Economic Daily",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbGc2dTQ5Q2lZdzJIQkFJblA0SHhrd2htMDVOekFIVVZCUVE3ZHU0SVNuLVJTVEJsRm5aa1J0V3NjakZMdGd1dWQ2Tm9BUHQ1X011YjhMNGV3NjlaUmIwVjdhcDk2bnNOQ3VSNnVQMjRVcHlVc09IaGliSDRCY096ZWJ4UVlSN083UjUwVWM4MTR2Z25WVFBZZy1mcWJfQQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-poland-says-another-russian-drone-breached-airspac",
+     "ts": "2026-12-27T08:31:00.000Z",
+     "titel": "Poland says another Russian drone breached airspace as NATO watches borders",
+     "resume": "",
+     "kilde": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbU4zZ2pJYXVVR2h5a04takFEVXFPNnhkV04zTEloSUpSZEk3cnhPS3dzQU00U3VIbEZWQW5IYk1XMVZtbmIxN0U0VUNBZDN1WWx5MUlkLWFIREhXaEg4VUQ1RWhCNmpVdjloT2xRQWJjbl9tNFh1NG9UYm9uRjAzWTd4dVcwN0ZjWnJiQ2dqZmZnbzRNblo1OGxsSy1SUlNOdVVyOGRId1JRcFk?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.826Z"
+    },
+    {
+     "id": "20261227-russian-missile-was-heading-towards-arms-depot-as-",
+     "ts": "2026-12-27T08:36:00.000Z",
+     "titel": "Russian missile was 'heading towards arms depot' as drone breaches Nato airspace",
+     "resume": "",
+     "kilde": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd044WTBSR19DbG5STGFPUjYtdHpza3Z2OXNaMkNveXpBU3BqOUZlUGhWRmlUMWd0RWt0clExb0dCeUVLdTNIa1VPUFFPdmEtaVBFNGhLSmFMSWtER0g4WTM5alZ6NDhMOUtPVy1rUWlOdXNBOFhNZE1IUU1RazZsUGw1a1hOQQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-finlands-defense-minister-on-the-kh101-missile-rus",
+     "ts": "2026-12-27T08:43:00.000Z",
+     "titel": "Finland's Defense Minister on the Kh-101 missile: Russia may have made a mistake",
+     "resume": "",
+     "kilde": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN01DT0FmVDhCZ0JkcldEUDhSanc5U29MX1FfMEF4MjFmZExSX0F3NjlTSG1fX2N3RlNBXzZFWTFNcGFabTg1dkN2cUV0YVNoZ2xRbkROQUVGVXZSeFFPSU5hYXJEZ0JaMWFkRnp1ZWRvM0Q3NUZSLUNCZkV5UDN6bldCNkNzUWx2YWJvMWQ5WkdaZ1RqOVpUM1V1eDJOQnNNOUZZUGVUZmloTHA0c1lnZHU5d29aUnM00gG-AUFVX3lxTE0wa0kwUWktUkNoV3RMdWFkSEpCcFhDWjZVNF9YbS15cEdRaXFLRUJPZVR3TmJzOEI2ZTJDVUc4RTBzemtITm5mc2ZCaDUyV2g1b0pfbXB1eXVjZ0dKTHZqakFaYW5rdE0zQS1uSk9FRlluMTdLNDVZZ3JwRWl0d3hZRzhZeUI1Z3ItdUtKQXVQa3ZZbE1VQUw2ZU8xdU1ZV0p0dWxCQnQ4WU0wcmFGaGFTZFRpMHNIQUJpQ0RBdWc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261227-a-russian-drone-violated-polands-airspace-after-be",
      "ts": "2026-12-27T08:44:41.000Z",
      "titel": "A Russian drone violated Poland’s airspace after being diverted by the Ukrainian army",
@@ -2503,6 +3049,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-finland-shoots-down-russian-missile-headed-for-its",
+     "ts": "2026-12-27T08:45:33.000Z",
+     "titel": "Finland shoots down Russian missile headed for its weapons depot | Missile stayed in Finnish airspace for 30 min | Inshorts",
+     "resume": "",
+     "kilde": "Inshorts",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3hRcldkWDhDZzFTdXlfeVVJUzBMa1NUcGxNTFRhMHFwNTQwWU1wdHRnRnkyeGptOERvS1NHS01CTmhoQ3pPWlhDclFnZmVjTlpNNVhvWmcxcVZ5SklCeW95UWpiXzRrS2NZVTQtMWZpTk10U2RHemR6OFQwMnJqVGhJaDBZcUdFdTZtNG9YXy1jbUQzZ0RFQWVzUUVybGNURjZuUDk3aXRxd3fSAbABQVVfeXFMTjFIOXc4SEN1RzlsU01RR3hTLXpsVHBfWXhqZkN0S3BMY29RbnEzYXQ0RU1XOU1jZGVLRTZOZUFNUTljc0Y1NzlmU1NUZy1WdHJoREtVdE5TbTQ2OFl0ZHo3WEV5RTljLVN4azVodEl0d0R2NUxRMmViWFVvYnBrTjlNSWlLbVNZX01FMU1lbDlIWFlteWJ3eUxyMXk3cnlqWHd0MVg2MEVOc2dycHViWjA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
      "id": "20261227-russian-drone-crashes-in-poland-while-moldova-repo",
@@ -2547,6 +3107,20 @@
      "tilfoejet": "2026-12-27T12:36:13.363Z"
     },
     {
+     "id": "20261227-finland-demands-answers-from-russia-over-missile-i",
+     "ts": "2026-12-27T09:54:00.000Z",
+     "titel": "Finland demands answers from Russia over missile incident - RBC-Ukraine",
+     "resume": "",
+     "kilde": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZURncXNOYmQ4ZFcwaHVpelZ3UHhweHRhd2NKamtyMzJoMnE3Q09uNFZLdXk5aGFKYkg3cUFEbU5ydU9mVGVjTHUwZm0yYW1DeTZPa0tldDdRNGNvcW5sN2dTRy1tZEI3X3F0bktVci1WVVhILTJVcElMQzJBYTVHZ193VEZOWWFxcUU3TGZhUXdWQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261227-finland-contacts-russia-over-missile-incident-that",
      "ts": "2026-12-27T09:58:00.000Z",
      "titel": "Finland contacts Russia over missile 'incident' that violated its airspace",
@@ -2559,6 +3133,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-us-embassy-praises-finland-over-airspace-violation",
+     "ts": "2026-12-27T10:08:19.000Z",
+     "titel": "US Embassy praises Finland over airspace violation response | America News",
+     "resume": "",
+     "kilde": "Yeni Safak English",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2RJd1pRUnJJcmphZENmc2g1eF8yMjJnTS1IRDhyTnRCbllWOTFWamdxRm1OWWtKT1hDdDlXbkFKUTVIZllvSzFFT0FVRERGdEVGdHZGckJhRkhQdUcwbjYtMExVMWJHcEVvRk9jSWNZMlRXcjdESUt3LWtEeDlPTFVFMzlpdXZpWWRhOTIyZzczWWFPY1FXUHJvcmVDTjQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.826Z"
     },
     {
      "id": "20261227-russian-drone-crashes-in-poland-after-airspace-vio",
@@ -2587,6 +3175,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-polish-airspace-breached-by-russian-drone-official",
+     "ts": "2026-12-27T10:37:12.000Z",
+     "titel": "Polish airspace breached by Russian drone, officials say",
+     "resume": "",
+     "kilde": "TVP World",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjFodnRKWUJIVFlxaGNhU0ljLURGWGpQdDJIRnZwd0xMUlNwNE92N0xUMGtKcHVkeGRpVU1IdG5hbGRFNzRiU3lfa3lFb3hsOGZwU1JzQ09UZnlLMXIyWjZXSUxxak16dGRhbWVSVEc4TTN2TVEweGhqTUtyalM1b3hrZjhqeXZJ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-poland-prime-minister-says-drone-probably-russian-",
+     "ts": "2026-12-27T11:00:25.000Z",
+     "titel": "Poland Prime Minister Says “Drone, Probably Russian, Violated Polish Airspace”",
+     "resume": "",
+     "kilde": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbGE3Z21UR2pvUjg1MmhPeVd1Vnkwb3VNLVd1ZmN1bTlGY29nSHV3cWEtaTIxZHNEc1hvR0FjSXg5UjVPUmVOSmxrUng2MW5EaGRZQmZmdFZhaXhZSmt3MGdPSlFlMGlnLVNFbDRDNUdBcU03SWY1aVkyTExBcWRadWNNa2p3NGF6dU1mY3o2SlVfOUNxSW9KX19iSlJQNk1STHBtQ09STHI2bWFIVXZnQTVXMnhKbnBJMHBzWGJyLTR6dEd2TUtSRGRHWkVpcFRRczNpQ09B?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.829Z"
     },
     {
      "id": "20261227-poland-blames-ukrainian-jamming-for-a-crashed-russ",
@@ -2620,6 +3236,34 @@
      "tilfoejet": "2026-12-27T12:36:13.366Z"
     },
     {
+     "id": "20261227-finland-demands-an-explanation-from-russia",
+     "ts": "2026-12-27T11:32:00.000Z",
+     "titel": "Finland demands an explanation from Russia",
+     "resume": "",
+     "kilde": "TodayPress.tv",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04T3dwdDZON0Q5U1podm5XMkE1SUFPQk50UWNEM1FpMmpwYnlGS3BfSTB2TW5pejBjQW1PYVRDNE1YRmNZLUxOOHFFcHJ3LWt2bG9EdWFRYmFOUnUtX0ZDb3NwQ3lzd1dqZlpRcGgtSDlVdHVGYXN4NTUxNkYyZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-russian-drone-crashes-in-poland-hours-after-aircra",
+     "ts": "2026-12-27T11:40:00.000Z",
+     "titel": "Russian drone crashes in Poland hours after aircraft intercepted",
+     "resume": "",
+     "kilde": "The Times",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVJZMDJUSkxhbVRYTWtsSXhudTBlbm0xRGVNMmlnTjN3cHAxTjVRUHFzWXBJVk1sN29lcnM1Nld2VG9TV19mMXhZUktmOHgtOGxfV2lHWWhVcWNycEJwbll6RHpRampKcDRNYi0zTUYzZ1JTc3Zobl8zX0dlWktEcklMdExtLTdrNjRhZ19XVGVldlQ0TWlVZHVn?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
      "id": "20261227-russian-drone-violated-polish-airspace-likely-due-",
      "ts": "2026-12-27T11:54:27.000Z",
      "titel": "Russian drone violated Polish airspace, likely due to Ukrainian electronic warfare operations - Polish military",
@@ -2632,6 +3276,37 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-whistleblower-warns-of-russian-shadow-tanker-plot-",
+     "ts": "2026-12-27T12:00:00.000Z",
+     "titel": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+     "resume": "",
+     "kilde": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPNXB4Z282bEF1Tk1zc0FCMk5IS1VGQmZNcXpueVg1TXFNaExUUHktLXdMMkJOaWptV0Y4M3VSQ3IyWkd5MDZWVWdRakt4OFh6MERpOGRNbGxja0o5RVhyRmhoQUdyckJEQnRBelBNbkJMbUJqR0w4ZU5nWFNrU3BDTS12Q04wd3hINlBQWDVfTWhoU2ZNbjd0UkVfbEQwbjdZZEk1LUhRSnpOVThrbDRMT3ZTNHNtUGthcE1TVTU2bDVvWVpmQ3VTSUFlcGJ2bVJxSGcwQVE0U3JTa2tzRGNHbFl6VEx2VC1yOTE4VGhtN1JGYkJnYjB5SVVieDl1RzVSampER0VwUDI4T3FGTTdGSG5iWW1qR3dTX05yOFBuSXV6OFRYdVE?oc=5",
+     "zone": "finland",
+     "scen": [
+      "A",
+      "B"
+     ],
+     "ind": "i8",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.826Z"
+    },
+    {
+     "id": "20261227-finland-investigates-suspected-russian-airspace-vi",
+     "ts": "2026-12-27T12:04:19.000Z",
+     "titel": "Finland investigates suspected Russian airspace violation after shooting down cruise missile",
+     "resume": "",
+     "kilde": "La Veu Lliure",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUJJN1pYRXhzN3p5LTFQdmd2VllCMDltZ1FXeHpDT05sdjg5SU5ZaWNyOFlDSkw3WmNHZjZja3BCTnoxX25YQ3YwVDVrbHFCbzFES0VuamNQdG1kTnFXNVhfRGUtYy1BbGxLY3VwOWlCdURaOFpoYjV2YWFvZWpiX3VVZlptYlRsR1hvblB4QjA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.826Z"
     }
    ]
   },
@@ -3237,7 +3912,7 @@
    "resume": "Alene i Zaporizjzja er ni personer onsdag blevet dræbt. Angreb har også ramt Ukraines hovedstad, Kyiv.",
    "kilde": "DR Udland",
    "url": "https://www.dr.dk/nyheder/udland/19-meldes-draebt-i-russiske-angreb-paa-ukraine-op-til-julevaabenhvile",
-   "zone": "",
+   "zone": "kaliningrad",
    "scen": [
     "C",
     "D",
@@ -3283,6 +3958,114 @@
      "sikkerhed": "ubekræftet",
      "via": "DR Udland",
      "tilfoejet": "2026-12-24T13:17:50.159Z"
+    },
+    {
+     "id": "20261226-timmar-efter-vapenvilan-dödliga-attacker-i-ukraina",
+     "ts": "2026-12-25T23:07:13.000Z",
+     "titel": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
+     "resume": "Kort efter att julens vapenvila löpt ut ljöd explosionerna över Ukraina. Minst två personer har dödats och flera skadats. – Underrättelsetjänsten säger att Ryssland förbereder en ny stor attack, uppger president Zelenskyj på X.",
+     "kilde": "SVT Nyheter",
+     "url": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina",
+     "zone": "kaliningrad",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "SVT Nyheter",
+     "tilfoejet": "2026-12-26T16:02:41.464Z"
+    },
+    {
+     "id": "20261225-russian-attacks-kill-2-injure-at-least-19-across-u",
+     "ts": "2026-12-25T23:07:13.000Z",
+     "titel": "Russian Attacks Kill 2, Injure At Least 19 Across Ukraine After Christmas Truce Expires",
+     "resume": "",
+     "kilde": "Radio Free Europe/Radio Liberty",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1hZYklscFZ6TVlZeVltcldHYWlHVDlvbFBzRmc3U0FJYkRQNkU4YUJJVEF0ZE5ORjRUWjJXVEhLSTZtQnZpd2gtMzVHTXh3WDdHWHZUbnZfLWdtSmcxbl8tTksxWmZPSkNORUlOMURiaW5DTlN3TDhCLWVhaXQzR01ua2EwTUVvSjlJV1lRWWJyR0lXelFSOXhB0gGcAUFVX3lxTE9DMkk4UnZvLVBZRWE2Z0ZGY3ZGdU9NaEtza3ZSRFJjX3R3MDJNZUdVMEl4UmQ2dl9xSFc5T0Y0WjYzcy15Q2hpTFNhYWdTR3ozMlltNjVzclZhR2t2S1BIdHZycHpLcmxrTDY2MzV5NlRBWGdSVVIxRC00a0tNWkRfMDRnTHhzbGw5N0V5eVhUZkNyQmhkR2xzRnA0Zg?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:36:13.363Z"
+    },
+    {
+     "id": "20261226-ukraine-says-russian-ballistic-missiles-hit-kyiv-h",
+     "ts": "2026-12-26T04:17:02.000Z",
+     "titel": "Ukraine Says Russian Ballistic Missiles Hit Kyiv Hour After Christmas Truce",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVURtNW0zVktqYTNIQ1JtbnU0RElyQkVac2xCTktTRTg2Tm1fUGhCYnNKMzlFc2ctVDhOTWdPcXFxajJZZGpVcWF0SmlWTmdGNi1kd2xwMVcxVTFTUjVDWXdBSW14aGpzRDEwZUxpTGdYV3FHci0zYlEzMHN6Y3hETVFZaklPR01EMTJHcWVYdFoyamEyanRfRmdQSmRCX1VyNGNqME9nNHpjVV9pQUo1NFdGdjA?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T16:32:18.214Z"
+    },
+    {
+     "id": "20261226-ukrainians-sing-dance-on-streets-in-kyiv-to-celebr",
+     "ts": "2026-12-26T14:29:54.000Z",
+     "titel": "Ukrainians Sing, Dance on Streets in Kyiv to Celebrate Christmas amid Ceasefire with Russia",
+     "resume": "",
+     "kilde": "Military.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelgzdElaVmJhMTVWVVhGQWRHaHJ1WTJkTVpBWk9NRUN2TkVOMjFIdHU1NDlySDZLaTJCT2NDNEFmQW1kbXVaWmtYQmNBZlhJa0FLT2JPclZERzBrZEx6cnotNERNRmt0WlBCaW51VWJjV3AzcnZndGdZUmNyN2xQV3d5V3ZyLVY5VUFwWVBCUGgtSlZPOFRNVVo2M1VEcUptVFVqVGoxVnFtS2tsdi1tTzhPYnhFOE1aNWhQMG53?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T14:47:36.901Z"
+    },
+    {
+     "id": "20261226-russian-strikes-leave-much-of-kyiv-without-water-p",
+     "ts": "2026-12-26T16:01:42.000Z",
+     "titel": "Russian strikes leave much of Kyiv without water, power after Christmas truce",
+     "resume": "",
+     "kilde": "WTKR",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVlvRFEwU05kM2IwWk5pTjdQOXJoZmhWNTl0Q0VJOXFjc3VXWHFRdUl2YlhMdW5rTkM1NFk1Q1RlTi1sZElEX2JzMkpmWHFaNWdnbm8tLVpPSGEtaUhibEgyQ09ZUTZPelB6REktalhyMGZDZFNUeVd5dWNXSmo0dXN6TlFIYWRyTEFMRV9RY2lJZ0U3ckdJdmR0ZTduMnVtTXc2N0tSejVzRHhDUnJpank5SQ?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261226-moscow-rejects-longer-christmas-truce-with-ukraine",
+     "ts": "2026-12-26T16:40:00.000Z",
+     "titel": "Moscow rejects longer Christmas truce with Ukraine as Russia’s Kaliningrad locals reflect on peace",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54V2ZhazdseFp1WnUyUzFoR21DbHBWY3ZuenhObGNGLVFBZThlVnJTZWZCV094NGt2TTZkZGR2dG91Q2ZEMjBnVjA1Q3Q3Q2k3WlgtUkRvLVZqaHZCMUZzZ3FFMTV4QlnSAVxBVV95cUxNMmhtcGJOb2JHbVFwdGc2S1ZwdzRtVi1qYlJka3hKRVo1WFhCQVRPLTZxblpNTzBRRDdJTGlHODF1SWdlQzN1Vi1lTEtCZUFUbXE4R2dYUmdtR1NPYQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-26T17:03:13.125Z"
     }
    ]
   },
