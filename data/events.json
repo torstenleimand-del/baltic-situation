@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T22:17:45.247Z",
+ "opdateret": "2026-12-27T22:32:18.977Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261227-laereo-spia-americano-in-volo-tra-i-droni-russi-su",
@@ -3010,6 +3010,20 @@
      "tilfoejet": "2026-12-27T12:46:56.828Z"
     },
     {
+     "id": "20261227-drone-enters-polish-airspace-and-crashes-near-hrub",
+     "ts": "2026-12-27T00:00:35.000Z",
+     "titel": "Drone enters Polish airspace and crashes near Hrubieszów, Poland",
+     "resume": "",
+     "kilde": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRng1dDBoRjhfUjBPUGl4UU03ZlQxN0luZ19RdC02QllXbTNuT1NUSTQtUFVxV1BpUUg5UTlaQjdwYjNrdF9sdjV3aXZRZ1VZMVdKdGNjSFFxSUR2dFBsQTUtS1JydnJTTlRtdmZiR0tHak0tQnNia0doZjExV3lkRUtLREpoczFaSDhRcHVOTlU1UGdYLUY1U3M0NWJFelBhUnRtUURDZEFNeTdPU2EwYXIwU0FWdw?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T22:32:18.882Z"
+    },
+    {
      "id": "20261227-russian-missile-that-finland-shot-down-was-likely-",
      "ts": "2026-12-27T00:10:42.000Z",
      "titel": "Russian missile that Finland shot down was likely sent on purpose, analysts believe. After launch, it turned and headed straight for ammunition depots",
@@ -4186,6 +4200,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T21:33:20.735Z"
+    },
+    {
+     "id": "20261227-russian-drone-crashes-in-moldova-after-nato-breach",
+     "ts": "2026-12-27T22:16:00.000Z",
+     "titel": "Russian drone crashes in Moldova after Nato breach & missile downed in Finland",
+     "resume": "",
+     "kilde": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRTBwaFZqN0k5VnhEQkF4bEVvU3hwYTVlTnBpekJiSElYRnpiX3V4aTN0MGg3MFUydVRmdGo4T2Z6eV9VbXpiUi1vblZET3hLRDlHM01IU0NNZXZodE9WQlNzMjlhRTlKZWlsOXpHc0xaeFlUc0tpTWZnNnJ5cmR6TA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T22:32:18.881Z"
     }
    ]
   },
