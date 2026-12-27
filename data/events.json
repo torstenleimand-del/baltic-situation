@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T18:32:34.087Z",
+ "opdateret": "2026-12-27T18:48:17.311Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
@@ -2836,6 +2836,20 @@
      "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
+     "id": "20261226-us-praises-finlands-resolve-after-russian-missile-",
+     "ts": "2026-12-26T23:10:42.000Z",
+     "titel": "US praises Finland’s resolve after Russian missile incursion",
+     "resume": "",
+     "kilde": "Verkkouutiset",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOTJFQndLbUM3Z3luUm5RckNkUng0R2x1c19LSHduQnlNNXVPQUxXZ1ctWVFWSGxmMzBHOGwzd19NWXVPWDMyZ0l1ZTFLSU9EU2tZdWkyU01FRWZRazlsbFFxdkFXSTZtM2VYYm1JdEJLeEFtM3VxVWRTVVhodzM4Njd5RjRtRDJPNlhEalBJakZBbm04QkwyVGlR?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T18:48:17.248Z"
+    },
+    {
      "id": "20261226-suspected-russian-drones-and-missiles-enter-nato-a",
      "ts": "2026-12-26T23:46:26.000Z",
      "titel": "Suspected Russian Drones and Missiles Enter NATO Airspace Over Christmas Holiday; Europe Vows to Defend Alliance Territory",
@@ -3370,6 +3384,20 @@
      "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
+     "id": "20261227-russia-repeatedly-violates-nato-airspace-over-chri",
+     "ts": "2026-12-27T09:57:00.000Z",
+     "titel": "Russia Repeatedly Violates NATO Airspace Over Christmas Holiday",
+     "resume": "",
+     "kilde": "국민일보",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oNVhCOGxwcV9TWEtqekxpSXFacmFQTksydXVmMkh4dGd4T0FJRmNLRElscG9xazdvMDJhaWFncUNYSTQxUE0zLWdodW9QZWlDLUpOa2dZUkkzd2o5?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T18:48:17.248Z"
+    },
+    {
      "id": "20261227-finland-contacts-russia-over-missile-incident-that",
      "ts": "2026-12-27T09:58:00.000Z",
      "titel": "Finland contacts Russia over missile 'incident' that violated its airspace",
@@ -3614,6 +3642,20 @@
      "tilfoejet": "2026-12-27T15:47:44.314Z"
     },
     {
+     "id": "20261227-russian-missile-shot-down-in-finland-stubb-warns-o",
+     "ts": "2026-12-27T15:22:08.000Z",
+     "titel": "Russian missile shot down in Finland, Stubb warns of risk of “unintentional escalation”",
+     "resume": "",
+     "kilde": "Insider.sm",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yeGJQQk9jQ25JZ2xoUEZKdURDZlBVQUZNWlZqRjhBdTRlSjJBdHlUMEttNGlRYVBvRTBhX3pXT2JVZ0kwVzRNdzc5UkRsS1pRVUVVSnVqQU5nRzRJRzdzVnhmbWw5QnZucW9sR0ZoeFkzQVVWVUpfVkh2X1Q0QQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T18:48:17.247Z"
+    },
+    {
      "id": "20261227-finnish-authorities-are-analyzing-the-electronic-c",
      "ts": "2026-12-27T15:25:26.000Z",
      "titel": "Finnish authorities are analyzing the electronic components of a Russian missile that was downed after violating Finnish airspace.",
@@ -3714,6 +3756,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T18:17:10.455Z"
+    },
+    {
+     "id": "20261227-russian-attacks-on-ukraine-kill-12-people-amid-air",
+     "ts": "2026-12-27T18:38:51.000Z",
+     "titel": "Russian attacks on Ukraine kill 12 people amid air tensions with Moldova, Poland, and Finland",
+     "resume": "",
+     "kilde": "arabcanadanews.ca",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWhud21MWl9VNlFXNTF4ZkprWkUtak1DQXFzVzY4bXowcHhsa3BTa0ljUVJmSTNhVVhKZThNTmZRX0puRjdPSnZzck55a0ttTWR3c1hGdmg1RV9TbHlmVC1tVWJydXVKR05PQTVQZzlDdzljRll5UWFvSXBaR2k2YTZTajM2MjBjZkhzanprQzZXNkhBSjhPWWlKQk8yV0dGR0Zrb252elg4NUFTZ2ctQXFRWlRqd0ZtVVc1Z184cF8yXzVwY3Zr?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T18:48:17.248Z"
     }
    ]
   },
