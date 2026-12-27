@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-27T21:23:30.289Z",
+ "opdateret": "2026-12-27T21:33:20.830Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -61,25 +60,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T19:16:42.196Z",
    "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
-   "oversat": true,
-   "ogsaa": []
-  },
-  {
-   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
-   "ts": "2026-12-27T14:45:00Z",
-   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo have ødelagt alt\"",
-   "resume": "",
-   "kilde": "lrt.lt",
-   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-27T21:23:28.260Z",
-   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "oversat": true,
    "ogsaa": []
   },
@@ -4150,6 +4130,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T21:17:44.664Z"
+    },
+    {
+     "id": "20261227-finland-confirms-russian-kh101-cruise-missile-viol",
+     "ts": "2026-12-27T21:22:06.000Z",
+     "titel": "Finland confirms Russian Kh-101 cruise missile violated national airspace",
+     "resume": "",
+     "kilde": "The Kyiv Independent",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb1l4MG93eTN1NzItWlBGS2ZNVDFGZkEwamZPV0V1TmZ4WnNtbi1fNVpGdmtiZEozdU15SW1hY3pvRnU4eHJiTmJ3c0o1WVliMXNDVTZ0bDAxT3g1T0NTTFRLcDh1Yy15VERBa3N6cllFRWloNnpZYjdXVC1GaHU4clk0Z3hjR1hwZHFKcG5ZQk1JTzhxbEFxZjYwa2pZSWtEZ0lQQw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:33:20.735Z"
     }
    ]
   },
