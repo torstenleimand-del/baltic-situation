@@ -140,6 +140,8 @@ function classify(e) {
   const hits = INDICATORS.filter(([, re]) => re.test(text));
   const ind = hits[0]?.[0] || '';
   if (!zone && !hits.some(([id]) => GLOBAL_OK.includes(id))) return null;
+  // Uden område skal artiklen handle om Rusland/Ukraine/Nato (ellers fanges fx våbenhviler i Mellemøsten).
+  if (!zone && !/ukrain|russ|rusland|ryssland|kreml|putin|zelensk|moskva|moscow|nato|eston|estland|eesti|latvi|letland|lettland|lithuan|litau|liettu|balti|finland|finnish|finsk|suomi|sverige|sweden|swedish|svensk|danmark|denmark|danish|dansk|poland|polen|polish|polsk|россi|росси|украин|україн|кремл|путин/iu.test(text)) return null;
   if (zone && !hits.length && !SECURITY.test(text)) return null;
   if (e.type === 'tg' && !zone) return null; // Telegram: kun beskeder om vores område
   const scen = [...new Set(hits.flatMap(h => h[2]))].sort();
@@ -170,16 +172,17 @@ async function main() {
     const k = norm(e.titel); if (seen.has(k)) continue;
     if ([...seen.values()].some(x => x.url && x.url === e.url)) continue;
     seen.set(k, { id: idOf(e), ts: e.ts, titel: e.titel, resume: e.resume, kilde: e.kilde, url: /^https:\/\//.test(e.url) ? e.url : '', zone: e.zone, scen: e.scen, ind: e.ind, sikkerhed: 'ubekræftet', via: e.via, tilfoejet: new Date().toISOString(),
-      ...(e.type ? { type: e.type } : {}), ...(e.kildetype ? { kildetype: e.kildetype } : {}), ...(e.orig ? { orig: e.orig } : {}) });
+      ...(e.type ? { type: e.type } : {}), ...(e.kildetype ? { kildetype: e.kildetype } : {}), ...(e.orig ? { orig: e.orig } : /[а-яё]/i.test(e.titel) ? { orig: e.titel } : {}) });
     added++;
   }
   // Oversæt Telegram-beskeder, der endnu ikke er oversat (højst 15 pr. kørsel for at spare kvoten).
   let tr = 0;
   for (const e of seen.values()) {
     if (tr >= 15) break;
-    if (e.type !== 'tg' || e.oversat || !e.orig || Date.parse(e.ts) < now - 864e5 * 2) continue;
+    if (!e.orig && /[а-яёіїєґ]/i.test(e.titel || '')) e.orig = e.titel;
+    if (e.oversat || !e.orig || !/[а-яёіїєґ]/i.test(e.orig) || Date.parse(e.ts) < now - 864e5 * 2) continue;
     tr++; const t = await translate(e.orig);
-    if (t) { e.titel = t; e.resume = ''; e.oversat = true; }
+    if (t) { e.titel = t; if (e.type === 'tg') e.resume = ''; e.oversat = true; }
     await sleep(500);
   }
   if (tr) log('Oversat', tr);
