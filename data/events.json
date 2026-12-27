@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-27T13:46:29.546Z",
+ "opdateret": "2026-12-27T14:03:28.264Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261227-самолёт-разведчик-нато-вновь-заметили-у-калинингра",
@@ -108,26 +107,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T08:17:47.096Z",
    "orig": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
-   "oversat": true,
-   "ogsaa": []
-  },
-  {
-   "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
-   "ts": "2026-12-27T05:30:00Z",
-   "titel": "Politologen Isjtjenko: Kaliningrad trues af blokade, også uden at den bliver erklæret",
-   "resume": "",
-   "kilde": "u-f.ru",
-   "url": "https://u-f.ru/news/politics/u9/2026/12/27/432157",
-   "zone": "kaliningrad",
-   "scen": [
-    "D",
-    "E"
-   ],
-   "ind": "i6",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-27T13:46:26.709Z",
-   "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
    "oversat": true,
    "ogsaa": []
   },
@@ -2135,6 +2114,20 @@
      "tilfoejet": "2026-12-27T12:36:13.364Z"
     },
     {
+     "id": "20261226-finland-shoots-down-object-believed-to-be-russian-",
+     "ts": "2026-12-26T15:36:00.000Z",
+     "titel": "Finland \"Shoots Down Object Believed to Be Russian Missile\"... Rising Concerns Over Escalation Sparks Tension",
+     "resume": "",
+     "kilde": "SBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DQURFaWkxWlh0LW1FV3ZlVGlYTXBlY3ZtdzRlQXpVS0xXVmlsUEFBUk1EeWh0TVN5NFprVHYtSC1NWVMzbmd0emZmYU1uSDFUNDVLZVd3YXQzT0JGRjQzallhSGFTMkhUYTRiNTFR0gFmQVVfeXFMUEhRUEdUdjhQeUVNSUpPYjJseHhnM1hJbmVlRnF4dzRENnFqT3F0RWN0eTBiWWhoVWU4Sy1ycy1sa25OUFV2UFo0dXFaR2xjWnVIeW5yeldRV0xNTVpIamhUT19BVVJ3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T14:03:28.187Z"
+    },
+    {
      "id": "20261226-finland-reports-new-suspected-russian-plane-violat",
      "ts": "2026-12-26T16:00:00.000Z",
      "titel": "Finland reports new suspected Russian plane violation",
@@ -2341,6 +2334,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261226-finland-probes-suspected-russian-military-plane-in",
+     "ts": "2026-12-26T19:13:17.000Z",
+     "titel": "Finland probes suspected Russian military plane intrusion days after downing likely missile",
+     "resume": "",
+     "kilde": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMWxGWXJmNHlCRWoxVU8zbDRzdVNaN1VaR2ZQQUJYQkVBUjYxVDBnNmlWYkxZQjdMcV9vMUVOUThKT3BKS1l4RHFRN1EwMWtkYms1eG45Q3JsS2FhQm5kZ2c3MXVCbWsxam1nMTdmdU1rejBlYzZ3STAtTElaQjduMW95UGJUcXNramg4YUpueXRYZEMwWHVHUHhTMjVsM2FfX1cwSTB4eGUxN1ZpVVJLWHA3cVU4QlNt?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T14:03:28.186Z"
     },
     {
      "id": "20261226-russia-hits-kyiv-with-missiles-after-christmas-tru",
@@ -2595,6 +2602,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261226-update-likely-russian-drone-violated-polish-airspa",
+     "ts": "2026-12-26T21:25:22.000Z",
+     "titel": "UPDATE - Likely Russian drone violated Polish airspace in area near border, says premier",
+     "resume": "",
+     "kilde": "US Muslims",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWdBTFJ0VmZXM1hTZW5oaEJVSFF2RGZKMW56Uzctc3AtbjNfOENrRG14Zk04QU5YSEhPcjBJQlo1QldHaWtKcHdVN3JkWWdpRmRnbkRXX0RsVXJrOHI2cXNmY1VjakxpWnUxTmRNWWFlamhpRkVRTTZiZ0lDSHZ1TDNrdFNOTVhabXlhTFVHMDNJblZoa0NvY283X2lQSE1KNldCRm41SFppRFhSVTRyaTZlZWdpUdIBxgFBVV95cUxQamFOLWM5MkplcUp0NEVrcmhvSVdKQ3R0bHhxNTVucUpZbVVzSzdjbGtPLU1uOXZUdk13X3FoQnRkUHJ1am1mOG5ubHdIOVZicDByclhEOGZHd1gwVUhDMHl4bDNkSW5PWXpqbDdxU0RCTk42Q0JXOGx4ZlMyMTVldWdId3ZaUVF1VkZOREh3RmhUbVRSOF9uUkpYMTJIcm93VjJpSHowNnJYTVRnRHZKZlM4QU1pTF9sdEZvSmVlUVZUSHdlVGc?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T14:03:28.187Z"
     },
     {
      "id": "20261226-poland-and-finland-report-new-russian-military-air",
@@ -3415,6 +3436,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.826Z"
+    },
+    {
+     "id": "20261227-moldovan-foreign-ministry-calls-on-russia-to-end-w",
+     "ts": "2026-12-27T12:05:00.000Z",
+     "titel": "Moldovan Foreign Ministry calls on Russia to end war amid new airspace violations",
+     "resume": "",
+     "kilde": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sS3lrd1RDTmE0SFo0ZnJCZjNYODF0bmFaWmpyR2pWTmtkNXdpNjhLOTVzOHZiSlV5eDBpSDlfNzA0MEdJbWJLYXZOYUtPY1FkQUJ1OUtTOUZ5Tl9wYld2U1h1Zll5XzQ2ajJ0STFDdkvSAXBBVV95cUxNbEt5a3dUQ05hNEhaNGZyQmYzWDgxdG5hWlpqckdqVk5rZDV3aTY4Szk1czh2YkpVeXgwaUg5XzcwNDBHSW1iS2F2TmFLT2NRZEFCdTlLUzlGeU5fcGJXdlNYdWZZeV80NmoydEkxQ3ZL?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T14:03:28.188Z"
     }
    ]
   },
