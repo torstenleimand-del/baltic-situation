@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T17:02:57.429Z",
+ "opdateret": "2026-12-27T17:16:51.907Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,27 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
+   "ts": "2026-12-27T14:45:00Z",
+   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo ødelægge alt\"",
+   "resume": "",
+   "kilde": "lrt.lt",
+   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T17:16:49.013Z",
+   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
    "ts": "2026-12-27T14:30:00Z",
@@ -142,6 +162,26 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T08:17:47.096Z",
    "orig": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
+   "ts": "2026-12-27T05:30:00Z",
+   "titel": "Politologen Isjtjenko: Kaliningrad trues af blokade, også uden at den bliver erklæret",
+   "resume": "",
+   "kilde": "u-f.ru",
+   "url": "https://u-f.ru/news/politics/u9/2026/12/27/432157",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T17:16:49.014Z",
+   "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
    "oversat": true,
    "ogsaa": []
   },
@@ -3625,6 +3665,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T16:57:23.037Z"
+    },
+    {
+     "id": "20261227-finland-confirms-downed-cruise-missile-was-russian",
+     "ts": "2026-12-27T17:01:57.000Z",
+     "titel": "Finland confirms downed cruise missile was Russian",
+     "resume": "",
+     "kilde": "UK Defence Journal",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWRFTmo4Y2hfeTNLUU55blc5R0g1Z2o5UUxLdW1KY2RTM2RvekwtdmVzWk1JTTF3a005VUxrRmxfMDNxZmJtR2R0M1RJUmJBbXFONG1OUmJudDYtR0NNc3kyTmkwYUJacEFMcU9xZEYtOXNRcjBsaERrOVIxN2VEeEYtX1pKOVVUNXBj?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T17:16:49.011Z"
     }
    ]
   },
