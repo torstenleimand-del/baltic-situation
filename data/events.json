@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T22:32:18.977Z",
+ "opdateret": "2026-12-27T22:47:44.696Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -3918,6 +3918,20 @@
      "tilfoejet": "2026-12-27T22:17:45.189Z"
     },
     {
+     "id": "20261227-fresh-airspace-violations-raise-alarm-over-securit",
+     "ts": "2026-12-27T13:29:40.000Z",
+     "titel": "Fresh airspace violations raise alarm over security of NATO’s eastern defences",
+     "resume": "",
+     "kilde": "London Business News",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW5DanJwdWQ0NzZ0bVRuTUtkZ3J3SGZqVzR5M0NnY3h2RzE3a3NtcWZPcnV5OFM2M1pNa1gzVFQyaDJDQ0dUUzBwNTF0Q1lnN3NvLVJGOHNmdHRwM2dmd2Z0elAyNGE2b1ZoTzdHMk9aMFNQUEpLUU1tOHROdWZoTnZYWGJWeVU4MzRuazNtb0ZHbEZqaUxVZTlUYUo0VE43NFltVlVZRWItQTc5RXhv?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T22:47:44.622Z"
+    },
+    {
      "id": "20261227-russian-missile-shot-down-in-finland-stubb-warns-o",
      "ts": "2026-12-27T15:22:08.000Z",
      "titel": "Russian missile shot down in Finland, Stubb warns of risk of “unintentional escalation”",
@@ -4200,6 +4214,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T21:33:20.735Z"
+    },
+    {
+     "id": "20261227-finland-identifies-downed-object-as-russian-cruise",
+     "ts": "2026-12-27T22:02:25.000Z",
+     "titel": "Finland identifies downed object as Russian cruise missile",
+     "resume": "",
+     "kilde": "NHKニュース",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LQ0phZDBJbUplc1NxR1RVa2J0dXBpN3RjZHFpWExxMWNKaVp0OGZiQXc4SnUwQzhNWGw1ZXVncks2aGZPS21mNTFmcEVyTE0wNndXWERCSTZaczN2LVdxTldxZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T22:47:44.620Z"
     },
     {
      "id": "20261227-russian-drone-crashes-in-moldova-after-nato-breach",
