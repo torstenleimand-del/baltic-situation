@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T20:02:47.084Z",
+ "opdateret": "2026-12-27T20:17:51.094Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261227-poland-and-finland-sound-the-alarm-is-the-war-spil",
+   "ts": "2026-12-27T20:03:17.000Z",
+   "titel": "Poland and Finland Sound the Alarm: Is the War Spilling Further Into Europe?",
+   "resume": "",
+   "kilde": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qSUgtVEpJNlNjV1d6RlozZzhmTWhOZ0VGdkhjcTlLUEFhamIxejI4SmtCR0NxNkt5d3dndFhiYUtCZ1pwOWhtU0hwT1lOQVJFSWJOQlFHNVVRTkJRb2kxeXROa3ZYNnhEWUYtUjV4YzYxZzZRS3VndVpTWWg?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T20:17:51.006Z",
+   "ogsaa": []
+  },
   {
    "id": "20261227-что-если-завтра-киев-откажется-от-нато-ответ-на-гр",
    "ts": "2026-12-27T17:45:00Z",
@@ -3918,6 +3933,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T19:33:17.167Z"
+    },
+    {
+     "id": "20261227-finland-confirms-downed-object-was-russian-cruise-",
+     "ts": "2026-12-27T20:04:00.000Z",
+     "titel": "Finland confirms downed object was Russian cruise missile",
+     "resume": "",
+     "kilde": "Times of Malta",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1o3QmxyVnZ2czRQS2ZPYXgtdldCSDljb0NvWEJoSDJCc3NnUExuWEl4TWJiQnc2M1JqeC1ObjhTZlN4RmRsRm90WnhoRFlNUUFqc3RvblFYOVN1ejBIaGlnZzJZejlfWWVJVHZCOHFpODc4Um90SU5rbXVmWlBvV2tnMExBTDMyX01qS0RUN0hKOGJoNHJvSk13?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T20:17:51.007Z"
     }
    ]
   },
