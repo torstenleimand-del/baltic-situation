@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T22:03:38.002Z",
+ "opdateret": "2026-12-27T22:17:45.247Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261227-laereo-spia-americano-in-volo-tra-i-droni-russi-su",
@@ -3380,6 +3380,20 @@
      "tilfoejet": "2026-12-27T12:46:56.828Z"
     },
     {
+     "id": "20261227-fact-check-did-trump-declare-us-ties-with-russia-a",
+     "ts": "2026-12-27T07:32:35.000Z",
+     "titel": "Fact Check: Did Trump declare US ties with Russia are over after Finland missile incident?",
+     "resume": "",
+     "kilde": "MEAWW News",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmZOaGxCQXowNm5uMVNhbWx5N3h4OHRXNHp0cVQycmh0cHIyNFZNczZURTZGSlNHZF8zQVVLbkdvQ2lGeU5DSDRZdXZLRG9ZdF9HWE01ckFaY18tNFhISjZPdGxFbzJ2TzIyelJOd2ZiMkFTZlNnMFlxNndZOUE2LVF4c1NLeXY1QUVWd2JSWk5za082c3B0SjJqMzZQWHdsVmNYXzhVeUhuS0N2b0RtMQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T22:17:45.188Z"
+    },
+    {
      "id": "20261227-watch-9news-latest-stories-season-2026-russia-brea",
      "ts": "2026-12-27T07:42:29.000Z",
      "titel": "Watch 9News Latest Stories - Season 2026 - Russia breaches Finnish airspace as Ukraine fears large-scale attack",
@@ -3876,6 +3890,20 @@
      "tilfoejet": "2026-12-27T15:47:44.314Z"
     },
     {
+     "id": "20261227-3-drones-breach-moldovas-airspace-one-explodes-250",
+     "ts": "2026-12-27T12:47:25.000Z",
+     "titel": "3 Drones Breach Moldova’s Airspace; One Explodes 250 Meters From a Home Amid Russian Strikes",
+     "resume": "",
+     "kilde": "Kyiv Post",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkOGwwNG8xYlpjNDgydU1LSE9XNm92YnhWcmdmWmt3UmN2cS1IRDhZS1ExcDh6S21JSFNGZ3BmWklndW03cnF5RFVWYw?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T22:17:45.189Z"
+    },
+    {
      "id": "20261227-russian-missile-shot-down-in-finland-stubb-warns-o",
      "ts": "2026-12-27T15:22:08.000Z",
      "titel": "Russian missile shot down in Finland, Stubb warns of risk of “unintentional escalation”",
@@ -3930,6 +3958,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T21:03:43.979Z"
+    },
+    {
+     "id": "20261227-russian-cruise-missile-x101-shot-down-over-finland",
+     "ts": "2026-12-27T16:24:57.000Z",
+     "titel": "Russian cruise missile X-101 shot down over Finland: expert points to deliberate action by Moscow",
+     "resume": "",
+     "kilde": "Inkorr",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUVNMnVkVnZvNnZoc183eWg2RUpVRTJYS05hYk9hUHI3d2JUcEU3ektram9jOTVEVDVJZ1ZZTV9xOVIwZU1Xd0l1Nl9zQjRVc0xoSGdtNm1Nd3M0R0xIQlB3UlpBSlRuTlBYQ3hnRXByUjkwdWRPUldBNDU2YjEwMGN2ZkhIQS1iNGlNcHpuZFJfNG5kQllCVGtuckZpWklnQXlmOXJVc0NqVkVhb1pobGExR3ltaWUy0gG-AUFVX3lxTE5GdTBfS09PVDBPRzhkZ1pEckM0ampYVWcwdnVIcVM1Y3pvNUY3Zy1KLVE4ZmtwRDdHdHZhb1Jtb05fcnVoMS1jZC1xMF92RHhHcXVGcTNyNlQ2dWpfelJ6dXJMS2xyQ2RURXpwVTZxcFVrZmFWU24zbXM1Q25tcFlRNHo4VFRIRXBPXzVRR1FteWc2b28zYjB3b3poc1RsTnFvUnNYV1E0ZnVZTmVDSEpvc2RHZjdQc0o1SExWWmc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T22:17:45.188Z"
     },
     {
      "id": "20261227-finland-confirms-a-russian-cruise-missile-violated",
