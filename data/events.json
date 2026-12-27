@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T14:03:28.264Z",
+ "opdateret": "2026-12-27T14:32:31.838Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,26 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261227-us-artemis-ii-tracks-kaliningrad-as-50-russian-car",
+   "ts": "2026-12-27T13:59:29.000Z",
+   "titel": "US ARTEMIS II tracks Kaliningrad as 50 Russian cargo flights reinforce enclave",
+   "resume": "",
+   "kilde": "Bankingnews",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWVJvV2gwdXhMT0d2OXhJR2dYWjNSOG1vT3pkcG9qMThOcEpJMHdCS2dDc3dtMzFXRUxLWGVhRXJyejJBc0VwZ3BGU0tMUHRMODB5OG9yNTVzRFBjZ0hPbGMyN091WGVIVzNrb1dwN2JtaDdGQ0huckE4WUVfTFpBQVBDZFBSZ0xNd3Fha3lNaHE5QkFQVmZaV0ItOElNNHh5MzJIMGdjNDZ0M1BGcUJvRVdvTXctSTlNTU1PRkdwVXZNREtfV1RLcw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T14:32:31.753Z",
+   "ogsaa": []
+  },
   {
    "id": "20261227-самолёт-разведчик-нато-вновь-заметили-у-калинингра",
    "ts": "2026-12-27T13:15:00Z",
@@ -2574,6 +2592,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261226-likely-russian-drone-violated-polish-airspace-in-a",
+     "ts": "2026-12-26T21:11:36.000Z",
+     "titel": "Likely Russian drone violated Polish airspace in area near border, says premier",
+     "resume": "",
+     "kilde": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGhsTU5QZndkWEdhWlVvd2VUNmRIYkRtY0ZQMTVmcW5zb0I5dlRyUHE4aFRnOXVqZHVUWnNiUndCalJUS2cwRUVhMmNnMDQ1OXFhRVN5NU9xX3dtbDZGaG5OdmJWVk9QbWNLZlR5aGhxQW1hUEg1S1h2RmRrMGtqbWZmdnpXWUpKSlo3WlFRQ1lxTTJ3N052dml5Q2VDSm02ZzllTmYxeF9VQVlKeHRfVjFleTdXRTJDS0E?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T14:32:31.755Z"
     },
     {
      "id": "20261226-finland-calls-russia-top-security-threat-says-dire",
