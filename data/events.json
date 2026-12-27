@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-27T02:49:29.460Z",
+ "opdateret": "2026-12-27T03:02:35.794Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +12,7 @@
   "Militær kilde",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261227-bz-сообщил-о-проблемах-бизнеса-нарвы-после-закрыти",
