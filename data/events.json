@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T08:32:15.909Z",
+ "opdateret": "2026-12-27T08:47:45.888Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-bz-отели-и-рестораны-нарвы-начали-увольнять-сотруд",
@@ -523,6 +523,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T01:02:19.687Z"
+    },
+    {
+     "id": "20261227-polish-jets-intercept-russian-il20-reconnaissance-",
+     "ts": "2026-12-27T08:11:00.000Z",
+     "titel": "Polish jets intercept Russian Il-20 reconnaissance plane over Baltic Sea, here's what is suspected",
+     "resume": "",
+     "kilde": "cna.al",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHNfZ0JlNUw4TmgzdHVGdVA0TWJ6cVBHQTRES1FIVmJWWTNZU3h6TmwtMDJMbTE1SElFemNkZWV2Q3c1NW1tTmpNZ19KM0d3UmsxWldwQU5zSFpCeHB2azhnaXltUVJETTRTS0tSN1BfMXdBWlFXM1lDRXZWZjhhTkVRMi1pUlVQUmplcEpMdkVFWC1PRURHeXQ0ckdwRjUyZjZHNGhmQmhDQW9VMjZkVy1OTUtlUQ?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T08:47:45.867Z"
     }
    ]
   },
