@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T21:03:45.658Z",
+ "opdateret": "2026-12-27T21:17:44.765Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "6 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261227-laereo-spia-americano-in-volo-tra-i-droni-russi-su",
@@ -60,25 +60,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T19:16:42.196Z",
    "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
-   "oversat": true,
-   "ogsaa": []
-  },
-  {
-   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
-   "ts": "2026-12-27T14:45:00Z",
-   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo have ødelagt alt\"",
-   "resume": "",
-   "kilde": "lrt.lt",
-   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-27T20:47:12.830Z",
-   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "oversat": true,
    "ogsaa": []
   },
@@ -3721,6 +3702,20 @@
      "tilfoejet": "2026-12-27T12:57:43.101Z"
     },
     {
+     "id": "20261227-poland-says-russian-drone-flew-20km-inside-its-air",
+     "ts": "2026-12-27T10:46:00.000Z",
+     "titel": "Poland says Russian drone flew 20km inside its airspace",
+     "resume": "",
+     "kilde": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG9TTjREOGRTRTNOMHZmOFRaaUxpVUJDR0RqUDFlRzdoa1gxX1ZmRUlpb0huQ044Q0lsdVoxbWdPRmdBeFdxWjQyZVh0RHZkaDR4bGNSRFJWeFBMbUR2QTBKZHA5QXRlOE9BUEJ0bm5YeVpZUFJJQ0tvMllINFN4eGwwcXlWbksyd1hBZ2F3MlVFUkpVaERWX3N3?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:17:44.667Z"
+    },
+    {
      "id": "20261227-poland-prime-minister-says-drone-probably-russian-",
      "ts": "2026-12-27T11:00:25.000Z",
      "titel": "Poland Prime Minister Says “Drone, Probably Russian, Violated Polish Airspace”",
@@ -4081,6 +4076,20 @@
      "tilfoejet": "2026-12-27T20:17:51.007Z"
     },
     {
+     "id": "20261227-finnish-police-confirm-russian-kh101-missile-enter",
+     "ts": "2026-12-27T20:33:13.000Z",
+     "titel": "Finnish Police Confirm Russian Kh-101 Missile Entered Finnish Airspace Before Interception: who 92 outlets blamed",
+     "resume": "",
+     "kilde": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeUJHemdRT0ZaQTJWN1VMUTNyejhtRVo0Z0w2Z2RpdUdFQkhYQ2oyUDczLVU2Qk43UzRIU20zR2c2cm9aQ21yZzZMZ2hyWkVKVWZjb25ETnI3bl9UbVl3bnBxX2w4Wnp5MXFORTdYYWs2WUlvb1FZM3kwbll3TUxkdlVjdXZYR2tvanBRUXAwOWNVY1ZuVDVaX2N6UmZEcHRITXExVDVETE9IWFVnYmxyOU55d1dYZHdIY194bzVNSTFlT2t3S2w3LXdJWXNjVmY2dFpIVkZqNUxpbHVjRlFKVVp2Y0VwbFU4X0E?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:17:44.664Z"
+    },
+    {
      "id": "20261227-finland-confirms-missile-that-violated-its-airspac",
      "ts": "2026-12-27T20:45:01.000Z",
      "titel": "Finland confirms missile that violated its airspace was Russian Kh-101 cruise missile",
@@ -4107,6 +4116,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T21:03:43.979Z"
+    },
+    {
+     "id": "20261227-russias-war-crosses-nato-borders-three-times-in-fo",
+     "ts": "2026-12-27T21:12:18.000Z",
+     "titel": "Russia's war crosses NATO borders three times in four days: cruise missile and transport plane over Finland, then drone in Poland",
+     "resume": "",
+     "kilde": "Euromaidan Press",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVktHb2cwQlNHR0ZKTElrMzlvY3RoTjBWSzJYWlhYeU54azRqX0NEdS1NeExCX2V1ajhuU3BGekh4MUZJYzBhb242VmJqRmxHa3c5NXJIY3JrNF9sUWZDOWMxcEJEOGVzU1dSWHgwYTJnX3JkS1duQW1hSzVkNXRLczJ2UUczQV9zTEJ0RVlrdHg4dS1tN2djcEhoTGc2ZDBZTXJ5UXBSUlBvSllHbTM4X2tHTDZ2ZzFWbUUxWFAyX2t0S1h6WTBVYXNYdHdaMUxBUTk1N2V0aDliaUgyd0pFVDVWRzlqclJHRGJXS2FHR2owRzh5bVVYTmRB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:17:44.664Z"
     }
    ]
   },
