@@ -1,11 +1,10 @@
 // Skyggeflåden via AIS: skibspositioner krydstjekket mod OpenSanctions' liste over sanktionerede
 // og mistænkte skyggeflåde-skibe (maritime-datasættet, gratis til ikke-kommerciel brug).
-// Kilder: Digitraffic (Finland, gratis, uden nøgle: nordlige Østersø og Den Finske Bugt)
-// og, hvis miljøvariablen AISSTREAM_KEY er sat, aisstream.io for hele Østersøen.
+// Live-kilde: Digitraffic (Finland, gratis, uden nøgle: nordlige Østersø og Den Finske Bugt).
+// Danske farvande dækkes med forsinkelse af Søfartsstyrelsens døgnfiler (se dma.mjs).
 import fs from 'node:fs';
 
 const LIST = new URL('../data/sanctioned_vessels.json', import.meta.url);
-const CACHE = new URL('../data/ais_cache.json', import.meta.url);
 const UA = { 'user-agent': 'baltic-situation-bot/1.0', 'Digitraffic-User': 'baltic-situation' };
 const log = (...a) => console.log(...a);
 const BBOX = { s: 53.3, w: 9.3, n: 60.9, e: 31.2 }; // kortets udsnit
@@ -30,7 +29,7 @@ function csvRows(text) {
   if (f || row.length) { row.push(f); rows.push(row); }
   return rows;
 }
-async function sanctionList() {
+export async function sanctionList() {
   const old = fs.existsSync(LIST) ? JSON.parse(fs.readFileSync(LIST, 'utf8')) : null;
   if (old && Date.now() - Date.parse(old.opdateret) < 864e5) return old;
   try {
@@ -62,8 +61,8 @@ const MID = { 273: 'Rusland', 626: 'Gabon', 613: 'Cameroun', 616: 'Comorerne', 6
   477: 'Hongkong', 563: 'Singapore', 564: 'Singapore', 565: 'Singapore', 566: 'Singapore', 304: 'Antigua og Barbuda', 305: 'Antigua og Barbuda', 230: 'Finland', 276: 'Estland', 275: 'Letland', 277: 'Litauen',
   211: 'Tyskland', 218: 'Tyskland', 219: 'Danmark', 220: 'Danmark', 265: 'Sverige', 266: 'Sverige', 257: 'Norge', 258: 'Norge', 259: 'Norge', 261: 'Polen', 244: 'Holland', 245: 'Holland', 246: 'Holland',
   232: 'Storbritannien', 233: 'Storbritannien', 234: 'Storbritannien', 235: 'Storbritannien', 412: 'Kina', 413: 'Kina', 414: 'Kina', 470: 'Emiraterne', 471: 'Emiraterne', 419: 'Indien', 525: 'Indonesien', 533: 'Malaysia', 548: 'Filippinerne', 574: 'Vietnam', 403: 'Saudi-Arabien', 466: 'Qatar', 408: 'Bahrain', 461: 'Oman' };
-const ISO = { ru: 'Rusland', ga: 'Gabon', cm: 'Cameroun', km: 'Comorerne', sl: 'Sierra Leone', ck: 'Cookøerne', pw: 'Palau', tv: 'Tuvalu', vu: 'Vanuatu', kn: 'Saint Kitts og Nevis', bz: 'Belize', bb: 'Barbados', vc: 'Saint Vincent', tg: 'Togo', mn: 'Mongoliet', dj: 'Djibouti', tz: 'Tanzania', bj: 'Benin', ir: 'Iran', lr: 'Liberia', mh: 'Marshalløerne', pa: 'Panama', cy: 'Cypern', mt: 'Malta', gr: 'Grækenland', hk: 'Hongkong', sg: 'Singapore', ag: 'Antigua og Barbuda', st: 'São Tomé', gq: 'Ækvatorialguinea', gm: 'Gambia', mw: 'Malawi', bo: 'Bolivia', sz: 'Eswatini', ae: 'Emiraterne', in: 'Indien', cn: 'Kina', tr: 'Tyrkiet', gn: 'Guinea', gw: 'Guinea-Bissau', ht: 'Haiti', hn: 'Honduras', kh: 'Cambodja', kp: 'Nordkorea', sy: 'Syrien', ve: 'Venezuela', cu: 'Cuba', mv: 'Maldiverne', ws: 'Samoa', to: 'Tonga', ki: 'Kiribati', fj: 'Fiji' };
-const flagOf = mmsi => MID[String(mmsi).slice(0, 3)] || '';
+export const ISO = { ru: 'Rusland', ga: 'Gabon', cm: 'Cameroun', km: 'Comorerne', sl: 'Sierra Leone', ck: 'Cookøerne', pw: 'Palau', tv: 'Tuvalu', vu: 'Vanuatu', kn: 'Saint Kitts og Nevis', bz: 'Belize', bb: 'Barbados', vc: 'Saint Vincent', tg: 'Togo', mn: 'Mongoliet', dj: 'Djibouti', tz: 'Tanzania', bj: 'Benin', ir: 'Iran', lr: 'Liberia', mh: 'Marshalløerne', pa: 'Panama', cy: 'Cypern', mt: 'Malta', gr: 'Grækenland', hk: 'Hongkong', sg: 'Singapore', ag: 'Antigua og Barbuda', st: 'São Tomé', gq: 'Ækvatorialguinea', gm: 'Gambia', mw: 'Malawi', bo: 'Bolivia', sz: 'Eswatini', ae: 'Emiraterne', in: 'Indien', cn: 'Kina', tr: 'Tyrkiet', gn: 'Guinea', gw: 'Guinea-Bissau', ht: 'Haiti', hn: 'Honduras', kh: 'Cambodja', kp: 'Nordkorea', sy: 'Syrien', ve: 'Venezuela', cu: 'Cuba', mv: 'Maldiverne', ws: 'Samoa', to: 'Tonga', ki: 'Kiribati', fj: 'Fiji' };
+export const flagOf = mmsi => MID[String(mmsi).slice(0, 3)] || '';
 
 // ---------- Digitraffic (Finland) ----------
 async function digitraffic() {
@@ -79,43 +78,14 @@ async function digitraffic() {
   return out;
 }
 
-// ---------- aisstream.io (valgfri, kræver gratis nøgle i GitHub-secret AISSTREAM_KEY) ----------
-async function aisstream(cache, seconds = 75) {
-  const key = process.env.AISSTREAM_KEY; if (!key) return [];
-  if (typeof WebSocket === 'undefined') { log('aisstream: Node mangler WebSocket (brug Node 22)'); return []; }
-  const pos = new Map();
-  await new Promise(resolve => {
-    const ws = new WebSocket('wss://stream.aisstream.io/v0/stream');
-    const stop = setTimeout(() => { try { ws.close(); } catch {} resolve(); }, seconds * 1000);
-    ws.onopen = () => ws.send(JSON.stringify({ APIKey: key, BoundingBoxes: [[[BBOX.s, BBOX.w], [BBOX.n, BBOX.e]]], FilterMessageTypes: ['PositionReport', 'ShipStaticData'] }));
-    ws.onerror = e => { log('aisstream fejl', e.message || 'forbindelse'); clearTimeout(stop); resolve(); };
-    ws.onclose = () => { clearTimeout(stop); resolve(); };
-    ws.onmessage = async ev => {
-      try {
-        const txt = typeof ev.data === 'string' ? ev.data : await new Response(ev.data).text();
-        const j = JSON.parse(txt); const md = j.MetaData || {}; const mmsi = md.MMSI;
-        if (j.MessageType === 'ShipStaticData') { const s = j.Message.ShipStaticData; cache[mmsi] = { imo: s.ImoNumber || 0, navn: (s.Name || '').trim(), type: s.Type || 0, dest: (s.Destination || '').trim() }; }
-        else if (j.MessageType === 'PositionReport') { const p = j.Message.PositionReport; pos.set(mmsi, { mmsi, lat: md.latitude, lon: md.longitude, sog: p.Sog, cog: p.Cog, nav: p.NavigationalStatus, ts: new Date().toISOString(), via: 'aisstream' }); }
-      } catch {}
-    };
-  });
-  const out = [...pos.values()].map(p => ({ imo: 0, navn: '', type: 0, dest: '', ...(cache[p.mmsi] || {}), ...p }));
-  log('AIS aisstream', out.length, 'skibe');
-  return out;
-}
-
 const ZP = { bornholm: [55.13, 14.92], kabel: [55.32, 14.4] };
 const km = ([la1, lo1], [la2, lo2]) => { const r = Math.PI / 180, a = Math.sin((la2 - la1) * r / 2) ** 2 + Math.cos(la1 * r) * Math.cos(la2 * r) * Math.sin((lo2 - lo1) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(a)); };
 const AREAS = [['Den Finske Bugt', (la, lo) => la > 59.2 && lo > 22.5], ['Bornholm', (la, lo) => km([la, lo], ZP.bornholm) < 60], ['Danske farvande', (la, lo) => lo < 13 && la > 54.3], ['Kaliningrad', (la, lo) => la < 55.6 && lo > 19 && lo < 22]];
 
 export async function ais(prev) {
   const list = await sanctionList();
-  const cache = fs.existsSync(CACHE) ? JSON.parse(fs.readFileSync(CACHE, 'utf8')) : {};
   let ships = [];
   try { ships.push(...await digitraffic()); } catch (e) { log('AIS Digitraffic fejl', e.message); }
-  try { ships.push(...await aisstream(cache)); } catch (e) { log('AIS aisstream fejl', e.message); }
-  // Behold MMSI -> IMO/navn fra aisstream, så næste kørsel kan genkende skibe uden statiske data.
-  const keep = Object.entries(cache).slice(-20000); fs.writeFileSync(CACHE, JSON.stringify(Object.fromEntries(keep)));
   const byMmsi = new Map(); for (const s of ships) { const o = byMmsi.get(s.mmsi); if (!o || s.ts > o.ts) byMmsi.set(s.mmsi, { ...o, ...s, imo: s.imo || o?.imo || 0, navn: s.navn || o?.navn || '' }); }
   const tankers = [...byMmsi.values()].filter(s => s.type >= 80 && s.type <= 89).length;
   const flagged = [];
@@ -131,14 +101,14 @@ export async function ais(prev) {
   for (const d of Object.keys(hist).sort().slice(0, -30)) delete hist[d];
   const kilder = [...new Set(ships.map(s => s.via))];
   log('AIS flaget', flagged.length, 'af', byMmsi.size, 'skibe');
-  return { opdateret: new Date().toISOString(), kilder, dækning: kilder.includes('aisstream') ? 'hele Østersøen' : 'nordlige Østersø og Den Finske Bugt', skibe: byMmsi.size, tankskibe: tankers, omraader: omr, hist, flagged };
+  return { opdateret: new Date().toISOString(), kilder, dækning: 'nordlige Østersø og Den Finske Bugt', skibe: byMmsi.size, tankskibe: tankers, omraader: omr, hist, flagged };
 }
 
 // Hændelser: flaget skib tæt på Bornholm eller strømkablet (rapportens fokus), højst én pr. skib pr. døgn.
 export function aisEvents(a) {
   const day = new Date().toISOString().slice(0, 10);
   return (a.flagged || []).filter(s => km([s.lat, s.lon], ZP.bornholm) < 40 || km([s.lat, s.lon], ZP.kabel) < 15).map(s => ({
-    ts: s.ts, titel: `${s.status === 'sanktioneret' ? 'Sanktioneret' : 'Mistænkt skyggeflåde-'}skib ${s.navn} ved Bornholm (${s.sog ?? '?'} knob)`,
+    ts: s.ts, titel: `${s.status === 'sanktioneret' ? 'Sanktioneret skib' : 'Mistænkt skyggeflådeskib'} ${s.navn} ved Bornholm (${s.sog ?? '?'} knob)`,
     resume: `${s.flag ? 'Flag: ' + s.flag + '. ' : ''}${s.lister ? 'På sanktionslister: ' + s.lister + '. ' : ''}Destination: ${s.dest || 'ukendt'}. Position fra AIS (${s.via}).`,
     kilde: 'AIS-position (måling)', url: `${s.os || 'https://www.opensanctions.org/'}#${s.mmsi}-${day}`, zone: km([s.lat, s.lon], ZP.kabel) < 15 ? 'kabel' : 'bornholm', ind: 'i9', scen: ['A', 'E'], via: 'AIS', type: 'data',
   }));

@@ -43,4 +43,4 @@ Svar **204** betyder, at det virker. 401 = forkert nøgle, 403 = mangler Actions
 ## Skyggeflåden (AIS)
 `scripts/ais.mjs` henter skibspositioner og krydstjekker dem mod OpenSanctions' maritime liste (sanktionerede og mistænkte skyggeflåde-skibe, opdateres dagligt, CC BY-NC 4.0).
 Uden nøgle bruges Digitraffic (Finland), der dækker den nordlige Østersø og Den Finske Bugt.
-Hele Østersøen inkl. Bornholm: opret en gratis nøgle på aisstream.io og gem den som repository secret `AISSTREAM_KEY` (Settings → Secrets and variables → Actions).
+Danske farvande inkl. Bornholm: Søfartsstyrelsens AIS-døgnfiler (aisdata.ais.dk, gratis, ca. 3 døgn forsinket) hentes automatisk én gang i døgnet af `scripts/dma.mjs`. (aisstream.io lukkede 31.12.2026 og bruges ikke.)

@@ -1,7 +1,8 @@
 // Målte signaler (ikke nyheder): GPS-jamming fra gpsjam.org og navigationsadvarsler (NAVTEX) for Østersøen.
 // Skriver data/signals.json og returnerer hændelser til nyhedslisten, når noget nyt og markant sker.
 import fs from 'node:fs';
-import { ais, aisEvents } from './ais.mjs';
+import { ais, aisEvents, sanctionList, flagOf, ISO } from './ais.mjs';
+import { dma, dmaEvents } from './dma.mjs';
 
 const OUT = new URL('../data/signals.json', import.meta.url);
 const CELLS = JSON.parse(fs.readFileSync(new URL('../data/h3cells.json', import.meta.url), 'utf8')); // H3-celle -> [lon, lat]
@@ -118,11 +119,12 @@ function navEvents(list, now) {
 export async function signals() {
   const now = Date.now();
   const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
-  const out = { opdateret: new Date(now).toISOString(), gpsjam: prev.gpsjam || null, navtex: prev.navtex || [], ais: prev.ais || null };
+  const out = { opdateret: new Date(now).toISOString(), gpsjam: prev.gpsjam || null, navtex: prev.navtex || [], ais: prev.ais || null, dma: prev.dma ? { ...prev.dma, ny: false } : null };
   const events = [];
   try { out.gpsjam = await gpsjam(prev.gpsjam); events.push(...jamEvents(out.gpsjam)); } catch (e) { log('GPSJAM fejl', e.message); }
   try { out.navtex = await navtex(now); events.push(...navEvents(out.navtex, now)); } catch (e) { log('NAVTEX fejl', e.message); }
   try { out.ais = await ais(prev.ais); events.push(...aisEvents(out.ais)); } catch (e) { log('AIS fejl', e.message); out.ais = prev.ais || null; }
+  try { out.dma = await dma(out.dma, await sanctionList(), flagOf, ISO); events.push(...dmaEvents(out.dma)); } catch (e) { log('DMA fejl', e.message); }
   fs.writeFileSync(OUT, JSON.stringify(out));
   return events;
 }

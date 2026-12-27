@@ -18,8 +18,6 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/fetch.mjs
-        env:
-          AISSTREAM_KEY: ${{ secrets.AISSTREAM_KEY }}   # valgfri: hele Østersøen via aisstream.io
       - name: Gem nye hændelser
         run: |
           git config user.name "news-bot"
