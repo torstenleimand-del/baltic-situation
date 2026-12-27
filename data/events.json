@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T20:17:51.094Z",
+ "opdateret": "2026-12-27T20:33:41.614Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-poland-and-finland-sound-the-alarm-is-the-war-spil",
@@ -3007,6 +3007,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-alleged-russian-drone-crashes-after-violating-poli",
+     "ts": "2026-12-27T00:30:24.000Z",
+     "titel": "Alleged Russian Drone Crashes After Violating Polish Airspace",
+     "resume": "",
+     "kilde": "UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYWFSX0Q0RzZid3V3U2plazlVX3VkazJYTXVtTWN2N05NbGRGUExLZV9TVE9IQVJGeGxhMHc3U1hXaGpHdW1zbXd5SlowZ2tPcnh1c0t0M0Y3TkI1bU1MQWhEbVJfRnZQb29oRUVkOWZqYW9ZOTZOV216NEtWdjA0MnV1b1dOdGFqazI3OXNycHVyNnNVd1BhSg?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T20:33:41.526Z"
     },
     {
      "id": "20261227-suspected-russian-drone-crashes-in-poland-after-en",
