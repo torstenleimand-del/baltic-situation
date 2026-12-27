@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T19:48:13.739Z",
+ "opdateret": "2026-12-27T20:02:47.084Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-что-если-завтра-киев-откажется-от-нато-ответ-на-гр",
@@ -317,6 +317,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T09:17:11.934Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261226-is-russia-trying-to-provoke-nato-with-actions-in-f",
+   "ts": "2026-12-26T21:09:22.000Z",
+   "titel": "Is Russia trying to provoke Nato with actions in Finland?",
+   "resume": "",
+   "kilde": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0dWFZTy0xWEF3UWExNGNTUTNHdzNVUE1kV1FKNUZDMU1PNUdhTWRzSzB3a0lGNnNpbTRRWW52d0F3NW9aSGRhNDF4WTA0MDk4ZF9vdjYwUFRXTlk?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T20:02:46.999Z",
    "ogsaa": []
   },
   {
