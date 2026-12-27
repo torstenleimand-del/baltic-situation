@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T23:03:00.975Z",
+ "opdateret": "2026-12-27T23:16:57.472Z",
  "kilder": [
   "Google News",
   "GDELT",
@@ -15,7 +15,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-laereo-spia-americano-in-volo-tra-i-droni-russi-su",
@@ -78,7 +78,7 @@
    "ind": "i7",
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
-   "tilfoejet": "2026-12-27T23:02:59.227Z",
+   "tilfoejet": "2026-12-27T23:16:55.773Z",
    "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "oversat": true,
    "ogsaa": []
