@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T20:33:41.614Z",
+ "opdateret": "2026-12-27T20:47:19.882Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261227-laereo-spia-americano-in-volo-tra-i-droni-russi-su",
+   "ts": "2026-12-27T20:30:00Z",
+   "titel": "Laereo spia americano in volo tra i droni russi sul fianco Est della Nato : sale la tensione tra Polonia e Romania ( con un occhio a Kaliningrad ) ",
+   "resume": "",
+   "kilde": "ilmessaggero.it",
+   "url": "https://www.ilmessaggero.it:443/mondo/aereo_spia_usa_volo_droni_russi_guerra_russia_polonia_romania_kaliningrad_cosa_succede-9973536.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T20:47:12.830Z",
+   "ogsaa": []
+  },
   {
    "id": "20261227-poland-and-finland-sound-the-alarm-is-the-war-spil",
    "ts": "2026-12-27T20:03:17.000Z",
@@ -46,6 +62,24 @@
    "tilfoejet": "2026-12-27T19:16:42.196Z",
    "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
    "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
+   "ts": "2026-12-27T14:45:00Z",
+   "titel": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
+   "resume": "",
+   "kilde": "lrt.lt",
+   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T20:47:12.830Z",
+   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "ogsaa": []
   },
   {
@@ -1093,6 +1127,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.359Z"
+    },
+    {
+     "id": "20261227-russian-reconnaissance-plane-intercepted-over-balt",
+     "ts": "2026-12-27T12:24:19.000Z",
+     "titel": "Russian Reconnaissance Plane Intercepted Over Baltic Waters",
+     "resume": "",
+     "kilde": "Mena FN",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHhCc0xSRXlGZTh0aTJXNXRnUVktSGxsSlRWXzFkSDJrNXBobkhhM1BaVTQySXEzZFVQTG5oN1I0YjJ0WVVReHpPNUZxUTg1NDFSRWIzeHRZTHhlMGVWT0FUQ3g5OWVGQ3lvRnp1M0thVWlOTHdaU3FBa3ZJUE1CZjBzTmNHa2I1bzdHSDY0RWRFVEE?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T20:47:12.827Z"
     }
    ]
   },
@@ -3877,6 +3925,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T17:16:49.011Z"
+    },
+    {
+     "id": "20261227-moldova-and-poland-report-airspace-violations-amid",
+     "ts": "2026-12-27T17:25:00.000Z",
+     "titel": "Moldova and Poland report airspace violations amid the war in Ukraine",
+     "resume": "",
+     "kilde": "azat.tv",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tb0dKMDE2dHNxWmRLdFYySFBoZnZ2dXBfZktMSzNBbEdlNG5Ub1hKY0hwYVlpNVBiX0NybUlRdlJKaEc3TjNLMy1SLUhFakdoSk1qUTZrTEZ5cTZoOTJITTkzb0dJd2NkdXY3UHAxanhJelowR0E?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T20:47:12.830Z"
     },
     {
      "id": "20261227-russian-airspace-incursions-rattle-europe-as-suspe",
