@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-27T17:16:51.907Z",
+ "opdateret": "2026-12-27T17:33:35.119Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,27 +14,8 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
-  {
-   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
-   "ts": "2026-12-27T14:45:00Z",
-   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo ødelægge alt\"",
-   "resume": "",
-   "kilde": "lrt.lt",
-   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-27T17:16:49.013Z",
-   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
-   "oversat": true,
-   "ogsaa": []
-  },
   {
    "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
    "ts": "2026-12-27T14:30:00Z",
@@ -149,6 +129,21 @@
    "ogsaa": []
   },
   {
+   "id": "20261227-finlands-missile-shootdown-exposes-natos-northern-",
+   "ts": "2026-12-27T07:13:00.000Z",
+   "titel": "Finland's Missile Shootdown Exposes NATO's Northern Air-Defense Dilemma",
+   "resume": "",
+   "kilde": "IndraStra Global",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xM0R6Qm1OdHpSUk1vUVNvX3A4eTVMU1RlQlZVbFpNQlRLRkc2WVFhN0ZFdW5fSzZBMVNJbDRDRGdRMnJmUHlaMzZBOHRUbEFyNmwyenBtbGVRSDdsUC0xNGQ1YXhoMUpfanpKbVhMV2stVGpldGhkZUxkR3BmQQ?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T17:33:35.070Z",
+   "ogsaa": []
+  },
+  {
    "id": "20261227-bz-отели-и-рестораны-нарвы-начали-увольнять-сотруд",
    "ts": "2026-12-27T07:00:00Z",
    "titel": "BZ: Hoteller og restauranter i Narva er begyndt at afskedige medarbejdere på grund af grænselukningen",
@@ -162,26 +157,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T08:17:47.096Z",
    "orig": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
-   "oversat": true,
-   "ogsaa": []
-  },
-  {
-   "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
-   "ts": "2026-12-27T05:30:00Z",
-   "titel": "Politologen Isjtjenko: Kaliningrad trues af blokade, også uden at den bliver erklæret",
-   "resume": "",
-   "kilde": "u-f.ru",
-   "url": "https://u-f.ru/news/politics/u9/2026/12/27/432157",
-   "zone": "kaliningrad",
-   "scen": [
-    "D",
-    "E"
-   ],
-   "ind": "i6",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-27T17:16:49.014Z",
-   "orig": "Политолог Ищенко : Калининграду грозит блокада и без ее объявления",
    "oversat": true,
    "ogsaa": []
   },
@@ -2999,6 +2974,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.828Z"
+    },
+    {
+     "id": "20261227-world-leader-sounds-alarm-as-probably-russian-intr",
+     "ts": "2026-12-27T02:41:00.000Z",
+     "titel": "World leader sounds alarm as 'probably Russian' intruder breaches NATO airspace",
+     "resume": "",
+     "kilde": "Raw Story",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tdjh2Y0c3Q3NQdG51MmItam5iaDZ6Q21mbjFCU2F1MHJrYjdiV2duZFJkMDEyNnp3Q3JsMTJKWUJ6UE9ydlpNMVIwcklVbjhFcmptMXFB0gFoQVVfeXFMUFRYZW5NX2hBS0xERWJzY0ltZl9pNmo2V29KSlRJRDdvcjZCTXI3ckVXcFJaUUV2dmM0WUQxbEgzU2kzU0NRcmZOZ2VUQVNjUG93Q0VIMjByT3o4TTF0bUlxT0hydUg2WEk?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T17:33:35.070Z"
     },
     {
      "id": "20261227-how-far-can-russias-burevestnik-nuclear-cruise-mis",
