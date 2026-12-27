@@ -1,20 +1,35 @@
 {
- "opdateret": "2026-12-27T08:02:29.553Z",
+ "opdateret": "2026-12-27T08:17:47.123Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
-  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261227-bz-отели-и-рестораны-нарвы-начали-увольнять-сотруд",
+   "ts": "2026-12-27T07:00:00Z",
+   "titel": "BZ : Отели и рестораны Нарвы начали увольнять сотрудников из - за закрытия границы",
+   "resume": "",
+   "kilde": "rg.ru",
+   "url": "https://rg.ru/2026/12/27/bz-oteli-i-restorany-narvy-nachali-uvolniat-sotrudnikov-iz-za-zakrytiia-granicy.html",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T08:17:47.096Z",
+   "ogsaa": []
+  },
   {
    "id": "20261227-политолог-ищенко-калининграду-грозит-блокада-и-без",
    "ts": "2026-12-27T05:30:00Z",
