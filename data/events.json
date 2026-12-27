@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T10:32:38.023Z",
+ "opdateret": "2026-12-27T10:47:40.077Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-russian-drone-crashes-in-poland-days-after-finland",
@@ -581,6 +582,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T10:02:24.944Z"
+    },
+    {
+     "id": "20261227-polish-jets-intercept-russian-il20-over-baltic-sea",
+     "ts": "2026-12-27T10:31:47.000Z",
+     "titel": "Polish Jets Intercept Russian Il-20 Over Baltic Sea",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY3FoNW9abXR0a2ZyeVRhVVJoRS0yZUhGczVSajRzTEVWb09sNzF3Y1ozVnJNcUp4cVpmWktSUlVmN1dsbHAxYWlRR25oWW81VE9ZQ19PWkxaWS1vNnpWOG9oWjBVcXhVOGdZd1FzQzdlY2JvYV90bXZNTm0tMjZMT3hQSE56dw?oc=5",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T10:47:40.049Z"
     }
    ]
   },
