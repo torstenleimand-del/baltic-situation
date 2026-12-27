@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T13:17:44.739Z",
+ "opdateret": "2026-12-27T13:32:26.338Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261227-militær-tænketank-usandsynligt-at-russisk-missil-v",
@@ -909,6 +909,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.360Z"
+    },
+    {
+     "id": "20261227-poland-intercepts-russian-il20-for-16th-time-in-20",
+     "ts": "2026-12-27T10:10:39.000Z",
+     "titel": "Poland Intercepts Russian Il-20 for 16th Time in 2026",
+     "resume": "",
+     "kilde": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoTnFTU2pJOS1JelJnV3VBR2I2blE4TlNPLWFFbEphUHQ0eWRRNUVpMGV1NDVocUp3V1pINENOcVZtSzZ2TlVhS1NyTm1QMlYxNWVuVmU1LVh4amxpdE16bk5vZEdOeUxCSUs4X0tmNA?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T13:32:26.261Z"
     },
     {
      "id": "20261227-poland-intercepts-russian-spy-plane-over-baltic-se",
@@ -2391,6 +2405,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261226-russia-hits-kyiv-with-missiles-after-christmas-tru",
+     "ts": "2026-12-26T20:29:26.000Z",
+     "titel": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - The Cumberland Times-News",
+     "resume": "",
+     "kilde": "The Cumberland Times-News",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbjM4cmhMSmZOWTIyLWtKaUJYTlA3dV9xeEpYTVk0LXVCN3RuZG9QNGlHOHZuSy05Sk1Ob0NKTGdiLVZzSU9nWHdxTzBlNGh1ZXlxSUNNTENXSy1jYzJIbWNxS3MwV0JXSV9MeXB5bmJvRlVxZnA0Qm44NW8xT2dleEJFMFhUTVhVMkZpRXhzTWFBYUY0dkZaU2Fhc0dOdXJwaXNReG1oWGx1RlVZaG8yLUhhYzZsdmlUTkFHb0U3dS1Ub3RPc2xFNk5oa2FqNFRiRWNFQ3VmUTZ3cXk3XzVfREp0bw?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T13:32:26.260Z"
     },
     {
      "id": "20261226-poland-says-russian-drone-violated-its-airspace",
