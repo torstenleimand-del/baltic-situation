@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T16:47:36.673Z",
+ "opdateret": "2026-12-27T16:57:23.103Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
@@ -3611,6 +3611,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T15:47:44.312Z"
+    },
+    {
+     "id": "20261227-finland-confirms-a-russian-cruise-missile-violated",
+     "ts": "2026-12-27T16:40:37.000Z",
+     "titel": "Finland confirms a Russian cruise missile violated its airspace",
+     "resume": "",
+     "kilde": "jadwallive.com",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wblVqdE9sTlU1TE9lcjJGWXVMQmVURVZCVi1hUlUzSzhHRlRTOFZNUDNVbmdwUTh5RDdnYmJ3M0ZOQng5RlF0WERpd0Q?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T16:57:23.037Z"
     }
    ]
   },
