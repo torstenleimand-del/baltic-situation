@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-27T01:02:19.709Z",
+ "opdateret": "2026-12-27T01:16:52.225Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,6 +15,21 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261226-polska-stridsflygplan-avlyssnar-ryska-spaningsflyg",
+   "ts": "2026-12-26T23:53:29.000Z",
+   "titel": "Polska stridsflygplan avlyssnar ryska spaningsflygplan över Östersjön.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQalZxekpsNUt4d2J3cXV0a2pQSDF6VGliRmdBM25tVmhBZTNTd0Z5LVo2UFRaOXB2eW9ycG5BLWtDWDNyZFpNbjRyMFpWdW5WeWRJSTFoM2xyODlYN1dEbWNYNEZCSDl2aVE2R0lNcW96OUpkRnR1blI2WnIxRWN2WlpnTHJsRkxiaHUzb2RJSQ?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-27T01:16:52.190Z",
+   "ogsaa": []
+  },
   {
    "id": "20261226-hizbollahs-militære-stabschef-meldes-dræbt",
    "ts": "2026-12-26T21:08:47.000Z",
