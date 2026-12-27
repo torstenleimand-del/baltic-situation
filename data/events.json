@@ -1,10 +1,14 @@
 {
- "opdateret": "2026-12-27T23:33:39.524Z",
+ "opdateret": "2026-12-27T23:46:57.309Z",
  "kilder": [
   "Google News",
+  "GDELT",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
@@ -57,6 +61,25 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T19:16:42.196Z",
    "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
+   "ts": "2026-12-27T14:45:00Z",
+   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo ødelægge alt\"",
+   "resume": "",
+   "kilde": "lrt.lt",
+   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-27T23:46:55.538Z",
+   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "oversat": true,
    "ogsaa": []
   },
