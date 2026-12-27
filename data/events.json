@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T18:03:16.066Z",
+ "opdateret": "2026-12-27T18:17:10.506Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261227-польша-усилила-контроль-на-границе-с-калининградск",
@@ -3700,6 +3700,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T17:47:17.859Z"
+    },
+    {
+     "id": "20261227-finland-questions-whether-russian-cruise-missile-a",
+     "ts": "2026-12-27T18:00:02.000Z",
+     "titel": "Finland questions whether Russian cruise missile airspace breach was deliberate - RBC-Ukraine",
+     "resume": "",
+     "kilde": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN1hDVTFYTlNpdm9QMW56VGxmS2FaUzZNc2hDcnNla1NyaHVIelJreW9RNVpfN1dlcHRQWFBxSmxQOTZTN2Y0T3laMzBQRUU5QjJxSUU4akZlMElqMjNTUlgzZjYzbzRSblF2ajRKSDdiZ1ltX2NYcllfanFvV25YSjRGUmFETVlDajdkYVRTLS1Wdw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T18:17:10.455Z"
     }
    ]
   },
