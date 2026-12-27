@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-27T20:47:19.882Z",
+ "opdateret": "2026-12-27T21:03:45.658Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "6 nye hændelser",
  "events": [
   {
    "id": "20261227-laereo-spia-americano-in-volo-tra-i-droni-russi-su",
@@ -67,7 +66,7 @@
   {
    "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
    "ts": "2026-12-27T14:45:00Z",
-   "titel": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
+   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo have ødelagt alt\"",
    "resume": "",
    "kilde": "lrt.lt",
    "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
@@ -80,6 +79,7 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T20:47:12.830Z",
    "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -2931,6 +2931,20 @@
      "tilfoejet": "2026-12-27T12:36:13.366Z"
     },
     {
+     "id": "20261226-washington-post-russian-missile-targeted-a-large-w",
+     "ts": "2026-12-26T22:34:00.000Z",
+     "titel": "Washington Post: Russian missile targeted a large weapons depot in Finland, stayed in the air for 30 minutes",
+     "resume": "",
+     "kilde": "Gazeta Express",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTURma0t0N1llclF1QXJCV2lpNlF1S2oxTDdnZmdCSGcyZndneEYwdkVkY0RYODEtYmhIdEhhY0R5U1FQY3cxajRZa2dkNVF6TVBwS1RyenVXeUFoaFg4SWQwaURpYnNJeTdQdmxJeUV4TWotbU85cGhVZ0FuSTlGVmdubzAyUURqZjRZSHNycGxkSnhrX1FRWmZuV3hvZGNPVE5MbVludk9obF9IcG05Ym9XOTZhVXRUMm80bXJiaV9YQ0hTRkxJQjcxV0taOFdxdFgwYkNWYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:03:43.979Z"
+    },
+    {
      "id": "20261226-türkiye-expresses-full-solidarity-with-finland-aft",
      "ts": "2026-12-26T22:36:41.000Z",
      "titel": "Türkiye expresses 'full solidarity' with Finland after airspace violation",
@@ -3469,6 +3483,20 @@
      "tilfoejet": "2026-12-27T12:46:56.826Z"
     },
     {
+     "id": "20261227-finland-seeks-explanation-from-russia-over-missile",
+     "ts": "2026-12-27T08:34:16.000Z",
+     "titel": "Finland seeks explanation from Russia over missile incident",
+     "resume": "",
+     "kilde": "Operativ Məlumat Mərkəzi",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnFERm1tbXQwSTlKVUg1WWVNYlA2bXlYakZXWFRrUUk1cHhWWDhkbEluUWd0TlluUWlGX0twTGlYU1UyQ1RFRGswTHF6RDl4bkhkUjZxZGYxRXpqUFFiX2Nsa1llcXEzbVVtbDQ3cUxqOWlGRll2R3BNVDkxclk1QThsSHc1V0dmXzR0bTlneUFBdW53Wl81OF8tYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:03:43.979Z"
+    },
+    {
      "id": "20261227-russian-missile-was-heading-towards-arms-depot-as-",
      "ts": "2026-12-27T08:36:00.000Z",
      "titel": "Russian missile was 'heading towards arms depot' as drone breaches Nato airspace",
@@ -3551,6 +3579,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T09:47:20.700Z"
+    },
+    {
+     "id": "20261227-russia-breaches-polands-airspace-drone-crashes-in-",
+     "ts": "2026-12-27T09:41:50.000Z",
+     "titel": "Russia breaches Poland's airspace: Drone crashes in village amid growing fears of conflict on Nato territory",
+     "resume": "",
+     "kilde": "Daily Mail",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUTd0OHFHWjhSSGQxYnBVOGd2Nk5xam9GQUw4N2JqTlNMdVp0b0xwYVJWX21FSXlKT09sYWJGZUVoU2JpZHF3SXYtelJrWk9pRXg3eG9RVDZEM0p0N1lNTFZtclQ1MktjaVFfcU5zNlVpano3bkpvOEw3Q1BLX1dUWDA2TzFWNE45MmxDdjczdnFYVHd0R3c?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:03:43.977Z"
     },
     {
      "id": "20261227-malfunction-mistake-or-message-russias-kh101-in-fi",
@@ -3881,6 +3923,20 @@
      "tilfoejet": "2026-12-27T15:47:44.312Z"
     },
     {
+     "id": "20261227-russian-drone-violated-polish-airspace-what-is-kno",
+     "ts": "2026-12-27T16:00:00.000Z",
+     "titel": "Russian Drone Violated Polish Airspace: What Is Known About the Incident",
+     "resume": "",
+     "kilde": "www.unian.info",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEY4UkMyWjdNRVlVSWVzVUtZYlRUV2RwclVzNl9kWlVVRkVJVzZnUjBydjJ6Mm03NGYzZWd0bElaQWh2U01SeVNEZTZxVjh1N2xycUZha21nWFBmcGhoc2FoY1ZWOXo0dEFBdEJTUEM3cXg2Z1hXWEU3dEUyT3J2RXZfdEJnOTdiMlZVQ3RxcWdxMVlISHRTREJnc0dIdw?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:03:43.979Z"
+    },
+    {
      "id": "20261227-finland-confirms-a-russian-cruise-missile-violated",
      "ts": "2026-12-27T16:40:37.000Z",
      "titel": "Finland confirms a Russian cruise missile violated its airspace",
@@ -4023,6 +4079,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T20:17:51.007Z"
+    },
+    {
+     "id": "20261227-finland-confirms-missile-that-violated-its-airspac",
+     "ts": "2026-12-27T20:45:01.000Z",
+     "titel": "Finland confirms missile that violated its airspace was Russian Kh-101 cruise missile",
+     "resume": "",
+     "kilde": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcjUwZGJpQW5XUDNjcURKT3Y0MFdGXzBVeURoTnFDRUxhU0NMeWRRVzUzVEptUlpSbzladDh4RHU5RHZIMGpHS0oxd2duN1kyRk4zc3NuVXpnQjRybWlRNzhJbzdCeG4zSXNoa0duVGVXZy00enI5Vy1VMGxXWXBqSGNGa2gxSlpONFI0SmRWeVJZbW1GVDViMWpEbkpONkI4M3U0MjRESlliX0lGV3IxZVRDMHRZbi1uNHN1UGpPN3JrRm8?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:03:43.977Z"
+    },
+    {
+     "id": "20261227-finland-confirms-airspaceviolating-missile-was-rus",
+     "ts": "2026-12-27T20:47:13.000Z",
+     "titel": "Finland confirms airspace-violating missile was Russian Kh-101",
+     "resume": "",
+     "kilde": "Operativ Məlumat Mərkəzi",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzZPVWQ2V041Z203M1Uwc0d6czlIbHhKOC1CRjdxV3ZHM1Y0MUM4ZFlzeWc5ajk4MHllbV9aTUNvQ1BGVlpmaDZfSjF2Um5lUHRMME5PTWJtcWYxbEZjSzN4Tmx0TW5tZVQ1TEI2bkhCVjZCekdyZGtMQW9mUjFkSjhJOWlNdWZnMElfMVAxbG1qZGMxcTlQTFYtNldvVnc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T21:03:43.979Z"
     }
    ]
   },
