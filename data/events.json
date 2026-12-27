@@ -1,17 +1,20 @@
 {
- "opdateret": "2026-12-27T15:18:02.537Z",
+ "opdateret": "2026-12-27T15:32:30.630Z",
  "kilder": [
   "Google News",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261227-us-artemis-ii-tracks-kaliningrad-as-50-russian-car",
@@ -3069,6 +3072,20 @@
      "tilfoejet": "2026-12-27T12:36:13.367Z"
     },
     {
+     "id": "20261227-russian-drones-breach-finnish-polish-airspace-as-t",
+     "ts": "2026-12-27T06:44:59.000Z",
+     "titel": "Russian Drones Breach Finnish, Polish Airspace as Tensions Rise in Europe",
+     "resume": "",
+     "kilde": "국민일보",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvZkpEano2dTVqdjEtUXhhUy14QWVUQVFFVzJheUxlRzFOMVFIRW5Nbm5JVVB6RmM2cE9aaXBrRnlxRzFVNzFXY0FvZ2dTVjF1UUo4QVp4RUVQT1JB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T15:32:30.578Z"
+    },
+    {
      "id": "20261227-finland-suspects-russian-military-plane-entered-it",
      "ts": "2026-12-27T06:45:04.000Z",
      "titel": "Finland suspects Russian military plane entered its airspace two days after missile",
@@ -3479,6 +3496,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T14:03:28.188Z"
+    },
+    {
+     "id": "20261227-finnish-authorities-are-analyzing-the-electronic-c",
+     "ts": "2026-12-27T15:25:26.000Z",
+     "titel": "Finnish authorities are analyzing the electronic components of a Russian missile that was downed after violating Finnish airspace.",
+     "resume": "",
+     "kilde": "Informat.ro",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0FmbkwtaVFoTlctcEhvbWZ6Y0w1NVo1MWFDcW14azM1MUh6NFRiQXpRcjJPQ1pPblotWXpyWFV0LU5iY01fSTk3OFR1RENkSnVTM0tIY1JidE1hMnJ0MnpFX2pucDlTSFp0UHdVNWdnTTV6eXdJNWprdWdCTmNnMTZaalFRTHBoakhfT016RjJVWUhEa080TUxoeHhyZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T15:32:30.577Z"
     }
    ]
   },
