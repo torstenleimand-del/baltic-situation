@@ -1,10 +1,12 @@
 {
- "opdateret": "2026-12-28T22:32:51.784Z",
+ "opdateret": "2026-12-28T22:47:10.713Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,8 +15,25 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "8 nye hændelser",
  "events": [
+  {
+   "id": "20261228-путин-объяснил-нарушение-российским-самолетом-возд",
+   "ts": "2026-12-28T19:15:00Z",
+   "titel": "Putin har forklaret det russiske flys overtrædelse af Finlands luftgrænser",
+   "resume": "",
+   "kilde": "aif.ru",
+   "url": "https://aif.ru/politics/putin-obyasnil-narushenie-rossiyskim-samoletom-vozdushnyh-granic-finlyandii",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-28T22:47:04.856Z",
+   "orig": "Путин объяснил нарушение российским самолетом воздушных границ Финляндии",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20261228-natos-nuclear-expansion-exposes-strains-within-all",
    "ts": "2026-12-28T18:44:02.000Z",
@@ -6735,6 +6754,22 @@
      "tilfoejet": "2026-12-28T19:17:34.424Z"
     },
     {
+     "id": "20261228-военный-эксперт-объяснил-отклонение-ракеты-х-101-в",
+     "ts": "2026-12-28T19:15:00Z",
+     "titel": "Militærekspert forklarer, hvorfor Kh-101-missilet drejede mod Finland:: Dagens nyheder / VZGLYAD",
+     "resume": "",
+     "kilde": "vz.ru",
+     "url": "https://vz.ru/news/2026/12/28/1495069.html",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T22:47:04.856Z",
+     "orig": "Военный эксперт объяснил отклонение ракеты Х - 101 в сторону Финляндии :: Новости дня / ВЗГЛЯД",
+     "oversat": true
+    },
+    {
      "id": "20261228-ukraine-war-latest-putin-confesses-to-missile-incu",
      "ts": "2026-12-28T19:17:30.000Z",
      "titel": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president",
@@ -6845,6 +6880,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T20:18:01.003Z"
+    },
+    {
+     "id": "20261228-finland-news-putin-confirms-russian-missile-crosse",
+     "ts": "2026-12-28T20:00:00Z",
+     "titel": "Finland news : Putin confirms Russian missile crossed border",
+     "resume": "",
+     "kilde": "cp24.com",
+     "url": "https://www.cp24.com/news/world/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T22:47:04.856Z"
     },
     {
      "id": "20261228-putin-russian-missile-entered-finland-due-to-techn",
@@ -7071,6 +7120,36 @@
      "tilfoejet": "2026-12-28T20:32:17.256Z"
     },
     {
+     "id": "20261228-putin-says-russian-missile-fired-into-finland-last",
+     "ts": "2026-12-28T20:30:00Z",
+     "titel": "Putin says Russian missile fired into Finland last week was  unintentional  ",
+     "resume": "",
+     "kilde": "bostonherald.com",
+     "url": "https://www.bostonherald.com/2026/12/28/russia-missile-finland/",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T22:47:04.855Z"
+    },
+    {
+     "id": "20261228-путин-сообщил-что-российские-военные-не-успели-сби",
+     "ts": "2026-12-28T20:30:00Z",
+     "titel": "Putin oplyste, at det russiske militær ikke nåede at skyde det missil ned, der var på vej mod Finland",
+     "resume": "",
+     "kilde": "news.mail.ru",
+     "url": "https://news.mail.ru/politics/73647839/",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T22:47:04.855Z",
+     "orig": "Путин сообщил , что российские военные не успели сбить летевшую в Финляндию ракету",
+     "oversat": true
+    },
+    {
      "id": "20261228-putin-acknowledges-russian-missile-crossed-finnish",
      "ts": "2026-12-28T20:31:19.000Z",
      "titel": "Putin acknowledges Russian missile crossed Finnish airspace, Stubb says",
@@ -7111,6 +7190,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T21:17:04.444Z"
+    },
+    {
+     "id": "20261228-finland-says-russia-admitted-missile-entered-its-a",
+     "ts": "2026-12-28T20:52:00.000Z",
+     "titel": "Finland Says Russia Admitted Missile Entered Its Airspace",
+     "resume": "",
+     "kilde": "Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM0FoYnhTN3d3emt5T0pnWTVXTWpCaEp2OElvajk1SHZud1NJSk1mamxSOGdfT0tNZ29nRU1ZVHBZZVJfOGRSVVo5UEU3cXVmZ0xnVmlrU1o5b1ZpaURtMVhMR0FQdjhPM29UMWszM09XYWkxR3ZUMkJNb19iQWVLNFNFSU9ZZU9qOFg3b1F3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T22:47:04.853Z"
     },
     {
      "id": "20261228-putin-acknowledges-russian-missile-entered-finnish",
@@ -7155,6 +7248,22 @@
      "tilfoejet": "2026-12-28T22:02:28.168Z"
     },
     {
+     "id": "20261228-путин-обсудил-со-стуббом-падение-российской-ракеты",
+     "ts": "2026-12-28T21:45:00Z",
+     "titel": "Putin drøftede nedstyrtningen af det russiske missil i Finland med Stubb",
+     "resume": "",
+     "kilde": "kuban24.tv",
+     "url": "https://kuban24.tv/item/putin-obsudil-so-stubbom-padenie-rossijskoj-rakety-v-finlyandii",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T22:47:04.855Z",
+     "orig": "Путин обсудил со Стуббом падение российской ракеты в Финляндии",
+     "oversat": true
+    },
+    {
      "id": "20261228-putin-acknowledges-responsibility-over-missile-inc",
      "ts": "2026-12-28T21:46:12.000Z",
      "titel": "Putin acknowledges 'responsibility' over missile incursion into Finland",
@@ -7181,6 +7290,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T22:02:28.166Z"
+    },
+    {
+     "id": "20261228-putin-admits-finland-missile-incursion",
+     "ts": "2026-12-28T22:15:00Z",
+     "titel": "Putin admits Finland missile incursion",
+     "resume": "",
+     "kilde": "odt.co.nz",
+     "url": "https://www.odt.co.nz/news/world/putin-admits-finland-missile-incursion-el3j2ihv",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T22:47:04.855Z"
     },
     {
      "id": "20261228-putin-issues-apology-to-european-country-after-mis",
