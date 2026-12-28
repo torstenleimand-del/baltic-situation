@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-28T20:32:17.352Z",
+ "opdateret": "2026-12-28T20:47:33.541Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "7 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -6912,6 +6913,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T20:32:17.256Z"
+    },
+    {
+     "id": "20261228-putin-acknowledges-russian-missile-crossed-finnish",
+     "ts": "2026-12-28T20:31:19.000Z",
+     "titel": "Putin acknowledges Russian missile crossed Finnish airspace, Stubb says",
+     "resume": "",
+     "kilde": "Antigua News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjJnUU1XN2JxXzRudE9wLVhGb21sSmxaTVk2X080M0JBOUhkYks3ZWhxUnRsQjZHS3Y1M3RkQVdKRnJkRnJoclZCRFlxOHB3aTRQYjRrV29BMUp5QnU0OEJqSm13MG51c2Q1bnVVWl92ZGZLVFBvZU1BT3czTWY3VEF6UFF3QmM5NHFtUTI4SmlvWlNvQUYyVkg5Z0tIZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:47:33.388Z"
+    },
+    {
+     "id": "20261228-putin-blames-technical-fault-for-russian-missiles-",
+     "ts": "2026-12-28T20:34:07.000Z",
+     "titel": "Putin Blames Technical Fault for Russian Missile’s Entry into Finnish Airspace",
+     "resume": "",
+     "kilde": "EU Today",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wc3RXVWpQbGZHb0pHUnYtWDltNVcyNFJMWlA1TmJiR0MzaFZNNWhTS2tBUGVfNzljMzhVUlNrUTI2cW54cFEwcjFneTB4bmlMd3pXdFREWGxHeWJpQjVYUkZOazJJMG1FQTVhTUFjTmZ5NUVycFBaaGo0VW4?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:47:33.387Z"
     }
    ]
   },
