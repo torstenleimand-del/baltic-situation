@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T08:48:28.849Z",
+ "opdateret": "2026-12-28T08:50:40.568Z",
  "kilder": [
   "Google News",
   "GDELT",
@@ -7,6 +7,7 @@
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -14,12 +15,12 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "6 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-кремъл-ударно-прехвърля-войски-в-калининградския-а",
    "ts": "2026-12-28T07:45:00Z",
-   "titel": "Кремъл ударно прехвърля войски в Калининградския анклав",
+   "titel": "Kreml overfører i hast tropper til enklaven Kaliningrad",
    "resume": "",
    "kilde": "news.bg",
    "url": "https://news.bg/konflikti/kremal-udarno-prehvarlya-voyski-v-kaliningradskiya-anklav.html",
@@ -30,25 +31,7 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-28T08:48:14.876Z",
    "orig": "Кремъл ударно прехвърля войски в Калининградския анклав",
-   "ogsaa": []
-  },
-  {
-   "id": "20261228-науседа-заявил-об-усилении-россией-обороноспособно",
-   "ts": "2026-12-28T07:30:00Z",
-   "titel": "Науседа заявил об усилении Россией обороноспособности Калининградской области",
-   "resume": "",
-   "kilde": "russiatoday.ru",
-   "url": "https://russiatoday.ru/world/news/1729664-nauseda-kaliningradskaya-oblast",
-   "zone": "kaliningrad",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "ind": "i1",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-28T08:48:14.877Z",
-   "orig": "Науседа заявил об усилении Россией обороноспособности Калининградской области",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -133,6 +116,25 @@
      "via": "GDELT",
      "tilfoejet": "2026-12-28T07:17:18.499Z",
      "orig": "Науседа : данные указывают на укрепление обороны Калининграда , а не на подготовку к войне с НАТО",
+     "oversat": true
+    },
+    {
+     "id": "20261228-науседа-заявил-об-усилении-россией-обороноспособно",
+     "ts": "2026-12-28T07:30:00Z",
+     "titel": "Nausėda har udtalt, at Rusland har styrket Kaliningrad-regionens forsvarskapacitet",
+     "resume": "",
+     "kilde": "russiatoday.ru",
+     "url": "https://russiatoday.ru/world/news/1729664-nauseda-kaliningradskaya-oblast",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T08:48:14.877Z",
+     "orig": "Науседа заявил об усилении Россией обороноспособности Калининградской области",
      "oversat": true
     }
    ]
@@ -361,7 +363,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T17:33:35.070Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261228-yle-nato-to-deploy-awacs-aircraft-to-northern-euro",
+     "ts": "2026-12-28T08:40:00.000Z",
+     "titel": "Yle: NATO to Deploy AWACS Aircraft to Northern Europe After Russian Missile in Finland",
+     "resume": "",
+     "kilde": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM0p1R05BTE83eVFpc1RQeGgzcDA5bTVDWUhBZVJMRVVmRXJ2eWZscjhvSl9pUE9YV0tDa2ZBSThCOGxDVDFVaGpjWWRKbXRPX2hISWRjQmhwZEplSHNnS0lFbThuUGI3Z0dxVW8tRTliMElGSTcyYlFUOGtiblVFVDh6bzloNTJnWW1xcmtESDBtblBtNFB1ZEdMR2FvUmp5a1pHeHFoemJwT1FieHlSMXJ4Q2lQd0Z0RGJnTTFR0gHDAUFVX3lxTE9ucXBxSnN4U21BUDRPUjBUVmd6NnhTY3dyaWZhUHZkVktwTEJReDM2TlFOMWFkQk1TREdrY2VfNXBhVVFZRWNfQXVMNE5KeEo0TGNKdVJuaDRsTVdNbE1NeEpkN2NpNWNzbFF5TlpzNHhuSjRXNElhalpwV2ZMcURHTXVtTzZNaFFFZFpwWjFHNkVPSUdUMS1yM0psb3lUUmpJUTJXZmxzazNJTnFPcWtXeWxtS09aRXlzWnQ3RUFuLURuYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T08:50:37.651Z"
+    }
+   ]
   },
   {
    "id": "20261227-bz-отели-и-рестораны-нарвы-начали-увольнять-сотруд",
