@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-28T19:47:22.826Z",
+ "opdateret": "2026-12-28T19:59:37.803Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -6299,6 +6298,34 @@
      "tilfoejet": "2026-12-28T18:47:35.675Z"
     },
     {
+     "id": "20261228-stubb-stated-that-putin-had-apologised-for-russian",
+     "ts": "2026-12-28T17:50:00.000Z",
+     "titel": "Stubb stated that Putin had apologised for Russian X-101 missile that was shot down over Finland",
+     "resume": "",
+     "kilde": "Цензор.НЕТ",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2NWZTFhN2NDWk9QNEZRc2FkZHN4ZDlxd2JyN2wwRGRkelp6NEE5eUdKWW5EQ3o5UjBMSWQtYzIzVzdiRGR0Mk0yN3VBR0xzVVhiUjA0Q1EzYnBvcFh4V21nWUtYcDM4MWpkWkNEZjRDbTFIaVpsSkdHemgwZzlTUzdDTWtoVnlmRk1neV9sWUNQd3BGQkFwejFTSjh4bWhnZk9kYnR3VlUyczVhQlh3YmdySjgxbWkyVVg1ZmkzWVZIV05sTVhnOU00Zw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:59:37.647Z"
+    },
+    {
+     "id": "20261228-putin-the-alleged-violation-of-airspace-claimed-by",
+     "ts": "2026-12-28T17:53:34.000Z",
+     "titel": "Putin: \"The alleged violation of airspace claimed by Warsaw is untrue.\"",
+     "resume": "",
+     "kilde": "Agenzia Nova",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNEZ0Ny1QTmhoVlN3eUc0bHdpREg4V2d2X3d3QjdaNWVWS29PWW14SGMzT0d3b3JVYlB3a2xwaGhuNjZiMjhoZVRxVTJ0ZGg4bXRkeGZpU1NsYlpZdWZFSzY3ME1DSlk0ekR3S0hpVTgtSXZ5MkNaOVFucnRzd1Zmams0TFdFSHhoc2F1X01iVU43SXRXQlFlbDhGN0Fyc2dNWTN0cUdsVTB5UQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:59:37.647Z"
+    },
+    {
      "id": "20261228-moscow-admits-object-that-crashed-in-finland-was-r",
      "ts": "2026-12-28T17:54:00.000Z",
      "titel": "Moscow admits object that crashed in Finland ‘was Russian missile’, Helsinki says",
@@ -6647,6 +6674,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T19:32:46.092Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-strayed-to-finland-du",
+     "ts": "2026-12-28T19:52:27.000Z",
+     "titel": "Putin Admits Russian Missile 'Strayed' To Finland Due To Technical Malfunction",
+     "resume": "",
+     "kilde": "Sahara Reporters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHZQMF8wX09XZVlNcDdIcTlqRVk5MDlmN3VWMXFaRFNKRE9XM19SaExZRXRxLXdtQnFja25WWnhRclpBRkFZWjhjWlJqQTl1aFczVUhvUk16REdzS1hzVzIyb2tQaFdLbTBhN0RtaVpuWnFkaS1jdmxlWWxjSmQwYkwwSERSc0VsdUNSbWtSR2JmRDBKUVpHb2RvSkNuNUNxOHVESEdwY3hLUWE0LUE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:59:37.647Z"
     }
    ]
   },
