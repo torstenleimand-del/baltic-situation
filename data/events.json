@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T09:47:19.481Z",
+ "opdateret": "2026-12-28T10:03:09.007Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
@@ -4937,6 +4937,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T09:32:25.950Z"
+    },
+    {
+     "id": "20261228-zelensky-discusses-finnish-missile-incident-invest",
+     "ts": "2026-12-28T09:45:20.000Z",
+     "titel": "Zelensky discusses Finnish missile incident investigation with Stubb",
+     "resume": "",
+     "kilde": "Operativ Məlumat Mərkəzi",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN3daNTQzNXlHTUNVLVB4bzBYeXFwSW96TTQ1bkczTmhzX1htZkhLUklvVEl4TlBlR1R1Y2VuMXRLcUZaVUw2ZElTVVpxUWRPb2ZMeWlOaG9YOTV5Sm5xMk9TSWV2WHZGQlBVWnQzZ0NFSHhtM2g0dFNpZ205V0Q5MjlHOHJHZzBLZ05yTjVxVXdxd2FGWE4wUjJ5NGZjZTBOcHFMckRHZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T10:03:08.922Z"
     }
    ]
   },
