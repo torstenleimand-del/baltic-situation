@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T21:02:56.943Z",
+ "opdateret": "2026-12-28T21:17:04.595Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -1545,6 +1545,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T06:17:28.052Z"
+    },
+    {
+     "id": "20261228-russian-reconnaissance-plane-intercepted-off-polan",
+     "ts": "2026-12-28T15:01:46.000Z",
+     "titel": "Russian reconnaissance plane intercepted off Poland in fresh incident",
+     "resume": "",
+     "kilde": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHlaWFZQZkhsNXRLVU4yczZvdkw4cmR1dGMyM0FhaGJ0V1Y4UUEzWFlZNFc3MGZUbzR3a040TzhqWU8zU04yT3k0b1dBMmRzWXFGcF9USzJWT1ZCNVRoMzlUSHJfblpTd2o3SER4UndTYkc3SjE0LVp3QUczWlU2UzV0ZTdfcVlKTXRlaVI1SVNpeWhBTzJDbHQzY2VzSHlyX3VOVmFMdHhqU1VBNVlZenM3dzFIRVlkWmlRSmpR?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T21:17:04.441Z"
     }
    ]
   },
@@ -6705,6 +6719,20 @@
      "tilfoejet": "2026-12-28T19:32:46.092Z"
     },
     {
+     "id": "20261228-putin-acknowledges-russian-missile-violated-finnis",
+     "ts": "2026-12-28T19:32:00.000Z",
+     "titel": "Putin Acknowledges Russian Missile Violated Finnish Airspace, Cites Technical Malfunction",
+     "resume": "",
+     "kilde": "PUKmedia",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KLXNCN2pIUDM4NjFVSXhTLUhNX1ZCSTN5dzFYdFc0eXFMVW00YmRqVVpmUmhwQU1yckRfeU1ZdEV3Sk45LU1paVNwTnAxMmRpLVFF?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T21:17:04.445Z"
+    },
+    {
      "id": "20261228-putin-apologizes-to-finland-for-russian-missile-in",
      "ts": "2026-12-28T19:32:21.000Z",
      "titel": "Putin 'apologizes' to Finland for Russian missile incursion",
@@ -6955,6 +6983,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T20:47:33.387Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-crossed-into-finland-",
+     "ts": "2026-12-28T20:35:45.000Z",
+     "titel": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+     "resume": "",
+     "kilde": "NT News",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa3J5d3ZGcjRCZzBlMkgxT1dWeWFrekhCRG8xOGpfLU5yWmtJa3FJTWpiQnVvSU1HYUs4T20zdzFyaUVwWWZoSEszUjFjNG1fSDdrUUt1Yk94Q09vV1hmdHFPOHlqWGdUR2NDVDdxaVRaT0pmRU5RVm8xY1RLVzNsdUllUWg3am9aNk1UaU9ETk5QVlBudGN6enNscUFEX2JkMjRGR05ISWpXazk1VVpPN1duV1ZLeDNvdjFMVzlJWEU5cWpSVzZTT0diZlJNeFNYd2tZamh4OFhFM1M3dEpya1JYU2FnUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T21:17:04.444Z"
     }
    ]
   },
