@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T11:32:38.223Z",
+ "opdateret": "2026-12-28T11:47:29.828Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-kvinde-påkørte-bil-og-meldte-sig-selv",
@@ -4893,6 +4893,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T08:48:14.874Z"
+    },
+    {
+     "id": "20261228-finland-confirms-it-shot-down-russian-missile-in-e",
+     "ts": "2026-12-28T07:04:00.000Z",
+     "titel": "Finland confirms it shot down Russian missile in ‘extremely serious’ border breach",
+     "resume": "",
+     "kilde": "Dagens.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcU5xa1pPZW1wcFlwckR0Si1rN09nLUdWb0dKV25vZmp1M242S1JqVVBKZ09vLW5uLWNIak9FVzVySHR0aVZpOGd5cC1hWVBLbUdBUTBhbU1qZFVxYURScUlnVGpFMXlaQS1fVXRXVFViUU9kaG9rVGJkWVVGU1R5SE5IaG9hbDkyS3dfZmVUbWkyQWU5RWs2RjZxMEVvWk50Ry1yck96SkFaeTQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T11:47:29.733Z"
     },
     {
      "id": "20261228-finnish-fighters-down-suspected-russian-cruise-mis",
