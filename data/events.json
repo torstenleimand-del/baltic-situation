@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-28T13:02:38.442Z",
+ "opdateret": "2026-12-28T13:18:28.424Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-ukrainan-media-raportoi-venäjä-laukaisi-kh101ohjuk",
@@ -5078,6 +5079,20 @@
      "tilfoejet": "2026-12-28T10:47:33.946Z"
     },
     {
+     "id": "20261228-poland-to-deliberate-on-response-after-russian-dro",
+     "ts": "2026-12-28T10:52:30.000Z",
+     "titel": "Poland to Deliberate on Response After Russian Drone Breaches Airspace",
+     "resume": "",
+     "kilde": "Inkorr",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdHJ3V1VtdUVXcHo5dTRLS3ZHUzhGOWdQZ2VaVjFvTDAtSTNPdXRzLU9FXzBNSHhBQmdxMFVVbTR6cTludnFVVGJZUjZJR2Q3TWJtUnNuQkl2U0hqSEtpQkFDVjhrVG5GU050dnh3TjdPN2h6VHhfc1RRMXlEMnZhX0xPcWl0MXJ1dTVzekpRSjRZUzdFX2YwZEdfbGVZMWkwR2RIak4zZVRZT2VtUEY0NXNfU1ZqYlkydFplRmhaOTVBNWZ1YXBCNVF30gHPAUFVX3lxTE05bTZpQWZtd0ZYckh0T2Z6NUpSU0tMTERCak92TmZ6ME1HdThvdmQtSDdKZjZ2UVRVYmNMdl8xMC1tTV9KY2Z3ajBnQzFQZnBwdGNqZmpqRlBCUHlZU2RjVXVXS2E3cDVqa1hKZDgwMkFiMU5jZEhVVHYtVUxKX1lQTjliekxCcDNSVVI4Q0lwTEl3WnNiU1l5WXIwbEtHZEV4dXdqWFdqN19VN19heGtPa3JyWE11SmxOVERMVFk1b2RPME5KamlHalp1UlYxRQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T13:18:28.336Z"
+    },
+    {
      "id": "20261228-finnish-fa18-hornets-shoot-down-russian-kh101-crui",
      "ts": "2026-12-28T11:00:23.000Z",
      "titel": "Finnish F/A-18 Hornets shoot down Russian Kh-101 cruise missile",
@@ -5188,6 +5203,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T12:32:36.523Z"
+    },
+    {
+     "id": "20261228-mps-demand-better-briefing-after-russian-missile-s",
+     "ts": "2026-12-28T13:06:53.000Z",
+     "titel": "MPs demand better briefing after Russian missile shot down over Finland",
+     "resume": "",
+     "kilde": "Yle",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0T2VZclNyZW5Vc01jT3E2S1NBSzNEeWt2VWtKRUNvSFlwT2VXTEs2ZGV4MEIxc0gySTJmNkRPN2U2QQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T13:18:28.335Z"
     }
    ]
   },
