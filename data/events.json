@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T15:47:26.663Z",
+ "opdateret": "2026-12-28T16:03:46.864Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,38 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
+  {
+   "id": "20261228-nato-allies-rally-behind-finland-after-alleged-rus",
+   "ts": "2026-12-28T15:58:13.000Z",
+   "titel": "NATO allies rally behind Finland after alleged Russian incursions, but Trump stays silent",
+   "resume": "",
+   "kilde": "MS NOW",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUJtZ3ZtdnNObk5KOUtrUkthUkJJVGhiY1YzT3FreERuTmlyX3Izd0FxZHNfTFJReTYyZU90MGl5N3RobEluWjk0bTVUcEkzVy1rd0FWV0pRdXlsckt3ejNwTkc5VzlfNEtlak9lVFJCMi1udWcyVjExRVItWHNVM2VaWU0tdDJxbl9ZUHllYVNlU1hmM2JCYmZ0N3RuTTZkcGg0SA?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T16:03:46.764Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261228-mustjõgi-river-nears-30year-december-high-close-to",
+   "ts": "2026-12-28T15:46:00.000Z",
+   "titel": "Mustjõgi river nears 30-year December high close to Latvian border",
+   "resume": "Water levels in the Mustjõgi river in South Estonia have climbed close to a 30-year December high following a period of unusually mild weather, heavy rain and melting snow.",
+   "kilde": "ERR News",
+   "url": "https://news.err.ee/1610234983/mustjogi-river-nears-30-year-december-high-close-to-latvian-border",
+   "zone": "riga",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "ERR News",
+   "tilfoejet": "2026-12-28T16:03:46.768Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-finland-putin-erkender-krænkelse-af-finsk-luftrum",
    "ts": "2026-12-28T15:21:17.000Z",
@@ -5378,6 +5408,20 @@
      "tilfoejet": "2026-12-28T15:32:55.572Z"
     },
     {
+     "id": "20261228-finland-says-putin-admitted-missile-entered-countr",
+     "ts": "2026-12-28T15:23:45.000Z",
+     "titel": "Finland Says Putin Admitted Missile Entered Country Due to Fault",
+     "resume": "",
+     "kilde": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkVobl9PM3dfSTlmSkhRQklTMWw2N1FBQ0VJYUJDbWg4ZFZic3RJLWVtbHNZUWYyOHRqdnJzSzdhNWp0VDR2SEhLMFJiU1ZWSzdfNVktMnhkVlpjYUJmWDBtUUk2dUpCWHNMaUV5a2RwaGhvTUU0LUdYUlE1bUQ1eFB4b0pIOTExWTVIMEdpQ3hXUjJkMnJQNnluWjAySHNpb1NaM1Z6OHVtd0NaWHgwb3JNZTVGZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T16:03:46.764Z"
+    },
+    {
      "id": "20261228-vladimir-putin-admits-that-russian-missile-entered",
      "ts": "2026-12-28T15:27:32.000Z",
      "titel": "Vladimir Putin admits that Russian missile entered Finnish airspace due to 'technical fault'",
@@ -5404,6 +5448,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T15:47:26.542Z"
+    },
+    {
+     "id": "20261228-stubb-spoke-to-putin-on-phone-dictator-said-missil",
+     "ts": "2026-12-28T15:35:00.000Z",
+     "titel": "Stubb spoke to Putin on phone: dictator said missile had strayed into Finland due to technical fault",
+     "resume": "",
+     "kilde": "Цензор.НЕТ",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVGJvOFZ5akYyTVBoTjdBWWNmLWltbWxzd1FwMUt6UmtZNGg2ZWQ2cHR6Y2lsVzhYVTBtSlRIVEVkS0JnU3FRUkh1OHdUb1NVNFZSN0RVd2ppdUcyY1dSOGxHcFNINUNwUWp6UC1sMTJLN3lZSkdqeDIzdHNBRVpaTXhhQk1LM1pmY2NMYm9RQU1hOFBtOXAwRmJRWFRnc05SWmU1YTdtTDhUeVllS1ZyNm1CSUZXNTVLX214ZDF2VXN4Q1NhZ0xwdnJtZzVMZUU?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T16:03:46.764Z"
+    },
+    {
+     "id": "20261228-putin-admitted-that-a-russian-missile-flew-into-fi",
+     "ts": "2026-12-28T15:43:31.000Z",
+     "titel": "Putin admitted that a Russian missile flew into Finland",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUFlYcjNGSmE2V0h1VGwyMURGNGVDclBkdF9BMld6OUNhRTF5OTNYZVBYQ2tDVmtNTGR5cG00amlTUzc2N3AtZW1FUVNTTDZORkdBSjJZc1ZGbWZjX1JPU3RCSXpYUjMyM1FMem1VUVdQaGNMZlZpTWRhR29qLXp5ckx1azJ1VEs3V0HSAYgBQVVfeXFMTTY1SnJVVDRtLTJpeFRkay1BbUNzUS0tcDhILXdfVEtpOVl1MWY3b2Rrb09zd2VVcVRIVy1nRXZ2bV9hcHM2Qjl1dV9aRkFDWXQzd0VRTjdGeVR4eHhVLXVHVGJFZmJfQUIyV3lGS3JBYWZxUV9OQndFbUVXMmdBbnFBZzBEb3oxdA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T16:03:46.764Z"
     }
    ]
   },
