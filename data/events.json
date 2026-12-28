@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-28T16:32:56.058Z",
+ "opdateret": "2026-12-28T16:47:14.529Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,8 +13,38 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "11 nye hændelser",
+ "note": "6 nye hændelser",
  "events": [
+  {
+   "id": "20261228-russia-focuses-on-kaliningrads-transport-connectiv",
+   "ts": "2026-12-28T16:44:21.000Z",
+   "titel": "Russia Focuses on Kaliningrad's Transport Connectivity",
+   "resume": "",
+   "kilde": "Caspian Post",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdUcxbTVGaDdrczUwT0J6SzZpaFRpN0lycUJvYUFPT1ROZ3FFSXY5UndQYXF0bVE0WnliWlVEZzh5OWhhSTN0VXZxblVRN0RrY1h0VWVCd24zLTlHN3R6c3lDaFVwNERvUDVyQ0hqckNabm9FRkQtSTUzal9vbTAwQTlxNG93WEotdWVJc3VpOA?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T16:47:14.418Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261228-putin-pahoittelee-ohjuksen-lentämistä-suomeen-ja-m",
+   "ts": "2026-12-28T16:28:00.000Z",
+   "titel": "Putin pahoittelee ohjuksen lentämistä Suomeen ja myöntää ilmatilaloukkauksen - Ilta-Sanomat",
+   "resume": "",
+   "kilde": "Ilta-Sanomat",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYUU9kMTVTSl9iTGJpMVVyMUtDYUxRM2pnd0hrX3A3elItM1F2ZDV0QnduZkZWZllfUWg2ai1DaVJ3bV9rN2FfYThfcHFSTDVSTEc4ZWJPMG5mRWQtM2c?oc=5",
+   "zone": "",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T16:47:14.420Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-at-the-kaliningrad-border-the-greatest-threat-is-a",
    "ts": "2026-12-28T16:01:33.000Z",
@@ -4873,6 +4902,20 @@
      "tilfoejet": "2026-12-27T23:33:39.454Z"
     },
     {
+     "id": "20261228-nato-alarm-russian-warheadcarrying-drone-enters-po",
+     "ts": "2026-12-28T00:34:39.000Z",
+     "titel": "NATO Alarm: Russian Warhead-Carrying Drone Enters Polish Airspace, Crashes Near Ukraine Border",
+     "resume": "",
+     "kilde": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQnl4blg2cmRXdmpmb2dIYWtSSnhXNk9zUFBBRGdXM2RRdFZ4RFlMaEVhcjQ5bldacDRVZU5PWEtSNTNIUzRGY0lGeTViTGY0Z1FRWUdxN2RfZ0ZUNU9DTXBPUE9wdVlEUVQ3eGtuMmtldzVWbjRCLXBmMDU3RldSYmtZMFozYzVzWWlpQTBPc2FJTUFYM0VQdDFZRDhXYTZ0VS1WNGhFWVhlNE4tYzROT3A1cF8yalJXMFN2clZJOUtHVDVxTmZjM1g5Q2l5UU90THpYVUZqZmFFNFh0ckHSAeMBQVVfeXFMTllHelBLYnphcDRwV2N0WWhaeFduTnM0V0d1UlVOOTBpTThBMWFLNks2c1p5RTk0elJEendKNXJDeFdGUVNjT19FUkNHcmUyRHZJR2RJT0hiQUlNV19lSzB1ME9lT2NiOFhCLVh6NzZQbWFxekRGUXBPNmdJTENuUXNyT0tidmpHTjdORkY3cGp1NkExMkk4aVNzaWNuWUF1VkxxeFBSVl9NUnBPSGY1b1cyZW5ZRjRhY2g2cFB1YVJCMmFGSzM2eWhwOG1GMmJPaEUzZ2w1NDctV3FDOXU1eEJ1ZFE?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T16:47:14.418Z"
+    },
+    {
      "id": "20261228-finland-transport-plane-also-violates-airspace-aft",
      "ts": "2026-12-28T00:52:48.000Z",
      "titel": "Finland: Transport Plane Also Violates Airspace After Russian Missile Incursion... \"Extremely Unusual\"",
@@ -5367,6 +5410,20 @@
      "tilfoejet": "2026-12-28T12:32:36.523Z"
     },
     {
+     "id": "20261228-putin-explains-russian-missiles-entry-into-finland",
+     "ts": "2026-12-28T13:01:32.000Z",
+     "titel": "Putin explains Russian missile's entry into Finland as a \"technical malfunction\"",
+     "resume": "",
+     "kilde": "Наша Ніва",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ULXZvWjJqazIwTlBBUzlWZzZDaVFIVEtLTTJ1Y3hqSWMtVk9adGhNcjZSdTBmMnhLYXF0WjF4cnN4enczMFHSAUtBVV95cUxQLW5JTmUtTVdRd0NuYmRMVTgyOVFCUGJfdWI4MGZxRXlWUFVWTngyZkVvSEN2ODlMTlN1ZFFyZmlocHV2WWJSOFRvUkE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T16:47:14.419Z"
+    },
+    {
      "id": "20261228-mps-demand-better-briefing-after-russian-missile-s",
      "ts": "2026-12-28T13:06:53.000Z",
      "titel": "MPs demand better briefing after Russian missile shot down over Finland",
@@ -5723,6 +5780,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T16:32:55.932Z"
+    },
+    {
+     "id": "20261228-finnish-leader-says-putin-blames-technical-malfunc",
+     "ts": "2026-12-28T16:34:36.000Z",
+     "titel": "Finnish leader says Putin blames ‘technical malfunction’ for missile in Finland",
+     "resume": "",
+     "kilde": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTjdFOFpYRzBVc2RHYVMwdDU1NVI0ckx1STVyejBRM2FBbFNfOHpnbDk5dDJELUNQLU42WHFhOGZ1UjkzTXRYMzVpYUlDYi0tUVVhOVB5SlhMdS1yYldwRGJGdko4cG1WcVRyNHNDNzRWZlVqU1pyOG5aMEpxN0hFVEpLeE1JVS1EX2pxRWMwY0NTVTgxRFJoYnNZcUk0S2ZPa1ZNVEthRm1PVUlTcU4wMGllZXJqQVZQZ0pQVUM2MWNHanFlb2Z5Z0h0VGRMTk9QYkxn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T16:47:14.418Z"
+    },
+    {
+     "id": "20261228-putin-denied-that-a-russian-drone-had-violated-pol",
+     "ts": "2026-12-28T16:37:39.000Z",
+     "titel": "Putin denied that a Russian drone had violated Polish airspace",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORDRwakFhTWFoLXgycmp3MmtSQ3JBR3RMWDJzZm81aGxUUllKZTUyX1ZvdWJOVnduTE9PckhCT1BOdmZYSGw5dXMzOEo1STRkanpPbFh3TTNXV1dxdkViTk5BeU8tRGpaRzlNOHBNcjV0VGFwQjVuSEJWeVFXVUpBNENNZW5pTlNCUGJHSDNn0gGMAUFVX3lxTE1LSUl4SjZsYWhkb25JSEhKSlBhUEMtUVJUS20wdkdMdnBCOFk4S3YzSDBXckdITXF0YVhHMXZtUWs5VVBYYVVYUHhTQXhNVjVXTmliVEJad0ktbmlrV0ljMTlzVE45NllLREJpb0NuQ20wNG5tUGU4Ul9Oc0FXN0FHUmxLRFVPa3JGbUJw?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T16:47:14.421Z"
     }
    ]
   },
