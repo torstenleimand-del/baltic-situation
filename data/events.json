@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T15:03:20.728Z",
+ "opdateret": "2026-12-28T15:17:11.724Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261228-russia-flies-its-biggest-cargo-planes-into-kalinin",
+   "ts": "2026-12-28T15:03:29.000Z",
+   "titel": "Russia flies its biggest cargo planes into Kaliningrad seven times in three weeks. One tracker had logged six such flights in the first 11 months of 2026",
+   "resume": "",
+   "kilde": "Euromaidan Press",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdGF4WWNNckRJT0REM09xUzcyWlVnQ3dIMFJWN0Q5QVUzWDJZODdEZzl6SmVwaHhlY2pXN2JLeEs1MWNUbElGZEtwM2tQTzBfS2NYcFlnTzBPYkR0ZXBkenZVM2psMUE1ZW5BN1VsM3BnTEwtRjkySU1DZU9aekw0WmJkcEZhNU5jeWNmSWtYRDhOUUxGYm0zYy10U0ZzSWM4OUNOLUpuZkJObWpYVnA4UlQ1TGIzeTNLcVRQUEpOTjRMZEwyWkpCV0Y0R1YxNVltNi16RWFxekN3TmxXNUpsTW5hNkdDUkRFQkQwVzJXZWVrdWZVOUhLSkJCbGtQU2RwVFptbUhvbi1Nd0JTNVV5TzM1THZaWm1NZXBtaQ?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T15:17:11.628Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-russias-kaliningrad-energy-lifeline-under-threat-a",
    "ts": "2026-12-28T13:49:23.000Z",
