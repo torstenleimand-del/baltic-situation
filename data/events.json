@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T19:32:46.213Z",
+ "opdateret": "2026-12-28T19:47:22.826Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -5383,6 +5383,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T11:17:29.090Z"
+    },
+    {
+     "id": "20261228-presidents-of-finland-ukraine-discuss-russian-crui",
+     "ts": "2026-12-28T11:17:07.000Z",
+     "titel": "Presidents of Finland, Ukraine discuss Russian cruise missile incident - Columbus Ledger-Enquirer",
+     "resume": "",
+     "kilde": "Columbus Ledger-Enquirer",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMUp1aFNwX0pMWVVjWDRjTnlibTFuNmtteDlPMTJnVnpPcG1kTW5veFNYeFpQYW5QUWJ2V2Fabmg3UzMycmlwWG1yOTJqNUxqbGhyVGZJTTVtSjQyZVlzcl9rTUVXeGxCWWNtVmk1LXRfVEVKT2s4MmZjOEJOcmE1YjlZRQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:47:22.707Z"
     },
     {
      "id": "20261228-russian-strikes-on-ukraine-kill-four-and-knock-out",
