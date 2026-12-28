@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-28T21:32:44.765Z",
+ "opdateret": "2026-12-28T21:47:28.033Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -6634,6 +6635,20 @@
      "tilfoejet": "2026-12-28T19:17:34.424Z"
     },
     {
+     "id": "20261228-putin-acknowledges-missile-incident-in-finland-bla",
+     "ts": "2026-12-28T18:55:45.000Z",
+     "titel": "Putin acknowledges missile incident in Finland, blames technical malfunction",
+     "resume": "",
+     "kilde": "Jang",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQVJOVHMtcXd1eEg5Q0RmUVpCX0cwZjBwVGl1WTdFVXZnejZ2ZkJjNzM5Q1hZd2Y3aWpOYUZGeHdHd3p2NHJQelgzYTJOZUoyRXFFc0NYaGYxZ3JnS2ZJNGJDRi1PVjg2RExGUk9vWDA1M2k0YXJBaVpXY01sSzhYMzdva3dUbEI1dkc4TnBWZ0t4MnF5R1BtRGJpRU1OSnpQbnZtTXpYc0tIUmllUVE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T21:47:27.870Z"
+    },
+    {
      "id": "20261228-putin-promises-probe-into-russian-missile-incident",
      "ts": "2026-12-28T19:00:00.000Z",
      "titel": "Putin promises probe into Russian missile incident in Finland but denies drone in Poland - RBC-Ukraine",
@@ -6758,6 +6773,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T19:59:37.647Z"
+    },
+    {
+     "id": "20261228-putin-regrets-finland-missile-incursion",
+     "ts": "2026-12-28T19:54:50.000Z",
+     "titel": "Putin regrets Finland missile incursion",
+     "resume": "",
+     "kilde": "Hunter Valley News",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWFNJUDFOOWlZeFVaUUFhMmh1NFRZVTVMT1N1ZHBhbW1mTF9fQjJMczVHd2xBb0xyUW1Zdm5NX2hxRTBpSkg5NzlYcXF4TmtnMlAzWXB4YUdhX2NIN1FkWnRjaEUxUGh0c2RMdUZKeXItWUFNRkd2RncyYUxkMU9ueFVHQlNMMnZWczY0SVhFR3JmUVF0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T21:47:27.872Z"
     },
     {
      "id": "20261228-stubb-holds-phone-call-with-putin-latter-acknowled",
@@ -6914,6 +6943,20 @@
      "tilfoejet": "2026-12-28T20:32:17.255Z"
     },
     {
+     "id": "20261228-the-russian-military-did-not-have-time-to-shoot-do",
+     "ts": "2026-12-28T20:15:00.000Z",
+     "titel": "The Russian military did not have time to shoot down the X-101 missile before flying into Finland — Putin",
+     "resume": "",
+     "kilde": "EADaily",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkpmYy11ZW9FRXFSVkgzUTRkc3ZSLWl4N01EQVNidFg5UmctaTVyLU5CWFdwMlZISkF3Y2FBcXNPbm9pZF9TRWNfOWtWa3B0SjV5cGw1ZVZmZW1RUWZhU01lUWFacXhoU1FuUXFuYk11Skg0anR0R1pPNlpxQkx2QlJ1Um12OGZOQThxM0JzcE9meVlOcVN1SXRyWC0xNVROWGk0VkdDV21rbTItODcxZFdmUXVCdHdvendEZk5ZYi05UzBKcENkOV9ES25TLXZRdGV0MlVVMEx2d9IB3gFBVV95cUxQdFlqUWpyZDlNQ0hSdkQyZXVILXFMcjVoUXlwZzdMOC1HMWR2UWQtWF81MGtrNXpmWU9jSnZWdUoyYjVNQ3c5MUN1cmdodTQwN0dsZnpGejQxS2FPYnR1SWtLMnB4WVRYV045ZGRSTk5CaUpoM0VHLWRza3NzOFkxOF9UeHJQcmpKZm1pbDY3d1ZPMlpXbDlNbEVkX0JINE5VbWYwdEVJM0l2UHdZSlh4MDBwYmFqRGd3cjc0eThLMl9oRFR4bC1icFZfRmstUXB4U2ZzelN5R3JxZmFCU2c?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T21:47:27.871Z"
+    },
+    {
      "id": "20261228-putin-admits-russian-missile-entered-finnish-airsp",
      "ts": "2026-12-28T20:17:00.000Z",
      "titel": "Putin Admits Russian Missile Entered Finnish Airspace",
@@ -7038,6 +7081,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T21:17:04.444Z"
+    },
+    {
+     "id": "20261228-putin-acknowledges-russian-missile-entered-finnish",
+     "ts": "2026-12-28T20:53:35.000Z",
+     "titel": "Putin acknowledges Russian missile entered Finnish airspace due to technical malfunction",
+     "resume": "",
+     "kilde": "İlke Haber Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQjNQcFEzZjR4bkRmdTBXbEw0eGJubVF2b3MtLXZEeC1mbXNRUHlNUGkwN1E4LS16ZjlRU3JZWHpZcUxBa1ZUeEFpVnVpUUNtVHZIa2NMZEFzNXd4ei1EMHJlYXdDYlVJb2ZrM1NkQzNMTmRqSkNVdjB5UTE5cFQ3VGRRRHVFMXlYaUt5R3RvcktRblVLNnRjT1BOX2w1eEN5X3ZVVVRTWS16aXhUaDVfek5FLVZETGFZb3g3M1JkV2t4RVZaZ0E?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T21:47:27.872Z"
+    },
+    {
+     "id": "20261228-finland-maintains-research-on-the-russian-missile-",
+     "ts": "2026-12-28T21:36:34.000Z",
+     "titel": "Finland maintains research on the Russian missile despite Putin’s call to Stubb",
+     "resume": "",
+     "kilde": "Demócrata",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFRTdGQzMXRtUzEtbDloY19FSGsyY0Z1T3BsYmVRdXNQS2x0eVhleFFrNlgwV2xaRU9CSnh4RWIxZUx3eUFyOG96ai0tZmprQllIX2VxYm5QNVZaZFRNaEU4RTFDMDM0QUJFTkFwM3NITlJNRVZkVVNDeFdXVHlfNTlQVlFZS3Vpb054VmlCMGlyOUdGMElPOW5SeXVJVGNjUzYzRUJZcTg4bEtSZ0JrNFc3WEZ5eTdDS1BHMWd2Y9IBxAFBVV95cUxQT0w1Z3I2cVJjLUdyQXFLMm5lS0ZHcFBqQ2ZnbFJsN0V0ZUkzZnRuWWJHN0ctcmx4cXhqS1lpbVFzdy1FcXFLNTVOYjJlSzVYUDk1QUNaa1NIV3huWGN0VFdFSGw4ZF9jTzBIY3gzLXZLdmZXalZnSFdNNmIzb3RPLXAxNWg1aktSVmljMXlvUlJFbjhtdGMwbmtFNXVHU3F4aHlrbnZ4SUJyLTNUWTE2eGZWV3ZkLTd2TGRsZ3UwOUgwd0dS?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T21:47:27.872Z"
     }
    ]
   },
