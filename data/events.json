@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T20:02:30.214Z",
+ "opdateret": "2026-12-28T20:18:01.132Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "8 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -6043,6 +6043,20 @@
      "tilfoejet": "2026-12-28T17:17:24.557Z"
     },
     {
+     "id": "20261228-putin-discussed-the-incident-involving-the-violati",
+     "ts": "2026-12-28T16:55:00.000Z",
+     "titel": "Putin discussed the incident involving the violation of Finland's airspace with Stubb",
+     "resume": "",
+     "kilde": "Radar Armenia",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SWjdhbFdkNTIzS2ZJVE9xN0V3WGFHWlBOVHAzZE5sNnJtOFZoa0VwektiYzNCYmYxeWN1U0hOcWQwOWFpRWxySUtzN1RjQTlsd21VVw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:18:01.003Z"
+    },
+    {
      "id": "20261228-putin-expresses-regret-over-russian-missile-enteri",
      "ts": "2026-12-28T17:03:29.000Z",
      "titel": "Putin expresses regret over Russian missile entering Finnish airspace",
@@ -6703,6 +6717,104 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T19:59:37.647Z"
+    },
+    {
+     "id": "20261228-putin-calls-finnish-president-and-apologises-over-",
+     "ts": "2026-12-28T19:58:10.000Z",
+     "titel": "Putin calls Finnish President and apologises over cruise missile attack",
+     "resume": "",
+     "kilde": "The Maltese Herald",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV183T0hZYTRtbnRVcHJpZkhyVG0wRVIwWlhZdm5ZVFJ1SWczLW1la3ZScXM0N1pSazNzbVEyN2RZTWRPNy1kMHM2YnhCUlQxeGVQWXRMWmJieEh3VHNYbjFTemM3V3Y2N1NVNXppM3lkSjQ5M0pEYU9mbHZURXdITVVKVHRfdURzR3UyaUtaNGhnX0FiOUdaVkJmM0JFZm94b1RrMXRR?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:18:01.003Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-crossed-into-finland-",
+     "ts": "2026-12-28T20:00:40.000Z",
+     "titel": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
+     "resume": "",
+     "kilde": "Marietta Daily Journal",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVWhtQ3hqQ2psQW0ydU1MWU41Vjh4U2hyLTdFTUhUNjJwT1VScXRiSElYM1N3ZnF2a0FERlBxMTZpV1phRnY1Zm4ySmEtajVfTEp1TTctOFQ5eThGQ2NXR1FndlV4Y2FBM3lwUUM1SzlkdjV5TU9WQmlQYnF3T2FMTmhSRm1tdHktWWRZN2J6VmstOG41Q2IxQUhSbXFCS2xGZU9UZlctcTc2eVhMOHBOZEUxZXBvdUFEY0plcTc0MThwMHlfdWFyUWllZE9xdXJBQVN2NlowRG1DTm5hQ3FiQUJtU1dKeEF1ekY5UkU1T3BYVGh3MnNYSlE0emctWlpFTHdzc0syd0dJRUdjM0labXZ0MW5jZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:18:01.002Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-cruise-missile-entered-finnis",
+     "ts": "2026-12-28T20:03:17.000Z",
+     "titel": "Putin admits Russian cruise missile entered Finnish airspace",
+     "resume": "",
+     "kilde": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hWjZLZlZRR1MxbTVjSlkyRmtiUWpsWWppcGVnMElIeWRLb2dnaUN5M3dwNnFyOTVROWxRVEtqMzJLdEdnOTRBNGFWaFRDZndwVEJiSjZsUUw4NmwxNWc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:18:01.004Z"
+    },
+    {
+     "id": "20261228-stubb-says-putin-apologised-for-russian-cruise-mis",
+     "ts": "2026-12-28T20:04:03.000Z",
+     "titel": "Stubb says Putin apologised for Russian cruise missile entering Finland",
+     "resume": "",
+     "kilde": "A News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFc4M08zQ0tUeXJiSUN6T0FlMWhqRnJTcjBoYi1qMFJpd2lybXJac0g1VmJwdEdCemdEUnVVZkwwN19kQmM3X2s2Z1NId19IbWR3UVI3LWg5ZzlZRXR4MWlQV0NjVFFabC1mQklIcFBQVUZsLWFtRHluU1pYMWl5X0RjUkk4Wndjb3d3cm1ySzdnZ0ZFX2xhSFlFajZCTmZIV2ljLWhzWUhGQk5uYml4QnJQZ9IBuAFBVV95cUxOY2FsQVhHY1MtejBIUGVKcTExRGZxYzBNbjNKZ3JQQnVUZXVMeUtJZ0h1QXlkVEFTUExlVmdKckFXZjdSNHAzdmhVMW53YkVyX0UwWXJBLUhrNldnQ2lfRDFtZXoycEFHSmN3SDZJZ3ZMaEM0Uk5IOERnd2thRXZhLW5ReUdpMGVEZExUeWg3TEgxQmc4bVdrUDJzNzVNX05tZ1UzYk1sUDNkRmxPbHZmTDBpbFBvOHo5?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:18:01.003Z"
+    },
+    {
+     "id": "20261228-putin-sends-europe-regrets-after-missile-breaches-",
+     "ts": "2026-12-28T20:06:43.000Z",
+     "titel": "Putin sends Europe regrets after missile breaches NATO airspace",
+     "resume": "",
+     "kilde": "Washington Examiner",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUNjWE5QeGxUVTVraVI2YzQ0REJrclZrYWk4TWlTZjI0X05BYjczLWJXS0xMQ211Ums3YkNFYkxRamd2LXZibHVadXIzZmMwUHRHV1phcnIyUDZBNUpuaFlwSnVYRnJNX3I5TW82VE9lNUF1TFB6WHd2V1NTdEduem4xdGlRYjJWc2JHRDNDRXNWZWZ2TFpzb3dRUkxUcVZ5bUh0dG9POHVkSk1YQkRkd3FTdw?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:18:01.004Z"
+    },
+    {
+     "id": "20261228-putin-apologizes-to-finland-over-russian-missile-i",
+     "ts": "2026-12-28T20:10:00.000Z",
+     "titel": "Putin Apologizes to Finland Over Russian Missile Incursion",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KQTh4U1ZvR0VQOVZHRTIyYUd2dXNleTVmb2xqRUh5X294Y0ZoWmlJVFR1aDY5TFBnWFFKLUhvS1poRFFnejMzV2ZWaERxNFJLdzM4U2VEd3U1em1LNlBVVnNqak93VlpyT0dF?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:18:01.001Z"
+    },
+    {
+     "id": "20261228-russian-strikes-kill-eight-in-ukraine-as-putin-tel",
+     "ts": "2026-12-28T20:12:27.000Z",
+     "titel": "Russian strikes kill eight in Ukraine as Putin tells Finland missile entered its airspace by accident",
+     "resume": "",
+     "kilde": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZlI5bjVfQWY5S21QZUdIZXNPZmViMDQ1NnVfM19mRm1QYkZrb1Y3aFJqZVBseUQ4WVNEc1U3QjNvVlJYVG1wMVdCVHRQZU1Wc3d3UUlickVBXy1wQXZsSnczbFo0UTBTN1VxM1RjZ05wWnJFSl9LcEIyOGpVWUdKOVVXclZ3UDhPMldwNkdCSW9IQU9xUWNFREFHVXRtWDc5SlNLV3F6Q21vN21raWFLVW11a2JmTDExNHlrRlJGeTdjVlBkZXc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:18:01.002Z"
     }
    ]
   },
