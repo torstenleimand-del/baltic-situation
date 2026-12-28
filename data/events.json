@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T18:47:35.834Z",
+ "opdateret": "2026-12-28T19:02:38.838Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "11 nye hændelser",
+ "note": "7 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -5845,6 +5845,22 @@
      "tilfoejet": "2026-12-28T16:32:55.933Z"
     },
     {
+     "id": "20261228-putin-the-missile-incident-in-finland-was-unintent",
+     "ts": "2026-12-28T16:24:46.000Z",
+     "titel": "Putin: Missilhændelsen i Finland var utilsigtet - Nyhedsbureauet Oreanda-Novosti",
+     "resume": "",
+     "kilde": "ИА Ореанда-Новости",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXg5eWRYb3gwUGNja1E1Z0ZybEw3a1BaanpCbndYRDVHV3FTQ3R3MExPTDZjLXVnM09MaGhQSlA3d0NOZGIzbFBnZGhhQUVOZ3AxSExjTzFQMmY3dzhCQjFPSkFoU0VpUnRVRXowSmxkQzBiNEF4RG9xYk9aX1RRZ0Vib0J4Y0NyaU5IMmVYdDNsTWdSN1RBaEYxYy1jX2RQV2pwb3BaeXF0N2NkU1FJ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:02:37.067Z",
+     "orig": "Putin: The missile incident in Finland was unintentional - ИА Ореанда-Новости",
+     "oversat": true
+    },
+    {
      "id": "20261228-putin-blames-technical-malfunction-for-russian-mis",
      "ts": "2026-12-28T16:27:24.000Z",
      "titel": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
@@ -6043,6 +6059,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T17:17:24.557Z"
+    },
+    {
+     "id": "20261228-finnish-president-stubb-says-putin-apologised-for-",
+     "ts": "2026-12-28T17:08:01.000Z",
+     "titel": "Finnish President Stubb says Putin apologised for Russian cruise missile entering Finland",
+     "resume": "",
+     "kilde": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9LbFZHUlVkRm52QW9uazdkTHF5ZFhPVXJUNUhyMXUxcDYzRlZzcFZmQmcwZHRNenRIMmtB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:02:37.066Z"
     },
     {
      "id": "20261228-putin-blames-technical-malfunction-for-kh101-missi",
@@ -6311,6 +6341,20 @@
      "tilfoejet": "2026-12-28T18:47:35.677Z"
     },
     {
+     "id": "20261228-putin-admits-russian-cruise-missile-flew-into-finl",
+     "ts": "2026-12-28T18:17:55.000Z",
+     "titel": "Putin Admits Russian Cruise Missile Flew Into Finland",
+     "resume": "",
+     "kilde": "Militär Aktuell",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDhGLWZ1akQzZ19DM1lRM2s2TnlsOWtXU0Fud1lyS1ZSZW5YUlIyc0I3Tk8wZnV4TUFEMDJsX1hkOWE1TXFMeEU1RnlyUGJnVURlVzVsOVV4cUpWT0l2cWJJYXBDX1JqQ2NoR2pWOVB0TEZENGdGSk5SWmxsem1xUWRqd1ZiTVRFVXlBSA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:02:37.067Z"
+    },
+    {
      "id": "20261228-russian-strikes-kill-8-in-ukraine-as-putin-confirm",
      "ts": "2026-12-28T18:26:55.000Z",
      "titel": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
@@ -6337,6 +6381,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T18:47:35.673Z"
+    },
+    {
+     "id": "20261228-putin-regrets-missile-straying-into-finland-denies",
+     "ts": "2026-12-28T18:33:27.000Z",
+     "titel": "Putin regrets missile straying into Finland, denies Polish breach",
+     "resume": "",
+     "kilde": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjlGY0xYWEViY3BCRW1sLWY2N0ZYOGlBMDRMTjNyTkZuelZ1NGd3V3JlSlB5a1BiWk5ZUEVaN010eFllS2JkeG8wWG5ON2NGRVpwSjdpUGQtTm1NcW9zOHNZSEVET2xwdTRMVGVZa2hhNGhyckJqRXo0ZUVlVDZ6MmdkS19kc1h5eFA3ODdyMlFXcWdhODl4X3g4VQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:02:37.066Z"
     },
     {
      "id": "20261228-putin-apologises-to-finnish-president-for-rogue-mi",
@@ -6379,6 +6437,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T18:47:35.674Z"
+    },
+    {
+     "id": "20261228-finland-reports-russian-incursions-as-nato-backs-h",
+     "ts": "2026-12-28T18:46:00.000Z",
+     "titel": "Finland Reports Russian Incursions as NATO Backs Helsinki",
+     "resume": "",
+     "kilde": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sRGdzWGNFZU4tS216S24zaVlCWTRhekNGOUpJSmYzbHA1OW1xNnlGdGprUWRNRmRLUXZPQVNFV01QMDBSRlAyNDRHWi1hVGkxcHhrZFdxa2F3SDJkMkthdnJVMDZmME1yUG5FVHhiT0xvNHVoWUxuUWh6VEE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:02:37.064Z"
+    },
+    {
+     "id": "20261228-putin-admits-missile-in-finnish-airspace-was-russi",
+     "ts": "2026-12-28T18:53:00.000Z",
+     "titel": "Putin admits missile in Finnish airspace was Russian",
+     "resume": "",
+     "kilde": "POLITICO.eu",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTRVOUhYZ1RjSzd5WUhEOHM4NGt6bE9PY3VJRjdibGk5SF8yOGFHNnhyanBoTDFKYUV6c3F0OXlEemZlTFhURGlLUmpnelJEUGpaelFvdkRqQ0cxbGkwc0MyWURqNHRIaWIxTnNtT0thLTI1V2w1QWR3WUYyMUQzUEVMMlBuUDZQQU5Ia0xhRnpOdEZROHRzSnd3VQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:02:37.065Z"
+    },
+    {
+     "id": "20261228-putin-technical-malfunction-behind-russian-missile",
+     "ts": "2026-12-28T18:53:52.000Z",
+     "titel": "Putin: Technical malfunction behind Russian missile breach of Finnish airspace",
+     "resume": "",
+     "kilde": "صوت الإمارات",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZHZVVnhZRGNQWmN1dGNoZzhIT3ZRNGtJamY3cWFZcUVrODVFNjZ0SHlhUi15MC1xbGwwZVozTlRrenQ2YnJWUndNYm1YcjdtYWJSSmpveHpUWmlISlphaHg0eXNHdXN4NEFZSFBnSFh6MlRuNkpyakZZdkR3REZQTjZWclFKS3RZbTBkUk9tV0FFa3VoR3ZtWVRsM0ctOW1LSUhQSHJtSjNIVTZUUjBfenlUR3M2MFhweG5JU2JJV254T1c1Yl95N0trUUhrV1hTTlkwR2VLSVVua2tBS01hZWozd2Rkb0czeUNNUEdmMzk3d2p1Xzd1NUFzT3dFY3hjdVVsX214bk50eERGZ2dF?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:02:37.067Z"
     }
    ]
   },
