@@ -1,12 +1,12 @@
 {
- "opdateret": "2026-12-28T08:32:24.495Z",
+ "opdateret": "2026-12-28T08:48:28.849Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -14,8 +14,43 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "6 nye hændelser",
  "events": [
+  {
+   "id": "20261228-кремъл-ударно-прехвърля-войски-в-калининградския-а",
+   "ts": "2026-12-28T07:45:00Z",
+   "titel": "Кремъл ударно прехвърля войски в Калининградския анклав",
+   "resume": "",
+   "kilde": "news.bg",
+   "url": "https://news.bg/konflikti/kremal-udarno-prehvarlya-voyski-v-kaliningradskiya-anklav.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-28T08:48:14.876Z",
+   "orig": "Кремъл ударно прехвърля войски в Калининградския анклав",
+   "ogsaa": []
+  },
+  {
+   "id": "20261228-науседа-заявил-об-усилении-россией-обороноспособно",
+   "ts": "2026-12-28T07:30:00Z",
+   "titel": "Науседа заявил об усилении Россией обороноспособности Калининградской области",
+   "resume": "",
+   "kilde": "russiatoday.ru",
+   "url": "https://russiatoday.ru/world/news/1729664-nauseda-kaliningradskaya-oblast",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-28T08:48:14.877Z",
+   "orig": "Науседа заявил об усилении Россией обороноспособности Калининградской области",
+   "ogsaa": []
+  },
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
    "ts": "2026-12-28T07:14:00.000Z",
@@ -500,7 +535,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T20:02:46.999Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261227-is-russia-trying-to-push-nato-with-actions-in-finl",
+     "ts": "2026-12-27T11:30:00.000Z",
+     "titel": "Is Russia trying to push Nato with actions in Finland? #Finland #Russia #BBCNews",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoT2JTLXJULV9sTk1oOTBFLWZFdHR4ekdtLU5IMkhBOXY2NjZuQzY2Z3pIcEFua0R5MTA4Y09fNy1jS1FETnpHblZnTWJjTnYxQXJlcGNFUVVOZFpvV2Jj0gFcQVVfeXFMTWc4S2pnNHVMNnpKbFpZTlN0M1Z4YkRYdHluX0h3VFI3TTJ3cmRnNzVOQ2NMOFh6anFwVTRqRGRKWnozOUxYMWE3M3BsT2pkQmJDOFBqd01sNVRBb1A?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T08:48:14.875Z"
+    }
+   ]
   },
   {
    "id": "20261226-finland-air-force-halts-first-russian-attack-in-82",
@@ -4760,6 +4810,34 @@
      "tilfoejet": "2026-12-28T07:03:25.544Z"
     },
     {
+     "id": "20261228-finland-shoots-down-a-russian-missile-probably-a-k",
+     "ts": "2026-12-28T07:00:40.000Z",
+     "titel": "Finland shoots down a Russian missile, probably a Kh-101, that violated its airspace",
+     "resume": "",
+     "kilde": "ArmyInform",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0FVRm94YVZrWlhXaVZrREtHMnBIb1o4QlhHY0ZoN3pvZnY2ZHdHcnpYRWFDaC1qWFllWkpxQnU1czc4RWM1NjdOMzVwMVZ3OFp5TlpxRVJ4eTdUVS1WNXpIXzhQNmdaYnA1cXpLZkFyYmV3SXpyMnNZcHlmOE5MVkpqT3RyZmZnSXdoMUVHb2MtUEktLWMzc2QxNWtsMndHOHhCTWw3eldxZXFDbk9ZQ1JXazBqdzhmakNVMkZTQlg?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T08:48:14.874Z"
+    },
+    {
+     "id": "20261228-finnish-fighters-down-suspected-russian-cruise-mis",
+     "ts": "2026-12-28T07:15:00Z",
+     "titel": "Finnish Fighters Down Suspected Russian Cruise Missile",
+     "resume": "",
+     "kilde": "aero-news.net",
+     "url": "https://aero-news.net:443/index.cfm?do=main.textpost&id=44D2A98A-D33B-4705-89F1-14FEA55FD24C",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T08:48:14.877Z"
+    },
+    {
      "id": "20261228-of-course-the-russians-will-lie-poland-announced-a",
      "ts": "2026-12-28T07:27:54.000Z",
      "titel": "\"Of course, the Russians will lie.\" Poland announced a response to the violation of airspace",
@@ -4772,6 +4850,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T08:17:43.389Z"
+    },
+    {
+     "id": "20261228-finland-confirms-missile-in-its-airspace-was-russi",
+     "ts": "2026-12-28T08:27:56.000Z",
+     "titel": "Finland confirms missile in its airspace was Russian Kh-101 cruise missile",
+     "resume": "",
+     "kilde": "Yeni Safak English",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQkRmTjIxcjV2RWNON00wM2tkLVA1TUZYb3c0ZTVvTm9PSmF2X1JXOWliSFJPcHZjbEVKX3ZvQ2gtUVlma3ZPSUxHdFZCY0stRHhuQm5BVTB5RDctZGpPSnVmRHVWUnI0a2hhVWphUFhUWnI5NkgzS2tKMk5pMWtra3RSc2dJeUlvcy04ckZzVjdJVnJMWmN2YzExaHJSa3pKMFFWN05RT0RaZVVLLUNLNk04VQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T08:48:14.874Z"
     }
    ]
   },
