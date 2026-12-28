@@ -1,10 +1,12 @@
 {
- "opdateret": "2026-12-28T23:32:27.943Z",
+ "opdateret": "2026-12-28T23:48:06.055Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -211,6 +213,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T17:03:25.663Z"
+    },
+    {
+     "id": "20261228-russia-kaliningrad-energy-lifeline-under-threat-as",
+     "ts": "2026-12-28T22:30:00Z",
+     "titel": "Russia Kaliningrad Energy Lifeline Under Threat as Partisans Blow Up Major Gas Pipeline  | Peak Oil News and Message Boards",
+     "resume": "",
+     "kilde": "peakoil.com",
+     "url": "https://peakoil.com/publicpolicy/russias-kaliningrad-energy-lifeline-under-threat-as-partisans-blow-up-major-gas-pipeline",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T23:48:05.878Z"
     }
    ]
   },
@@ -7400,6 +7416,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T23:03:24.972Z"
+    },
+    {
+     "id": "20261228-russia-putin-admits-finland-missile-incursion-blam",
+     "ts": "2026-12-28T23:00:00Z",
+     "titel": "Russia Putin admits Finland missile incursion , blames technical fault",
+     "resume": "",
+     "kilde": "channelnewsasia.com",
+     "url": "https://www.channelnewsasia.com/world/putin-admits-finland-missile-incursion-6740201",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T23:48:05.878Z"
     },
     {
      "id": "20261228-putin-admits-russian-missile-was-shot-down-over-fi",
