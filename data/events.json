@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-28T00:18:06.249Z",
+ "opdateret": "2026-12-28T00:32:44.542Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
@@ -91,25 +90,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T19:16:42.196Z",
    "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
-   "oversat": true,
-   "ogsaa": []
-  },
-  {
-   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
-   "ts": "2026-12-27T14:45:00Z",
-   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo have ødelagt alt\"",
-   "resume": "",
-   "kilde": "lrt.lt",
-   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-28T00:18:04.352Z",
-   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "oversat": true,
    "ogsaa": []
   },
@@ -3130,6 +3110,20 @@
      "tilfoejet": "2026-12-27T20:33:41.526Z"
     },
     {
+     "id": "20261227-russian-missile-headed-for-finlands-major-weapons-",
+     "ts": "2026-12-27T00:37:36.000Z",
+     "titel": "Russian Missile Headed For Finland's Major Weapons Depot Before Being Shot Down",
+     "resume": "",
+     "kilde": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX0V0UkF5c191eGtEYUlfZHdhLUdKM3E4V1VOSnRieDVaX0pBMEFkTVZmMG5GNGVLVVM0dWhYc0hOMXVXZzZWWnc2UEZxMS04OGdtT0c3cmZWRmp1OGI2NHZrSXZFeXh6UXk4bm1icS1wWWJpc0tZTXdHaEw1RF82SE5IelNfMThaaEptNl9VZ3g4bjlrTjV2UHpwdWdwYVo5cktUM2JIcDZualFIcmI3Qks0NDdUeVJ1d1ZwVHg5TWs0d2Q0LV9tSzdheDlPd9IB0wFBVV95cUxNUF9FRHpDNGU2TzFkU1pIUmxRMHR6TG5OSVgxM05jTU5yNkxEWE9PQmpBdXExWHBrMHdlanVsZjVLaHVFRlprbXV0VmF5VUF6SnhERnZTaTFoT2hjcTlVenA1bHRvQXRGRVpTQzFvcHpyc2xNbEdBZEFvMFpuN1FfR19YeHpTU2h2VVZHU1hSak82ZUZCR3hYaUhQZGphNmxmdTVXMG5DdWNWY0ZGZWFpamc0aXRlLWtlZmVCLWh2MXVINHozaTMwYTJmdi1pNXRicWRr?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T00:32:44.467Z"
+    },
+    {
      "id": "20261227-suspected-russian-drone-crashes-in-poland-after-en",
      "ts": "2026-12-27T00:43:21.000Z",
      "titel": "Suspected Russian Drone Crashes in Poland After Entering Airspace; Polish Military Suspects Ukrainian Electronic Warfare Interference",
@@ -4180,6 +4174,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T19:33:17.167Z"
+    },
+    {
+     "id": "20261227-russian-strikes-kill-12-as-drones-enter-european-a",
+     "ts": "2026-12-27T19:55:00.000Z",
+     "titel": "Russian Strikes Kill 12 as Drones Enter European Airspace",
+     "resume": "",
+     "kilde": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qb092UERSbldEMTRFcTFha3ZITzlqaFJEQlVGcjlqbThENVRWSFFzZzA0anI5VmxYcmlSLXBXRnN6OG02cFJWMXFPUXg4Q2F6VGtUeGZZUDJVWmtNeGdoLTRBZnkwYzMweUkwd3l1N0ZCVlU?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T00:32:44.467Z"
     },
     {
      "id": "20261227-finland-confirms-downed-object-was-russian-cruise-",
