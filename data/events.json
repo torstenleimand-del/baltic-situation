@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T08:02:31.779Z",
+ "opdateret": "2026-12-28T08:17:43.490Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
@@ -4758,6 +4758,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T07:03:25.544Z"
+    },
+    {
+     "id": "20261228-of-course-the-russians-will-lie-poland-announced-a",
+     "ts": "2026-12-28T07:27:54.000Z",
+     "titel": "\"Of course, the Russians will lie.\" Poland announced a response to the violation of airspace",
+     "resume": "",
+     "kilde": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc1o3Xzc0M0ViQVl5MERTTjZnYVN3bEFWOWNRdlR1N2ZYeHkySXAwT3QwVE9yMmJlRDI4bmdDNlZrV1pwRWVJTGxkUXp0aTRmWTdPdklOUGtDVnU2d0FpSzQ4Q09rLVlPbGRIYTd4MTZmMWFOU21ocHdHYnY1SDlWTk56Qmt4N25FX1ZFanFBZ2dEbUZrTnJCUGtOc2FtN1VKTDMyelpLZFFlQndPNWFaS0d2MVBEeWdTbXYwWUxDYm5rUdIBxwFBVV95cUxOYVJFVDdhWXlqOWl3WmpMdVVKNW9iNnY2dWQ4dHhMdXA4SjQ2alRwZlZvTjljanQyQzZER1FKRXJnZXVObTlFcFE0eUJNcTVVMGw0X1pTbDRCUi0wWHpZX2dOcjRCcDNPQnI2UnNnQTJtdDEzbWlMZ2thY2ZFNjU2OHJKWnZGYlB1T1NMTTc3cGFXYXl1WTJscU1iVlNNSkY1T1ZNOGxfVUlyY3YwZkZCQ1Q5VVlHNk1lWHcxWmRLRnRDRW16UFpB?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T08:17:43.389Z"
     }
    ]
   },
