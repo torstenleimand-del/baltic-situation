@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-28T10:47:34.058Z",
+ "opdateret": "2026-12-28T11:03:34.876Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -4694,6 +4695,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T00:18:04.349Z"
+    },
+    {
+     "id": "20261227-video-russian-drone-breaches-polish-airspace-and-c",
+     "ts": "2026-12-27T23:03:45.000Z",
+     "titel": "VIDEO: Russian drone 'breaches Polish airspace' and crashes into village",
+     "resume": "",
+     "kilde": "Daily Mail",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaWRKWHlZUFBSdnVVU3IxSmNDcXBjamIxQUVFMFZUSWhWblYwZzNCS1Z4RVp2RXpkZldTOXZNSXVKdHVOQktSLVZEWnFiQzRPSF92RE56WmJjNTB6blV1c1hRVkgxSkhOQ3pNSzFGRHI2Tm43MXQxVGMzYjJJWXdqR3k3ZHZpMWR5VlNkRjNIbWJEZVhZWFNnVEZXYkJ5M3g3UUcwUXFCcW00bEZKaW0xdEkyQ0xSWW8?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T11:03:34.786Z"
     },
     {
      "id": "20261227-russia-hits-poland-finland-moldova-with-christmas-",
