@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T15:17:11.724Z",
+ "opdateret": "2026-12-28T15:32:55.701Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261228-finland-putin-erkender-krænkelse-af-finsk-luftrum",
+   "ts": "2026-12-28T15:21:17.000Z",
+   "titel": "Finland: Putin erkender krænkelse af finsk luftrum",
+   "resume": "Vladimir Putin har erkendt, at det var et russisk missil, der krænkede finsk luftrum.",
+   "kilde": "DR Udland",
+   "url": "https://www.dr.dk/nyheder/udland/finland-putin-erkender-kraenkelse-af-finsk-luftrum",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "DR Udland",
+   "tilfoejet": "2026-12-28T15:32:55.574Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-russia-flies-its-biggest-cargo-planes-into-kalinin",
    "ts": "2026-12-28T15:03:29.000Z",
@@ -5318,6 +5333,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T14:02:51.581Z"
+    },
+    {
+     "id": "20261228-finland-briefs-ukraine-on-downed-russian-cruise-mi",
+     "ts": "2026-12-28T15:12:43.000Z",
+     "titel": "Finland briefs Ukraine on downed Russian cruise missile, summons Russian envoy over new airspace breach",
+     "resume": "",
+     "kilde": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUdHSC1rTWhmc203MG1oQldobHhpMEd5dG4tc1FBaUJvZkdRUzV3LWFTQlFVLTRVSUxQTFF3bkZiMGo1MlQtMTZXRHBDN1lvY0w3azgwWm9iOHNNYllQa3BLS2NZakNkUUJTUXpDVHRkWEtqaUNPRUk5QXBWbElpOERmR1BDWnN6dHVkeDNmTXhLUHpqdzlRUk1helJXcE5zQkJiVTY2ZGZmT0NST2g0dGtUN2RQcWdXeFZuQWs1VUxQVUJPSDZn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T15:32:55.570Z"
+    },
+    {
+     "id": "20261228-putin-tells-stubb-russian-missile-entered-finnish-",
+     "ts": "2026-12-28T15:23:17.000Z",
+     "titel": "Putin tells Stubb Russian missile entered Finnish airspace due to malfunction",
+     "resume": "",
+     "kilde": "Operativ Məlumat Mərkəzi",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOXZwZjFCemJvTFFYc1lTX1NzTzVhVjJGMm03M3Y5LUxBWXd4bVFlalZkdExURU9JdWVwazB3Nk94VHlRbFRwOGhYTnk5Z05vbWROcklaTEFQUGNMMU5pdWpnOVJXTm5lZDVYM05maHh0Mk9TVjgtM3k2YjFRMU10ZVN5OTlKeFppc1ZkWGV2QXlTZGJoby1EenpQWFNFT1VIMWIzellVWHpqa09hNWNUeWhvTQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T15:32:55.572Z"
+    },
+    {
+     "id": "20261228-vladimir-putin-admits-that-russian-missile-entered",
+     "ts": "2026-12-28T15:27:32.000Z",
+     "titel": "Vladimir Putin admits that Russian missile entered Finnish airspace due to 'technical fault'",
+     "resume": "",
+     "kilde": "www.lbc.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52UFY1QzM4VmVWd3JjNm82NW1TRlZ3SGRjT1FGTlloaEwwYzNfTlA1MkZXdGFHY3NzNlV4MnpYNnlOZjBZX3hjbUhEVDNVN0NCSzNkS3hHT0RaaXdnb0tKMU1RZDZwZWUwcHltLUp0bXJLOUVLcHhuZWl3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T15:32:55.571Z"
     }
    ]
   },
