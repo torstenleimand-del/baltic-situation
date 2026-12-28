@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T07:33:39.064Z",
+ "opdateret": "2026-12-28T07:47:37.108Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -32,41 +32,6 @@
    "ogsaa": []
   },
   {
-   "id": "20261228-науседа-данные-указывают-на-укрепление-обороны-кал",
-   "ts": "2026-12-28T06:30:00Z",
-   "titel": "Науседа : данные указывают на укрепление обороны Калининграда , а не на подготовку к войне с НАТО",
-   "resume": "",
-   "kilde": "runews24.ru",
-   "url": "https://runews24.ru/politics/28/12/2026/nauseda-dannyie-ukazyivayut-na-ukreplenie-oboronyi-kaliningrada-a-ne-na-podgotovku-k-vojne-s-nato",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-28T07:17:18.499Z",
-   "orig": "Науседа : данные указывают на укрепление обороны Калининграда , а не на подготовку к войне с НАТО",
-   "ogsaa": []
-  },
-  {
-   "id": "20261228-президент-литвы-науседа-заявил-об-усилении-обороно",
-   "ts": "2026-12-28T06:15:00Z",
-   "titel": "Президент Литвы Науседа заявил об усилении обороноспособности Калининграда",
-   "resume": "",
-   "kilde": "news.mail.ru",
-   "url": "https://news.mail.ru/politics/73636842/",
-   "zone": "kaliningrad",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "ind": "i1",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-28T07:17:18.500Z",
-   "orig": "Президент Литвы Науседа заявил об усилении обороноспособности Калининграда",
-   "ogsaa": []
-  },
-  {
    "id": "20261228-borgmesteren-har-lært-hvor-viceborgmesterens-græns",
    "ts": "2026-12-28T06:00:00.000Z",
    "titel": "Borgmesteren har lært, hvor viceborgmesterens grænse går",
@@ -82,12 +47,12 @@
    "ogsaa": []
   },
   {
-   "id": "20261228-науседа-признал-оборонительный-характер-усиления-к",
+   "id": "20261228-президент-литвы-науседа-заявил-об-усилении-обороно",
    "ts": "2026-12-28T06:00:00Z",
-   "titel": "Науседа признал оборонительный характер усиления Калининградской области",
+   "titel": "Litauens præsident Nausėda har udtalt, at Kaliningrads forsvarskapacitet er blevet styrket",
    "resume": "",
-   "kilde": "br.az",
-   "url": "https://www.br.az/politics/141794/nauseda-priznal-oboronitelnyy-harakter-usileniya-kaliningradskoy-oblasti/",
+   "kilde": "news.mail.ru",
+   "url": "https://news.mail.ru/politics/73636842/",
    "zone": "kaliningrad",
    "scen": [
     "B",
@@ -97,13 +62,50 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-28T07:17:18.500Z",
-   "orig": "Науседа признал оборонительный характер усиления Калининградской области",
-   "ogsaa": []
+   "orig": "Президент Литвы Науседа заявил об усилении обороноспособности Калининграда",
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20261228-науседа-признал-оборонительный-характер-усиления-к",
+     "ts": "2026-12-28T06:00:00Z",
+     "titel": "Nausėda anerkendte den defensive karakter af styrkelsen af Kaliningrad-regionen",
+     "resume": "",
+     "kilde": "br.az",
+     "url": "https://www.br.az/politics/141794/nauseda-priznal-oboronitelnyy-harakter-usileniya-kaliningradskoy-oblasti/",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T07:17:18.500Z",
+     "orig": "Науседа признал оборонительный характер усиления Калининградской области",
+     "oversat": true
+    },
+    {
+     "id": "20261228-науседа-данные-указывают-на-укрепление-обороны-кал",
+     "ts": "2026-12-28T06:30:00Z",
+     "titel": "Nausėda: Dataene tyder på en styrkelse af Kaliningrads forsvar, ikke på forberedelser til krig med NATO",
+     "resume": "",
+     "kilde": "runews24.ru",
+     "url": "https://runews24.ru/politics/28/12/2026/nauseda-dannyie-ukazyivayut-na-ukreplenie-oboronyi-kaliningrada-a-ne-na-podgotovku-k-vojne-s-nato",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-28T07:17:18.499Z",
+     "orig": "Науседа : данные указывают на укрепление обороны Калининграда , а не на подготовку к войне с НАТО",
+     "oversat": true
+    }
+   ]
   },
   {
    "id": "20261228-назло-вильнюсу-и-варшаве-калининград-превращает-тр",
    "ts": "2026-12-28T06:00:00Z",
-   "titel": "Назло Вильнюсу и Варшаве : Калининград превращает транзитные ограничения в преимущество",
+   "titel": "Til trods for Vilnius og Warszawa: Kaliningrad vender transitbegrænsninger til en fordel",
    "resume": "",
    "kilde": "news.mail.ru",
    "url": "https://news.mail.ru/society/73636569/",
@@ -117,12 +119,13 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-28T07:17:18.500Z",
    "orig": "Назло Вильнюсу и Варшаве : Калининград превращает транзитные ограничения в преимущество",
+   "oversat": true,
    "ogsaa": []
   },
   {
    "id": "20261228-в-вильнюсе-оценили-действия-россии-в-калининградск",
    "ts": "2026-12-28T05:45:00Z",
-   "titel": "В Вильнюсе оценили действия России в Калининградской области : не подготовка к удару по НАТО",
+   "titel": "I Vilnius vurderede man Ruslands handlinger i Kaliningrad-regionen: Det er ikke forberedelser til et angreb på NATO",
    "resume": "",
    "kilde": "news.mail.ru",
    "url": "https://news.mail.ru/politics/73636538/",
@@ -133,6 +136,7 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-28T07:17:18.500Z",
    "orig": "В Вильнюсе оценили действия России в Калининградской области : не подготовка к удару по НАТО",
+   "oversat": true,
    "ogsaa": []
   },
   {
