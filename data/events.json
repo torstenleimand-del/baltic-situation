@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T01:47:24.770Z",
+ "opdateret": "2026-12-28T02:03:26.305Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
@@ -4411,6 +4411,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T23:33:39.454Z"
+    },
+    {
+     "id": "20261228-finland-confirms-it-shot-down-russian-kh101-missil",
+     "ts": "2026-12-28T01:42:27.000Z",
+     "titel": "Finland confirms it shot down Russian Kh-101 missile carrying explosives",
+     "resume": "",
+     "kilde": "ProtoThema English",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaXJqb2FpZjlYY255ZnR0NkRKT1dYMmVYOW8wR3lBaTlXMG9YaXZ1YkpLTFpsbFEyZURZSGhkS1JDbUNrTHV6NXJVdlNHdlZkMmJsU3FPT2liZlQ2aU1UQ0I0cVhkRTBqM2gxdmhQY0RjSTZNV3I5RlBUNUF2Q0xkTGhkX2xjaFZHX2tzS3FBZk90ckdSME5lZjBwRjdONkpjZnBGcjhkS0dwNG14cHc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T02:03:26.225Z"
     }
    ]
   },
