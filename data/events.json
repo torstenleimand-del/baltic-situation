@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T11:03:34.876Z",
+ "opdateret": "2026-12-28T11:17:29.208Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
@@ -4981,6 +4981,20 @@
      "tilfoejet": "2026-12-28T10:17:10.305Z"
     },
     {
+     "id": "20261228-missile-intercepted-over-finland-likely-russian-ze",
+     "ts": "2026-12-28T10:40:30.000Z",
+     "titel": "Missile Intercepted Over Finland Likely Russian, Zelensky Says After Call With Stubb",
+     "resume": "",
+     "kilde": "Mena FN",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTW1ISzdlOXVZOWJIaXY2ZVMyZFpGeDg0Zkk5djVTQ1FiYjNjMXBaaFp2TFRfZEI3T3NoTkxyMXBlbnNUZzM5TW5xeGJlMWxJZkJiWHRXMTVUZXFfTDRCazZsUkxXRDVFVEtRaDB2M3ZwNWdkTWt5UUJnWndoZVFsaDdyVFQ4VXlBWFN6OFR6b3RBUjdVS1ZUeERiaXVZQ25WX2dDd01WakEydjVTWDBsV2V3cw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T11:17:29.091Z"
+    },
+    {
      "id": "20261228-presidents-of-finland-ukraine-discuss-russian-crui",
      "ts": "2026-12-28T10:43:42.000Z",
      "titel": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
@@ -4993,6 +5007,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T10:47:33.946Z"
+    },
+    {
+     "id": "20261228-finnish-fa18-hornets-shoot-down-russian-kh101-crui",
+     "ts": "2026-12-28T11:00:23.000Z",
+     "titel": "Finnish F/A-18 Hornets shoot down Russian Kh-101 cruise missile",
+     "resume": "",
+     "kilde": "Air Times News Network",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTEVuSUtBdTVUdzM2eW42WkxKSkh2MUNNaWFTeGhybFFWZjVUR293SUF0LS1WNFdLVkZBZ0xIclFwVTcxTTRKSU45TkZjSExOOHlDMkxKNUtNWkRTczdNcHI3UFBYeDJkNDdTUk1naXMyMWpITjhWQ3JKYm50S3k5bGtkZFgzb0tkc3lybEF6VVJ3ZlVEN19yZDB1ZVFvU1c0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T11:17:29.090Z"
+    },
+    {
+     "id": "20261228-finland-is-the-first-nato-member-hit-by-deliberate",
+     "ts": "2026-12-28T11:01:47.000Z",
+     "titel": "Finland is the first NATO member hit by deliberate Russian attack",
+     "resume": "",
+     "kilde": "njtoday.news",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVRiYUM2VXBiTFBxZFZpcVFXRkNubmxGcllETmJfLTZRRTFtWG80UkJLRWpDUWxlTGNRcHcwMFFoQ1p6NzRTYlBYN0s5RGNLZDBDYy1uSUFjdDlVOVhYNHQ1YUMyRUN6WEdUSS0tbVkzRmpGRXVkWnpFQjlYekFvZmxtUTJSdXhSckpXcHh4RmZZWTE2LXAtdElhYl9PTDQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T11:17:29.091Z"
+    },
+    {
+     "id": "20261228-zelenski-and-stubb-address-the-downing-of-a-russia",
+     "ts": "2026-12-28T11:04:33.000Z",
+     "titel": "Zelenski and Stubb address the downing of a Russian missile in Finland and the investigation",
+     "resume": "",
+     "kilde": "Demócrata",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMG9nYjhDRUxHS251eGJlaTdMNGJOZlViOVVzaXB1WDdEdS0xcGFEbjdCV2RuVWlhOHlFdVl3U0ZUZTZZejNkTHptakNCeWhseEhlWHBVRG5VMV9EbTE2dFNWaG55dVpwNWFYREpNYTM0QjJndUZ5NFhuem51YUluMDNxSWdrWlkzY19HaHlyQUxkMDk4eUZ0Q3VYVG95OXgtMXBnV0lfemtqZThMa0NTZ1JjRVpVQkpRdWdwMFBjdDJ5bEpwXzZyTnktRG1zemdy0gHWAUFVX3lxTE1KZjFPMFBwM0ZzU1oxTW5ySjZIeTdZY0xocUcwcWxWcnhQc2R1Z3JzX2NwQU5nUlp6SmlEei1hXzJlVzQxeUVJbC1VcWliVktwQ0hySmV4Zy1LM1hEUW5zOXpKajFlWXczMGN5M1BUUk5ETDRUcUg4R0t4U21reTNSQ0Q4d2NGcUVyR2xMUHpsWUw3a2lNc1pQcHhpNm9rNVk1cmxzZWVHRF9hZGNTblRsVFBjTW5YajFMX3JSMWN6RThBNHl6eUlwc2lVX3o0MUxxS1FaMlE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T11:17:29.090Z"
     }
    ]
   },
