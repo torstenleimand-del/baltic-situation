@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T18:02:43.509Z",
+ "opdateret": "2026-12-28T18:17:03.702Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "6 nye hændelser",
  "events": [
   {
    "id": "20261228-russia-focuses-on-kaliningrads-transport-connectiv",
@@ -5356,6 +5356,24 @@
      "tilfoejet": "2026-12-28T11:17:29.090Z"
     },
     {
+     "id": "20261228-russian-strikes-on-ukraine-kill-four-and-knock-out",
+     "ts": "2026-12-28T11:35:29.000Z",
+     "titel": "Russian strikes on Ukraine kill four and knock out power ahead of planned ceasefire",
+     "resume": "",
+     "kilde": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGk5em1aWlNnbXpRRjVlNmE4TVcxdVd2SnF2X1g3YVBwZk1PWnpveDZZZEw3RDJlMTdMRjlUNGdoQS1IWExzeHYzajlIcmotTjN5Ym1MR2lwc1Zta01uQnVTVnlqbUZFRGlaSElKbjlEQS1NYlhMOEV1b3VkTlk3YWpPV3pLazg?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:17:03.561Z"
+    },
+    {
      "id": "20261228-zelenskyy-and-stubb-discuss-russian-missile-shot-d",
      "ts": "2026-12-28T11:38:00.000Z",
      "titel": "Zelenskyy and Stubb discuss Russian missile shot down over Finland",
@@ -6068,6 +6086,34 @@
      "tilfoejet": "2026-12-28T17:47:30.903Z"
     },
     {
+     "id": "20261228-putin-confirms-russian-missile-entered-finnish-air",
+     "ts": "2026-12-28T17:31:37.000Z",
+     "titel": "Putin confirms Russian missile entered Finnish airspace in 'unintentional' incident",
+     "resume": "",
+     "kilde": "Telegraph India",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPelMyNENTZ3ZCSWc5ZDc5eElCX296Y0RiLVR4U3Axck9wSVNtWl9VSmx4QnpCOXNjWm1rZXBaQ0RkVlotek9pdGhScGxwMDdFaE5FUU1WWmZQZ01nTTNtSmdfdnFQOS01YWI3Z1Bja0p1RGM1WjJ6eWhrNk8yYklEcVBtR01iYkNlVlpPeVc4VzJaeHo3N05lUWxfXzh1VE5na0RpbHBHa25Mc1BGMjBLVFNtaHZqT1N3TFVVZktvVGJYajVnOWR4WHlpcVJUZlJYdGhSeTkxOWRFc2dWZ2ZOZUw3LXJrcndiVDBkedIB8gFBVV95cUxQTzRETUF5a1lzSHZVbE10RTk5LWhhd1VzajJSbHh2M21xVk1jbjZ3QWV1SDQ2SmFYV2VIRWdxNXJ2ZkJEbm5VUU5GNEhObHZvWG03Q1MxM21qX0dwUVhMXzBDbTNiZVc4M1l3Q19tOEh6VXdfenFjNER4VW5BQzhycGdCcUlXUDYzZUNWb2JVelgyNm55M1Rmd29WbGxiU2F6NERZcDlJZGJvbmNCZWNEMnZWeXVablpCYkdxZTRVOEZiZnpOQVM1aXZtNFcyakphcXNNUUthN0tDbDFpNDJxMHJsVzlldTVqUm92OElreHJJQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:17:03.560Z"
+    },
+    {
+     "id": "20261228-putin-tells-stubb-russian-missile-entered-finnish-",
+     "ts": "2026-12-28T17:36:42.000Z",
+     "titel": "Putin Tells Stubb Russian Missile Entered Finnish Airspace Due To Technical Malfunction",
+     "resume": "",
+     "kilde": "Mena FN",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNjA3MUJVNmlpV3Zhd3hjOFlzOVdUcUNZemNHVjFHM1Z2Tlg2RUlYaWFrVWVlajlLdFllZUtMSW1BdWlmc3l0LUJ6RU15ZnBONnpOZzRWbkVZeVF1ODFDRHFxdDBxd0FyLU9rNC1yalNIX2UxWm5NRWo5SEszNjBmOFg4S1p2RkhfMUpKV3ZEZTNGaVg2Um1FWVJUTDUtemdXTm9ZLUxVRnk2bFN3OFl0VGZnWks5OWpu?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:17:03.560Z"
+    },
+    {
      "id": "20261228-putin-admits-russian-missile-strayed-into-finnish-",
      "ts": "2026-12-28T17:37:09.000Z",
      "titel": "Putin admits Russian missile strayed into Finnish airspace",
@@ -6136,6 +6182,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T18:02:43.371Z"
+    },
+    {
+     "id": "20261228-putin-calls-finlands-president-admits-russian-miss",
+     "ts": "2026-12-28T18:02:34.000Z",
+     "titel": "Putin Calls Finland’s President, Admits Russian Missile Breached NATO Airspace",
+     "resume": "",
+     "kilde": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFFDUXNLZ3RSUHRxRFpWSUdYcnc3MTkxS2VkRmlzU0FubUlFQjdkX1BJcU9BcWxsVzlQSE1HdlFhMGtvTU9jbmpDSzFDX0hEelRZOFA5ZDdRb3RVQXJ2RTNTMGhFeHVTckRpdXpFVDVxM0FBamxsS0NQSkM0ZUdvS2oxTE51Vk90MW9tNzVzYlF6bTRuVm82NG0zQ1pLb2RkWFhRVEFFZm9lRnlDbFdxWnVadG0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:17:03.559Z"
+    },
+    {
+     "id": "20261228-putin-blames-technical-fault-for-russian-missile-i",
+     "ts": "2026-12-28T18:04:26.000Z",
+     "titel": "Putin blames technical fault for Russian missile incursion into Finland: Stubb",
+     "resume": "",
+     "kilde": "TRT World",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HeC15bkVCWWhXUS00ekVSb3pQQkhmRkpxdlFqQzk5SUpBUE1oNHFBeVh6OERJZG9LemRfM0YtZU14Qjdla1Z4b3MtdjYtZy05VWN4bkVNYUY?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:17:03.559Z"
+    },
+    {
+     "id": "20261228-russias-putin-admits-finland-missile-incursion-bla",
+     "ts": "2026-12-28T18:07:41.000Z",
+     "titel": "Russia's Putin Admits Finland Missile Incursion, Blames Technical Fault",
+     "resume": "",
+     "kilde": "GV Wire",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZnVPaW1veE5rWURvRUgxMUloRUs4dGNRSzBpZWs0Xzdxdzd3RDhyczY5UHlQYTVocXlHZUVmYlNsS0RsZTFvZVd2amlyQ0lhejR4Y1BmcVFERW01UDhmZXprR0tJUWtyY2M5VVRPRU9xV3lrb0NieE9mbklaSVQ2XzdPb21Tc0Q5a3JhRU1xSks1cUE0VXhuRGRHM29BU1R1ZGc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:17:03.559Z"
     }
    ]
   },
