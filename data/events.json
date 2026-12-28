@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-28T12:47:48.222Z",
+ "opdateret": "2026-12-28T13:02:38.442Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-ukrainan-media-raportoi-venäjä-laukaisi-kh101ohjuk",
@@ -4611,6 +4610,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T21:03:43.979Z"
+    },
+    {
+     "id": "20261227-russian-strikes-kill-at-least-12-in-ukraine-as-nei",
+     "ts": "2026-12-27T21:11:34.000Z",
+     "titel": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "resume": "",
+     "kilde": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa3pPdlk0TDJBNVlKZElSTXdlYVZ4NWdQVzZvT2VXVEFnTkk3Rld1ZjNhWDZzSE5EbWQ1Q3F0VXYxbU9QNzFESVZVSmc0SDVXVU1qaWl3ejBtUVJ1QWpsRlI4X2RncDV6eU52LUt4dzlwQVlfM2FiblVKcjRIM3hjcUdVbDVCWnI4OHI4WThFMDBoS0xxenNLSWRMczhMZTZjYVZIM18tVDlwMTFXYVpZelBVWWhhSm5mNXlxeDJOT2l4ZEhPRlFQNGFnNG5BOU1JQWVOUXV0Yw?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T13:02:38.323Z"
     },
     {
      "id": "20261227-russias-war-crosses-nato-borders-three-times-in-fo",
