@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T17:47:31.013Z",
+ "opdateret": "2026-12-28T18:02:43.509Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "6 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261228-russia-focuses-on-kaliningrads-transport-connectiv",
@@ -6094,6 +6094,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T17:47:30.904Z"
+    },
+    {
+     "id": "20261228-putin-regrets-cruise-missile-flight-into-finnish-a",
+     "ts": "2026-12-28T17:47:29.000Z",
+     "titel": "Putin Regrets Cruise Missile Flight into Finnish Airspace",
+     "resume": "",
+     "kilde": "blue News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREhTeWRBSDBJWHE4anZqNjVOQkd6Q29RYWxsbC1RTFV0UjVkTDlFZXh5dHk3c3kxQ1g3M3Y1VXpYTzlwdGp3ekVCWktOMmtDc3cyYzliT3ExNzZhckx4UmlvZFJtQURhTmJjVGZlVkhfbUtDZVJUTnJUV3ZJTDE2VVF6R2twR2FkTURUdUtvemNCSjRvNFhCbklqVlZnZzFk?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:02:43.372Z"
+    },
+    {
+     "id": "20261228-moscow-admits-object-that-crashed-in-finland-was-r",
+     "ts": "2026-12-28T17:54:00.000Z",
+     "titel": "Moscow admits object that crashed in Finland ‘was Russian missile’, Helsinki says",
+     "resume": "",
+     "kilde": "TVP World",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaG9fS1B1S3hiaDdyUmFKbElGbnk4Y245XzBGNnFUU0JFOXFQbmlxUmw4Qks1d09hUDh3eGVvTGwyaTNmaHNWOUh6SFJLMU1zS3JLOHMwdUJscXh0cVNRdFhwV1RlUExzaFRBYjlnelZpOGxILXV6X0Q2YXRpR1NOcDRIT0FEWWFhQ0h2NUZtM1VWRHlpZS1hbHZ3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:02:43.371Z"
+    },
+    {
+     "id": "20261228-putin-blames-finland-missile-incursion-on-technica",
+     "ts": "2026-12-28T17:54:35.000Z",
+     "titel": "Putin blames Finland missile incursion on 'technical malfunction,' Finnish president says",
+     "resume": "",
+     "kilde": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmp0NGlOS05QTXdGSzBzVnhFdVlfM3RCd1A3T19pQUFQbDZTRVh4MjZ0eDFIdTdBb0tzd0xLS0xsTEJYeS03UkYzRGxRb25ZSjBSdFNMamoxZmNtOGRIcHhzeTBWcHZSOGJHalhhZ1doQTU3SXE4clJVSnl6NjJuQnBFalZrbWZFSzNjaVE3Q3NEVUczajJ3bHZTUUE4TFJEb3lOM2dhbmxqcTNyOXFoSWhBX01xQWw1cE1zOGRvNA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T18:02:43.371Z"
     }
    ]
   },
