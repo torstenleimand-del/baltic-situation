@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T13:18:28.424Z",
+ "opdateret": "2026-12-28T13:32:25.243Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261228-nato-may-change-its-approach-to-intercepting-russi",
+   "ts": "2026-12-28T12:20:00.000Z",
+   "titel": "NATO May Change Its Approach To Intercepting Russian Missiles: What's Being Discussed In The Alliance",
+   "resume": "",
+   "kilde": "uatv.ua",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeldhSk4zalJCakd1UTFqbHhPTUtKZ2pKbTlsZUpwSWp2WlJLOE54ZUZiNkZXdmVtdEJrOTRuYXNtOWNobkVDR0poUWZHTk9sQmtRU2JBdTlYNi1xOUc4ZnY0Z1d6a3RBa2dQa2lQaGR3ZE9SXzB5UWh6dnZiSTdsT3dvd3RIZ0VXbzZkNUV6MVUtR0hBSTlYWXlURWp3eVBaRmNlakpVdVVqcTNWN3g4cnZ5Q293Qk02NmEyOQ?oc=5",
+   "zone": "",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T13:32:25.148Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-ukrainan-media-raportoi-venäjä-laukaisi-kh101ohjuk",
    "ts": "2026-12-28T07:54:06.000Z",
