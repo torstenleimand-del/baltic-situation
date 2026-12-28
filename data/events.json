@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T12:17:31.765Z",
+ "opdateret": "2026-12-28T12:32:36.640Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-ukrainan-media-raportoi-venäjä-laukaisi-kh101ohjuk",
@@ -5147,6 +5147,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T12:17:31.672Z"
+    },
+    {
+     "id": "20261228-finlands-stubb-says-briefed-zelensky-on-downed-rus",
+     "ts": "2026-12-28T12:08:17.000Z",
+     "titel": "Finland's Stubb says briefed Zelensky on downed Russian cruise missile",
+     "resume": "",
+     "kilde": "Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX21PNzNaRG14TmMyY2tqYWFRRGpUWmU4bHQ4YmhFY1pNV0lMVHI2ZFhlb2dFdEhZbVJtVnlqWXFkZVdfR3c3eGtRNWpSbnZ6N3lacktmaHhsTVJCdVhRV2U3bHJDQ3VjbWpyVnJUQ051WnRUYVMwVUQ1X1A0RmpZRFBSNnp6cUlhcUhpbWRuYlVNT1A1SG11ckJIb1RBNTRPbnZGbHgxNzc5b2pua1HSAVZBVV95cUxQd19KYVJ1N3M5R2ZJOVF0VUJnVkc4WjFzLWxJaXpWYVZRRnVNb0paN09SRV83VHRBeF8yTTBZZi1PNW1obXdwelJoblprdW5UVEVSa2I4UQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T12:32:36.524Z"
+    },
+    {
+     "id": "20261228-alexander-stubb-and-volodymyr-zelenskyy-spoke-by-p",
+     "ts": "2026-12-28T12:20:33.000Z",
+     "titel": "Alexander Stubb and Volodymyr Zelenskyy spoke by phone about the Russian missile shot down in Finland",
+     "resume": "",
+     "kilde": "Informat.ro",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0VDel9GdEM4aThSNURKcXlCUUFGYUFMekV4ZjFqNGhpT1VOUWU5bl9lMzlnNXZWcUQ5ck03WWg5R2pORjlBdElZYnBsYlY1UGtReHRVR2pyVEItaGNHNkJvNWlSNjFLSjJpVUtnNGxnWjVzVFo2aGQ5Sm1aU0ZiMWdoNDF4NE1TRjlVUDFnaUNXZGJ2V3BQU2Nta2NpTlVyTnBERF9za3dDTkxYTGJPRzVIOA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T12:32:36.523Z"
     }
    ]
   },
