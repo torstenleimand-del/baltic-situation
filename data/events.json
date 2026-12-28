@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T19:17:34.572Z",
+ "opdateret": "2026-12-28T19:32:46.213Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "6 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -5987,6 +5987,20 @@
      "tilfoejet": "2026-12-28T17:03:25.664Z"
     },
     {
+     "id": "20261228-putin-admits-russian-missile-entered-finnish-airsp",
+     "ts": "2026-12-28T16:49:05.000Z",
+     "titel": "Putin Admits Russian Missile Entered Finnish Airspace by Technical Error, Finland Says",
+     "resume": "",
+     "kilde": "upday News",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXBNMFY0Mmt1TWxZUHVkUDFtY1pUTmlmM1ZhOE1oc0ZBbjMtN1FmSVJrN1pWRzNOajR5VGYzSXdobm1lNVpnTEtxUm12ZldxY3ZBbG9oLW9QcVJ0TW14bk5YS3RHaWZyOTdldU92aFVjeWxVOE5GaTFlR2hvU25HOTB1S3dKMUllWlk1aENSY3c2dXRkQjRSZUtqX01oSFl0cG5kUTdYZ01xcTdvUy12NUp6WDVmRklSQ3c?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:32:46.094Z"
+    },
+    {
      "id": "20261228-putin-tells-finland-a-malfunction-sent-missile-int",
      "ts": "2026-12-28T16:52:24.000Z",
      "titel": "Putin Tells Finland a Malfunction Sent Missile Into Its Airspace: What to Know",
@@ -6355,6 +6369,20 @@
      "tilfoejet": "2026-12-28T18:47:35.677Z"
     },
     {
+     "id": "20261228-putin-confirmed-that-the-russian-military-aircraft",
+     "ts": "2026-12-28T18:15:00.000Z",
+     "titel": "Putin confirmed that the Russian military aircraft flew into Finland",
+     "resume": "",
+     "kilde": "EADaily",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGxFN0haZlJNd1RHMVZSc1A1eVM1T1QtUkNXckp2RXdZaXByZUhjX081bTNXSnUzNzBJR0l2VG1XUnJxX2ttbFF4NjVRLTNvMjlDTlA1TmFSekVjOGZkMXZQVW14LXk3TjJ6a1ZuUmRHelNvckg0TnNydXFXVkM2SkZ5V3hkWlNQN3dmdXg2SDJQa3pJUDgyVUFyNjcwNWhhVWZlRjlZN1RtRnfSAa8BQVVfeXFMUGN3OGpyczFIYnlEbmpVX1FhS1RhbDJFbnBzZWt1QlQ1Yk05N1BWOV8yNXZrc3FsN18ySThnUmFGZDBZS2VhVFRqX0JYd3lzaTFHM0NJYVJVRnJranVqaHFzRkV0QWdVNGkxWUNjMkh4WFlIVkMwRkRjUkFWLUdQcnMxbjJaWjJJZWhtRllKc1BQbVpRQzJOaDVvOXlvc1g3eDNTSHVnbUEtdV9SWERjSQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:32:46.092Z"
+    },
+    {
      "id": "20261228-putin-admits-russian-cruise-missile-flew-into-finl",
      "ts": "2026-12-28T18:17:55.000Z",
      "titel": "Putin Admits Russian Cruise Missile Flew Into Finland",
@@ -6551,6 +6579,20 @@
      "tilfoejet": "2026-12-28T19:17:34.424Z"
     },
     {
+     "id": "20261228-putin-admits-missile-entered-finland-blames-techni",
+     "ts": "2026-12-28T19:10:48.000Z",
+     "titel": "Putin admits missile entered Finland, blames technical fault",
+     "resume": "",
+     "kilde": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY1pvN3U0MzFvalQteThYQXU3Y05uOFpHNFBlOXl0dkNTYmxUOVFmalpoWEdHZFN5Tl8zZGxYV2FwQ2JuOWkwb2F2OFhMNlhTc2tKSjFWT3BVankyMG5OOU1DbHdUWk0zT0Y3NkV1WFl0alBuRGlXZjBlRVlpVER6SG5BVHJEbUhEa2w2UGotWWQtTkVYbVRvR24wVnBGQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:32:46.093Z"
+    },
+    {
      "id": "20261228-putin-blamed-a-malfunction-for-the-russian-missile",
      "ts": "2026-12-28T19:14:45.000Z",
      "titel": "Putin Blamed a Malfunction for the Russian Missile That Landed in Finland",
@@ -6563,6 +6605,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T19:17:34.424Z"
+    },
+    {
+     "id": "20261228-ukraine-war-latest-putin-confesses-to-missile-incu",
+     "ts": "2026-12-28T19:17:30.000Z",
+     "titel": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president",
+     "resume": "",
+     "kilde": "The Kyiv Independent",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3kwUUFpX0F2bHRQWEc0azh6U1RaODVMbGxDMUZqUVpheHM2cnF3OFdWaGQwRGl5OXdpNmsyQUNvZVVrVzdqM0xBNWwtYlVjSUQyVHRmLVJmYmZWSlhUdUpqd3d0d1M2eWMxd29NUGxNaWtRczF6NVloU25YWXVWRTJpR2xFRU1SVjdiUDF4TmhlUDl2UTlIZUdNWlBEaEZ4VzdnXzBQdDVYdXRkbVNhS2lYUTh6QQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:32:46.093Z"
+    },
+    {
+     "id": "20261228-putin-apologizes-to-finland-president-for-russian-",
+     "ts": "2026-12-28T19:17:45.000Z",
+     "titel": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+     "resume": "",
+     "kilde": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXhkZ1pzZ0RmUDdpNW9lekpER2ZrY21DNVdfWEJiRDRFekRQaGkxMm1neDZFWVhKdDNmTTdJRFpYV0hvY01OMVkyRV9fQkdEN0RYQzltclRUamVfNWQtd0Z0R1M5REEwX0VWTFEtZmhvUkpiNkxtUm11Ql9DUUE5b0p6Tm9PMTJpVWZn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T19:32:46.092Z"
     }
    ]
   },
