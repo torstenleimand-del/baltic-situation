@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T09:03:25.287Z",
+ "opdateret": "2026-12-28T09:17:27.052Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
@@ -4795,6 +4795,20 @@
      "tilfoejet": "2026-12-28T06:48:39.829Z"
     },
     {
+     "id": "20261228-finland-shoots-down-russian-cruise-missile-near-pi",
+     "ts": "2026-12-28T06:32:13.000Z",
+     "titel": "Finland Shoots Down Russian Cruise Missile Near Pihtipudas as NATO Stays Restrained",
+     "resume": "",
+     "kilde": "upday News",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRU9FLTNPQkZuN2FjdnNmd2ZkbTB3dDNYRkhfaUxvWUJ5OGx4TjB6VlBsX19iMUhybFZiZmM2akJ6RzJyeTFlVVZJWkdsQ0ZMYk5ldm9hZGJjejgxd3ROa2tnSTZscHJaV0dlOUYzQWVWSGs1QXhPVlZ4bWQ2d1NCTzdka3hiU0pBaEsxWU0tX3p6WFl6WnhSRVNfYnBMcDVyN1l2YUtzZ1Vad2pGRDJLaU05QVBpMW8?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T09:17:26.966Z"
+    },
+    {
      "id": "20261228-russian-strikes-kill-10-across-ukrainemoldova-repo",
      "ts": "2026-12-28T06:49:05.000Z",
      "titel": "Russian strikes kill 10 across UkraineMoldova reports airspace violations, Poland suspects Russian drone incursion",
@@ -4863,6 +4877,38 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T08:48:14.874Z"
+    },
+    {
+     "id": "20261228-russias-resumed-attacks-kill-12-across-ukraine-aft",
+     "ts": "2026-12-28T08:44:39.000Z",
+     "titel": "Russia’s Resumed Attacks Kill 12 Across Ukraine After Christmas Truce, Officials Say: 27 outlets compared",
+     "resume": "",
+     "kilde": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOVI1SzRLMTVsX3czZHZQdTcwNk5rNHd5azhZQVJyc2tkczhUY1kwUERKbW5ZdGhLNHllTFkzVm5CcHREN243cTJjX29zZFNLVHFpMmpHbnlSYnpHQlRETThwZ0tzdlhITE9MZzBVVjFibFZIbFFscVAwczRfaHdaemxsTVNxS1FJZ1JOVUtRV3c5Sl8za1FMbS0ydmdybVBaNzVvUXRPMGdsTDgtVVJNVFRlOG5TYmxwd2E0ZWFBUVdEZEhpUVlDbk02WklFTUU?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T09:17:26.965Z"
+    },
+    {
+     "id": "20261228-stubb-zelenskyy-discuss-russian-missile-incident-i",
+     "ts": "2026-12-28T09:08:31.000Z",
+     "titel": "Stubb, Zelenskyy discuss Russian missile incident in Finnish airspace",
+     "resume": "",
+     "kilde": "Report.az",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0l6Vm1BMWpWeHhId1NRRVkzZFN0SmsyOEpVMjdhdS1nLURiMzRzaVp5M1JJclhyc2Y5V0g0b3pqQ2Jnc0xOZ29fZDJSQ1VYSTJTV2Zfd01McElPRjNDSHNkNGEzZ1g0Z1VScmtfbHZwUEt6cjE4a0ZPZzNmMndWcmVaamdRTzNjWW0yOUNMQ0lIM0FSU3lTdXljOVhjTXJfNlg5ZkJCOUc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T09:17:26.966Z"
     }
    ]
   },
