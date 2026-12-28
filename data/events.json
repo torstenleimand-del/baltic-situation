@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T01:02:28.725Z",
+ "opdateret": "2026-12-28T01:17:45.376Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
@@ -3987,6 +3987,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T22:17:45.189Z"
+    },
+    {
+     "id": "20261227-update-2polish-army-says-airspace-breached-by-russ",
+     "ts": "2026-12-27T12:56:00.000Z",
+     "titel": "UPDATE 2-Polish Army Says Airspace Breached by Russian Drone",
+     "resume": "",
+     "kilde": "Newsmax",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXEzZVYyRGxaZGk0cXF4eGFRc0ViLTl1dTE3R01oUzA5NktIMXZaZmRRWjE3elBIS29mNHdmYVYyNXIxdnBxUmJSUkhZWHpVVFBjeEwxX3g3cTdlS3dZTTZycUliNnM3OFEtZmxkVUI4NGI0ekdIdTdiTmhGcmphNDN0SVpGYTMxay1N?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T01:17:45.297Z"
     },
     {
      "id": "20261227-fresh-airspace-violations-raise-alarm-over-securit",
