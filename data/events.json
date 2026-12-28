@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-28T00:32:44.542Z",
+ "opdateret": "2026-12-28T00:46:54.318Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +15,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
@@ -90,6 +91,25 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T19:16:42.196Z",
    "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
+   "ts": "2026-12-27T14:45:00Z",
+   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo ødelægge alt\"",
+   "resume": "",
+   "kilde": "lrt.lt",
+   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-28T00:46:52.401Z",
+   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "oversat": true,
    "ogsaa": []
   },
@@ -188,21 +208,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-27T12:36:13.365Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261227-russia-is-finlands-biggest-security-threat-preside",
-   "ts": "2026-12-27T07:50:13.000Z",
-   "titel": "Russia is Finland's biggest security threat, President Stubb says - RBC-Ukraine",
-   "resume": "",
-   "kilde": "RBC-Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDc2OVVReWs2eFh3UG5zZEpNeVIzbTUwRUtvRVphcEFjMTloSExJclRKSGstdmlLZnhSeFRZR0UyVkZibUI4WURMdC1Jc2lJWWlzOExLTnNEOFB3Ty1YZ3JuRklFcXhucVZ3OEd0bGdkWjBjN29HRE1uMXc3M0ZQMHY0dGo5RW5KeEVfZVhXWjBEaXBfLWc?oc=5",
-   "zone": "finland",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-27T12:46:56.827Z",
    "ogsaa": []
   },
   {
@@ -3138,6 +3143,20 @@
      "tilfoejet": "2026-12-27T15:47:44.315Z"
     },
     {
+     "id": "20261227-poland-nato-in-contact-with-warsaw-after-a-new-air",
+     "ts": "2026-12-27T01:10:24.000Z",
+     "titel": "Poland — NATO in contact with Warsaw after a new airspace intrusion",
+     "resume": "",
+     "kilde": "beninwebtv.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVdTV2Itc1V0OFZmbXdKcEFHMktiZ20wVzNtcUo2QUttbm1ScTBTcktZN2lvYmMtOTl5TExVT2JKTzBmZ1U4TU5vSUdWY01YMzBJMExPYmwzRXNtTHJZV0lZZFJkY21vMGdrTXNad0F0anF3RU50eUxQT2lZaDBKMEppTDM0dEpfOEg5WEtwN2czc0N4YmRj?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T00:46:52.399Z"
+    },
+    {
      "id": "20261227-finland-contacted-russia-after-the-fall-of-an-unkn",
      "ts": "2026-12-27T01:43:41.000Z",
      "titel": "Finland contacted Russia after the fall of an unknown object · EIA",
@@ -3254,6 +3273,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:46:56.827Z"
+    },
+    {
+     "id": "20261227-finnish-president-calls-on-europe-to-have-direct-d",
+     "ts": "2026-12-27T04:14:20.000Z",
+     "titel": "Finnish President calls on Europe to have direct dialogue with Russia on the Ukraine conflict",
+     "resume": "",
+     "kilde": "Laodong.vn",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVkFsWlNFWFh2QTdzUW9TRnJQMHhMb3FmWW90UFR6MTg1SWlnbGlySGwyTlRsRDZkbUVMRTVobW5CRVhBRDhTamhvN0MwQTlVQkE4U3E4UE5nd3R0ZWxySnRkUkNKTzQ2T0NqNTI4cmR1WG00azdpTVAwZW5iZHdrSHAtUWxzVFNZUjhFck1GWldhUlRyQzNVVVBoa0k2amhGb2tWN1pUVTAzbWtuOVBEckE0MHNfSGVoNmNqMFpacjFrZmRodUNv?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T00:46:52.396Z"
     },
     {
      "id": "20261227-finland-sees-signs-russia-misfired-cruise-missile-",
@@ -3464,6 +3497,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T19:33:17.168Z"
+    },
+    {
+     "id": "20261227-russia-is-finlands-biggest-security-threat-preside",
+     "ts": "2026-12-27T07:50:13.000Z",
+     "titel": "Russia is Finland's biggest security threat, President Stubb says - RBC-Ukraine",
+     "resume": "",
+     "kilde": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDc2OVVReWs2eFh3UG5zZEpNeVIzbTUwRUtvRVphcEFjMTloSExJclRKSGstdmlLZnhSeFRZR0UyVkZibUI4WURMdC1Jc2lJWWlzOExLTnNEOFB3Ty1YZ3JuRklFcXhucVZ3OEd0bGdkWjBjN29HRE1uMXc3M0ZQMHY0dGo5RW5KeEVfZVhXWjBEaXBfLWc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-27T12:46:56.827Z"
     },
     {
      "id": "20261227-washington-post-missile-that-violated-finlands-air",
@@ -4286,6 +4333,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T21:33:20.735Z"
+    },
+    {
+     "id": "20261227-finnish-police-officially-stated-that-the-downed-m",
+     "ts": "2026-12-27T21:44:00.000Z",
+     "titel": "Finnish police officially stated that the downed missile was a Russian X-101",
+     "resume": "",
+     "kilde": "EADaily",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemVNaHpoMTkzelJaUXVLSGN0aVBpZmtMeGhaeDBSYXVWTlJKNERkb2FzWENoTi1SdHU5c3k2NW9PUFRlS0tkYzBwdEJHWHpfY2hiS3BCM0JHS1cxWERrM1IzZ0pMcFV1aWs5bFBnOEtTazZHQURKa3RJaEc0bFVTbExDTlVPMFpVSzZycGxITndMR21WNTZiWEw4VGtpajJ1eWpzT3NBcC1qYVcwd2M0RlV1cXFnZ9IBugFBVV95cUxNWTBFX212aFM2U3J6ODFTWjQ4RE91bkFpT2hpU1BLTUVKZnJIeXpKeEgxZFFhMC1KOFl5MG1QSkw1dlpNY1d5MjhiN1kwaUxnUVloWlRpUnl1aU4tWWRCUjdqSWpmN2xQSVhyQlhVYnZXVlNPYTN4UzZLeDJvclZRQzlIeDRwcWFONUNVbUpvWVFvbWQxQTd4MGc5LVU2RWlLbVFLcVNZSTJFbDFLajVxREVlU0VlbHg4WkE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T00:46:52.397Z"
     },
     {
      "id": "20261227-finland-identifies-downed-object-as-russian-cruise",
