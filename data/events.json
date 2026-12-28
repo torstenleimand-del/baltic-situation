@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T15:32:55.701Z",
+ "opdateret": "2026-12-28T15:47:26.663Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-finland-putin-erkender-krænkelse-af-finsk-luftrum",
@@ -44,6 +44,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-28T15:17:11.628Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261228-uheld-i-klemensker-nu-deler-politiet-flere-oplysni",
+   "ts": "2026-12-28T14:21:00.000Z",
+   "titel": "Uheld i Klemensker: Nu deler politiet flere oplysninger",
+   "resume": "Bornholms Politi kan endnu ikke med sikkerhed udtale sig om årsagen til det alvorlige trafikuheld i Klemensker lørdag aften. Alligevel deler politiet nu en smule nyt om uheldet med offentligheden. - Angiveligt overså den 71-årige den 61-årige, som var ved at stige ind i en parkeret bil i højre side af vejen, da hun blev ramt, lyder det fra Bornholms Politi, som tilføjer, at det var \"mørkt og let t",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/uheld-i-klemensker-nu-deler-politiet-flere-oplysninger-77255",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2026-12-28T15:47:26.544Z",
    "ogsaa": []
   },
   {
@@ -5375,6 +5390,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T15:32:55.571Z"
+    },
+    {
+     "id": "20261228-putin-acknowledges-to-stubb-that-missile-entering-",
+     "ts": "2026-12-28T15:32:00.000Z",
+     "titel": "Putin acknowledges to Stubb that missile entering Finnish airspace belonged to Russia",
+     "resume": "",
+     "kilde": "Apa.az",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeVhBYldLb2JWRnI3Zk1ZMXU5Q2lPLVFfek02SktKTHowcGd1bXduQzQtQWJWcVhmRnEzY0lIYmFuYXlUSDUxc1VrSkRwTGZCamdJYXFwWVBhN24xM0RfTlNNSkpjeHZhSkRGYXJFSk1jQ2E5M003WW9NclJERFBaUGpER2hobktOYUJ1ajkwNm1zQjJLckVpUVlQYi0zSURHQnpuenNRY2Q2RUI3WmZTM24tbXZCaGdhaXc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T15:47:26.542Z"
     }
    ]
   },
