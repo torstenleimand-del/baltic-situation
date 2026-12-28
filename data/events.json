@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T17:32:20.299Z",
+ "opdateret": "2026-12-28T17:47:31.013Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "6 nye hændelser",
  "events": [
   {
    "id": "20261228-russia-focuses-on-kaliningrads-transport-connectiv",
@@ -5612,6 +5612,20 @@
      "tilfoejet": "2026-12-28T16:03:46.764Z"
     },
     {
+     "id": "20261228-putin-admitted-that-a-russian-missile-had-landed-i",
+     "ts": "2026-12-28T15:37:37.000Z",
+     "titel": "Putin admitted that a Russian missile had landed in Finland",
+     "resume": "",
+     "kilde": "Бабель",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVJjVEpzMkU0SFl3bHNOZUxqVXBDVjlnY2NaaEtGQ2dsUENHVW1hTWlreGdPYzFOZG1XQjl3Z0pDYW5lSmhYYlMteDJJVWZLbEl4LXZNNzNlbG5pZlMyTk1mZVlDV0lrbGRPa0FjZmhKLVhmTkF4cWNZT2JVcU9CemwzNkVGNGQ1dmg5TnltXzJrQlhRVUHSAZsBQVVfeXFMT2NIc013TEVXd1oyV1RKVm9yN3pMcEZLaU1ZS3BLUDFoLUxZVzJNQ210RTlWM2NhY0J2VnpzYXFOVVN4TUl2X25ublVFTXZkNVZ0MG01NFE0Y2o2LWp5THdVNkhlLUtMWWdPeUNWcllnSFYtQVE3MEZJOGcySEVrelhOOHBEUm1BVHBPZFd0X1N4WUxkWkRVazAyQmM?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:47:30.903Z"
+    },
+    {
      "id": "20261228-putin-explains-russian-missiles-entry-into-finnish",
      "ts": "2026-12-28T15:42:28.000Z",
      "titel": "Putin Explains Russian Missile’s Entry into Finnish Airspace as a “Technical Malfunction”",
@@ -6010,6 +6024,76 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T17:32:20.220Z"
+    },
+    {
+     "id": "20261228-russia-shot-missile-at-finland-last-week-by-accide",
+     "ts": "2026-12-28T17:22:41.000Z",
+     "titel": "Russia Shot Missile At Finland Last Week By Accident, Putin Says",
+     "resume": "",
+     "kilde": "HuffPost",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcS10ZzZFeFd6WFdoODBXNjRfTTJpMkJETmZIa0RBN0ZFUGhiUWJ5VV9ib1I0M3E5VmpFeHVHblBPLWxhZ3BHaFhYS01TZnZFQUNoelVHMWtKWlJlZ2JRZzU0YkNydDJfa25KU2Foc3lKaXdEMXhRNUUyTjQ5ZHFETzB6VGhKY3VpTDhwckFDdF93OEgwcFB2aF8zY9IBoAFBVV95cUxQaHJkczhCcG9Ga0hfMmFBaXVjT1FSUmNFRUZoeHROUnlDX0tNa1JaT3B2N3E1Q3BBTjJIRlJ3NncwSGJJNWdmM0RCWGU2QmNhem9IWW81eXpWUUJFcnhTQnQ3WUZWVG9tZjhqWnY0WUhXU3drUk9STFQ1V3N2ZE51eWlhX0tNTVRqeXc1QmNWbnVzc3plTHJtREpCYWd6emF0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:47:30.902Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-entered-finlands-airs",
+     "ts": "2026-12-28T17:28:00.000Z",
+     "titel": "Putin admits Russian missile entered Finland's airspace, blames technical fault in call with Stubb",
+     "resume": "",
+     "kilde": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUkJNNG1MLU9MaUlCekl3R1pRZk52N1QzSno4UWxwSHl6dmJrUFBIZGZFWk9QbU5GZ044OHlBWGpITzFUdUdfVG1yOE50dWw1TlgxS0dSbkdaeEhGWnRzeUdMQVVXVV9YZWFIaXg3SDNTWkV2ZmFFQ0dNc0laeGkyRGlYN0RtU2Q2T0k2czNwRDVwZjFGQ09sOVZ1a2NSeEdadENWWnNOZGtrUDFraThRMjBzaFg2Tm9YTTR5NDZOaFlTUURXNHNncWI0OEpoRXFDR0p2OHVSOFZmX1pZMU9zRWJfd1lrZjUwMGQzU3RUZlVEZTV5VzV2UVAyWnlUYm54?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:47:30.902Z"
+    },
+    {
+     "id": "20261228-putin-confirms-russian-missile-breached-finnish-ai",
+     "ts": "2026-12-28T17:29:09.000Z",
+     "titel": "Putin confirms Russian missile breached Finnish airspace, blames technical malfunction",
+     "resume": "",
+     "kilde": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPd1ZBd0lJTDZXWEhaUmhZQWFMYUp1MFJQUEpJaUpaQWhOa3p0djU3NTFVY3BJVHFPNF9xcmxreEtweTZPSmRnQnJPME9KaWE3ZTFoV3hTSjVfS25ZMG9PTkJTY1R5NDJVU1ljVTFKSlNwVWxwbkpVUmxIZTU3aDQ4T1FXaDAzZ21Dc2IyMGZUQWRSNjFDVFMxTVNnV0ZPM3otVmF2M25yZmhPa2E0Y3gxdmVxVExtUXRtYXZxcjhoUTRxRjUtbXFzWnZLY3VUYk5seGE1VHQ5MTlDTzJWMFJXcHd5aEZDN296YUlGaW5kak5FNnZWSTYtVnVBUDFMTlZCV2xZMHhIa2taUdIBgwJBVV95cUxOQ0luemVRVTREQ1F0SGVlM2dWX3JFMFhRdXBRREE0bGR1UjcxYnI1MVNfRVVoNGlSTWZ2QnhDVXZ1N2xqUlRiVmdpWjJZVG9MUjgxU0tmOTZJNTRWMzY0b3hPbldaWkloUHpZWGdHTHlLUmJ5RUJvRWNsc21paHlRYVRpSUJPSnZCVk9pWVNwSjdSVnRUaTA0bVo2YW02QmFReHpJdWhfQTR0WWpOTVdqYlFFUjJWWUZULWpsZDd3OEtOZk5KaDFLalZxVUdTQXU4NTJvNW1mdmYxQ0MyUUQtMlNWQkhDLUNkX25xeTlMM2J5dFAtR054NWxhU3lHRnhGR0dn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:47:30.903Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-strayed-into-finnish-",
+     "ts": "2026-12-28T17:37:09.000Z",
+     "titel": "Putin admits Russian missile strayed into Finnish airspace",
+     "resume": "",
+     "kilde": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWZIVzhaQl84MmZUU05YTmdQMkUxNWUzcWFYcHdiYTQ5T2hZV2lCZHVUY2g0cEVSYlNlSEtGQlNfZlRxY01yQWVlT1ZrLVBoVXBFOWxPNXhFdm5YcUNiWmdSMDQ3QzZmeUJzWThCUlhEaHhFMmFYQThIS3lPYVNxdUpIeGQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:47:30.902Z"
+    },
+    {
+     "id": "20261228-putin-says-missile-crossed-into-finland-last-week-",
+     "ts": "2026-12-28T17:41:52.000Z",
+     "titel": "Putin says missile crossed into Finland last week in ‘unintentional’ incident",
+     "resume": "",
+     "kilde": "The Worcester News",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZWtJT3hoWlZhR213ci1iUXB4a3FxbFpyM3c2NVJxWTNvbDRaV19rMExnSkNULU5OV01TLXNEdy11a0kwbmRfLXlVOUNYXzBPX3N4djNOd3BDcWk3c29PS1BzTmVmMVVVQ3QwLTZjb2poYlFjTXZPY0c0a21fT3pWTU1BNjl5U1JFbkdzb2s4RzhqUzBMb0l2SnVwb0RkSGlkaExYYnVERlBDaTdZVUdyV1llcVlJN0djUDBLUFJaQjY?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:47:30.904Z"
     }
    ]
   },
