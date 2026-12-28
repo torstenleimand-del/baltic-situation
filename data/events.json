@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-28T16:47:14.529Z",
+ "opdateret": "2026-12-28T17:03:25.793Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -148,7 +149,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-28T14:02:51.580Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261228-russian-partisans-blow-up-main-gas-pipeline-supply",
+     "ts": "2026-12-28T16:55:51.000Z",
+     "titel": "Russian Partisans Blow Up Main Gas Pipeline Supplying Kaliningrad Region",
+     "resume": "",
+     "kilde": "Мілітарний",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTlaQlp0c2M4b1N1ZU41d3hwVk5WVW9iVmM2Q3JqV3pMNmJ4YWppMnlKZEZXLVBUMDgwa01CNTRWRGk5TmpsN0xhSTlQR01zZzZuOER1TXZHYlVyWEYxcVd4Mk1wWlJfSXhMdmVxb0g5azFLMkZHUl93ZWFYZkZqUGlpT3llamJOMjdwNHV4dkpfSnpFTlYwV28tTzhHcngzdUVTNjdHWQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:03:25.663Z"
+    }
+   ]
   },
   {
    "id": "20261228-nato-may-change-its-approach-to-intercepting-russi",
@@ -5610,6 +5626,20 @@
      "tilfoejet": "2026-12-28T16:03:46.764Z"
     },
     {
+     "id": "20261228-finland-says-putin-blamed-violation-of-finnish-air",
+     "ts": "2026-12-28T15:44:00.000Z",
+     "titel": "Finland says Putin blamed violation of Finnish airspace by Russian Kh-101 missile on technical malfunction",
+     "resume": "",
+     "kilde": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SUTExU2NwaUtuc19QUm5Ob2h5WkJ4NTNTNTYxTHlnMTE2V0hqTURBOWs2NEZzTXNmeTNROHNoU2ZXU2xiRldxb2FBZFpBVGU1QjdoVjZpMWtYRWF0LUV0VjJIdnHSAXBBVV95cUxQV1kwaHB4SWhtbURLTW1uRE9Rc29BT0Z3Q1RLdlN4dkZuTlZ6cHhtTjJKTjU1blZRTUFnejlTQ1k0U0FpV3p2QXREM1VMMG1hVjdOYWNBcjBhcXNkZVBxQ3psTnNrVXEzZUVyOGNNN1U3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:03:25.663Z"
+    },
+    {
      "id": "20261228-putin-tells-finlands-stubb-russian-missile-entered",
      "ts": "2026-12-28T15:54:00.000Z",
      "titel": "Putin tells Finland's Stubb Russian missile entered Finnish airspace due to 'technical malfunction'",
@@ -5796,6 +5826,20 @@
      "tilfoejet": "2026-12-28T16:47:14.418Z"
     },
     {
+     "id": "20261228-putin-calls-stubb-after-russian-missile-strays-int",
+     "ts": "2026-12-28T16:36:49.000Z",
+     "titel": "Putin calls Stubb after Russian missile strays into Finland",
+     "resume": "",
+     "kilde": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSEItTS0tWXNZNEU1QV9tMUE4bDVjNWRJVUxoNV9kekg0a0JrczhYSHdRVHlOb2I4alNJZ2R0OHJraUhBVklTbklKYld4amhFbzV1amM4a0tGMWJZRTdUVVV4OUh5TUVNOVRBOThENXNsUl9VMEl2N2dkUmQyX2JFMWJfSVo5aEMtZ2VIOWhyaHpOSHR1eEdUdNIBngFBVV95cUxQTDR5UE1ZMXJURUw5N0hzSmtSVk83WkFiRm9kVmNMU1EzRVZIOFVhT1VVLUZwWExidkpJM3lGX0gzRWtNV0V2MzBMOFpFMXE5OXBFWm1adTUyem1uWHVBY0N5VEFWM1Z0eDZfUjF1SGx3bjl6emY5YXFOaWI0YTZUd1d2Ri0tZENLT2lwWjc4SkFfa08tWkphazVrWUREdw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:03:25.664Z"
+    },
+    {
      "id": "20261228-putin-denied-that-a-russian-drone-had-violated-pol",
      "ts": "2026-12-28T16:37:39.000Z",
      "titel": "Putin denied that a Russian drone had violated Polish airspace",
@@ -5808,6 +5852,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T16:47:14.421Z"
+    },
+    {
+     "id": "20261228-putin-tells-finnish-president-russian-missile-ente",
+     "ts": "2026-12-28T16:45:20.000Z",
+     "titel": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+     "resume": "",
+     "kilde": "The Kyiv Independent",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGI4c2VtQThxbnM1YmctZ3l5bzJlTVJzQkotcVc4OW1vLUx5RGdIZDFTaWdoOGdMck4xdTRoR1dUSVhmM3JDZDV4VTh2QkI0ZGFyenZpMUlpaXFXemI2ZDJnUHNjZnhPWmVLS0I4RFlHMUFOS3lQT3JYcHNjcktRaWlIbFU1TnBZaEVybXZfOW9wS3lIb1pSTmRKWlF2Q0xHZkJkRGl3RlhJdw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:03:25.663Z"
+    },
+    {
+     "id": "20261228-putin-cites-technical-failure-in-finnish-airspace-",
+     "ts": "2026-12-28T16:46:00.000Z",
+     "titel": "Putin cites 'technical failure' in Finnish airspace incident",
+     "resume": "",
+     "kilde": "Breakingthenews.net",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHZjQ1RzYXlYNXVWTDBwQUY0Uk5iQWplcG9hSjgyeDJEZUFQWGxQMllDY3lvY1pGamlYcGtnbVRLSW55bXlNT2RCelYtd2Fxa2p5MmQ1alJUQWQ3RHNiUzliLW15VXpla2YweldiVmhjUVg3aFpKOG84a0hJVGMxS3VJQ1I2RFdVNV9DalBQa0RaWF9COUctV2IxS1hDd0x1emhXMVE1WEk?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:03:25.664Z"
+    },
+    {
+     "id": "20261228-putin-tells-finland-a-malfunction-sent-missile-int",
+     "ts": "2026-12-28T16:52:24.000Z",
+     "titel": "Putin Tells Finland a Malfunction Sent Missile Into Its Airspace: What to Know",
+     "resume": "",
+     "kilde": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGxvQjVMT0RvdUNoeFBrX2FndWhaRWtSMzVnS29HeFFuNWZhbHZFZ3E4MEpmcVpQRzE1Z3JId1ZOWFowYnAzb3d3NHRHQkt0eFl3QmNOUmVLZC0xbktxM3VnVmVTYWs2SElyNjZ5SmpmWkk2Z0k3VnlPb0puVkY2cjNqbzdNbmYtYklKdzlRajdfZUJRQk9BOVhvT0R2XzF6RDk3QjdLT3d1X2d2Y240Wjc2cUtJZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:03:25.664Z"
     }
    ]
   },
