@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T06:32:19.486Z",
+ "opdateret": "2026-12-28T06:48:39.911Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-borgmesteren-har-lært-hvor-viceborgmesterens-græns",
@@ -4622,6 +4622,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T06:17:28.053Z"
+    },
+    {
+     "id": "20261228-finnish-probe-confirms-russian-cruise-missile-ente",
+     "ts": "2026-12-28T06:19:34.000Z",
+     "titel": "Finnish probe confirms Russian cruise missile entered airspace",
+     "resume": "",
+     "kilde": "Periskopi",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdTlVOGN1MjNSeEFja1NLc0VTWG1CV0I5VDBTQXdJRWlRLU1MYmFiLXJXejRuc2d2SlFwRDNnOWhKRDU3aTJPNXpERXVnaDZJM0RfMGItWmFnWFJ5NTE0bDVqeVRxeXdqYkVwUHJTYk5MaTliZlUzd2t2eG82eEhlY1o2bmJvRGNyemFHOEFRTlBkSkVvdDZ4dkc3Yw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T06:48:39.829Z"
     }
    ]
   },
