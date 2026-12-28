@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T10:17:17.191Z",
+ "opdateret": "2026-12-28T10:32:56.530Z",
  "kilder": [
   "Google News",
   "GDELT",
@@ -15,12 +15,12 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261228-кремъл-ударно-прехвърля-войски-в-калининградския-а",
    "ts": "2026-12-28T07:45:00Z",
-   "titel": "Кремъл ударно прехвърля войски в Калининградския анклав",
+   "titel": "Kreml overfører i hast tropper til enklaven Kaliningrad",
    "resume": "",
    "kilde": "news.bg",
    "url": "https://news.bg/konflikti/kremal-udarno-prehvarlya-voyski-v-kaliningradskiya-anklav.html",
@@ -31,6 +31,7 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-28T10:17:10.307Z",
    "orig": "Кремъл ударно прехвърля войски в Калининградския анклав",
+   "oversat": true,
    "ogsaa": []
   },
   {
