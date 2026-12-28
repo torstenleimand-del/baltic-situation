@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T01:32:34.961Z",
+ "opdateret": "2026-12-28T01:37:59.378Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
@@ -3645,6 +3645,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-washington-post-reveals-russian-missile-target-ins",
+     "ts": "2026-12-27T09:25:32.000Z",
+     "titel": "Washington Post reveals Russian missile target inside Finnish territory",
+     "resume": "",
+     "kilde": "Politiko.al",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1RfRXVjSTRIbncxWnEzMEdHWE1CbUF0ZVRxdm10V3FhWmFqay1YSDVMLWxXQ2RqRkkwWWxzSF9RVHJvREJNeVNQX0tfNy1mczhJRnBpMzR6VjVzaGd3LW9tT3ZJUDVUb3VvZFdVUFFIMlZTbF9WVzVaR1VKcC1yQnhGMnZnWXZpc0FianNqUWxiREk5d0JwaFFhRzdoOWdQMFhQYWE5MU9DMTd0MTdkWEVB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T01:37:59.284Z"
     },
     {
      "id": "20261227-russian-drone-crashes-in-poland-days-after-finland",
