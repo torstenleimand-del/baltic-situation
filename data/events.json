@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T12:03:22.896Z",
+ "opdateret": "2026-12-28T12:17:31.765Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
   {
    "id": "20261228-ukrainan-media-raportoi-venäjä-laukaisi-kh101ohjuk",
@@ -118,6 +118,20 @@
      "tilfoejet": "2026-12-28T08:48:14.877Z",
      "orig": "Науседа заявил об усилении Россией обороноспособности Калининградской области",
      "oversat": true
+    },
+    {
+     "id": "20261228-nauseda-data-point-more-to-russia-strengthening-ka",
+     "ts": "2026-12-28T10:31:51.000Z",
+     "titel": "Nauseda: Data point more to Russia strengthening Kaliningrad's defenses than preparing an operation against NATO",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVG5naTZjbHlRa0dRc1ZrV0hsUU5DemxvU19zSHl1bTlpSnV0YkpYdHZqZTJXTXM2UlZNZWJNZ3dRY3VLelJWcE95UW1wLVJGMkNOek11WDVpMnFlTzBLY0NKRlpIVm9yM1FMTkVGVnJUeHVuaGhjQWx2TVRseEpHazQySHV2YS05VTJGYU10bjVHbEF2N0RnY2tfSXQxeG5OMnRJZ09FUHJiN00yMndGcXFZWnVIRHFYS0dBTlh0SUlNbWx2b18wc1JRejhzQdIBzAFBVV95cUxQUlFpUGtvZ0wxX2V1dnlBTUFpeDkxaDJlSkNzc0E0c2VBeDIyTkxEZXRpTzQ5d2ItZXRWNVlaT3hFcGx3Vm9wMk55cUcwRmFIX0RCRmtNLTRCXzVsc0I4b1VMMmVXUXhGczIzZC0ycjQ3QVpSb3hELWVET1A5Z1FqSGZVQXk2TVVlNVhzUm1HSW04bUV2S19zZlZ2Uy1laGl6Z2VGSjdMbWhNYmlsTHlyWFk3bl9NaUl3M2RLeTB2NzJGYXRVQm5ISFYydWk?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T12:17:31.671Z"
     }
    ]
   },
@@ -4995,6 +5009,20 @@
      "tilfoejet": "2026-12-28T10:03:08.922Z"
     },
     {
+     "id": "20261228-a-clear-signal-for-europe-zelenskyy-offers-finland",
+     "ts": "2026-12-28T09:54:00.000Z",
+     "titel": "\"A Clear Signal For Europe\": Zelenskyy Offers Finland Assistance After The Incident Involving A Russian Missile",
+     "resume": "",
+     "kilde": "uatv.ua",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2NDR1U1cmxIaTdVTTd4dmJjaGJHaXZ1S2dac3ZLWTlPWWxTMnQyMHFVV0FFQmlQNVZ0T3FUSl9ZVWZTaWxYS3ZQejl3NnhGNmhTZ0NmeGp2SE5ZbVZiWG1uNXNJLW5JbnRSRUhONUo1N0dHR29Eel95WlY3cy1NZ3BzWE50ZHJCXzM4dVBlN1F6QjF3YkZiM093WHM3cDlhX0wxMUFfcEpaZ05TOVJrN3UyZGduUU0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T12:17:31.671Z"
+    },
+    {
      "id": "20261228-stubb-told-zelenskyy-about-the-russian-missile-sho",
      "ts": "2026-12-28T09:59:14.000Z",
      "titel": "Stubb told Zelenskyy about the Russian missile shot down by Finland: Ukraine offered assistance",
@@ -5077,6 +5105,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T11:17:29.090Z"
+    },
+    {
+     "id": "20261228-zelenskyy-and-stubb-discuss-russian-missile-shot-d",
+     "ts": "2026-12-28T11:38:00.000Z",
+     "titel": "Zelenskyy and Stubb discuss Russian missile shot down over Finland",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUlV0S08tWXNjWTd4bWtLUjRLUEpCd1ZjcERYanZOVlYwRG1nWFVzVE54QWFXUDNtWlJRZjhDd0lsY2VsV3pYQ08xMk9uYVFsMUItOE1oaHlYUmJ6dGhLXzhCTUZEaFgzclNBcFVsTHdHSFJGamFrcGswSmdDcXBEbVl2ZjMzNVVvcEY2QXVEem1ZeXdwQUZENWRac1czNzlHcnY1ZtIBoAFBVV95cUxQS2tKSXczMUJZODRYc3RoWTJnUEFkajdwbFNpWWIxcGZWWGxiU3RUbThZdy1hY1czTjBTbjRjUGI4NUZ2bkVla3plenFiNlY0REltYzRxZVJqb1F5MjB6SEI3SVFPX19WWmg5M1pxMU8xdlFsQVNkcXVCNnlUbE0zQ29UV3V1N0NseGNBaDhkdlV0X2dqR0JtQzlzX09zNG9H?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T12:17:31.671Z"
+    },
+    {
+     "id": "20261228-finlands-stubb-briefs-zelensky-on-downed-russian-c",
+     "ts": "2026-12-28T11:58:00.000Z",
+     "titel": "Finland's Stubb briefs Zelensky on downed Russian cruise missile",
+     "resume": "",
+     "kilde": "Times of Malta",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzU0ZGNjQ0cyOFFTWXhyQkJfMEJuMDhwWVRnSkpfOXc1RE5SWktrTm8yU2NJYVR6WEc2cFRuT1BsTFRjOHZZU3VkRmJNb19lV1R3Rjgxb0RIbDJmRUpKbXpmNFp0TXE1R1BBOFFYT0sxSGgxcW5JckhtWEtPcV9FWmxvZ01YaWZHdmlwR3p4ajA1bXAtaTFnY29aZkFfcmxNSmc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T12:17:31.672Z"
+    },
+    {
+     "id": "20261228-finnish-president-briefs-zelensky-on-russian-cruis",
+     "ts": "2026-12-28T11:59:13.000Z",
+     "titel": "Finnish president briefs Zelensky on Russian cruise missile shot down over Finland",
+     "resume": "",
+     "kilde": "BGNES",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2lNWGoyM0lrM3ExM1ZENXl4T3V6clN2bGRINHlfX3N1bVNIU1RPakY2WjNDclVFcDdrQnQ4X1hhVjhKd2k3em83QUJaVkhQTUs1RW9jeDd2ckVZYjVBWFlaUFFENkJTRGxRN2VOSXlDUGVteERQWWNYMHdacVo4RC1TZHd1blhOREs3TTdYc2VxeFluWUNwaGtlVlRGQ0FhYzN0OFlmdjUzbDBWM0h1SW9B?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T12:17:31.672Z"
     }
    ]
   },
