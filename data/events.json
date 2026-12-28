@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T21:47:28.033Z",
+ "opdateret": "2026-12-28T22:02:28.335Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -5231,6 +5231,20 @@
      "tilfoejet": "2026-12-28T09:32:25.950Z"
     },
     {
+     "id": "20261228-putin-confirmed-to-stubb-that-the-missile-shot-dow",
+     "ts": "2026-12-28T09:25:48.000Z",
+     "titel": "Putin Confirmed to Stubb That the Missile Shot Down Over Finland on December 23 Was Russian",
+     "resume": "",
+     "kilde": "SFG Media",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSFNreER3bmxkeFZzSG5KVUJKR0VRcVpCZzVMMkc5NzlZcmJ3ckVzNXJQU3J6Y0VpLUtqX3RFckRicG4zLVI2bFZYS2M2Y3Q3eko5aXdTRENZdW50bUJvTUtLTUczekdKeF9jS1AwYjMybkVkUVNZdUZEa1R6RlotdUJ5VXUzTEVQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T22:02:28.167Z"
+    },
+    {
      "id": "20261228-finland-identifies-downed-object-as-likely-russian",
      "ts": "2026-12-28T09:43:55.000Z",
      "titel": "Finland identifies downed object as likely Russian cruise missile - Mid-Day",
@@ -7109,6 +7123,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T21:47:27.872Z"
+    },
+    {
+     "id": "20261228-putin-accepts-russian-missile-responsibility-for-f",
+     "ts": "2026-12-28T21:43:00.000Z",
+     "titel": "Putin Accepts Russian Missile Responsibility for Finnish Airspace Breach",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EcW5EeE1faEtrV3l4Nm9OWnpMdkRvTlRfcE1XRWZ3MThsS0ZYTEZKQWh1T3pMSXhEdUlRU3pheUU4VWREX0E1N2ZvdlNadndTS1hXV0ZrcXdGQlRTSW1zOG5GSkVHbjNra0J3ZDlXQ3BGMkU?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T22:02:28.168Z"
+    },
+    {
+     "id": "20261228-putin-acknowledges-responsibility-over-missile-inc",
+     "ts": "2026-12-28T21:46:12.000Z",
+     "titel": "Putin acknowledges 'responsibility' over missile incursion into Finland",
+     "resume": "",
+     "kilde": "A News",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUZ2M2Zhb1hlTjBpcHdIejdJMkoxNkdyYTlJR2VJa19CTFdxMTd1UHVaM19SYzZUZEdGN2FHZWVLLWdUNEZLaHB4LWVhbks2RHh1Yy02LV90dURXVkVQOC1DWTc2dXVsT0VDN1hERG5EbnAzRlhuLUdqN0JPNjFsNU5ZdHNTa0tCUFU4ZVdKS2pSbmJJTkdHR1BMSHdubG1HMzAxWGMwTWZTcGg5UlV5edIBtgFBVV95cUxQT2FkbGZUcDhrQ3hTQjVmM2QyelRMekVEU1U3NmV5OXNCMm81b3kzOE1vaTFJWm1IUzlydzRoSDJDZTdqcUdOOFFySHBSWThEdXctNnFrREhKYzNNSmNDRVh2NmMyVGtGNHQxWEJJSWhHeU8zWl84aUpSWmVtZHUtc3FSS2c1clc5YnU0VE50ZDR6TDlRS0ROTlctc2VmWV9aMFM1NHZiQVFxY1dpcnpTT0s2dERyUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T22:02:28.166Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-violated-finlands-air",
+     "ts": "2026-12-28T21:52:43.000Z",
+     "titel": "Putin admits Russian missile violated Finland's airspace, blames technical fault",
+     "resume": "",
+     "kilde": "India Today",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSUhmSXl0Q0puQkdsQmtPU04zSlVsNDJpTnVfcjFVYjlCUVNLMmI5Y1NYMFBHT1JnZmpxbER3N0wyNzlGTjF0VXV1a0xWZlV6V056VE56Tk5HNzN5eDZNMDdmQWlrcGl1VHBYWDRKX2NSMVcwMjBxaTY4RGJsaEx2RHNFbkxsMkNBZ1dVTnVOX3RWSWdjVkpwQ3cxSlVsazd6NTA1a0tYTldwUElXVlpwNTA5RThia25CZEs4S1BNMVJGSTVkMlFHc2d5bElSOF9HdGxRMGk2aGExR2fSAeABQVVfeXFMTTZaUGxxZzRJTWZ3T2pJcDBBNjNvUFd6ZTBLUl9CNjRGdUFvT1NuMS1aWUY2WXViZHlHd0k5OGNYVkZTRlVxcTdHVi1rdmliWlBLRUptUkpzYzRTTnZkaXJwNTE2VFJINGNyRG4tbjY3Vm1nQ0xKbGhGLVYtRlNBOXpuR19iWVdweEoxb1p5OUlaWWp5a3FGRmRlRF8tb05neVR0VlZ4VlJsOFdubWFRaUR5YVZROXgxMHd1MnZJTjlGOXBzbTRwWXQ4dWgzbzJCLW9qZWhoenZRcDcwU0l2NEQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T22:02:28.166Z"
     }
    ]
   },
