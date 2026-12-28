@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-28T04:47:51.867Z",
+ "opdateret": "2026-12-28T05:03:24.284Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
@@ -3858,6 +3857,20 @@
      "tilfoejet": "2026-12-27T21:17:44.667Z"
     },
     {
+     "id": "20261227-finlands-unidentified-object-was-likely-a-russian-",
+     "ts": "2026-12-27T11:00:00.000Z",
+     "titel": "Finland’s Unidentified Object Was Likely a Russian Kh-101 Missile, President Says",
+     "resume": "",
+     "kilde": "Curiosmos",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OSDl2NmQ4ZXIwSnFrWDFNQVBMYU9PMDU3bnYwSnBtWEhxX2o3ZUJEeXVQZXRkMTRVYnlUcHFnLTJTOXBuakdzS0NzZXRIc2ppUFZNRkl4WjMxSkZEenlZZlAzcEtXb0xvcFRIdzFTYk5PbE0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T05:03:24.201Z"
+    },
+    {
      "id": "20261227-poland-prime-minister-says-drone-probably-russian-",
      "ts": "2026-12-27T11:00:25.000Z",
      "titel": "Poland Prime Minister Says “Drone, Probably Russian, Violated Polish Airspace”",
@@ -3957,6 +3970,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T12:36:13.366Z"
+    },
+    {
+     "id": "20261227-finlands-stubb-calls-russia-biggest-security-threa",
+     "ts": "2026-12-27T11:58:34.000Z",
+     "titel": "Finland's Stubb calls Russia biggest security threat: 'We must engage with Putin'",
+     "resume": "",
+     "kilde": "Jang",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk14eGhfcnd5MGlqY3IwekdCeVplTmVwUkxfVmVUNGV3YVRvUGZCdTBrZkN5Mm1FVjVSSmxiMm1yZHRTLXlkU050NlBRYTY0M0lmU1J0a1hFeU1mMm8wWDlXRUFmeDFZc0UxMlBMZGZraUszYjh2Um1ZVFFERlpNSmJlOTN6MnV3QUt2d0pNVG1lY1pHVEF0b29aWmlEbHZfd0xMM1ZKWGN0RGtMaXMyOA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T05:03:24.201Z"
     },
     {
      "id": "20261227-whistleblower-warns-of-russian-shadow-tanker-plot-",
