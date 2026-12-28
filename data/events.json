@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-28T05:46:53.649Z",
+ "opdateret": "2026-12-28T06:03:47.692Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261228-borgmesteren-har-lært-hvor-viceborgmesterens-græns",
+   "ts": "2026-12-28T06:00:00.000Z",
+   "titel": "Borgmesteren har lært, hvor viceborgmesterens grænse går",
+   "resume": "Spørger man borgmester Frederik Tolstrup fra Venstre, hvad der er den største politiske bedrift i 2026, er han ikke i tvivl. - Jeg synes, det vigtigste, vi har opnået, er, at vi holder sammen. Sådan lyder det i TV 2 Bornholms tilbagevendende nytårsprogram ’Borgmesteren i den varme stol’, hvor borgmesteren og viceborgmester Andreas Grosbøll fra SF gør status over deres første år sammen. Ifølge Fred",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/borgmesteren-har-laert-hvor-viceborgmesterens-graense-gar-184b1",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2026-12-28T06:03:47.591Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
    "ts": "2026-12-28T00:00:00Z",
@@ -4046,6 +4060,20 @@
      "tilfoejet": "2026-12-27T15:47:44.314Z"
     },
     {
+     "id": "20261227-washington-post-russian-rocket-had-a-major-weapons",
+     "ts": "2026-12-27T12:39:03.000Z",
+     "titel": "Washington Post: Russian rocket had a major weapons depot in Finland, stayed 30 minutes in the air",
+     "resume": "",
+     "kilde": "Insajderi",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2lzQjVGR2JVSjkwTEJWMGJ2TXI5V09xdHJvTno3WnBRNTlGUG1wdF9tX3Ewam1qUzdrMzlLZEsteG80c3piWkh0LWVINGVaMzJxcThuVnR4Y3Z5TVBoY2g5X1lhd1B4SFBET2ZOeEZkSmprcEpTeHRsUWhiSERGbzhtdjlvR09PcUVCZmNsNWtCT3FkMmxnVFNsNTd3cUx3VXlKMTJWOEI3LVA3cEhfaG9WLVo4ZkN6X0NWR0pNSQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T06:03:47.589Z"
+    },
+    {
      "id": "20261227-3-drones-breach-moldovas-airspace-one-explodes-250",
      "ts": "2026-12-27T12:47:25.000Z",
      "titel": "3 Drones Breach Moldova’s Airspace; One Explodes 250 Meters From a Home Amid Russian Strikes",
@@ -4496,6 +4524,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T23:33:39.454Z"
+    },
+    {
+     "id": "20261228-finland-transport-plane-also-violates-airspace-aft",
+     "ts": "2026-12-28T00:52:48.000Z",
+     "titel": "Finland: Transport Plane Also Violates Airspace After Russian Missile Incursion... \"Extremely Unusual\"",
+     "resume": "",
+     "kilde": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqWnBib2h5Tm1vc0V5cXYyNUtfeEhLQ3Y4X3BLWk9RME1mbDNmWU14YTJQdzFlMXJEbmVVazhhbndfWnRzZHFrcDNjYWYzQmxKRzM5bFJVLWU3ZDctVGNGN095em4?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T06:03:47.588Z"
     },
     {
      "id": "20261228-finland-confirms-it-shot-down-russian-kh101-missil",
