@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-28T20:18:01.132Z",
+ "opdateret": "2026-12-28T20:32:17.352Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "8 nye hændelser",
+ "note": "7 nye hændelser",
  "events": [
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
@@ -5259,6 +5258,20 @@
      "tilfoejet": "2026-12-28T16:17:01.431Z"
     },
     {
+     "id": "20261228-finland-confirms-downed-object-was-russian-cruise-",
+     "ts": "2026-12-28T09:45:21.000Z",
+     "titel": "Finland Confirms Downed Object Was Russian Cruise Missile, Briefs Ukraine",
+     "resume": "",
+     "kilde": "The Moscow Times",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUG5ReTFIcGkyUTlIWE5VaTl4Ykc5bnlKVXVQVllhc0JTNHh3OUJ6OVN6LS12UkpGWHRudW1DWVBSN0FsT0pZUklGamdjenJaS3E4VFJHc0dZTnY1WEtjNUdyR3lnS0M5QndyYTBFOFZ3THpMVzY2VDBLNjl5WTlTajEwRld2SUdpdWdOQlBTQy01REpRNEtvTEI0RFJpMzJWUlcyQndqbXk4MXVmYjRLellOOVJZblBGc3puN2d6cw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:32:17.256Z"
+    },
+    {
      "id": "20261228-a-clear-signal-for-europe-zelenskyy-offers-finland",
      "ts": "2026-12-28T09:54:00.000Z",
      "titel": "\"A Clear Signal For Europe\": Zelenskyy Offers Finland Assistance After The Incident Involving A Russian Missile",
@@ -6815,6 +6828,90 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T20:18:01.002Z"
+    },
+    {
+     "id": "20261228-putin-blames-technical-malfunction-for-russian-mis",
+     "ts": "2026-12-28T20:13:48.000Z",
+     "titel": "Putin blames technical malfunction for Russian missile that violated Finnish airspace",
+     "resume": "",
+     "kilde": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaW1laWNldWJGNlBvNHE1TlUwcG15ejN4aFEzRG00WkpWVGRFYjZRR2ZIc3JCZVhrY2tqOHA5d1pwZ3dxNVRidTh2cmFHZ0tqYWh5T1JnQ1UwNWI0NHl4TDktRDdiWFVuOGxfeVFCbDV5Q1pQWjM0QkpYMXVvZVRCdEJPT3JGNWRsV1dGNDZKRGVQUTdQcHdfS1N6U0hiOTRxSmQ4THJ6SEZXQlczNW50aTZ5bHRHMUhNYUVDYWRabnBDVTEyZmJV?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:32:17.255Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-entered-finnish-airsp",
+     "ts": "2026-12-28T20:17:00.000Z",
+     "titel": "Putin Admits Russian Missile Entered Finnish Airspace",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IZnZCUUxlQVJRbnlSd29rblBxUGM0aVlVYmNFUkE5Vk9nZnVOa0pfMktGdmtsQnMxckFObGVMaXVVR1BYRmNqNnJxaVJmb2R1ZEVKMk8xLWFEa1FRWGlKRzM5Q2dKN2xzS0tzNElJYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:32:17.257Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-crossed-into-finland-",
+     "ts": "2026-12-28T20:18:00.000Z",
+     "titel": "Putin admits Russian missile crossed into Finland following 'technical malfunction'",
+     "resume": "",
+     "kilde": "Mansfield Radio",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMUZqSFMzaEphVUR3N1VBak0xZW02R0U3VlhRdXJfQ1BQUy1Kc29UN3RvWVBLdnhtelk1Ty1WYVE2dklNYVpqcTdGVHlSdTd3VHpFTExZak5tSUx3ZnFaVnJxXzVUbnprazA5M2RBMW1MWDI3cDkxSzhXUmdzVk92QUZabWpDQUJ3RFRmLU5FMnA4cTNiT1ZVWWNyTTk5aXJ6WTM1VWdQTzR6dlB2RWZZUWlpdjFjSFU1MnpTSGpWSmxPaWpXbS1VTmREWW5aTkRzS3ZMYUcwT2FYaUlfejEwS3BCaGk2VXV6UWc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:32:17.255Z"
+    },
+    {
+     "id": "20261228-putin-admits-apologizes-for-missile-entering-finni",
+     "ts": "2026-12-28T20:19:38.000Z",
+     "titel": "Putin admits, apologizes for missile entering Finnish airspace | Daily Sabah",
+     "resume": "",
+     "kilde": "Daily Sabah",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGZUWkxUTUluOVVZb3pWZXE4ZkFWbnliMlJHZmpseUttUUZtcmNUYS1OaHZNOXEwM0k4VUxnZUZndkJsdE1CczhYWFE2SmREdHh4NWYza0ZKU3dnN0dNNWRlZmhmRktLdVVUSmhqMEVscTN4QlR1bEVFLXBrSnNWZmYxVXREZ0VzS2k1aTJxRkM1MTRVRVJiUDdqNnVLNmdLbGlz0gGoAUFVX3lxTE53WGhUV2RiRnl3WjlzdjNhNWJwOGtuVEFUM0o0V1U3MGFCazhOYnYtTjI1QnFMZDVEY3NZSDJCckctd3hEVmdzZDB3Xy0xZkRTNjc5OUZBT1J4UXpIcy15aTE1TEt1YW1aX2dXVlRjSDkxM1Y1bk4wV1lISUVUYk9wMFZuZUMzMmRzOWE5TUkzcFRYa1lWd2QzWWVWMVFyMC1COTZ4OE5mTA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:32:17.254Z"
+    },
+    {
+     "id": "20261228-putin-makes-rare-admission-after-russian-missile-s",
+     "ts": "2026-12-28T20:24:00.000Z",
+     "titel": "Putin makes rare admission after Russian missile shot down in Finland",
+     "resume": "",
+     "kilde": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDEyc2k3VXlqYU11Q21iRWdWR3MwdHp5SFlTSy1NV2huRktZQmZUb29JOWRDRTlsaVRxdThmSTdGOHJlUUg0VTRvOHZfVU1LS3dxVlI2RENiVjBVbHVxLWZUU3pERjJ0TUFsdHE4ZHlTVVBtZ0poQm9hOW12VGZzSk9hQzZkMlVPVzhvU1dKZ3lhX2FYTXc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:32:17.255Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-strayed-into-finland",
+     "ts": "2026-12-28T20:25:47.000Z",
+     "titel": "Putin admits Russian missile strayed into Finland",
+     "resume": "",
+     "kilde": "UK Defence Journal",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQzZwYlVWbWFvUDZKdzRyQm1pbWI0NzBYc051WXNlQXpfVG1ZWUU0LVlLRVNzRFBVWE9UZkxuYWh6ak1JVFVLZVc3Z2NhNUhENWZhT2JiY2k5Z2YwZExtUlZ5SExNN0tyZUZiYVNxVjVrYlRxMlYxVGZuZzNidjFVc3NBYkZiTUNhRGc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T20:32:17.256Z"
     }
    ]
   },
