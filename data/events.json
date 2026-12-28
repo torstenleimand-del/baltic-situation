@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-28T04:32:20.869Z",
+ "opdateret": "2026-12-28T04:47:51.867Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -3463,6 +3464,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T22:17:45.188Z"
+    },
+    {
+     "id": "20261227-finlands-hawk-says-putin-talks-are-the-only-way-ou",
+     "ts": "2026-12-27T07:40:03.000Z",
+     "titel": "Finland’s hawk says Putin talks are the only way out, as a Russian drone crashes in Poland",
+     "resume": "",
+     "kilde": "Il Politico Web",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvZ1JKaWNjY3I5TDBHekpSTkp4bVV5ZzdFeTRtLURZeHM5dVExbUZyS3M4cWNYY2l2R2t4UDlwMTJaZmQtYWxBVjRwNGZNM1JaZzJaZGdJRHV1aDVXN2xHQXROOVM1WGdOZVk4Sy1RWnNiU2pEamdSVV9xQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T04:47:51.794Z"
     },
     {
      "id": "20261227-watch-9news-latest-stories-season-2026-russia-brea",
