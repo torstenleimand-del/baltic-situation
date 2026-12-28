@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-28T22:17:48.236Z",
+ "opdateret": "2026-12-28T22:32:51.784Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -7182,6 +7181,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T22:02:28.166Z"
+    },
+    {
+     "id": "20261228-putin-issues-apology-to-european-country-after-mis",
+     "ts": "2026-12-28T22:22:00.000Z",
+     "titel": "Putin issues apology to European country after missile enters its airspace",
+     "resume": "",
+     "kilde": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTXkybWlUQ1d1RTg3YzI4b2JxMkYwSG15clRGWWtvcmNWLWk5SUVidkZ5S1dsLTR2cjRjUDdySU9ZcXRPLW5KRWhsNVczSzV2M0kxX2Jza1V6eFFvWlhlc1RwTDJIbFF1TThHRWZLbGtsX0hpN0xfcVlvaG5aQ21UNmVYb0JjM1FIQ25KYmlSVnk3N3JVdzRTUnE5dEtDaC16UmxQRQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T22:32:51.633Z"
     }
    ]
   },
