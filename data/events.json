@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T13:32:25.243Z",
+ "opdateret": "2026-12-28T13:47:25.595Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-nato-may-change-its-approach-to-intercepting-russi",
@@ -5066,6 +5066,20 @@
      "tilfoejet": "2026-12-28T10:17:10.305Z"
     },
     {
+     "id": "20261228-ukrainian-electronic-warfare-suspected-of-divertin",
+     "ts": "2026-12-28T10:30:48.000Z",
+     "titel": "Ukrainian Electronic Warfare Suspected of Diverting Russian Geran-5 Missile into Polish Airspace",
+     "resume": "",
+     "kilde": "Defensemirror.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkpfN085NF9qalVQMTZHOHlWMV9MbmFMM3RMQVZqNEdfQWU5VGxtbXh5cnh0WEFlTldSbkpGX0JMNnM2QmE4VGFWUi0xeGwzRjJlSTBVLUFFamJrRUpteVpwMnF1SDVWT2ZseUVOQXBJb1pUVFhqMXRHS1o1dmd0VVlrOXJRRkh2ZzRoMEp0X29rdU1zM1BIcTVaOUhYTC00Y3A3S1RZX1RxY2toZWgwSHFHWmx2MVYzc0psN1pNdkcxNnRiazB1V3IxTVNUUQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T13:47:25.502Z"
+    },
+    {
      "id": "20261228-missile-intercepted-over-finland-likely-russian-ze",
      "ts": "2026-12-28T10:40:30.000Z",
      "titel": "Missile Intercepted Over Finland Likely Russian, Zelensky Says After Call With Stubb",
@@ -5232,6 +5246,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T13:18:28.335Z"
+    },
+    {
+     "id": "20261228-finland-summons-russian-ambassador-over-suspected-",
+     "ts": "2026-12-28T13:30:32.000Z",
+     "titel": "Finland summons Russian ambassador over suspected airspace violation",
+     "resume": "",
+     "kilde": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRU03TTBWUERLRFNZczZBcTY4WWtrc3NOckdlVGVhVklfWS0wbDVpQ0RUNkFHMzdKb0pTTWFYTVQzc1QyM0VJaUVmNE9MZ2VBU2xHQVFTay1EYS0tQ3B3RTdXZUhlUGdkSFYwMkk5R0FSNFk5a0dNWFNjZ3lBYkV0OTJTV3hVVHd3M3h5Rko0QThqR0Z2OGR5VUpjMWo3a2NfQjJtdDFjZTEtWnln?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T13:47:25.500Z"
     }
    ]
   },
