@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T22:02:28.335Z",
+ "opdateret": "2026-12-28T22:17:48.236Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,25 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261228-natos-nuclear-expansion-exposes-strains-within-all",
+   "ts": "2026-12-28T18:44:02.000Z",
+   "titel": "NATO’s Nuclear Expansion Exposes Strains Within Alliance",
+   "resume": "",
+   "kilde": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnNZSlgyY3RhZlpLLThHTVFlQWZVU2tvTWZoZWl1dGVuaDdIWGRmc2M1NzVldUN6RU40ek95aHA2TkNaazMzajVtbUNFRU00dTRDOHlqanFqd21TZDhib1JLRjhyNmxTV0hONEwwTVM2OWZCNzNsVlowVVBCQnM2bmRiaHE1bnhZUUM5QlRQTEtIRHd1UGR5NjRGRGw2Zw?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T22:17:48.069Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-stubb-puhelusta-putinin-kanssa-putin-pyysi-ohjukse",
    "ts": "2026-12-28T18:07:56.000Z",
