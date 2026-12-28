@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T06:03:47.692Z",
+ "opdateret": "2026-12-28T06:17:28.113Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -1152,6 +1152,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T20:47:12.827Z"
+    },
+    {
+     "id": "20261227-polish-air-force-intercepts-russian-reconnaissance",
+     "ts": "2026-12-27T23:15:01.000Z",
+     "titel": "Polish Air Force intercepts russian reconnaissance aircraft flying with its identification system turned off",
+     "resume": "",
+     "kilde": "Ukranews",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMU11ZEtrS1hUck1kX1VGNjdXcEdxckhmWU4xT0t1MFk2aFJwU2lJXzI4MllQamRjRm5pS2JLSDFVM25sMnV0SGlJdXJ2X3U0bV9pRVNQcEhRSDg1MlNacTdEUDRkOVdGVEZ4STVzMkJXOTl4alF1TUFMUnU3QWQ3SV9XT1U4YjE3bkpwcnZYY1lueUMzR1RSejhmOEI0RXowVkxCaDk2aTFMbldGRUJQMVdUSGltWm1pT1RlNlRvR016d1I2b0l2TGhOdnpjYXPSAcwBQVVfeXFMTjR4dUEwcEVET0NBMUZDMTdhaW9uOGFrQTFqbmM1WEdsbUozVkx3Y1FJTDhTbUhESl9FTTNscjVSZlJUUHZUUWpoR2lmNVNmOWtJekQyTjU1NGpzZ1E5WldsbHNQajc2T3VXcHRMNzdWMkJUazZteTA0dldoWjRacXM4V280TXpCdkJHUWZ2eGV3Ny05a2xMeUdnX2dUTXM2ekFZTS05SjhfS2E1ODdTSmhmcm1UaVhNZEV0bVhGOXZhejFLaFRFUHA2Wk5o?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T06:17:28.052Z"
     }
    ]
   },
@@ -4580,6 +4594,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T04:03:04.874Z"
+    },
+    {
+     "id": "20261228-finnish-fighters-down-suspected-russian-cruise-mis",
+     "ts": "2026-12-28T06:04:24.000Z",
+     "titel": "Finnish Fighters Down Suspected Russian Cruise Missile - Aero-News Network",
+     "resume": "",
+     "kilde": "Aero-News Network",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXhuM2ZqM2QyRnJtWHN1SGJhcUs5YU9ka0szcHRTVEp1ZUxsTDlXQTJfN2loNGNMUWs0OVVCYkw5X1UxdlNKbS1YUGthVVhtUHBSMUdiWC1jRENNMUYyenIxYzdhck96dHh0M21wbUFLTU91bTJIaHJCQmZwOVduWk01OVdERmJKUlFwOHFicjVmaFlqOXZZ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T06:17:28.053Z"
+    },
+    {
+     "id": "20261228-finland-confirms-object-it-shot-down-was-a-russian",
+     "ts": "2026-12-28T06:10:00.000Z",
+     "titel": "Finland confirms object it shot down was a Russian cruise missile",
+     "resume": "",
+     "kilde": "PRESS Insider",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDOEtuTnM3YkFxa0hrWkxyeFE1ZTh3MUY5VzFVdkJDb05iRHJfdE5IWDQ5OVJWN1NQZldNRzkwcWYtX2hRWF85aE9peU5aZ09zWEV1TWN6WTFLVndsM0JscDZkRmxZemQtRDhtdmV0QXRyMWdzaFZkWTN5QQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T06:17:28.053Z"
     }
    ]
   },
