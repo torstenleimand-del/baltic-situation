@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T11:47:29.828Z",
+ "opdateret": "2026-12-28T12:03:22.896Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,23 +14,8 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
-  {
-   "id": "20261228-kvinde-påkørte-bil-og-meldte-sig-selv",
-   "ts": "2026-12-28T11:31:00.000Z",
-   "titel": "Kvinde påkørte bil - og meldte sig selv",
-   "resume": "Fredag aften kom en kvinde på bedre tanker, efter hun havde påkørt en parkeret bil på Circle K i Rønne. I første omgang valgte kvinden nemlig at køre fra stedet uden at give sig til kende overfor ejeren af den påkørte bil. Kort tid efter valgte hun dog selv at tage kontakt til Bornholms Politi i tilfælde af, at ejeren af den påkørte bil ønskede at komme i kontakt med hende. Ifølge døgnrapporten fr",
-   "kilde": "TV2 Bornholm",
-   "url": "https://www.tv2bornholm.dk/bornholm/kvinde-pakorte-bil-og-meldte-sig-selv-5041d",
-   "zone": "bornholm",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "TV2 Bornholm",
-   "tilfoejet": "2026-12-28T11:32:38.134Z",
-   "ogsaa": []
-  },
   {
    "id": "20261228-ukrainan-media-raportoi-venäjä-laukaisi-kh101ohjuk",
    "ts": "2026-12-28T07:54:06.000Z",
@@ -59,21 +44,6 @@
    "sikkerhed": "ubekræftet",
    "via": "ERR News",
    "tilfoejet": "2026-12-28T07:17:18.502Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261228-borgmesteren-har-lært-hvor-viceborgmesterens-græns",
-   "ts": "2026-12-28T06:00:00.000Z",
-   "titel": "Borgmesteren har lært, hvor viceborgmesterens grænse går",
-   "resume": "Spørger man borgmester Frederik Tolstrup fra Venstre, hvad der er den største politiske bedrift i 2026, er han ikke i tvivl. - Jeg synes, det vigtigste, vi har opnået, er, at vi holder sammen. Sådan lyder det i TV 2 Bornholms tilbagevendende nytårsprogram ’Borgmesteren i den varme stol’, hvor borgmesteren og viceborgmester Andreas Grosbøll fra SF gør status over deres første år sammen. Ifølge Fred",
-   "kilde": "TV2 Bornholm",
-   "url": "https://www.tv2bornholm.dk/bornholm/borgmesteren-har-laert-hvor-viceborgmesterens-graense-gar-184b1",
-   "zone": "bornholm",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "TV2 Bornholm",
-   "tilfoejet": "2026-12-28T06:03:47.591Z",
    "ogsaa": []
   },
   {
