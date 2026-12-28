@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T17:17:24.633Z",
+ "opdateret": "2026-12-28T17:32:20.299Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "6 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-russia-focuses-on-kaliningrads-transport-connectiv",
@@ -5556,6 +5556,20 @@
      "tilfoejet": "2026-12-28T16:03:46.764Z"
     },
     {
+     "id": "20261228-had-to-make-excuses-stubb-chastised-putin-for-a-ru",
+     "ts": "2026-12-28T15:24:00.000Z",
+     "titel": "Had to make excuses? Stubb chastised Putin for a Russian missile in the skies of Finland",
+     "resume": "",
+     "kilde": "EADaily",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVVdrM045eS1zZHQ0V29rRGdrM1d0TU56UTlYNm1ZdEtNQzdYN2k4bTZoeHprQTFVNzJaVmYxUDB0bDFmLVBRNWEyMlphc1M3T3E2RWZILW8wd3VEWk1BS0Z5OXN4LU9sZWZlMHZoby1ZMzhtczQwWTNrbktLUkhDbGZfcnNYZkxQM09IVEVDMTVhOWVtNURrVlAxbE0xNTBudk9vRWl3OW5SdnBjT1k2SWhpVFROY2lxMGt4SndpRERNMTgt0gHIAUFVX3lxTE03OTN1UEtFcFNtRFlTVERzYlZFQnY1NDg3eHk0UGJVTTZUTTVzOVA4dm9zVWd1eHNOQWlQUnF0Qnl5MWJCeXpXUE9lRkwwWXd5bjlOX2JUN21PSDFKR0FCd01ranFIZ1BOa1k1QXdlYnR2WGlyOGJmNDRacWt5ZHdPMnFUYTN2Y1JJWC1iTG1rYUFkSTRwWWRuZjdLNWp2TXNhYlBMdXhuYVpiWGlrV3ZYNDlNUG5TTG52V2JlRWFIazN3U3JYUGlk?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:32:20.221Z"
+    },
+    {
      "id": "20261228-vladimir-putin-admits-that-russian-missile-entered",
      "ts": "2026-12-28T15:27:32.000Z",
      "titel": "Vladimir Putin admits that Russian missile entered Finnish airspace due to 'technical fault'",
@@ -5982,6 +5996,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T17:17:24.556Z"
+    },
+    {
+     "id": "20261228-putin-tells-stubb-missile-shot-down-over-finland-w",
+     "ts": "2026-12-28T17:17:44.000Z",
+     "titel": "Putin Tells Stubb Missile Shot Down Over Finland Was Russian, Citing ‘Technical Malfunction’",
+     "resume": "",
+     "kilde": "Kyiv Post",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzdlhzVDdSWXdGc2hIU0ZMVGRpb2JhNU1tdkhlSmpMYnpxR1VoUWpUSHBNX0Y5c3BxN2tvZEQ1MkRINjlQNldCaW9BUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T17:32:20.220Z"
     }
    ]
   },
