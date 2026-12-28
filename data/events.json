@@ -1,12 +1,10 @@
 {
- "opdateret": "2026-12-28T10:32:56.530Z",
+ "opdateret": "2026-12-28T10:47:34.058Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -15,25 +13,8 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
-  {
-   "id": "20261228-кремъл-ударно-прехвърля-войски-в-калининградския-а",
-   "ts": "2026-12-28T07:45:00Z",
-   "titel": "Kreml overfører i hast tropper til enklaven Kaliningrad",
-   "resume": "",
-   "kilde": "news.bg",
-   "url": "https://news.bg/konflikti/kremal-udarno-prehvarlya-voyski-v-kaliningradskiya-anklav.html",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-28T10:17:10.307Z",
-   "orig": "Кремъл ударно прехвърля войски в Калининградския анклав",
-   "oversat": true,
-   "ogsaa": []
-  },
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
    "ts": "2026-12-28T07:14:00.000Z",
@@ -4983,6 +4964,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T10:17:10.305Z"
+    },
+    {
+     "id": "20261228-presidents-of-finland-ukraine-discuss-russian-crui",
+     "ts": "2026-12-28T10:43:42.000Z",
+     "titel": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
+     "resume": "",
+     "kilde": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2tRUVU2dnVURWxYZ0RtTERGU2o3YTJ0NnlFSkxVWjRVemdYX0gwUDhsZ0hPOXRtOGVCS20tby1MdWl3OTcwaUxSY1EwNjdjU2loOWRRQlA5TjhYdFVMME1OUUlBR1F1TlVPWXpERTR4R1M3Y2Q3NkNnZXhWWnpBUF9QcFAtYmM0TW84YTNlSzE2YjY2Q2tQWEhuQXY5TnFTaHVpMlNZVUJQLXJCQmtKblhRVDlXM1BLc3dEV01PZHZoUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T10:47:33.946Z"
     }
    ]
   },
