@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T13:47:25.595Z",
+ "opdateret": "2026-12-28T14:02:51.701Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261228-russias-kaliningrad-energy-lifeline-under-threat-a",
+   "ts": "2026-12-28T13:49:23.000Z",
+   "titel": "Russia’s Kaliningrad Energy Lifeline Under Threat as Partisans Blow Up Major Gas Pipeline",
+   "resume": "",
+   "kilde": "UNITED24 Media",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWlBBZ0p2X3pjdFNidUthWC1rOXdpek9GbXcwMGMzbVlKd1pfWjZYVXY1MjFubGxEbEMzVHVPcldlTlVtUUYwWFpGQWdETjRIS3p4V2hMYmhnaFdVTEpCQVF6bWx5SHQ5ZUtqeFZSYUVKTG5EWjRyLWE0ZlhXY1Qtam90ZWdEYnZabEVDSzBzRk9FVnlxSy1vc0I4TXVxT2xEelNaOUZDSXFHVnowWHhTeVB1LVoyeF9ibnpWZTZMWHhqRG54MHd2RVVJZGxQQjVP?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T14:02:51.580Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-nato-may-change-its-approach-to-intercepting-russi",
    "ts": "2026-12-28T12:20:00.000Z",
@@ -5248,6 +5263,20 @@
      "tilfoejet": "2026-12-28T13:18:28.335Z"
     },
     {
+     "id": "20261228-finland-briefs-ukraine-on-russian-cruise-missile-i",
+     "ts": "2026-12-28T13:27:09.000Z",
+     "titel": "Finland briefs Ukraine on Russian cruise missile incident",
+     "resume": "",
+     "kilde": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T14:02:51.580Z"
+    },
+    {
      "id": "20261228-finland-summons-russian-ambassador-over-suspected-",
      "ts": "2026-12-28T13:30:32.000Z",
      "titel": "Finland summons Russian ambassador over suspected airspace violation",
@@ -5260,6 +5289,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T13:47:25.500Z"
+    },
+    {
+     "id": "20261228-nato-to-deploy-surveillance-aircraft-to-nordic-reg",
+     "ts": "2026-12-28T14:00:55.000Z",
+     "titel": "NATO to deploy surveillance aircraft to Nordic region after Finland missile incident",
+     "resume": "",
+     "kilde": "www.stripes.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkdvRWY3WHFMMzZtdFhjLVZFX1d0bGQ5SXU2bWdDTVZLd0hTQUNwUXZfTkprX282RHZHSWtTemxGZzYzbk5jNzVFMHczNnhFZlNpVjRvU0lKU2pTYzRjYVVhUzJMenJLRUQyTU5HWGdTb29rX0tkUk1iWEE3aFRLeDJEQThVR2lOZ0t6dHNjOXJ0NmtWVS1MdEZQMkZKUWd4dVE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T14:02:51.581Z"
     }
    ]
   },
