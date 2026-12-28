@@ -1,17 +1,19 @@
 {
- "opdateret": "2026-12-28T23:18:09.740Z",
+ "opdateret": "2026-12-28T23:32:27.943Z",
  "kilder": [
   "Google News",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-путин-объяснил-нарушение-российским-самолетом-возд",
@@ -1590,6 +1592,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T21:17:04.441Z"
+    },
+    {
+     "id": "20261228-at-least-five-interceptions-in-december-russian-il",
+     "ts": "2026-12-28T20:15:00.000Z",
+     "titel": "At least five interceptions in December: Russian Il-20 reconnaissance aircraft again scramble Polish fighters",
+     "resume": "",
+     "kilde": "Zona Militar",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fWERWYUVFOWxCeWJsTDZWc3ZtdDlyal9XYWJEaTFJR0hJbzhXNHdGU3VxV1JlQXhUcF91M2RYdjJ5QjlzYVJZYkNnNDQ3WGtlZ0czMWJISVpwTEpVNFBETnhqaVl1UVht?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T23:32:27.772Z"
     }
    ]
   },
@@ -7398,6 +7414,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T23:18:09.610Z"
+    },
+    {
+     "id": "20261228-putin-admits-russian-missile-violated-finnish-airs",
+     "ts": "2026-12-28T23:15:49.000Z",
+     "titel": "Putin admits Russian missile violated Finnish airspace, blames technical fault",
+     "resume": "",
+     "kilde": "联合早报",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQlhfRXBtdXNNcVhhR09oaXdOcDNIVFRrQllXZUhhXzU0UzdENWdXNjhWZXVRemlaRVBUYXB5WUFxTFdIanE1MDBHTWxuSzVvcVVVUkZNTFZuNHlXQTJrVGpKdzNpRG95MWphX19vamFKaXd3WURlWHJhYjQ3VjFSeVZyX0tIWWRack9xZXh4VFhpVVBBX1FELW9NdGhGbG5XaE9iaFJaUks5TG9qblA2NkxjRmRBNjhU?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T23:32:27.775Z"
     }
    ]
   },
