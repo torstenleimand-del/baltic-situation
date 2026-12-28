@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-28T10:03:09.007Z",
+ "opdateret": "2026-12-28T10:17:17.191Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,24 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261228-кремъл-ударно-прехвърля-войски-в-калининградския-а",
+   "ts": "2026-12-28T07:45:00Z",
+   "titel": "Кремъл ударно прехвърля войски в Калининградския анклав",
+   "resume": "",
+   "kilde": "news.bg",
+   "url": "https://news.bg/konflikti/kremal-udarno-prehvarlya-voyski-v-kaliningradskiya-anklav.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-28T10:17:10.307Z",
+   "orig": "Кремъл ударно прехвърля войски в Калининградския анклав",
+   "ogsaa": []
+  },
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
    "ts": "2026-12-28T07:14:00.000Z",
@@ -4951,6 +4968,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T10:03:08.922Z"
+    },
+    {
+     "id": "20261228-stubb-told-zelenskyy-about-the-russian-missile-sho",
+     "ts": "2026-12-28T09:59:14.000Z",
+     "titel": "Stubb told Zelenskyy about the Russian missile shot down by Finland: Ukraine offered assistance",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTNMSEN1a0dxRDRqazdDRExaaVNaMmJpa3RDTWhEZmx4SHBBR2g2em9HSGN3dGFyX00waktGYkpaR2N3SmJ4QzYyS0NBOUJBa2hDcmhKNXh1d1B0Ym5wcFZsb05teW4yQW96aU90cHZLb1BPampiQnExdi1GbXpyODQ2VkstTXhQaDY4Q3pLQUlyU28ySHVrUkhHSHdkWF9oV2ZBdjR6RmV0cVRKQjZOdUoyMDYxYmsx0gG3AUFVX3lxTFBVYUMxOGVTUUY3SjZyOVk5aDg0SFN6dnViekZuSzZDbi1HMW5KRVJkSHhoOWhjWlQwaHpWSTZzVTI2eDhWQ0dNcjIxOW51SGxYaFN0bDJLSjdKNDAzMUEtVUpIYXJfc2ZNR2RuQTNuSjBvYXdmN1gtX1Y2WFp5eHpqcVIteWVXTzZiNjJtQ3ZDWElZdll0bEhKcGFDdEN0emNJNTRVbDZIWTVjQmdaT1RQMWdXNldVYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T10:17:10.305Z"
     }
    ]
   },
@@ -5748,6 +5779,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-26T17:03:13.125Z"
+    },
+    {
+     "id": "20261227-the-christmas-ceasefire-that-isnt-violations-zapor",
+     "ts": "2026-12-27T13:48:00.000Z",
+     "titel": "The \"Christmas Ceasefire\" That Isn't: Violations, Zaporizhzhia, and Ukraine's Operations of the Year — Interview with Serhii Bratchuk",
+     "resume": "",
+     "kilde": "uatv.ua",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWnZQdU9VV3VfYU52WmlQdDJSRVo5N3c3VTRCdV9QWG9xSDE2SDRPMzVsdmVWUGVBcU5yNzcyRG1tbWUwSjhVOVlnS2dNSDBxOWFPbENQa1lMQlZkTHFfNDdNN2gzMk9ZVTBLRTVGeTRPT1g5bWVKVXJoZWRBV1RJTVdEYjBlajJ3dktjVEYyc0w0Y3ZBbUloREt2cVdpZ3piY1JOeTFKczJwNjhzUkJWcGN0cWRxUnQ5OU0zb29VM2pOTzFWRzhZSGxFdHl5bGdIdHBxaTJOWDAxTVRyTnIw?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T10:17:10.304Z"
     }
    ]
   },
