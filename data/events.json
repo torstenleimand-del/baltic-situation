@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T09:17:27.052Z",
+ "opdateret": "2026-12-28T09:32:26.058Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
@@ -359,6 +359,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T08:50:37.651Z"
+    },
+    {
+     "id": "20261228-nato-to-send-awacs-radar-plane-north-after-finland",
+     "ts": "2026-12-28T09:21:46.000Z",
+     "titel": "NATO to Send AWACS Radar Plane North After Finland Downs Russian Missile: Report",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwMHdSV1E2UU1hcnRxZzZrYm05X2xXc0dwUFN1NkIzRFkzTDQ2ZDQ3dE1QZzhjNFJxU3BlQk96MWp4ZHJTaEtZZk83NUNyUElIOHR6N3czTHRKN0RITWYzbEtobm1Pb08wX0ZZVldXYWYwNkcxNDVRVjFOSm4?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T09:32:25.949Z"
     }
    ]
   },
@@ -4909,6 +4923,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T09:17:26.966Z"
+    },
+    {
+     "id": "20261228-stubb-zelenskyy-discuss-russian-missile-downed-by-",
+     "ts": "2026-12-28T09:25:33.000Z",
+     "titel": "Stubb, Zelenskyy discuss Russian missile downed by Finland - Interfax-Ukraine",
+     "resume": "",
+     "kilde": "Interfax-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTWDZtVVMycjhvWEJBbndVdWhGY0pTSnZ0X0ZQRkhnZm9wNnNIeVZyeHdUbW1nYU5mLXlWTHZUTkhwc0lkTFFVTnlmaGp6UG81MGR5b0gwd3JIcTJDMU9JdC1B0gFnQVVfeXFMT2QwTngwNmRJMzUxb2F2UDM0VHFPRjluWjN0YUo4UzVPQVBGYTI4RGdHNkhXXzdqWGRCbGFiWU1JRVRCNUNEdHFseE5tSXJKUzhKR0pibHBGaFJNdlVZTl9RRjlVdHN2cw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T09:32:25.950Z"
     }
    ]
   },
