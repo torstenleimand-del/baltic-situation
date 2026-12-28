@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T03:02:30.368Z",
+ "opdateret": "2026-12-28T03:17:36.542Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
@@ -4383,6 +4383,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-27T22:32:18.881Z"
+    },
+    {
+     "id": "20261227-finland-russia-ukraine-war",
+     "ts": "2026-12-27T22:27:04.000Z",
+     "titel": "Finland Russia Ukraine War",
+     "resume": "",
+     "kilde": "Decatur Daily",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGZGUHh4X1NFUUxUYzRTb0NwaWRkdjY4YXpreFJvNjlDYlQ0eUxMazg5RnBIak1sVU52Sk53alFmbnZhRzdBTzNWaU4tV1pFMkFzdjBISGc0dnRKR2c0TzlXeXBvSjdBdjJveU5saGs1c05Ya1Zfc1d6WHBFZkJfRDF0U0dTQ1lSOHEzMEdhc3Myc0QzcEptYTdyeFlEV0M2RFdmQ3RR?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T03:17:36.443Z"
     },
     {
      "id": "20261227-finland-has-identified-the-type-of-russian-missile",
