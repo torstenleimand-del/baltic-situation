@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-28T00:02:56.497Z",
+ "opdateret": "2026-12-28T00:18:06.249Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,38 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
+  {
+   "id": "20261228-om-rom-och-italiens-politik-rysk-robot-över-finlan",
+   "ts": "2026-12-28T00:00:00Z",
+   "titel": "Om Rom och Italiens politik , rysk robot över Finland och lite därtill . ",
+   "resume": "",
+   "kilde": "carlbildt.wordpress.com",
+   "url": "https://carlbildt.wordpress.com/2026/12/27/om-rom-och-italiens-politik-rysk-robot-over-finland-och-lite-dartill/",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-28T00:18:04.351Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-finland-poland-and-moldova-face-new-russian-aerial",
+   "ts": "2026-12-27T22:50:13.000Z",
+   "titel": "Finland, Poland, and Moldova face new Russian aerial threats as regional security concerns intensify.",
+   "resume": "",
+   "kilde": "Ukraine Business News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVU3aWpBNmJZUTRyMl9LcHdLMl9DQ2ZFT1JIckNXakNyTThiNUJMM21wMTZSb0ZlNWtVUFlBc3YxVXJ1SVYzTnFQMFhuOE9PdDFVbENubm41OTZXRTFIeXV3dElUSnZCN2RhQUV3cUNLQ2VlMEpmd3lOSmlfbXp6cGM1cXFRY3JpbnFkd2VhWlYwU2kzbTcyYlpjQS1qazdFb3JaU1M5UDE5XzR2M1BFOUVxMk5yM0XSAb8BQVVfeXFMTzVZTl9IRTE4a1BGRWZSV2JKbTNSUElVdnJCdTNUakJCaGZEeHNqLXVYZ2pkSE5IcmsxNmhCa1Fka1ZwemVvaDNUZWk1Y3YxMVVxZFFJWWxySHpFN1lTc2VON1FUelVWU0VFNEJacEhVSjM5enVUYjhLTjlZY044WDdmeTltNjFzaUN0MDVtbEVra0tYWkdHUmxVQ1lFVDlZc3dMS0VQRG83X0xNekZqQWkxRDE1S1V5dzJzOUdlOHc?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T00:18:04.351Z",
+   "ogsaa": []
+  },
   {
    "id": "20261227-laereo-spia-americano-in-volo-tra-i-droni-russi-su",
    "ts": "2026-12-27T20:30:00Z",
@@ -60,6 +91,25 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-27T19:16:42.196Z",
    "orig": "Что , если завтра Киев откажется от НАТО ? Ответ на границе с Финляндией",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261227-эксперт-сомневается-в-сообщениях-о-российском-ядер",
+   "ts": "2026-12-27T14:45:00Z",
+   "titel": "Ekspert tvivler på rapporterne om den russiske nukleare satellit: \"Den ville jo have ødelagt alt\"",
+   "resume": "",
+   "kilde": "lrt.lt",
+   "url": "https://www.lrt.lt/ru/novosti/17/3153339/ekspert-somnevaetsia-v-soobshcheniiakh-o-rossiiskom-iadernom-sputnike-on-ved-unichtozhil-by-vsio",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-28T00:18:04.352Z",
+   "orig": "Эксперт сомневается в сообщениях о российском ядерном спутнике : « Он ведь уничтожил бы всё » ",
    "oversat": true,
    "ogsaa": []
   },
@@ -4258,6 +4308,20 @@
      "tilfoejet": "2026-12-27T22:32:18.881Z"
     },
     {
+     "id": "20261227-finland-has-identified-the-type-of-russian-missile",
+     "ts": "2026-12-27T22:55:31.000Z",
+     "titel": "Finland has identified the type of Russian missile that violated the country's airspace on December 23",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVWxqcnJuRTlJeURHYjFkNWNUQW5wSl9kdEFGU2NuM0FjMU1wVWduVE1lVF9KanN5RFdYRlVXS0JsUmtaRVZtR1c0VndiNTF6NU80WHBUNXU0cEtWQXlpT2pWMnZRX0hOLVRtbmhPa1RSS2NNQ0x2ZjNSdmZBN00wZTJyTkxKWGFmLUJzVHowME44ZHVOdlZCQzdxZG5MSUtVTEpLa2RmbF9zNDcwZlhuRTVfUUdUaDZZeVJ2N0ZTSjg1Z9IBwAFBVV95cUxOMDJucUpfQnlhUUdzMUhKWUZtVDFiaV90OUN6cUUtVG9uc01wN2hfRDBiTXZmd1dQSmpEWVVfTVlKRlhGS3lWXzdGRmN5eHdqVVVEbnhNaDRFN2ZYSUY2UF85RGlWanVqSVJyYVdPVUVUMkRheC14OHZiYW9Ma0VnR1FKWlRsdDJMSkF3YUJpQXZjZlA5YWh1bk5Xa3puc0JJdklUcnpWZjZsRnZtaThvV0ZvTTY2TzdQZ092M2Y5Vi0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T00:18:04.349Z"
+    },
+    {
      "id": "20261227-russia-hits-poland-finland-moldova-with-christmas-",
      "ts": "2026-12-27T23:24:12.000Z",
      "titel": "Russia Hits Poland, Finland, Moldova With Christmas Incursions",
@@ -4470,7 +4534,26 @@
    "via": "AIS",
    "tilfoejet": "2026-12-27T12:57:43.105Z",
    "type": "data",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261225-3-skibe-fra-skyggeflåden-eller-sanktionslisterne-p",
+     "ts": "2026-12-25T22:59:00Z",
+     "titel": "3 skibe fra skyggeflåden eller sanktionslisterne passerede Bornholm 25. december",
+     "resume": "STAR HAWK (Indonesien, 33 km fra øen, mod TALLINN); MIRES (Sierra Leone, 36 km fra øen, mod SG SIN); KAI 1 (Panama, 38 km fra øen, mod FOR ORDERS). I alt 10 skibe fra listerne i danske farvande. Fra Søfartsstyrelsens AIS-data, ca. 3 døgn forsinket.",
+     "kilde": "Søfartsstyrelsen AIS (måling)",
+     "url": "https://www.opensanctions.org/#dma-bornholm-2026-12-25",
+     "zone": "bornholm",
+     "scen": [
+      "A",
+      "E"
+     ],
+     "ind": "i9",
+     "sikkerhed": "ubekræftet",
+     "via": "AIS",
+     "tilfoejet": "2026-12-28T00:18:04.356Z",
+     "type": "data"
+    }
+   ]
   },
   {
    "id": "20261224-militär-närvaro-på-gotland-allt-viktigare-för-öste",
