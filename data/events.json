@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T11:17:29.208Z",
+ "opdateret": "2026-12-28T11:32:38.223Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,38 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261228-kvinde-påkørte-bil-og-meldte-sig-selv",
+   "ts": "2026-12-28T11:31:00.000Z",
+   "titel": "Kvinde påkørte bil - og meldte sig selv",
+   "resume": "Fredag aften kom en kvinde på bedre tanker, efter hun havde påkørt en parkeret bil på Circle K i Rønne. I første omgang valgte kvinden nemlig at køre fra stedet uden at give sig til kende overfor ejeren af den påkørte bil. Kort tid efter valgte hun dog selv at tage kontakt til Bornholms Politi i tilfælde af, at ejeren af den påkørte bil ønskede at komme i kontakt med hende. Ifølge døgnrapporten fr",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/kvinde-pakorte-bil-og-meldte-sig-selv-5041d",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2026-12-28T11:32:38.134Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261228-ukrainan-media-raportoi-venäjä-laukaisi-kh101ohjuk",
+   "ts": "2026-12-28T07:54:06.000Z",
+   "titel": "Ukrainan media raportoi: Venäjä laukaisi Kh-101-ohjuksia Suomea kohti varoituksena.",
+   "resume": "",
+   "kilde": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3BCbnZ3ZXJwZWxWdXlzUDR1eGpDUU00WjdYM1U2d044SjB2U0lRWEtEMUhDeDVtamR4NS1OdXZNalV0Z2lOdGV5Y2dJYmRsOThoRHZET0tWbzQtMjkyMUoyemZrSGRBOXVhdno0VWU1dmpwWHhTT3gtOWQwUWlSd0pyeDNhNENmY0dz?oc=5",
+   "zone": "",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-28T11:32:38.133Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-defense-minister-russia-keeps-pushing-boundaries-t",
    "ts": "2026-12-28T07:14:00.000Z",
@@ -4937,6 +4967,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T09:17:26.966Z"
+    },
+    {
+     "id": "20261228-ukrainian-electronic-warfare-suspected-of-russian-",
+     "ts": "2026-12-28T09:20:34.000Z",
+     "titel": "Ukrainian Electronic Warfare Suspected of Russian Geran-5 Missile into Polish Airspace",
+     "resume": "",
+     "kilde": "Defensemirror.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnAwOV8wTkpKRUl5TkFudzhOOEdrR0M0TTZtaHRpTlFvNGtfcWx6SmdxalFZNTRnVTJWLUFpVjAtdlcyQ1pLM2VaVW9ZRzVhTnIyZnF5d1g4RVd4MEVIbzRXMjZWN0V6NDFfRnRYX1FuYlJHZ0NESHRKeHhKeHVnWkVCT1JXZnNOOTlNWEpCWGhRMDFJVmZkNkp5UmYxS2JWT3U3TjJZR3Fzc3hYNUJjT1NlQnlPM0tRbUVHenhVRU4?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-28T11:32:38.133Z"
     },
     {
      "id": "20261228-stubb-zelenskyy-discuss-russian-missile-downed-by-",
