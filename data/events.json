@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T15:32:38.598Z",
+ "opdateret": "2026-12-29T15:47:03.468Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -1954,6 +1954,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T23:32:27.772Z"
+    },
+    {
+     "id": "20261229-from-su35-fighters-to-il20-intelligence-aircraft-n",
+     "ts": "2026-12-29T13:08:00.000Z",
+     "titel": "From Su-35 fighters to Il-20 intelligence aircraft: NATO intercepted 17 Russian aircraft in December",
+     "resume": "",
+     "kilde": "Zona Militar",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObTZkOC1pN2l6YnA4UVg3RVcxT0x3bHcxbzNEZ3huRWN0dzEwN3FtUjVzSk4tWWF2Wkg0aFAxdXdONUZiem9VUi0tUV9JR09CdE1YMU1Db240VXNBUG1IVkNVUDdaQWdWVWtoZ2VfSkgxYzJYOHdsYVZsNDA5Rzg4MWtsd1kwNDEtQ1BMVU9B?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T15:47:03.293Z"
     }
    ]
   },
@@ -9126,6 +9140,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T15:17:09.817Z"
+    },
+    {
+     "id": "20261229-finlands-airspace-violated-sweden-takes-action",
+     "ts": "2026-12-29T15:17:19.000Z",
+     "titel": "Finland’s airspace violated, Sweden takes action",
+     "resume": "",
+     "kilde": "TodayPress.tv",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnpkb3gwQkZDcUllSXJad3BaclV3X0pmZ3lmWGVnRERIRk9zeWRtWUdTUm03bDhoZWpIYUJUZFZKYTNGRHdIcF9SSE1LYnRvQXBQcFBiLUQyX0pSNUQtNF9TT2pGa3Q3YnhLeU9keWNGUlROMjE2bW5tbXBVWkkzcEd0SQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T15:47:03.296Z"
+    },
+    {
+     "id": "20261229-putin-apologizes-after-finland-shoots-down-russian",
+     "ts": "2026-12-29T15:19:32.000Z",
+     "titel": "Putin apologizes after Finland shoots down Russian missile",
+     "resume": "",
+     "kilde": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1B6NWRNVC02UkViQS1uWjhQaEc5VkJubUQ1WnhlYnoySzFDMkdTNlJDUm1JNWkxcEg5emQ0TmFXTkl6Y3FOR3NubnhLMHVRV19QV3RqeG9XeDZuM3F2UFM3ZEZ0d3A3NzJJckotNVN3ak5qRUE5OXhuSS1vdjJrbTdqaG9zazlFT1RkM2hR?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T15:47:03.295Z"
     },
     {
      "id": "20261229-russia-launches-more-deadly-strikes-on-ukraine-as-",
