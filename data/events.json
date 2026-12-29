@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T14:03:24.896Z",
+ "opdateret": "2026-12-29T14:17:10.197Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -8986,6 +8986,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T14:03:24.718Z"
+    },
+    {
+     "id": "20261229-putin-offers-rare-apology-to-finland-over-missile-",
+     "ts": "2026-12-29T14:04:19.000Z",
+     "titel": "Putin offers rare apology to Finland over missile incursion, Finnish president says",
+     "resume": "",
+     "kilde": "Stars and Stripes",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVlURWlBcmZFVUNFaU94aHRzTFVfWThHY2tOSkRVNFV3bnFPT3hQQXh2YUFUZFhweUhBeTd5QnR2RHRFU3M5UHZDY0pRUFVKMGpJcmd4TzRZaXVJRWFHTGlSOWRSMm9iRzZKbW8xWHpndjJUQVp1a2NYTUQ0VnpWWjFjZ0NMR1U4MXljWnR3UUZFSUFxbnllcTlnR2VTLVI1N2hvdng3QQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T14:17:10.067Z"
     }
    ]
   },
