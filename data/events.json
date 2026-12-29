@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-29T20:03:20.135Z",
+ "opdateret": "2026-12-29T20:17:09.798Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,25 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261229-putinundskyldning-er-bemærkelsesværdig",
+   "ts": "2026-12-29T20:07:00.000Z",
+   "titel": "Putin-undskyldning er 'bemærkelsesværdig'",
+   "resume": "Amerikansk tænketank vurderer, at den russiske præsident også fik sendt en atomtrussel afsted, da han talte med den russiske presse.",
+   "kilde": "DR Udland",
+   "url": "https://www.dr.dk/nyheder/udland/putin-undskyldning-er-bemaerkelsesvaerdig",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "DR Udland",
+   "tilfoejet": "2026-12-29T20:17:07.830Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-putin-boosts-flight-subsidies-for-kaliningrad-amid",
    "ts": "2026-12-29T19:29:00.000Z",
@@ -29,6 +47,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T19:47:31.141Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261229-волки-стали-подходить-к-машинам-на-границе-польши-",
+   "ts": "2026-12-29T18:15:00Z",
+   "titel": "Ulve er begyndt at nærme sig bilerne ved grænsen mellem Polen og Kaliningrad-regionen",
+   "resume": "",
+   "kilde": "nvdaily.ru",
+   "url": "https://nvdaily.ru/info/321537.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-29T20:17:07.829Z",
+   "orig": "Волки стали подходить к машинам на границе Польши с Калининградской областью",
+   "oversat": true,
    "ogsaa": []
   },
   {
