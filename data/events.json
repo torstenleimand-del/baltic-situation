@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-29T23:32:39.435Z",
+ "opdateret": "2026-12-29T23:48:09.320Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,8 +14,42 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261229-russia-fires-ballistic-missiles-at-kyiv-on-the-nig",
+   "ts": "2026-12-29T22:43:00.000Z",
+   "titel": "Russia fires ballistic missiles at Kyiv on the night before the New Year ceasefire",
+   "resume": "",
+   "kilde": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjQTIxamI1OENHczJsUkpDdjVvcFIzeWVlamZVcWZSQll2MDBJbTFWaExrbkw4bFRLWGRB?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T23:48:09.129Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261229-finland-expands-civilian-shelters-amid-russian-sec",
+   "ts": "2026-12-29T20:16:00.000Z",
+   "titel": "Finland Expands Civilian Shelters Amid Russian Security Threat",
+   "resume": "",
+   "kilde": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02NUxNaC03MkNzTjBYZ2dpYlktdVhER2Z0YlFDMFRGUmhaSGw2NXFNZEQxZzhtVE42RVdoTW94OVZjVTNoQjBCdm85cHFhVW0zcUlmSk5FdjNBcjVHZlRUSzZOczlaSllUNWtmUHN5QWNvUzg2dWc?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T23:48:09.128Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-putinundskyldning-er-bemærkelsesværdig",
    "ts": "2026-12-29T20:07:00.000Z",
@@ -9877,6 +9912,20 @@
      "tilfoejet": "2026-12-29T22:17:26.505Z"
     },
     {
+     "id": "20261229-a-technical-malfunction-putin-acknowledges-that-th",
+     "ts": "2026-12-29T22:15:00.000Z",
+     "titel": "“A technical malfunction”: Putin acknowledges that the Kh-101 missile shot down by the Finnish Air Force’s F/A-18 Hornets was Russian",
+     "resume": "",
+     "kilde": "Zona Militar",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVNqYTNsWHB6cjlOeFhDeGNMRjJ1QmNRZW5fc0dRTG9iNy1hRGxpaFVnUGE2WHBwY0lJa00zZ1pGeDE2eHdTTnBsUFVleFVES0pQN25SSTNGbUVmMkFzNV9YMFI5d3lFd0QxNExtdTRRT1lpUzBUWGRsNTVUNjhWVjFZZ01NV1hhZER4RUdEbWc3ZGpLdTFRVDhTSQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T23:48:09.129Z"
+    },
+    {
      "id": "20261229-putin-acknowledges-russian-missile-entered-finland",
      "ts": "2026-12-29T22:29:35.000Z",
      "titel": "Putin acknowledges Russian missile entered Finland as Helsinki seeks a full account",
@@ -9889,6 +9938,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T22:47:29.398Z"
+    },
+    {
+     "id": "20261229-polands-pm-airspace-violations-are-a-russian-plot-",
+     "ts": "2026-12-29T23:38:36.000Z",
+     "titel": "Poland’s PM: Airspace violations are a Russian plot to split NATO",
+     "resume": "",
+     "kilde": "One America News Network",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzhWM3doV3hlNGlxY3ZsdVM3Ty1MMkJwNWpuMkN2Z1dYc2JWWTN2NGI5VWtmcTFMOXBocndtbE5XY1R3X1AxUTJ6Mkx3TlRjcE93TkNxQlBvU3FYb3ZsOU1kbkhXV0ZBZVllQlNkWTY1UDI5RTQyNXd5cWxTak5VQ2tuQmtEVHkxNjNULWtCXzJydWZlUGVWYS1R?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T23:48:09.130Z"
     }
    ]
   },
