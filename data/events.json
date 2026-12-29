@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T13:47:44.331Z",
+ "opdateret": "2026-12-29T14:03:24.896Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -8312,6 +8312,20 @@
      "tilfoejet": "2026-12-29T07:33:01.434Z"
     },
     {
+     "id": "20261229-russia-is-increasing-incidents-near-nato-borders-m",
+     "ts": "2026-12-29T06:51:00.000Z",
+     "titel": "Russia is increasing incidents near NATO borders: Missile in Finland, drone in Poland and airspace violation",
+     "resume": "",
+     "kilde": "Gazeta Express",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVGMweThKaTZOY0FMaDRDeWtPUWtsb0pjUEk2ZjhxTzlCS1JIOTMyOVpSZng3aGcxcTZMZ1NBR2FtQmMtRFVscGEtZEdOMmY5TXhMVjdNRU5meVI1VzBtS2FFOE1UekhObVJUX0NFTUs3Q0h0NWNPVVd4emdWUmNzeVRveUxRRzIxSXNoQWwxMEV5WkF1djVpdE5tY2tZdXhpR3JyVjQ3LXRTTmhEUmRtdlRRR0k5Y0xid1YzVkpjUlVmOGdPTWE4MnJIU2xTSDNWRVZPVkoza2xxa2lSUkE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T14:03:24.719Z"
+    },
+    {
      "id": "20261229-ukraine-war-day-1769-putin-our-missile-entered-fin",
      "ts": "2026-12-29T06:51:39.000Z",
      "titel": "Ukraine War, Day 1,769: Putin — Our Missile Entered Finland’s Airspace",
@@ -8846,6 +8860,20 @@
      "tilfoejet": "2026-12-29T13:47:44.178Z"
     },
     {
+     "id": "20261229-a-russian-missile-crossed-finland-the-us-struck-ha",
+     "ts": "2026-12-29T12:27:23.000Z",
+     "titel": "A Russian Missile Crossed Finland. The U.S. Struck Havana. The Real Danger Is What Comes Next.",
+     "resume": "",
+     "kilde": "Vocal",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUDlZM1Y1di0yeW9lQ1BiQVp3anVQS0V0TkVNNUI0R1V4MUNkcElWN0ZuR2JZbmRjbjdSZkxIbjN0S1R3eGJCWFBOZUxBdEJRdTVFMklIT2FJT1FWUm9oZTRoZDN3MU1HQVBqZVRFQm43bENJWm55STJEMDhZVC1KZ0VLejFtU0J5WnduY3BDV0tQMGRoYmlWenNfM1J5czNMbDI0UG9ITVJQZUt1TEQtT0JHM0FSMExsbFE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T14:03:24.717Z"
+    },
+    {
      "id": "20261229-putin-blames-technical-malfunction-for-russian-mis",
      "ts": "2026-12-29T12:30:00.000Z",
      "titel": "Putin blames technical malfunction for Russian missile incursion into Finland",
@@ -8930,6 +8958,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T13:17:30.048Z"
+    },
+    {
+     "id": "20261229-finnish-mep-toveri-has-backed-polands-call-to-shoo",
+     "ts": "2026-12-29T13:20:00.000Z",
+     "titel": "Finnish MEP Toveri has backed Poland’s call to shoot down Russian missiles whilst they are still over Ukraine",
+     "resume": "",
+     "kilde": "Цензор.НЕТ",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1CQjBqNkhpNU55TjVsM0wzRHpJWXZpd3NabnA1OE1NcVExeGxEVFVuNms0SHpKb0dNSEVnUTlRc3pQbjJUUGhDbkdLOEVINUE1ay1ubFZ3SW15b2t0endqQW9kTjFqdDkyZi16WldXMWZYZXQ2cVR3VnRhcFhaay1BeFc2YVZmdnppczZiWDQteVRhcHZCNDlwc05vbXVnNjI3Q2ZTbmVyS05ScWZwT0tvbV9NRFkzRk5veU1LZ3U5MUhjU3hacEtyZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T14:03:24.719Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-cruise-missile-entered-finlan",
+     "ts": "2026-12-29T13:49:02.000Z",
+     "titel": "Putin admits Russian cruise missile entered Finland, blames technical malfunction",
+     "resume": "",
+     "kilde": "Daily Voice Of Asia",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHRmQ2sxanBNMHk0MVRRWHNWd1VFcUd0X0hTeFNSV3NWLXpCdmVCU0F3cmEyZ2l5cjNWZUdfdmNPUEY0U3U0UjF4QThyMTlVUjJEZmdISmdWX1F5V2V2dUh2Zkt3VlVpV01QTWV0MDlRZzN4bWw0cllaRWMwRnE3VVo0YUZSemdWVzJPX290V3F4ZHNya01xdEhxa1FsVVpfSmVTMHJ4OWM0bVpTOFN3NA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T14:03:24.718Z"
     }
    ]
   },
