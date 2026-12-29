@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T17:32:38.534Z",
+ "opdateret": "2026-12-29T17:47:01.502Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261229-inside-nuclear-bunkers-beneath-helsinki-where-finn",
@@ -1079,6 +1079,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T17:17:10.682Z"
+    },
+    {
+     "id": "20261229-finland-to-buy-80-million-antidrone-radar-after-ru",
+     "ts": "2026-12-29T17:32:04.000Z",
+     "titel": "Finland to buy €80 million anti-drone radar after Russian incursion",
+     "resume": "",
+     "kilde": "Latest news from Azerbaijan",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUVXclNRUFJGU2hwdUNMZkpOSF93Q3lVNU9jdGFQOUpDS28xZVN6XzdBc1JQUzhuVF9RR1k4SEUySjV2eExzYVYwaVFGU19qcFp2MGNIU1lHRXRrM0JDY2lpX1F4eE0wZ1lYLUlYM0NZZGdPVXFXRkYyZDFkMTJ1ajVOUC1tWjJpbUpVckhfTEI?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:47:01.337Z"
     }
    ]
   },
@@ -7639,6 +7653,20 @@
      "tilfoejet": "2026-12-28T20:32:17.255Z"
     },
     {
+     "id": "20261228-putin-admits-russian-missile-strayed-into-finland-",
+     "ts": "2026-12-28T20:24:39.000Z",
+     "titel": "Putin admits Russian missile strayed Into Finland in Stubb call - The Spokesman-Review",
+     "resume": "",
+     "kilde": "The Spokesman-Review",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVURsVWZiSG9Nci1WaV8xell0WXBYNHpQX1ZQTnVJTWhBbUllSFdCbWJlS0hILWNqYmlhWHhQWlk5OHkyQkhtT3BzRzlxSGViZmJRdVpNNHVSRjJSSEJmV3ZJbFVUWUl3Z2I1ZVJydTdRTVhSMTNnTWtOSV8xWDRFVWo0ajFpcVk3MnVrdzFVY3Jkb0M3eEJXVkItajllQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:47:01.337Z"
+    },
+    {
      "id": "20261228-putin-admits-russian-missile-strayed-into-finland",
      "ts": "2026-12-28T20:25:47.000Z",
      "titel": "Putin admits Russian missile strayed into Finland",
@@ -9399,6 +9427,20 @@
      "tilfoejet": "2026-12-29T16:33:22.126Z"
     },
     {
+     "id": "20261229-finland-held-talks-with-representatives-of-russian",
+     "ts": "2026-12-29T16:55:00.000Z",
+     "titel": "Finland held talks with representatives of Russian Federation following intrusion of Russian missile",
+     "resume": "",
+     "kilde": "Цензор.НЕТ",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWDJpdVJuQ2dSYktDbXdXMzJNWG9SeF9rbV9qclZGNDJUT2pFNkJJNjlpMUxZN2Fkenc0TjhUVkFTbkVXQzM2dzlFdUJXRUlZb1pITVhXZ2w5bmlXNEdzcURKYlBCR1h3dlk5Nkd1Tkk1SERYMWI5NE5waHVLQXAyeFkwNHVRUXhES2FHek9iVXpfNzkwRkxJUG9Wc29uSXVyRWoyT1hFcWcxeEFhNzJWRGFhREItbTZGR0FlUklHbW5rd1daLVhFYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:47:01.337Z"
+    },
+    {
      "id": "20261229-tusk-warns-russia-is-trying-to-divide-nato-over-ai",
      "ts": "2026-12-29T16:57:00.000Z",
      "titel": "Tusk warns Russia is trying to divide NATO over airspace violations in Finland and Poland",
@@ -9439,6 +9481,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T17:17:10.682Z"
+    },
+    {
+     "id": "20261229-putins-apology-cannot-shield-finland-from-russias-",
+     "ts": "2026-12-29T17:23:00.000Z",
+     "titel": "Putin’s Apology Cannot Shield Finland from Russia’s Next Missile",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbl9HaE1EQkY3V3ZVWmc0NGRvX0pxbmF4N0s2cnJsMHNpNkRmMVFudzNSY3hFZFJLMlo3VEVoVE53OFB1TElDaDFMRWRrZHQ4TkwzdUdtVjVmNWhOdzY2eVRjT254WG5heWJXS0U2ZHdVbVo5Tm5haWlTcHNjSGxDbTc2YU9iSG5Oc2NqNktPOGJWVk1iaVIzejB30gGYAUFVX3lxTFBIaU12aTlKQ0xfRm5wUk0xOVdkSVV5ZlBqTVR3Qk9LRUxuYTJSQVduci0zbGIxamVBWDhLSXctYTY4TGpNZEJyZFB3WXdZbHFSN0VhUG85TWZrbTluaGhiakZZLTUydEJMdnlOdEZid3FHT0RxcTR2NElUbDJlSV9ycU90X0JBNFdLQTdHM0RJS0psSUtodkZ3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:47:01.336Z"
     }
    ]
   },
