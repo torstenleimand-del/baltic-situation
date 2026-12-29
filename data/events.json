@@ -1,11 +1,12 @@
 {
- "opdateret": "2026-12-29T16:33:22.304Z",
+ "opdateret": "2026-12-29T16:47:04.169Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -13,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261229-russias-historic-ultimatum-to-nato-return-to-1997-",
+   "ts": "2026-12-29T16:37:40.000Z",
+   "titel": "Russia's historic ultimatum to NATO: \"Return to 1997 borders\" as 50 cargo planes land in Kaliningrad",
+   "resume": "",
+   "kilde": "Bankingnews",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSzdBZjhMeWhLSFgyYXZVeHA1Z2pydEMzd3lSMm1XMC1NRVhOVWVHOHBQMnV5QjBNZFpEY0tBZ3g4UzQ0WjkxUk9LRHpiVVpNYllGckZ3NXBfRGF6X05pN091TUtWV1pNekFkNWxqdy1aVmdpa0FleEx0NVlBR2F6aEhpRVFkcFVFd2Z4dW1nWmRIR1d3eml6aWNvS0t2SEV0YjdhTXNCVUdjTXBNNDhTQ3VQdEhaMTIyYWhSVmFzbkJjYV9MdGI4QXZsWE93cHp6cWxXQkxPMXZOQjh4TzkxVQ?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T16:47:03.944Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-russias-kaliningrad-airport-suspends-flights-after",
    "ts": "2026-12-29T16:18:00.000Z",
@@ -794,6 +810,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T09:32:37.478Z"
+    },
+    {
+     "id": "20261229-video-finland-to-buy-80mn-antidrone-radar-after-ru",
+     "ts": "2026-12-29T09:19:22.000Z",
+     "titel": "Video. Finland to buy €80mn anti-drone radar after Russian missile incursion",
+     "resume": "",
+     "kilde": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1VBTHFDTW9hQ21uNF90QjNZX3Y3aUpxR3RXektvWEZXWUtRbVdCQ0lKSFRsZmUxNXZCdzk2RU80T3J2dFpuUm1jZ2VZSFczdk5VWkZBTE1lMWFOTjNuTGJoVGlJMDVkM05Sa2sxYVhEODVjMERmWThsWk9SX1NzNTdrS0JTZVBKRUdlU25KWFVRc1picVlGVTZ0MkZCQTk1Y01nTldWMGJUcFFsT1VJRDlTeFBQcDVURTgxRnV3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T16:47:03.945Z"
     },
     {
      "id": "20261229-finland-buys-85-million-antidrone-radar-system-aft",
