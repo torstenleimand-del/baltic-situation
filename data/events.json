@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T12:33:11.084Z",
+ "opdateret": "2026-12-29T12:47:33.622Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -7679,6 +7679,20 @@
      "tilfoejet": "2026-12-29T00:32:43.788Z"
     },
     {
+     "id": "20261229-russias-putin-admits-finland-missile-incursion-bla",
+     "ts": "2026-12-29T00:12:00.000Z",
+     "titel": "Russia’s Putin admits Finland missile incursion, blaming technical fault",
+     "resume": "",
+     "kilde": "The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYUV3ckdLWXNyLWNoTmdDZDEzVTAySDVmQ0l5VldVRDh5dV85bTVSZXJuTDNfNjlBWGZwR1NnNlAzSTVHNW9ZQlZTZXZmUmpZWGo1NGQ1WnI0amstNnNpSWV5cjNPWmxVRjdEUHQxZ3pDWWdCVlZPOVQtdll4MU00TFc1dXVlTVh0RGt6WlBMZ2NSdUk?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T12:47:33.408Z"
+    },
+    {
      "id": "20261229-putin-admits-that-a-russian-missile-crossed-into-f",
      "ts": "2026-12-29T00:29:16.000Z",
      "titel": "Putin admits that a Russian missile crossed into Finland and says it was ‘unintentional’",
@@ -8745,6 +8759,62 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T12:33:10.964Z"
+    },
+    {
+     "id": "20261229-putin-blames-technical-malfunction-for-russian-mis",
+     "ts": "2026-12-29T12:30:00.000Z",
+     "titel": "Putin blames technical malfunction for Russian missile incursion into Finland",
+     "resume": "",
+     "kilde": "The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd3E2WXVtOFV1QjBwZGUzNDg5ajdDNWJQM3M4OGtNeXNRRS1fM2VHMFlKdFNDRndDaGNmMkdleTczR2NkTkJTZ1lUWUhJSktwbWVEZ0dRNFVjSjg1d0d0N29QaGdBZkN1bmM2YjFwRVI5azR3M3hYUEpkZnIzYlFwUE1veVBYNVlIRG1xdGNxbkNIdnhhNHY2bWY4MVVDQTlaVXU4cE5zcXpUaDA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T12:47:33.410Z"
+    },
+    {
+     "id": "20261229-poland-warns-of-russian-attempts-to-divide-nato-ov",
+     "ts": "2026-12-29T12:33:55.000Z",
+     "titel": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+     "resume": "",
+     "kilde": "Internazionale",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRHpMYTJLZkxoOEZiN0pab0VTUzAtTmhyVVI2bXpZQ0ZQTVc2cGpZU0hzdURkOFg2NzlNSmF4UXJiTUdjTnVYd1dGa1lKWVdVRndQeFVmRTRldUQyWFFuZTVCRi1EYzd4MjhCR2ZSU1V1R2tyWGxTUVdjeDJDdFhoYW9La2I1a0R1V3V6Q0dQempPTkhleHBqdHVfOUJrelNQbFBrb2lFRVNlSE11MTc2cngzOTQ0VXJVVFhGTkVsU1ltZ09wOWNRa2tTWTFZNnJ3bWc?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T12:47:33.412Z"
+    },
+    {
+     "id": "20261229-putin-confirms-russian-missile-crossed-into-finlan",
+     "ts": "2026-12-29T12:35:04.000Z",
+     "titel": "Putin confirms Russian missile crossed into Finland, says it was accidental",
+     "resume": "",
+     "kilde": "KPAX News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkJudXJoU2RCY0dWZXVlb3RMV3RoOUdGQVhlV0pRTHpvZmN4MC13QWJ6OGxnQ09XaFQxek1udHRBY25GSWhpTzVrQ2s3cDZ3ZmhQWlY4OExkTDhsdEFid3NWTzNkX0JiUFRBbnFKc1hRckhDWUN6eWFfM2xoc2otanRDTVRnc05NcWtLUTVKbkdtZGw4MWFiakZBWDV6M28yYWpDYmJaU19nMG9FUFpoTXF3RQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T12:47:33.411Z"
+    },
+    {
+     "id": "20261229-finland-to-acquire-counteruas-radars-after-russian",
+     "ts": "2026-12-29T12:35:19.000Z",
+     "titel": "Finland To Acquire Counter-UAS Radars After Russian Missile Incursion",
+     "resume": "",
+     "kilde": "Aviation Week",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1lqOUQzQUhNNUhQMnpjLU1PR09IaXplVExqM1ZhUVBnLUx3eHhJNVU3RFNMX0JUUU01Y1NtcDJOSkZXX0pMVWFBMGhibXEtcG95b0huM2lSeGVsUUFTQWtWbjR4TXY4UnZoTTdSajByVXE3ZDl3NmFoRHg0NDk1T2FlYjc4TGNvYzh1VFdDTHE2TlNsckhjbUJoRHZWQXBILUpNZGFIalpSSzJzRXVLVGw2R0wwc3FJNDJ2a2ptalQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T12:47:33.410Z"
     }
    ]
   },
