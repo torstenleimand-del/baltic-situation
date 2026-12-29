@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-29T23:18:26.823Z",
+ "opdateret": "2026-12-29T23:32:39.435Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-putinundskyldning-er-bemærkelsesværdig",
@@ -31,6 +30,21 @@
    "sikkerhed": "ubekræftet",
    "via": "DR Udland",
    "tilfoejet": "2026-12-29T20:17:07.830Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261229-nato-has-plans-to-attack-kaliningrad-former-italia",
+   "ts": "2026-12-29T19:57:02.000Z",
+   "titel": "NATO Has Plans to Attack Kaliningrad, Former Italian Military Commander Says",
+   "resume": "",
+   "kilde": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmlTYlZ6WEF6bEhMY2dTZG4zaFl6MlJoYV9JTnFhMWczV3FSNnNRR1pTWjdGNkNKT0VoV2hFT2RVRlNkUy1rVkZhZWNCYW1hS1EzU0h2Z2FxeWpRakJzRE5FY3hTZXhlcm02ZGFuc3k4NmU2enJhc0FyNmd6TXpzN2Q1UVBaNHc1YnJxVzB2MHYwUlk3LVRMZDhNZ3hkMnp6bEw2Q1Zsb1YwVXVwUGVoeTBSMXNuU3c?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T23:32:39.198Z",
    "ogsaa": []
   },
   {
