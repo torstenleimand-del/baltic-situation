@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T21:03:33.851Z",
+ "opdateret": "2026-12-29T21:17:28.262Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-putinundskyldning-er-bemærkelsesværdig",
@@ -111,19 +111,34 @@
    "ogsaa": []
   },
   {
-   "id": "20261229-landing-gear-of-boeing-737-damaged-during-landing-",
+   "id": "20261229-russian-airline-pobeda-boeing-737-suffers-landing-",
    "ts": "2026-12-29T15:15:00Z",
-   "titel": "Landing gear of Boeing 737 damaged during landing in Russia Kaliningrad",
+   "titel": "Russian Airline Pobeda Boeing 737 Suffers Landing Gear Collapse At Kaliningrad Airport",
    "resume": "",
-   "kilde": "bignewsnetwork.com",
-   "url": "",
+   "kilde": "Sahara Reporters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzJxUWZZLUxtZmdscmFfVnlCU2lUTFJ2N04yUW5FcUxXdTVqUUd6dVdtcUp0aVVkLU9VR0htSHhvZ2x1X1pCQ05OYmY1bEVfak1zdlNCRzlhU1BfdkR3QUJlY2t3Y0tpalB4NFN6MEhYNGZaRl9rY2VnN0dzd2dXNS1XY29RM0NHSXAyaDdSUFpnT0ZJeTE3Zm1tY1RtSGk2RVFWNkZYX0htRnVSeFUzNGZTSkFWdDJuV0Z6STF2UQ?oc=5",
    "zone": "kaliningrad",
    "scen": [],
    "ind": "",
    "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-29T18:43:52.511Z",
-   "ogsaa": []
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T21:17:28.022Z",
+   "ogsaa": [
+    {
+     "id": "20261229-landing-gear-of-boeing-737-damaged-during-landing-",
+     "ts": "2026-12-29T15:15:00Z",
+     "titel": "Landing gear of Boeing 737 damaged during landing in Russia Kaliningrad",
+     "resume": "",
+     "kilde": "bignewsnetwork.com",
+     "url": "",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T18:43:52.511Z"
+    }
+   ]
   },
   {
    "id": "20261229-латвия-выделила-40-млн-евро-на-беспилотники-для-ох",
@@ -9776,6 +9791,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T20:47:31.858Z"
+    },
+    {
+     "id": "20261229-finland-shoots-down-russian-missile-what-did-putin",
+     "ts": "2026-12-29T20:57:32.000Z",
+     "titel": "Finland Shoots Down Russian Missile... What Did Putin Say When He Personally Called Five Days Later?",
+     "resume": "",
+     "kilde": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xV2Jsblcyc0VGVzFXQU5WNDVCN1pUc1ZlU28tMmFUQl81QXUyd0tuY3BSNGxTdUhkaTV5TU85SkxlZXZOM0RoTkI4VzhCNmM?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T21:17:28.023Z"
+    },
+    {
+     "id": "20261229-putin-admits-finland-missile-incursion-blames-tech",
+     "ts": "2026-12-29T21:13:01.000Z",
+     "titel": "Putin admits Finland missile incursion, blames technical fault | The Straits Times - newspaper",
+     "resume": "",
+     "kilde": "Magzter",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZmdqMVQtbVFuYnM0eXlJVkFOMW5aOUpsZC1MN0k2YnFpMjZGSTR6SVEwZmdrVzktMG5uOUU2RjF0bG5nc3dVZXBNQlpISm1pSWtEdzF3N1ZYMHpaVmNEU1FheGdQNzhYWU9nRmlkOUVqa2ZPOVFrUUpicTVnVnZQLU1iSy15VHl2R2pFMDVXdzV6RTdoTmtIdU82UjJNdngyRzZ1UGR4SzNHY0Y0WDBCX2FvQkxnd0xTVDQ4V0ZB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T21:17:28.024Z"
     }
    ]
   },
