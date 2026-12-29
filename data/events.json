@@ -1,21 +1,33 @@
 {
- "opdateret": "2026-12-29T07:03:11.761Z",
+ "opdateret": "2026-12-29T07:18:37.621Z",
  "kilder": [
   "Google News",
-  "DR Indland",
-  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
-  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
+   "ts": "2026-12-29T07:14:00.000Z",
+   "titel": "Estonian politicians: Russian boundary-testing demands a response",
+   "resume": "Russia's attempts to test NATO boundaries must draw a response, some of Estonia's leading politicians say, even as Finland declines to escalate diplomatically with Moscow.",
+   "kilde": "ERR News",
+   "url": "https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "ERR News",
+   "tilfoejet": "2026-12-29T07:18:37.483Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
    "ts": "2026-12-29T00:28:23.000Z",
