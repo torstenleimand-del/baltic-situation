@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-29T08:32:50.511Z",
+ "opdateret": "2026-12-29T08:47:31.268Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
@@ -8093,6 +8092,20 @@
      "tilfoejet": "2026-12-29T08:17:39.006Z"
     },
     {
+     "id": "20261229-putins-call-to-finlands-stubb-over-downed-kh101-mi",
+     "ts": "2026-12-29T08:15:00.000Z",
+     "titel": "Putin's call to Finland's Stubb over downed Kh-101 missile raises more questions than answers — ISW",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR2lJMzF4Skw5c1lUNmhHNWY2RjZmQ05wd3lvOEkxZlNwbjJrOXZpOGNJNWFxZTlTUzU1SjIySzBFRVd5RWYzNEt2SkhyMEwtX0tXbHRGNXk4MUlScy1wVFVuR2xnT3ROa3dXbno3WHhQc0RTZEhmaTduaFVGdnNSc0NlSHFOOUpwUjR6LU1wLXVCVloyaTIwV1lGX2x6aHF0bmttZXByQnByT1I1dHJ1OE5mNTZsbGNVZE1jbzRrQ0xGRHFTUWY3YW1tZjbSAcgBQVVfeXFMUEh2ZGNWRWxkMG1laFBlQ3RzMTE5Zk5TeUFLMVhKa2ZZS2FBQTNwVE0xUlpRRG1tSjAtZF9LTmVBNGFJdC13NV9IdEdhNjRQR3dfUmYzNDE1M0NjY3BoNHV4ZmZpV0xVQVVJVFdLdk84XzluUUdLZ2Npc0JRUUlSWFRnMUZYazNJMjBWcE9adDIzU29GSjJIMXhoU1NkczhiY3RjYW96MHJRZjRCeW5tQzFrTnBDZ3cwbThKV2U5NzJlVjBYNXEwZ2s?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T08:47:31.070Z"
+    },
+    {
      "id": "20261229-russias-vladimir-putin-acknowledges-missile-crosse",
      "ts": "2026-12-29T08:19:35.000Z",
      "titel": "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\"",
@@ -8105,6 +8118,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T08:32:50.364Z"
+    },
+    {
+     "id": "20261229-putin-admits-missile-shot-unintentionally-at-finla",
+     "ts": "2026-12-29T08:30:00.000Z",
+     "titel": "Putin admits missile shot unintentionally at Finland, President Stubb says",
+     "resume": "",
+     "kilde": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWTF2OVhhc1B3cXlua1FXZmVlWFBqLWo4YzNHX2pUOEtqTHBYQW1oZWRaM1Y2R0hpMUM1ZlV0YVdtb2V6NGxKcUJWelFfajlFUDFQUDJ2akNMTUR1dTZzb0ZHNXBhc1hxSVQ3a08wQlVIZzRiMkMzMmxDbS1DZDU4NkxUbEVfOEI5aXV0ZU1JdFFhcEtjb2RhTjA2WklUUmJDd3Z4aWZiUlFiUnhpcEtPeHZITkl6ZmdZ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T08:47:31.071Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-missile-violated-finnish-airs",
+     "ts": "2026-12-29T08:34:38.000Z",
+     "titel": "Putin admits Russian missile violated Finnish airspace and blames a technical malfunction",
+     "resume": "",
+     "kilde": "dukagjini.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDc3LUEzZUEwanFfaWdjeEdVSmFNVFdDVzFidHk3NVZZXzRTZFNkUFZzWGtPcGVfWnBiZjA5UDdHZWhka1psRUxfY1JUbm84UElGVS11MjZkRUYwTVJqRUJNYzN3cFZlMlRpbVQ0NlIyeDU0Y2M0eEpqV2hCeDM4MXpXQlZSTG1kRUxnRENUOHRJSjVqYmt6Ykg0UV91NkR4ZWsyaVQxSVNXOVZqU3BuUnpSRGVGVDhFWlAxdUJB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T08:47:31.070Z"
     }
    ]
   },
