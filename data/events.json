@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T00:47:52.051Z",
+ "opdateret": "2026-12-29T01:03:26.178Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -6684,6 +6684,20 @@
      "tilfoejet": "2026-12-28T19:02:37.064Z"
     },
     {
+     "id": "20261228-russian-missile-entered-finnish-airspace-due-to-te",
+     "ts": "2026-12-28T18:51:29.000Z",
+     "titel": "Russian missile entered Finnish airspace due to technical fault: Putin",
+     "resume": "",
+     "kilde": "Daily Finland",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMklxVFlDSFBzRS1MbXNUMnZKVHgzX3dwbXM0ZFN5WFc4RVJLV2xwcGZiUWk4TVVkalVBRHhrd1BIa3QwaGp1WDMtVU1RNzZOb2hNeFlGQkpLNjBMVlJRYzNrVmVEWnNERUhsM1Jsd2xfVHdJYURNSFBRRHNPME5aNFBLcVR5U2FvcXBKTkdjR3JhY2hzUVQxTTItaThiTktWZXR4YjByZnpaUkYxLU9hb1pB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T01:03:26.049Z"
+    },
+    {
      "id": "20261228-putin-admits-missile-in-finnish-airspace-was-russi",
      "ts": "2026-12-28T18:53:00.000Z",
      "titel": "Putin admits missile in Finnish airspace was Russian",
@@ -7276,6 +7290,20 @@
      "tilfoejet": "2026-12-28T21:47:27.872Z"
     },
     {
+     "id": "20261228-putin-blames-technical-malfunction-for-missile-ent",
+     "ts": "2026-12-28T21:27:00.000Z",
+     "titel": "Putin blames ‘technical malfunction’ for missile entering Finland",
+     "resume": "",
+     "kilde": "Free Malaysia Today",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWV9IenBtcml3QWdBSlhaYWV2Mm5IWUhYc2I5eks2cE1hdldLaWxIaThOVkNrdDVaS1plTHhaUnJXYlNjZVBkT19TV1FJcFVnNVNPb2U5Qk5FbGNZcm02cnk4c2V6NmpBQ05CZERuY1RUWmgxdkJDQ1pzNVpYaGVBckhXRGhzbXA0XzdNTVljcVZFV0Z6Y1ZKSUJaLVN6TnJsNGNoT0tjZG1vaDlPZVpIS1p6SWY4OGtaOU1BR3FVNlNOZ3kxdUE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T01:03:26.049Z"
+    },
+    {
      "id": "20261228-finland-maintains-research-on-the-russian-missile-",
      "ts": "2026-12-28T21:36:34.000Z",
      "titel": "Finland maintains research on the Russian missile despite Putin’s call to Stubb",
@@ -7500,6 +7528,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T00:32:43.788Z"
+    },
+    {
+     "id": "20261229-putin-admits-that-a-russian-missile-crossed-into-f",
+     "ts": "2026-12-29T00:29:16.000Z",
+     "titel": "Putin admits that a Russian missile crossed into Finland and says it was ‘unintentional’",
+     "resume": "",
+     "kilde": "www.swiowanewssource.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS29rS1JrVjhseVFhWENuZXl3M1E0REdVTktPUTNzZWhEYWQ3M3p4ZFI1ajJFYnZYRnhhdi1ZbVBQclBKM3J6bXVSYS1EZFRRSEdxV2JxN21uSl9tMWpSYnZHcWV1TkhOc3hHR282UGRsV0J2TWJGZWNTdXRUZ2dYcnppNUN2eXM?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T01:03:26.048Z"
     }
    ]
   },
