@@ -1,12 +1,11 @@
 {
- "opdateret": "2026-12-29T21:47:26.551Z",
+ "opdateret": "2026-12-29T22:03:39.685Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-putinundskyldning-er-bemærkelsesværdig",
@@ -1219,6 +1218,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T17:47:01.337Z"
+    },
+    {
+     "id": "20261229-days-after-downing-a-russian-missile-finland-order",
+     "ts": "2026-12-29T21:54:10.000Z",
+     "titel": "Days After Downing a Russian Missile, Finland Orders €80 Million in Drone-Detection Radars",
+     "resume": "",
+     "kilde": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZDFIWG41a3FFVU5jNlRKNUgyWkhiRVBZTkNqd1JHd1NxRHRja0FYcnh1dW1lWmlMeC10UlRiZHlGZEpmUjB1RTkwYjA4ZjlFWVJvOVZBbVl0Ym9BLU1MMDJ5WFJQU1cwam9JMUtxUF93SnhINm9HTXlUaXhtbEhjY2JSQzM1OHVFeWRWM0ktc2NPSmpnYXdIbmd5dnBuczVlS1FqQ2tYRWlieVpkcGQ0RlBKYkZQdHhqUEZOZXl3aTY5WklLbjgteA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T22:03:39.501Z"
     }
    ]
   },
