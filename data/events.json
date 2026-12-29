@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-29T08:47:31.268Z",
+ "opdateret": "2026-12-29T09:02:47.421Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -7966,6 +7967,20 @@
      "tilfoejet": "2026-12-29T08:02:58.325Z"
     },
     {
+     "id": "20261229-russian-missile-intrudes-into-finnish-airspace-and",
+     "ts": "2026-12-29T06:32:57.000Z",
+     "titel": "Russian Missile Intrudes into Finnish Airspace and Is Shot Down;...",
+     "resume": "",
+     "kilde": "联合日报",
+     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPZGdXSDBDWGRlUmZ4dW16ZFNDa3dPSktuQ21nR0RDZGFJQ18tQVItc1A3TzhDRUQ3Q0RxQkFmMEpDZ2hGUFBfYWxDUXNXVUxiekhJQzI1SUVieVc5Rm14VGFWdHloMG5ETXJiZXNibDVyQWJBVmw4Q1k4RFFkNkliRzY0Nm1oWUxZaGpISUtXSmV5OTZLdFJlQlFlZVR2T3Vqdk8zb3Bmckx6T0FZWDQ1U2lzRmpHdVZSMkJnRWhBb1pUYlRDc1FjZENXY0tkN3BEcXBBTU9ndUtVRHkwWlZyaWQxV0NhNTlKcy1udVdOT2pRTjFDTmR1Z2xBSUlSNnJjN3J5N2I4R1BLVDd4M29CSGluVW9HWHRucnVxMXdkOGtic0pUV2lKdFR1RU90ekdnWnJ4QS1IWDl5MmhHSlptM21WTkJOS1IxYTJXVVRXLUtXdXlqMnNfYXNHOC14cVJH?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T09:02:47.232Z"
+    },
+    {
      "id": "20261229-putin-acknowledges-russias-responsibility-for-miss",
      "ts": "2026-12-29T06:43:29.000Z",
      "titel": "Putin Acknowledges Russia’s Responsibility for Missile Breach of Finnish Airspace",
@@ -8146,6 +8161,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T08:47:31.070Z"
+    },
+    {
+     "id": "20261229-expert-no-reason-to-trust-putins-words-on-finland-",
+     "ts": "2026-12-29T08:50:00.000Z",
+     "titel": "Expert: No reason to trust Putin's words on Finland missile breach",
+     "resume": "",
+     "kilde": "ERR",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS0xLNzNyWUc3U1NVNWxmRmZSTldobTlSdDA3Q29ySWZFVEhULVZHcWY1SFBybnhDSnVqRTc5WFlCS1RydGlrN0FfQ0Rma3pYYWk2Wl9YQTgxeFlXVEJHYUFwT1lBMFczN2U2b1dtV3JiS3YxdzlHdTdRZTlJczJrSXZmS2l1Qkhmcy1LaTROREFyLTk5RGJWQk12QTc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T09:02:47.232Z"
+    },
+    {
+     "id": "20261229-will-finland-set-the-standard-for-natos-response-t",
+     "ts": "2026-12-29T08:53:10.000Z",
+     "titel": "Will Finland set the standard for NATO’s response to Russian attacks?",
+     "resume": "",
+     "kilde": "Tomorrow's Affairs",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVVkRjQzT1VRcFB4SHh2WG1QMUZjTjZaSDFxcEVudzVydW9aVm5nMVcxUG4xbnFHNHRySExjcWVCeGh5czhMdElyUUw4OENQZG9OTUVMUEpNSDd5ZXVpVkFUZzZKYi0tVTNPSURlbDg5Y1cxLWV1SUREX2hneGp2T3JWZ3lCcWNfTEJkWjhpMkphQlpMS2lhQ2dTb04?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T09:02:47.230Z"
     }
    ]
   },
