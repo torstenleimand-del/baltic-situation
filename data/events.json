@@ -1,11 +1,12 @@
 {
- "opdateret": "2026-12-29T22:03:39.685Z",
+ "opdateret": "2026-12-29T22:17:26.751Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -9832,6 +9833,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T21:17:28.024Z"
+    },
+    {
+     "id": "20261229-russian-leader-apologizes-to-finland-for-stray-mis",
+     "ts": "2026-12-29T22:00:00.000Z",
+     "titel": "Russian leader apologizes to Finland for 'stray' missile | DW News",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FOWx3TVlsV1V4OUNaUnRWQm9icFJJSFNiQUEzNUtscHBpQm1PNHRDM0pIZEhzMVR0cGpYUlJhNUVWWGc1S1RPVnNUZXVEWXdjcFNBN3JUYTB3NnJ3blHSAVxBVV95cUxPdUR2Qi1QNDBvcEhCTkQ4OTZiSnhUaW9PXzZRSjRvZ0dNTzRpZ3MtbnJnNWphenA2bUNlODRVdkhOWXhjc2tJQk53TnFQRUpKQVJpQkY2UExtTjRHZA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T22:17:26.505Z"
     }
    ]
   },
