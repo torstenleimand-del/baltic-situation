@@ -1,11 +1,12 @@
 {
- "opdateret": "2026-12-29T17:03:26.668Z",
+ "opdateret": "2026-12-29T17:17:10.898Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -13,8 +14,25 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261229-inside-nuclear-bunkers-beneath-helsinki-where-finn",
+   "ts": "2026-12-29T17:06:00.000Z",
+   "titel": "Inside nuclear bunkers beneath Helsinki, where Finns play floorball and prepare for war",
+   "resume": "",
+   "kilde": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNy1mckRKcDVlY2Zld2ljR24wNUZiejZGTF8xY25MV3RWMHAzbHFaQ05kcGFmQXY2SXBwNktYNE5pcHpWdWxsQlBPOHBaVDBVWm5PSllXVlR4ei1YeVVldGF5WEJxQWpLZm5fRFFUMk9qX2NsQWtTbDI4TDM4OEVNRWRtbms?oc=5",
+   "zone": "finland",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T17:17:10.682Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-russias-historic-ultimatum-to-nato-return-to-1997-",
    "ts": "2026-12-29T16:37:40.000Z",
@@ -1047,6 +1065,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T16:17:08.258Z"
+    },
+    {
+     "id": "20261229-finland-to-buy-80m-antidrone-radar-system-days-aft",
+     "ts": "2026-12-29T17:10:56.000Z",
+     "titel": "Finland to buy €80M anti-drone radar system days after Russian missile incursion",
+     "resume": "",
+     "kilde": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWloalpxQ2FmZVVuSE84WDhoSnNGNEttNW5uZTM1ZkZiV3hLYUlrTnJaaVoydzlBbmJkdWM2VWFyREZDVlZQZnI2NElhUFBYZGM3ODMyZFV4Y1hNWEhXbGZyUFFXckJHVHdmaXpXak5XVElUM0swektKRjZBRkVPdEd1TFRsZG1xZWtrZFVZYy1XMXJsLVlubGpiRjZKR1BFTlc3N01CcHZSOFhKVU9yQTJCZ1lpYk8ydjVn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:17:10.682Z"
     }
    ]
   },
@@ -9351,6 +9383,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T16:33:22.126Z"
+    },
+    {
+     "id": "20261229-a-russian-missile-attacks-finland-what-is-putin-up",
+     "ts": "2026-12-29T17:00:00.000Z",
+     "titel": "A Russian missile attacks Finland: What is Putin up to, and why have Helsinki and NATO reacted so half-heartedly?",
+     "resume": "",
+     "kilde": "24 Канал",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM05nU1M4NFRKT2ZtOGQ1VEo3WjlIX29fOXE3Z0hPd1JtcnN5cGNPMEpQamx1bmRVbmJqdC1UZlgtUjhjVmtrU3IzSjBOLVotMzZxQ1dRMGNfU1ZpektCeUhyWlhpcGhoa0JwMzN3X0RxS3dGU21vVDZ2eDRIOGZBRlpTNlpPX3drTDlEWWo0UGJiVmVjVjN6edIBngFBVV95cUxOV0tJYUduTVlvX3lERDNFMDd3NnFNV296Zl9CQWtPanItME1JN3JOeVk5dGp2RjFFXzFGcFl2MXRKVkl0VnhqZmlvNEcyXzBuejVaSGZWLVAtaE9La3VPeW5JYXBlOWx5LUJ3YXpTQkQxaHlVQkYxenpJUTFGY1dVcmxPaEFhanpYcVVKNFBsZC1KZWQxaTlsUTIyWnRtdw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:17:10.682Z"
+    },
+    {
+     "id": "20261229-finlands-president-responds-to-russian-missile-inc",
+     "ts": "2026-12-29T17:10:00.000Z",
+     "titel": "Finland's president responds to Russian missile incursion | BBC News",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sSVV1VWN0Um52NmVfaVJnNUhKUXc2VDFaYkp4b1dMM2RQZzBnMGF3YWRGZVF3bktXdXFEako3a2Q0LWg2TUZMdkdRcC10X0JScUxvNmkzYlAzZERaWHBB0gFcQVVfeXFMTUpzSExHcHBBLWNmRm42VnhRamI5TGV5dl85a2xsZHAxUXRZbmRkWlZsYjAwNkkwUy1sTHBxRlhXYmNoV1B0WTZwUzVuclBScDNHS2lPTFJkZzZCZUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:17:10.682Z"
     }
    ]
   },
