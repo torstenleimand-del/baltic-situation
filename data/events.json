@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T12:03:10.562Z",
+ "opdateret": "2026-12-29T12:17:07.471Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -8704,6 +8704,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T12:03:10.380Z"
+    },
+    {
+     "id": "20261229-putin-admits-missile-downed-over-finland-was-russi",
+     "ts": "2026-12-29T12:04:16.000Z",
+     "titel": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LbWRxY1VuOHFIZUxLRS1oZWpYajhEWlExcUxoTllETjZYR0M3Ykd6cUtQdGNBUW9FWDZsUi1IUjlzWTA0Y3pjSUNSNWQ5eE83cXJNUUwtVTFYNVV5MVhFU2Rvbm8tZGJBS05lUG13OVdSU3g4cERvRG9Kb3Y?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T12:17:07.346Z"
     }
    ]
   },
