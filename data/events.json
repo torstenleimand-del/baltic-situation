@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-29T20:47:32.045Z",
+ "opdateret": "2026-12-29T21:03:33.851Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-putinundskyldning-er-bemærkelsesværdig",
@@ -8805,6 +8806,20 @@
      "tilfoejet": "2026-12-29T08:47:31.070Z"
     },
     {
+     "id": "20261229-putin-accepts-russian-responsibility-for-finnish-a",
+     "ts": "2026-12-29T08:17:41.000Z",
+     "titel": "Putin Accepts Russian Responsibility for Finnish Airspace Breach",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxTUxNbVBUTGVuLWY4M2FGc3hIa0hmUlhkV0xCTGVqODZPanE0V2hxelVrZm5SOHo1WUVkdXRCVldQdUxROGprMHM1NmU4NExaWEhBV1h5emxHVl8yX3BjOWhzSzZQaEU4UHl2dlZUbllUZEU?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T21:03:33.669Z"
+    },
+    {
      "id": "20261229-russias-vladimir-putin-acknowledges-missile-crosse",
      "ts": "2026-12-29T08:19:35.000Z",
      "titel": "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\"",
@@ -9437,6 +9452,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T16:02:32.729Z"
+    },
+    {
+     "id": "20261229-finland-to-acquire-counteruas-radars-after-missile",
+     "ts": "2026-12-29T14:55:21.000Z",
+     "titel": "Finland To Acquire Counter-UAS Radars After Missile Incursion",
+     "resume": "",
+     "kilde": "Aviation Week",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmFtODh6SXZyWkpqRlVnN2tRQXE4RTg1dlozeGtzYl8xdXZUbXJQZFRtcUVyVmpPLVlVQTVkenZYZENuTUFLalBVTF9Nc05zVWdJU3pfcEljOWp4bGxNc1pVM2tWQkw2QW9hb3FudFdWdDBnekdLLUNTS2p2Y1ZRb2VhU25haFdfMFNuSERyZnpUNXQyYktTMDNxVV9YM3Z6X214dGl3eXlIOGNtSnFsVjNPX0VCZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T21:03:33.670Z"
     },
     {
      "id": "20261229-dw-news-a-russian-cruise-missile-crossed-into-nato",
