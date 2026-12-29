@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T05:17:51.659Z",
+ "opdateret": "2026-12-29T05:32:10.895Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -5320,6 +5320,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T22:02:28.167Z"
+    },
+    {
+     "id": "20261228-updated-finnish-fa18-fighter-shot-down-a-likely-ru",
+     "ts": "2026-12-28T09:32:00.000Z",
+     "titel": "UPDATED: Finnish F/A-18 fighter shot down a likely Russian missile over central Finland",
+     "resume": "",
+     "kilde": "AeroTime",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEdEYVh3N0FhS3NMaUVuajZxc090d21JTDRnaVFtbFNJdWg5am1mTlQybFZUZXdFMUZLSmlWMDczYlJRNWlRSGl2ME9XZmtsVy1YMlZjOGszMUxVTGF3UTBaMWJadGNZNFRueEYyNGZUak5JUjU5VHFITUMyeGpxdW0yRm54RmJpaE1ieDdfanl4X2c3M2otNnF1QXhzUG1WMThEWDVPSHpqM01oVm9uRHZn0gG3AUFVX3lxTE81TFFHMm1TaXJ4MEFIZFBMaEU3cExsTWJWWVQxZ3JJMFFkeUl6OUVQQ1NZckVLWE1pcE14bjFucF9qY0lMVjJGTXd0SWZEVktTMkc5TWtvbjlsYjJYeDZBQTd5Q2U5eExudkszUTBTOFlNeHc4Q3VQdUtDN0dLUXlYRFN2R2llcG12Ukw3VktXa0tINmlfU3F1VnJmb0VfZjd5cE52d2M2VHZBX05NX3QwVktWZVpyYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T05:32:10.776Z"
     },
     {
      "id": "20261228-finland-identifies-downed-object-as-likely-russian",
