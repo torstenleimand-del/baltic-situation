@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-29T06:17:16.072Z",
+ "opdateret": "2026-12-29T06:32:33.002Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7907,6 +7908,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T06:17:15.969Z"
+    },
+    {
+     "id": "20261229-putin-blames-malfunction-for-missile-entering-finn",
+     "ts": "2026-12-29T06:11:39.000Z",
+     "titel": "Putin blames malfunction for missile entering Finnish airspace",
+     "resume": "",
+     "kilde": "upi",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdVpmZWU1d0xGT0pMMlNJek9Xdk5uVWRQTmk2ejdlTlNXUEpfblpZb2EwUC12N0ltdVVMSS10VGF1QlNzdjkxUnV4Z183UXNlV1RkMGpmMTFOYm1DRFdnRW95aFJUX1B0QTBmakplUFlWdXBhRlJ4UFpFRnBLZ1hoMkEyTUtKcmtxMUlBeEN4RUVQNGRTLVJnMGJvemJ2NU1UMmt5MHJHcWNaX2JzOGVPWVItQ3ZyeXlNVnfSAb8BQVVfeXFMT1V4cXZ2SGpiOF9ucDhZN2hxMTZjRERBeHlHeVI5N244RU1vdkEyRllYNWVodFViTERTMHBHVjl2akJ4MS1CTERYSnNRLVgwVXFCRGZLREVmVGhrS05hM0RkUEhodzNjRjVoSENFanU5SDBTdDZvR0hFaUNIN3JVQ2xRV3J4MTg0eUZpX2VjdkdNSnNmWDFvOGY3NGEybDRKN2JVSjJ4VVRCeU9maXhLR3JYbjFsQjhYM2ZkVTdOYXM?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T06:32:32.858Z"
+    },
+    {
+     "id": "20261229-putin-tells-stubb-missile-entered-finland-due-to-t",
+     "ts": "2026-12-29T06:19:32.000Z",
+     "titel": "Putin tells Stubb missile entered Finland due to technical fault",
+     "resume": "",
+     "kilde": "Yle",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KNm5LLXVUVjQ2OWdvcXd1eHh4TDkwdHRXdnZQa01YNlY0MTRKN1lUYUt6YWRYQTkzSS1VNTZsODdEUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T06:32:32.859Z"
     }
    ]
   },
