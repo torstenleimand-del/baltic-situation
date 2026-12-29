@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T00:03:10.948Z",
+ "opdateret": "2026-12-29T00:17:56.666Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -7688,6 +7688,24 @@
      "sikkerhed": "ubekræftet",
      "via": "AIS",
      "tilfoejet": "2026-12-28T00:18:04.356Z",
+     "type": "data"
+    },
+    {
+     "id": "20261226-3-skibe-fra-skyggeflåden-eller-sanktionslisterne-p",
+     "ts": "2026-12-26T22:59:00Z",
+     "titel": "3 skibe fra skyggeflåden eller sanktionslisterne passerede Bornholm 26. december",
+     "resume": "FEI YUN HE (Cameroun, 38 km fra øen, mod LOME); BIVOLA (Sierra Leone, 38 km fra øen, mod PORT SAID); PELAGOS (Panama, 38 km fra øen, mod SINGAPORE FOR ORDER). I alt 10 skibe fra listerne i danske farvande. Fra Søfartsstyrelsens AIS-data, ca. 3 døgn forsinket.",
+     "kilde": "Søfartsstyrelsen AIS (måling)",
+     "url": "https://www.opensanctions.org/#dma-bornholm-2026-12-26",
+     "zone": "bornholm",
+     "scen": [
+      "A",
+      "E"
+     ],
+     "ind": "i9",
+     "sikkerhed": "ubekræftet",
+     "via": "AIS",
+     "tilfoejet": "2026-12-29T00:17:56.491Z",
      "type": "data"
     }
    ]
