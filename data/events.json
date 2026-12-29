@@ -1,13 +1,11 @@
 {
- "opdateret": "2026-12-29T20:17:09.798Z",
+ "opdateret": "2026-12-29T20:33:06.721Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -47,23 +45,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T19:47:31.141Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261229-волки-стали-подходить-к-машинам-на-границе-польши-",
-   "ts": "2026-12-29T18:15:00Z",
-   "titel": "Ulve er begyndt at nærme sig bilerne ved grænsen mellem Polen og Kaliningrad-regionen",
-   "resume": "",
-   "kilde": "nvdaily.ru",
-   "url": "https://nvdaily.ru/info/321537.html",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-29T20:17:07.829Z",
-   "orig": "Волки стали подходить к машинам на границе Польши с Калининградской областью",
-   "oversat": true,
    "ogsaa": []
   },
   {
@@ -190,6 +171,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T12:03:10.381Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261229-pääkirjoitus-putin-halusi-välttää-eskalaation-suom",
+   "ts": "2026-12-29T11:10:44.000Z",
+   "titel": "Pääkirjoitus | Putin halusi välttää eskalaation Suomen ja Nato-maiden kanssa",
+   "resume": "",
+   "kilde": "Karjalainen",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GQzNicXB0SzNUTlo0V2VldEx3aWdUcVo3MUJ6eFNHYzJpbVF0Sk5rMy1XT285RTRramN2NlpiSlFWejFVaXYwc09YWkstRzFQTVBjTEgybFVDRXE3ai1ZRm5Qb2NxMzVPS1E?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T20:33:06.540Z",
    "ogsaa": []
   },
   {
@@ -8443,6 +8439,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-29T04:17:24.559Z"
+    },
+    {
+     "id": "20261229-putin-confirms-russian-missile-crossed-into-finlan",
+     "ts": "2026-12-29T04:08:31.000Z",
+     "titel": "Putin confirms Russian missile crossed into Finland, calls it ‘unintentional’",
+     "resume": "",
+     "kilde": "KVNU News Talk",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbVJnOHQ3MU1taWVIUUwxRUpCcGcxOHRNcTA4UHQteGNKTkc0UmZiLXpqU1hJSWxGaXNzTFlrNzl2WnpFTWZFVzhoblAxc0pkOVZKVEtLcy1rZjRSbWpwWjY3cm50ZEU0Wm82cG1QQ2Y2N3BMaEw2LW55ZWpuOGRzWXNZMkJDT1lDRjFrRFpsaVpfcmlDWGRNbVQxU2g?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T20:33:06.539Z"
     },
     {
      "id": "20261229-ukrainerussia-war-latest-putin-says-russian-missil",
