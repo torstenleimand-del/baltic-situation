@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-29T13:03:08.687Z",
+ "opdateret": "2026-12-29T13:17:30.181Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -8846,6 +8846,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T13:03:08.482Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-missile-crossed-into-finland-",
+     "ts": "2026-12-29T12:56:04.000Z",
+     "titel": "Putin Admits Russian Missile Crossed into Finland, Says It Was an ‘Unintentional’ Incident",
+     "resume": "",
+     "kilde": "Military.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnhnZTJrMUVBcHllYUdZVkVGSFZyVXFEX01ab01ORFhsa29fVDd5M09nVE5URkdyUWhCWFNvdUNnSi02bDNQTFZLd2tIS1o5Ulh0SE5UbloxcktycFd4YzhEYXgzMkdQdllzOEpadld2RVFqM2xtT3lNbGVXdlJjVDlnejJEVWxFS0xfYmNOZzBHV3NHYzEteDh6V1VOaEJLeXlsZlF0aS1ldWM4a011NThhcHhncTR3T2c?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T13:17:30.048Z"
+    },
+    {
+     "id": "20261229-finland-to-upgrade-its-radar-system-after-russian-",
+     "ts": "2026-12-29T13:03:23.000Z",
+     "titel": "Finland to upgrade its radar system after Russian airspace violations",
+     "resume": "",
+     "kilde": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0xINUZhWkFKcXhEUDJ1ZjZHemkxNktJa1E2MlBWaUVyTkxZQWJuakIwdmlSU3ZUaVh4REx1aGZwVTlRVXBYbS1pYS1KQW1KRko5VUNpSUMwVE1vbGNhaURDZ3ZucEYzSjZ0ekhiaWw3SDJaZWIyLVRHelE1Sk1rTTh2NFptY2twdGhkeWFCY1Naa2Q1TkZTSA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T13:17:30.049Z"
+    },
+    {
+     "id": "20261229-finland-buys-85m-antidrone-radar-system-after-airs",
+     "ts": "2026-12-29T13:05:34.000Z",
+     "titel": "Finland Buys $85m Anti-Drone Radar System After Airspace Incursions",
+     "resume": "",
+     "kilde": "Arise News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVlmN09uVzhsYXhDbWJ0RlhTMURQUmpEYXBnaGJ6QTB0UFlEYW1mcjdmR2FIN1paQnhoNzU0NHdybUU4WXN4TTltR3ppcHpPRklrUU4wdUFNR2g4VUF2bjRSZUFWcml6Z3FoY2llVjh5LXg4aEV0dGZKd0kzWXBNZnlkTXdlMEIxZHNlUDRtTnEwZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T13:17:30.049Z"
     }
    ]
   },
