@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T08:17:39.194Z",
+ "opdateret": "2026-12-29T08:32:50.511Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
@@ -8091,6 +8091,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T08:17:39.006Z"
+    },
+    {
+     "id": "20261229-russias-vladimir-putin-acknowledges-missile-crosse",
+     "ts": "2026-12-29T08:19:35.000Z",
+     "titel": "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\"",
+     "resume": "",
+     "kilde": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnNab2VKeERvcmlfWDdXZzgySjYtVmRzbXZVU2kzenpPd2FYZjdoQ1hfNlVPREtoczBxM2NYYnB5b3BIMVVkSWNkU2c4bVNXb1hYZ0NZM2dUR1ZGR1VFc1daNHpZRC1RWENLS1l4V2NtQWpWLVpaSm91SFY2SGxoQ3hVUS13Z3ZZb3c?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T08:32:50.364Z"
     }
    ]
   },
