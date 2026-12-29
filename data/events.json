@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-29T11:32:21.530Z",
+ "opdateret": "2026-12-29T11:47:11.791Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
+  {
+   "id": "20261229-nyheder-problemstillingen-indgår-i-det-bornholmske",
+   "ts": "2026-12-29T10:00:00Z",
+   "titel": "Nyheder » Problemstillingen indgår i det bornholmske frontløberprojekt om totalberedskab : Cheflæge bekymret for lægedækningen under en krise » Bornholm . nu",
+   "resume": "",
+   "kilde": "bornholm.nu",
+   "url": "https://bornholm.nu/nyheder/cheflaege-bekymret-for-laegedaekningen-under-en-krise/145151",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-29T11:47:11.585Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-russian-navy-edges-closer-to-latvian-sea-border-ar",
    "ts": "2026-12-29T08:21:49.000Z",
@@ -7946,6 +7962,20 @@
      "tilfoejet": "2026-12-29T05:02:40.459Z"
     },
     {
+     "id": "20261229-putin-admits-russian-missile-entered-finland-blame",
+     "ts": "2026-12-29T04:24:00.000Z",
+     "titel": "Putin Admits Russian Missile Entered Finland, Blames Technical Malfunction",
+     "resume": "",
+     "kilde": "Technology Org",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmxtSTVKMnNqcGo5eDcxODZCRUdFekVLQXJDVEdhQVM0XzhKLXJTUmF5dEo4RVhQa2lQNVZUSDlTeVI5ZDlITFByN2xBQ0ZjcTNhVXFCUDE5clNFM21qY0FkVmxMOWZTdGVFcnlMVllZWndhUTRqSXYzWTFMYzk5enBDQTlxeDI2X09VeUgtb0FCTFlRZFBYMGMzRk1adWFmdTVYcjJxODdZcGQ3ckxjajZ3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:47:11.582Z"
+    },
+    {
      "id": "20261229-putin-admits-russian-missile-breached-finlands-air",
      "ts": "2026-12-29T04:58:15.000Z",
      "titel": "Putin admits Russian missile breached Finland’s airspace as Moscow threatens NATO’s eastern flank",
@@ -8590,6 +8620,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T11:17:25.998Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-missile-entered-finnish-airsp",
+     "ts": "2026-12-29T11:18:24.000Z",
+     "titel": "Putin Admits Russian Missile Entered Finnish Airspace Due to Technical Fault",
+     "resume": "",
+     "kilde": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81ZUJGTXgwVG9ITFdrQ2lSWVNyUzdwR2dwQ0ItaXpqeVd5TEdqdnJBb2xzT1ZmdXZiQ3hveEk1Q3JMQW1YTlJVdmhEUklpVDQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:47:11.582Z"
+    },
+    {
+     "id": "20261229-russia-admits-cruise-missile-entered-finnish-airsp",
+     "ts": "2026-12-29T11:22:00.000Z",
+     "titel": "Russia Admits Cruise Missile Entered Finnish Airspace",
+     "resume": "",
+     "kilde": "RTTNews",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2JIT25mQzd4ZXdKVDA3UG40QmVwaGYwaXNERTZ2d181VHFadTNzc2FNWUpNczVuRGV5SFZhMFZwLXNzR1JMOHNIYTU4SVdFQXAzbnFtLTNGRVpEQ19qY3FTOFBaV084T2Q4dGh3QkFNQVFmb3dXMWtOMExQRkRHVHV1TGFTMTJJZ1NLMXJGbXcyWFQxd3hBV1FSeWtHdjQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:47:11.583Z"
+    },
+    {
+     "id": "20261229-putins-apology-for-the-finland-missile-means-nothi",
+     "ts": "2026-12-29T11:42:00.000Z",
+     "titel": "Putin’s apology for the Finland missile means nothing. We must get ready for war",
+     "resume": "",
+     "kilde": "The Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNblRfLWZGcTVyamdVNGFMSTNLd3NCWUt1Z1l3WFVfUzJRcEd3T3N5UWI1TFBPYzA3Tm12c2RMT2h4d1RRTkdNYkpuWWpVM2lfcFA2WDBSVlVyaXBTYnRnTFNzV2gxVUdoVEJLVXh1T0ROX3k3S2NEbzNmOGluTTU0dUtjY2IwTjJoTjQ3aGNTUklpZXpqLVBDTTBZZmlTdw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:47:11.583Z"
     }
    ]
   },
