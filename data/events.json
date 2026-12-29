@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-29T01:03:26.178Z",
+ "opdateret": "2026-12-29T01:17:08.322Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -7542,6 +7543,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T01:03:26.048Z"
+    },
+    {
+     "id": "20261229-russian-missile-in-finland-vladimir-putin-apologis",
+     "ts": "2026-12-29T01:00:00Z",
+     "titel": "Russian missile in Finland : Vladimir Putin apologises to President Alexander Stubb following airspace violation",
+     "resume": "",
+     "kilde": "theage.com.au",
+     "url": "https://www.theage.com.au/world/europe/putin-admits-russian-missile-crossed-into-finland-says-it-was-unintentional-20261229-p61p5c.html",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T01:17:08.150Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-missile-crossed-into-finland-",
+     "ts": "2026-12-29T01:00:00Z",
+     "titel": "Putin admits Russian missile crossed into Finland last week",
+     "resume": "",
+     "kilde": "japantoday.com",
+     "url": "https://japantoday.com/category/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-what-he-called-an-%E2%80%98unintentional%E2%80%99-incident",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T01:17:08.150Z"
+    },
+    {
+     "id": "20261229-ukraine-war-briefing-putin-admits-russian-missile-",
+     "ts": "2026-12-29T01:04:00.000Z",
+     "titel": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+     "resume": "",
+     "kilde": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1V6NnVQWVlUeWhDOFNDMlh0bFFmcHJObWVGU2dHVE81TUlwdVg0a2NTcWxTOU1zYmN0bThiZGRyc2VTTHZVQkplUUdvVjE0R1ZFbkdQLW5FWXloTnFpeC1PWnpwZXpjM1R3akpqWFg3Q3djd0Flc2tadEE1RlFBQm9zdHhsZVZtNjBRR0JYS29DM3RJdFlUcGttczdCbzNxek9WR2t3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T01:17:08.147Z"
     }
    ]
   },
