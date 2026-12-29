@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T10:46:25.728Z",
+ "opdateret": "2026-12-29T11:03:08.877Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russian-navy-edges-closer-to-latvian-sea-border-ar",
@@ -8520,6 +8520,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T10:46:25.571Z"
+    },
+    {
+     "id": "20261229-putin-says-russian-missile-that-entered-finland-wa",
+     "ts": "2026-12-29T10:46:55.000Z",
+     "titel": "Putin says Russian missile that entered Finland was unintentional",
+     "resume": "",
+     "kilde": "qz.com",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF80NDVBMy1vUVBsZk1vSXRwZHBWODF4TjJQUGM4aUV3ZmszZFQ0TVNMTzZLU3FmT1FLRE14SXhTbWIxcFFOX204VmpLVWpxYUxINHNKYXNZZ1FMMTBjcGlGZkVRaml4SzZUQnJnSWsxSThkSUtrR0JSLU95WHFoVFdpdw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:03:08.669Z"
     }
    ]
   },
