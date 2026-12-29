@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T02:03:23.474Z",
+ "opdateret": "2026-12-29T02:17:29.313Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7513,6 +7513,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T23:32:27.775Z"
+    },
+    {
+     "id": "20261228-putin-admits-breach-of-finnish-airspace-and-expres",
+     "ts": "2026-12-28T23:53:03.000Z",
+     "titel": "Putin admits breach of Finnish airspace and expresses regret",
+     "resume": "",
+     "kilde": "www.mojkraj.hr",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzRMLWowb0xQV1pNa0liZUg5cEtkcjU4bTQ0bzJ3bmZWUFM1Z0hDZ24td1JHNWxtMDFwalVlZXRxckMwY25RWURxRk4ydGl1R0NZSS1CRlVSSTk0dVBrWWJIN2ZsNXpFVUJBYU8yc2VkemdXNFVONWhiQ2JRblJuWnEtZWNWeXk1T2kxUHFjNTVSNHJ3ZDFJ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T02:17:29.141Z"
     },
     {
      "id": "20261229-putin-admits-russian-missile-crossed-into-finland-",
