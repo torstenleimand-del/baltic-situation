@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T17:47:01.502Z",
+ "opdateret": "2026-12-29T18:02:35.751Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261229-can-putin-split-nato-by-treating-poland-and-finlan",
+   "ts": "2026-12-29T17:50:00.000Z",
+   "titel": "Can Putin split NATO by treating Poland and Finland differently?",
+   "resume": "",
+   "kilde": "TVP World",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV3VzbV91dzQzSlZRLXNPUFJEOWpHM3RkUU9yRWZUUUh0V3c0WFE2Nmk4ZGVNdmpiZnRiVzhtajk2bVgyYVo0dVd4S290OXNoRk1zTkdYTWItT2NSM3dFWmtVLW9YZzIxcGluVnV4UjZsM05ZSzBBcnFWQnFBMUNQMWR2Yw?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T18:02:35.563Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-inside-nuclear-bunkers-beneath-helsinki-where-finn",
    "ts": "2026-12-29T17:06:00.000Z",
@@ -9425,6 +9440,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T16:33:22.126Z"
+    },
+    {
+     "id": "20261229-finlands-president-says-putin-apologised-for-downe",
+     "ts": "2026-12-29T16:45:16.000Z",
+     "titel": "Finland's president says Putin apologised for downed Russian missile",
+     "resume": "",
+     "kilde": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91S19JNmxlMFlyY2lST2RuM2F1UWFpc3ZHWm5ZTmg0Z2w3aXBfTEMyRnV0MnJOUExrY0FuTG15dmJieDJRQ2VCa040VURGSE43aXJycXFpWEppalE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T18:02:35.563Z"
     },
     {
      "id": "20261229-finland-held-talks-with-representatives-of-russian",
