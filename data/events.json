@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T15:47:03.468Z",
+ "opdateret": "2026-12-29T16:02:32.856Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -9128,6 +9128,20 @@
      "tilfoejet": "2026-12-29T15:02:57.050Z"
     },
     {
+     "id": "20261229-vladimir-putin-admits-russian-missile-regrettably-",
+     "ts": "2026-12-29T14:50:00.000Z",
+     "titel": "Vladimir Putin admits Russian missile ‘regrettably’ crossed into Finland in ‘unintentional’ incident",
+     "resume": "",
+     "kilde": "The Hill",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaHF4bzlIckx4TUwyZURqTVh5UzdyU2FPSGxJd29IOS03Q2NLNUlYVTVMN2ZDM2o5VHN6LTdNZm8xUEt3ZVVXZjN4aWpMVk92bWprTE9OTVhneGJHMGxJdjFzaGlJR1VtYUhlZVpZakpqLWVFNTh2YUZEUFQwUVk5QmZKVk1HUllNR2E1Rng0SWdGSkpMT3YxSkY0VFl0b2JTMzR3OWtKQ0VwbGFKd05penl1MkhuNDlXWmJxUzV6STlzdmhWZWUyMF9CcWctUnRBektnVE5nMW_SAd4BQVVfeXFMTkYyY00zUmtURXMwS0JkczFQVWZmelZ0bU5abTNTUFh5UVBjdUEwcEM1X2RPRV91WHhmSXNrRUNEcGMyMlJaSktsOVRoYktnb1VnUFE1UnFSaXllaHRFZXdKV0dLY0dkbVlUcHBVSENVV2lVYTJzMTkyeEVFTmhEdlo2QmNvZktUc1EzTGNWdGtkMEQ3bXZsUU5NZGw4RXgwWWROYUpLakU4aG9iMHJPS19vTnpsQzhRQWJnVlpJT0tVcW56dUlXczhMeHdpTDdTNzEwR2dmR2xSVGFoRXln?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T16:02:32.729Z"
+    },
+    {
      "id": "20261229-dw-news-a-russian-cruise-missile-crossed-into-nato",
      "ts": "2026-12-29T15:05:09.000Z",
      "titel": "DW News. . A Russian cruise missile crossed into NATO member Finland before being shot down by Finnish fighter jets. Now, in a rare admission, Vladimir Putin has acknowledged Russia's responsibility and apologized. #dwnews",
@@ -9182,6 +9196,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T15:32:38.377Z"
+    },
+    {
+     "id": "20261229-polands-tusk-warns-of-russian-attempts-to-divide-n",
+     "ts": "2026-12-29T15:54:55.000Z",
+     "titel": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+     "resume": "",
+     "kilde": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZDBvMFdlMS1tdGkxaDFMVWlFMm4yaUR5RXZDemhZekY3SDVDTENTd0xhMXNXTzVpZ3BaMWxuWUQ0WEV6YWVhWmpWMHJFc3VxdkJ1MTYzSWFKYUhzYTdJMkJKaVlYeE45X1J3aG5VNmNsX1RFeDlxZ2wxZW5GZl9LWXhUUDAzTFY2ck5Zcl9NUmlZN3dxQ1VoR09PT0czT0FOOWQyaEwwdV92Q0NWSDg4?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T16:02:32.729Z"
     }
    ]
   },
