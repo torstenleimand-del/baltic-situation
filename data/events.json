@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T01:33:22.581Z",
+ "opdateret": "2026-12-29T01:47:54.021Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7611,6 +7611,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T01:33:22.402Z"
+    },
+    {
+     "id": "20261229-putin-issues-rare-apology-after-russian-missile-en",
+     "ts": "2026-12-29T01:30:00.000Z",
+     "titel": "Putin issues rare apology after Russian missile enters Finnish airspace",
+     "resume": "",
+     "kilde": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYVFYTjFIai03UVJWY1VSZjBnLVpSb2tFVDZoOTJ5MlQ0VF82T3hkaDBEanBXTzQwUF9QVktlcjN0RVV4UExDdEpyWmJwMUk0TllIUGJCQ3lvdWFheF9GS2RwVEN0TWNMQ08tNF81b1JyZ3ZYOGJqbktOM1ZLOTFJWWd3QmpZb3dFYzhDRFg5eFZSa3hVTUZTYmFCOUxZN0ZwRWJWYWIzSzZZeVZtcUtGa01sS0NNVmRCemlxTElVc21RU2ZMd2N6eTVMTzVKLXkzZzVIRHBZZ25XTTNXU3RN0gHkAUFVX3lxTE9wbWVJMU9NRVlUVlBhUmNpRjVnN281VVVTSlhwckFyRndPRy1VXzEyWGlJVEJ4RWVjYmI1SHE5SUc1eDFaSE9ReGlENHZucjlXekxpRjN1QUtETEIzYWZjMGNhbXJxXzJmeTFQeUpTYUtBZ0xhcTJRSUxMVmpzR0Y0MElvMU91YU9NbFRORHVoQURHUGthZ3NSbkhtUFJjc0xZQXYwYS16d0FRYWZGMFRvcWRQUEFrNzc4STJCTnZScTJDUDlrMEctSVZRbW1OMmI0Y0M2UVIxYVJ2ZlRtaE9rUWlfMQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T01:47:53.890Z"
     }
    ]
   },
