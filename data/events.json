@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-29T13:17:30.181Z",
+ "opdateret": "2026-12-29T13:33:17.968Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -8704,6 +8704,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T11:47:11.583Z"
+    },
+    {
+     "id": "20261229-a-very-dangerous-period-putin-testing-nato-with-mi",
+     "ts": "2026-12-29T11:34:37.000Z",
+     "titel": "‘A very dangerous period’: Putin testing NATO with missile in Finland",
+     "resume": "",
+     "kilde": "MS NOW",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGlNdnctaHVvZWY4VElZNkUxNnlqeGZ1d1dmUEY2SHIxUUxSMXVHWWQ1bm9JYVJsWTRHTFZVRnBhejd4cWVBMzg5Zk1RMHVVVGdPUFJzaFRoUUpzUms5ekJjRUxMWHBJSW1DUVlnUEJ6alBRMUUtSFNxWE5acnZ0UmRmTVJ3S2htcFUwZ2tHanJudW9yOVRYVklMQS1CY0xjNTc5MUJUVmoybkZWWVBxcDV2UDJXS2dG?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T13:33:17.802Z"
     },
     {
      "id": "20261229-putins-apology-for-the-finland-missile-means-nothi",
