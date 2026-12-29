@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T00:32:43.968Z",
+ "opdateret": "2026-12-29T00:47:52.051Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -16,6 +16,21 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
+   "ts": "2026-12-29T00:28:23.000Z",
+   "titel": "Russia warns of consequences if EU blockads Kaliningrad",
+   "resume": "",
+   "kilde": "Laodong.vn",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcFh3SU5rV1p6T05vMXBjbEotVjFtNU9LV1o1SlM3aDRKbkpybjluSDd4YWVEZVhGUEJuSy1tZ3Z5ZXdic01VWVNVblJHVm9nbk9pT1JCRmdKZUM4ZmduZFVELThlQzV2REU5SFFTUDk2Y3BDN3RiN3lGcHk3MlBNaDZkdzNFTzdDakpEY3BWaWd1b01la1NxSF9B?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T00:47:51.913Z",
+   "ogsaa": []
+  },
   {
    "id": "20261228-путин-объяснил-нарушение-российским-самолетом-возд",
    "ts": "2026-12-28T19:15:00Z",
