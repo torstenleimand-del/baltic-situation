@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-29T18:47:10.034Z",
+ "opdateret": "2026-12-29T19:03:13.065Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-can-putin-split-nato-by-treating-poland-and-finlan",
@@ -9631,6 +9630,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T18:43:52.508Z"
+    },
+    {
+     "id": "20261229-putin-admits-kh101-missile-entered-finland",
+     "ts": "2026-12-29T18:46:57.000Z",
+     "titel": "Putin Admits Kh-101 Missile Entered Finland",
+     "resume": "",
+     "kilde": "MiGFlug",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHNDczl2R2R2emwtdlBHSEpmZEtRbzd3dTNOaE5JLWtnMTdzZFBaQ044b2tJVmowQldaUlRZNVlxN1BOUDBUWmd2eFMtZWUzNUU1QVMtSDFUNU5UZVdEZVpGWEZ0MzhfODRfdWZTUGRLS1kzZDdtRmJfemFWb2U1RjJhMzVIYXkzLVZHTGxSVGR1RXRpd05oYm1aSUY0aWNKbEFzYndHVFctQjA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T19:03:12.826Z"
     }
    ]
   },
