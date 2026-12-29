@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T02:32:46.339Z",
+ "opdateret": "2026-12-29T02:48:11.310Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7653,6 +7653,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T01:47:53.890Z"
+    },
+    {
+     "id": "20261229-putin-apologises-to-finland-after-russian-missile-",
+     "ts": "2026-12-29T02:35:22.000Z",
+     "titel": "Putin apologises to Finland after Russian missile shot down over NATO territory",
+     "resume": "",
+     "kilde": "Nine.com.au",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPckFkVmNMZWFGalhlVnFFbm5BWWdnV1cwa3JCeHdwT0d4Nzl3WGVGLThabVFqVFAzMDVoczJ6QVc0b21HSkZNeFctNmVtYzhlSW5mNFR6ZlFqcXBSdENmbjloa2pKTzF6QlctblVnQ19yNWowSmlOYW0tckVHLWhXQy1vNF9IOG9qdkJhRDhHNlVPVTZfLWQtRTg0UTMzYUtjX3FMZjQwYUtRRGZoTzBURF9BTzFnbktQRlJWNlBWSHRRMHoxSE9r?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T02:48:11.142Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-missile-entered-finnish-airsp",
+     "ts": "2026-12-29T02:44:15.000Z",
+     "titel": "Putin admits Russian missile entered Finnish airspace unintentionally",
+     "resume": "",
+     "kilde": "United News of Bangladesh",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZWWE1SWXFmRGw2UEg1THR0OThBVU9VUzQ1QXZXeG16QzU3OG91WGtnSmRNQnhweUtXTXpyeWp5T0Q1cWZ2X1ZRS1JlczhoRGc1WkppekN4SEtlc0MxT1l0LVV6Ym1SX3FYbW00NXFzMW52YjZCM2JvejRSSUw3WFgzU1JQdVpnQ0RuVDQ2YkVwX0RBQS0tc0ppNXR2TWd1UUZ0ZHNKZE5YaGVjVkRF?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T02:48:11.142Z"
     }
    ]
   },
