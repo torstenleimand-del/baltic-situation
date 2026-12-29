@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-29T10:03:35.624Z",
+ "opdateret": "2026-12-29T10:16:55.872Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,40 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "10 nye hændelser",
  "events": [
+  {
+   "id": "20261229-russian-navy-edges-closer-to-latvian-sea-border-ar",
+   "ts": "2026-12-29T08:21:49.000Z",
+   "titel": "Russian navy edges closer to Latvian sea border / Article",
+   "resume": "",
+   "kilde": "Latvian Public Service Media",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZUEyMnJjbFJiaEZrbG5NamVHRHlYM2phRnRlcWdHeklQbGRkY2hVRS1KeFU0WXFCb1YtQlQ2YjNkUUpsQU5nQzVBYzg0SnlBdzFMcmFlaXYyU1ZrYWFNcUdNekQ2QWQ5eTNNT2Zsak1MUU5PWUR1WmFRWGpmSGx5OTR4MGZHbUhwYl9Vd1VkbjFPWjJuazlSb1hTYnhMOEdW?oc=5",
+   "zone": "riga",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T10:16:52.217Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261229-на-российско-польской-границе-загорелась-фура-из-с",
+   "ts": "2026-12-29T08:15:00Z",
+   "titel": "En lastbil fra Serbien, der var på vej til Kaliningrad, brød i brand ved den russisk-polske grænse.",
+   "resume": "",
+   "kilde": "klops.ru",
+   "url": "https://klops.ru/proisshestviya/2026-12-29/397851-na-rossiysko-polskoy-granitse-zagorelas-fura-iz-serbii-kotoraya-ehala-v-kaliningrad",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-29T10:16:52.221Z",
+   "orig": "На российско - польской границе загорелась фура из Сербии , которая ехала в Калининград",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
    "ts": "2026-12-29T07:14:00.000Z",
@@ -61,7 +94,24 @@
    "tilfoejet": "2026-12-28T22:47:04.856Z",
    "orig": "Путин объяснил нарушение российским самолетом воздушных границ Финляндии",
    "oversat": true,
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261229-путин-извинился-перед-финляндией-за-сбитую-ракету-",
+     "ts": "2026-12-29T07:15:00Z",
+     "titel": "Putin har undskyldt over for Finland for det nedskudte Kh-101-missil og bekræftet, at et An-124-fly har overtrådt grænsen",
+     "resume": "",
+     "kilde": "news.israelinfo.co.il",
+     "url": "https://news.israelinfo.co.il/151465",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T10:16:52.221Z",
+     "orig": "Путин извинился перед Финляндией за сбитую ракету Х - 101 и подтвердил нарушение границы самолетом Ан - 124",
+     "oversat": true
+    }
+   ]
   },
   {
    "id": "20261228-natos-nuclear-expansion-exposes-strains-within-all",
@@ -8037,6 +8087,48 @@
      "tilfoejet": "2026-12-29T07:03:11.609Z"
     },
     {
+     "id": "20261229-putin-blames-malfunction-for-russian-missile-over-",
+     "ts": "2026-12-29T07:09:41.000Z",
+     "titel": "Putin Blames Malfunction for Russian Missile Over Finland",
+     "resume": "",
+     "kilde": "Mena FN",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVlBkaHRVUGxhWmdObXFVNnNQak0tUU9kU1dES0FSOTljNFZzX2ZuR3pjOTZVX3U3dnB6aW5WLWNnUlJ5RGVsSnU2UDhFc1pQTWRKV0lyLXU5eXJEVzB2Y3VoQ3BXTjgzZnJfSGl2Rl9fOTY4NFZfR3VpMlQ3bHRSZXE1WkZuUnJwTGRPUmVmZlU?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:16:52.219Z"
+    },
+    {
+     "id": "20261229-we-will-not-be-able-to-end-this-war-without-talkin",
+     "ts": "2026-12-29T07:30:00Z",
+     "titel": "  We Will Not Be Able To End This War  Without Talking To Putin , Finland President Admits",
+     "resume": "",
+     "kilde": "zerohedge.com",
+     "url": "https://www.zerohedge.com/geopolitical/we-will-not-be-able-end-war-without-talking-putin-finlands-president-admits",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T10:16:52.221Z"
+    },
+    {
+     "id": "20261229-vladimir-putin-admits-to-finland-missile-incursion",
+     "ts": "2026-12-29T07:30:00Z",
+     "titel": "Vladimir Putin admits to Finland missile incursion , blames technical fault",
+     "resume": "",
+     "kilde": "jpost.com",
+     "url": "https://www.jpost.com/international/article-919644",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T10:16:52.221Z"
+    },
+    {
      "id": "20261229-lithuanian-pm-backs-finnish-presidents-call-for-ta",
      "ts": "2026-12-29T07:33:00.000Z",
      "titel": "Lithuanian PM backs Finnish president’s call for talks with Putin to end Ukraine war",
@@ -8163,6 +8255,20 @@
      "tilfoejet": "2026-12-29T08:47:31.071Z"
     },
     {
+     "id": "20261229-putin-issues-rare-apology-to-finland-after-dangero",
+     "ts": "2026-12-29T08:30:00Z",
+     "titel": "Putin issues rare apology to Finland after  dangerou Russian missile mistake",
+     "resume": "",
+     "kilde": "mirror.co.uk",
+     "url": "https://www.mirror.co.uk/news/world-news/putin-issues-rare-apology-finland-38019207",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T10:16:52.221Z"
+    },
+    {
      "id": "20261229-putin-admits-russian-missile-violated-finnish-airs",
      "ts": "2026-12-29T08:34:38.000Z",
      "titel": "Putin admits Russian missile violated Finnish airspace and blames a technical malfunction",
@@ -8203,6 +8309,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T09:02:47.230Z"
+    },
+    {
+     "id": "20261229-russia-vladimir-putin-acknowledges-missile-crossed",
+     "ts": "2026-12-29T09:00:00Z",
+     "titel": "Russia Vladimir Putin acknowledges missile crossed into Finland in rare admission , blames  technical malfunction  ",
+     "resume": "",
+     "kilde": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T10:16:52.220Z"
     },
     {
      "id": "20261229-putin-apologizes-for-russian-missile-in-finnish-ai",
@@ -8343,6 +8463,36 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T10:03:35.473Z"
+    },
+    {
+     "id": "20261229-finland-to-buy-antidrone-radar-after-russian-missi",
+     "ts": "2026-12-29T10:06:52.000Z",
+     "titel": "Finland to Buy Anti-Drone Radar After Russian Missile Entered Its Airspace",
+     "resume": "",
+     "kilde": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYnl5UjVBV1hXRm5rRzJjNVdxUmZNcjg3R2Npbk4xeW0xWnJsRGV1cEduMmxaVDNKNVVDZ3Y4LWdNdmJpZkl5a3lyQ0JVc3RnamNERFNaNUxjNGp3RTJjSXdMV0dYTnFrQjNReE5FdnhRYzlId3R2WkNHV2YzTXN0NGJKVWM5SENaOWVOVHFGXy0yY1J4MzVPM2hSaEc0cVBpZlp6VWlPSTl0WXRCeFdjdDV3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:16:52.218Z"
+    },
+    {
+     "id": "20261229-putin-issues-veiled-nuclear-threat-to-finland-afte",
+     "ts": "2026-12-29T10:07:10.000Z",
+     "titel": "Putin Issues Veiled Nuclear Threat to Finland After Kh-101 Missile Shootdown, ISW Says",
+     "resume": "",
+     "kilde": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjJNYURxd2k5U2Jhay1jdVh1czdUVWJ5QTJPSXIxVVI2RF9QOVRvRjEtaVdLeUZNZjZFdjVLWFR0OHRDOU9BQldoUlRQX3RmVFJDTlJBWWt1OS1TZ0Fpb0JicUp6MTdVcmZGR0Q2S291bFhrUGNrbXF3Q3JkbV9tVHhjalFTSDN2WUVENndVSEZFRW1QM09peU90Mm10ODkxMFd2Yk56TVFYS28xbHJQcE1MTTNSdnhkLXY5dGtJVU4?oc=5",
+     "zone": "finland",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:16:52.218Z"
     }
    ]
   },
