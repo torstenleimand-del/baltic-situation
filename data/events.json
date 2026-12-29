@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-29T01:17:08.322Z",
+ "opdateret": "2026-12-29T01:33:22.581Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -11,11 +10,10 @@
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
-  "Analyse",
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7585,6 +7583,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T01:17:08.147Z"
+    },
+    {
+     "id": "20261229-putin-apologizes-to-finland-over-russian-missile-a",
+     "ts": "2026-12-29T01:12:00.000Z",
+     "titel": "Putin Apologizes to Finland Over Russian Missile Airspace Breach",
+     "resume": "",
+     "kilde": "ClashReport",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWFkb3pPblFTdXh2U3RfMmUxcnFQNUVZTlRzV2U3V2wzOG0tOXp6MHhwRk9ULUVsMkhLbm9kczZvcGUxNFVYcDZzYVlwbjdrdEFTYW5fcU9HN1JwZVZQZ2djR3JWMFhUVGtWX3NiQVZwdFk1WjFCallBX0laRUU3b0FiWWJ0WW1VSnI5TzMyMDJXckVMNjFHaDNkMEg3dUluLXF2OEZPR3NhRnJUMDNhdndfcHA2dw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T01:33:22.401Z"
+    },
+    {
+     "id": "20261229-putin-acknowledges-russian-missile-breached-finnis",
+     "ts": "2026-12-29T01:21:00.000Z",
+     "titel": "Putin Acknowledges Russian Missile Breached Finnish Airspace – Stubb",
+     "resume": "",
+     "kilde": "TVC News",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWW05YmtaYlZLaHZUQTlaM3A1X2tWVDJmZkJxWXRleFBFUzVNbWtKOUNnVy11UUR3Zlk3aHNpSmdMWi1sV1VUT1hadUhiS2psckplcVJVV2g1ZS1kemFRTjhKYmNqMHp4SFFPZFR4dGxXSjZNaFJQd3pjWHFzUzE4ZUw3M1pYdlJGNkdLZWRwTFZReC10?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T01:33:22.402Z"
     }
    ]
   },
