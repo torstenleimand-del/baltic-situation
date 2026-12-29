@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-29T20:33:06.721Z",
+ "opdateret": "2026-12-29T20:47:32.045Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-putinundskyldning-er-bemærkelsesværdig",
@@ -9733,6 +9733,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T19:18:44.909Z"
+    },
+    {
+     "id": "20261229-polands-accusations-against-russia-over-airspace-v",
+     "ts": "2026-12-29T20:36:18.000Z",
+     "titel": "Poland’s accusations against Russia over airspace violation",
+     "resume": "",
+     "kilde": "The Nightly",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDlXeVhUZ2FENWN4SzgzY1VDdGRwWDh1NnF0NGlLbFFybGduQzA3QklUVFVleGdYUFlXRjlfQVpYaEhTckNGWGZ5VU5BMVdYNDZsQmkxS1hsM0J6ZkxxMWhGcFhkSWdFUmtWcG56Q0pYSi1YOUU5QjdBcV9WM1g5ZE5IMUNSSDFXVXJKVjZ2X1NFS2lsSHdvRVY3c1ZNWExMUW16X2FQQjNxSHlQdHhwb0JEcGxuVGpyWVpzY3VGMGJXRlJqZ0p1em4tVU05RldJTkFRNjR1Yw?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T20:47:31.858Z"
     }
    ]
   },
