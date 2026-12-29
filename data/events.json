@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T04:47:19.053Z",
+ "opdateret": "2026-12-29T05:02:40.604Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7756,6 +7756,20 @@
      "tilfoejet": "2026-12-29T03:03:29.347Z"
     },
     {
+     "id": "20261229-putin-attributes-finnish-airspace-incursion-to-mal",
+     "ts": "2026-12-29T03:00:00.000Z",
+     "titel": "Putin attributes Finnish airspace incursion to malfunction",
+     "resume": "",
+     "kilde": "WION",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNakpMdzZ6aGhrYktfYzM3bkRPTTN6a0xsNTNhdjdVTDg4U181cWZaZzFhb2lrOHQtTlNabEEwbzNkektCQ0pPLXkzRXRxbThPaklFVkNTcFduMzZSUVJtbHhoMnkxcGdkZzVMSHJKT3dmVmhOdGl4cThpb1ZMLU5JV3lxb0Jjc0ZXMG1GVkdGNkVSYWFjcFdYSHZwX2E4eHpqeEZrSU1B0gGrAUFVX3lxTFBVSEp0V1d6YnNFXzlkbXAyRDJSN1ZSNjdIWXpwVUE0bzhBME1NWGNFb0NFUEZfeU9KeHlzWkl1LUdlUHZDOG5UZFhJQVZiOTM5S0JWbVNzeTY1SFM0U1FkaTFSU2lQdHdfNUtxaXpLdzNlYkFaaGNIY0FLaGJEd3NWSnp5WEV2NHk3U3VDc3NnR3JXS1pSTUdwcE9MUjE0akJaQjNsZWhfQlVlSQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T05:02:40.460Z"
+    },
+    {
      "id": "20261229-putin-says-technical-fault-caused-russian-missile-",
      "ts": "2026-12-29T03:06:47.000Z",
      "titel": "Putin says technical fault caused Russian missile to enter Finnish airspace",
@@ -7824,6 +7838,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T04:32:23.911Z"
+    },
+    {
+     "id": "20261229-putin-issues-rare-apology-to-finland-amid-escalati",
+     "ts": "2026-12-29T04:19:00.000Z",
+     "titel": "Putin issues rare apology to Finland amid escalating Russia-NATO tensions",
+     "resume": "",
+     "kilde": "The News International",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3pScjBldFdHdmZTcmE1WVhMTVhOdGhsb2tSc0tLVE0tQUhBcjdNcFViTktXTnFORDZsMDFob1IyVVJIZ3BKajNUZWNSTHRiZWwtZlM3dTdfRGFVZFFWYnQ5bGdLN2xnU1ZjU0RmcEFOck5TUFFoWTFsNHBuTjVSTmtzSVBDZUhHRHpfQy04MHZjTWhIY1ZvaXo1QkQtT0Jqdy1OUzV1bnM3aUFaRXRqZFBFdVJ5Z9IBsgFBVV95cUxPSTE4cEQwQkwtVks5MGdfSUlGaF9hM1B4ekpVNE52dXV3TEozY3ZNTFpxYnlFM0t5QUVOVU1yYXBLYmEwTm9TcnQ1SHMxS1hkT005bFQ0Z1liTHk4RnR6UElOU09fS0xCQUdyOGFuQ2JCMmhuWTFNNEdGV0Z6YzVfelBqRzNYZFBYMEtsaWJmT2hOMnFzTEpLakRtT0s2LW9DOFhTaFpXcWNlOXBHVXI0VHZn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T05:02:40.459Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-missile-breached-finlands-air",
+     "ts": "2026-12-29T04:58:15.000Z",
+     "titel": "Putin admits Russian missile breached Finland’s airspace as Moscow threatens NATO’s eastern flank",
+     "resume": "",
+     "kilde": "EUalive",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdU5VSUhkZWQtVnFJRzIzcUtWZ3pUbVltRm5tY09tNzY0N0E1MGdsbk81VzBxT1NUTklNWUEzc3ZGRmxkTVRvU3BBamtzdkw5UDM4S0VFQ2oyQ2U3cDdaZnJKakFnazU4S05BczNZdUZMZmo5LWluVDRXd2dwRGIxbHJ0UWdPSk1NalBiV2FEa1BYYXQ3eFBBUl9MWVBUUXlWbTB3ajh1MjBtSW1EOExycVJRM216UTA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T05:02:40.459Z"
     }
    ]
   },
