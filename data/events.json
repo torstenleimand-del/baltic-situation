@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T02:48:11.310Z",
+ "opdateret": "2026-12-29T02:56:19.585Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7653,6 +7653,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T01:47:53.890Z"
+    },
+    {
+     "id": "20261229-putin-acknowledges-russias-responsibility-for-miss",
+     "ts": "2026-12-29T02:20:30.000Z",
+     "titel": "Putin Acknowledges Russia’s Responsibility for Missile’s Finnish Airspace Incursion: 82 outlets compared",
+     "resume": "",
+     "kilde": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUFIxc0RqYm80eUplUXA3U0NiZ1RBWFZGTnctQkQ3Skc0bmtJLXRveTVCWVVINHFzV0JVS2VxUXJJSEQxSUphUnZsaFAzd0pIWl9USTB0bk93emwwSm1MbWZJcFh1TlFrUTlLY0J4QnlZWjMtckl4VWk5RjNKV1NRb3Njbml5WGQ5ZkQ3czdjdGxjWVdxRVhOeDdVak5lUVlQaFNDakF0TE9KQkt2RldqYTdGSnZjQVQwc1FSYklKWV9TUmF6SkZyTHNHMW44cXpWTGF0ZzB2OTZRamJ4X011Smc5b09EaUhSMGc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T02:56:19.399Z"
     },
     {
      "id": "20261229-putin-apologises-to-finland-after-russian-missile-",
