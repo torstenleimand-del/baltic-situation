@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T07:33:01.579Z",
+ "opdateret": "2026-12-29T07:47:38.085Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
@@ -8007,6 +8007,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T07:03:11.609Z"
+    },
+    {
+     "id": "20261229-lithuanian-pm-backs-finnish-presidents-call-for-ta",
+     "ts": "2026-12-29T07:33:00.000Z",
+     "titel": "Lithuanian PM backs Finnish president’s call for talks with Putin to end Ukraine war",
+     "resume": "Lithuanian Prime Minister Mindaugas Sinkevičius says he agrees with Finnish President Alexander Stubb that talks with Russian President Vladimir Putin will eventually be necessary to end the war in Ukraine.",
+     "kilde": "LRT English",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3159076/lithuanian-pm-backs-finnish-president-s-call-for-talks-with-putin-to-end-ukraine-war",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "LRT English",
+     "tilfoejet": "2026-12-29T07:47:37.894Z"
+    },
+    {
+     "id": "20261229-putin-acknowledges-russian-missile-entered-finland",
+     "ts": "2026-12-29T07:40:35.000Z",
+     "titel": "Putin acknowledges Russian missile entered Finland and blames malfunction",
+     "resume": "",
+     "kilde": "PRESS Insider",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PUHVuYW1FdVM3OUJPbTNsZjNWQzB3OVBEMnM0dEpDWWs5blZTZUpuU25wYm93cHlVTkFkWUI5RmhYcE5TTWZRbWNTcnJtMW03eDM0WUthZGYzMEw4Um1ZYTZoM0VSMGZlcl9GNEFNS0o0cV9POC13NGZEWkY?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T07:47:37.890Z"
     }
    ]
   },
