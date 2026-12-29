@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T02:17:29.313Z",
+ "opdateret": "2026-12-29T02:32:46.339Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -7499,6 +7499,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T00:03:10.817Z"
+    },
+    {
+     "id": "20261228-putin-blames-malfunction-for-missile-over-finland",
+     "ts": "2026-12-28T23:10:00.000Z",
+     "titel": "Putin blames 'malfunction' for missile over Finland",
+     "resume": "",
+     "kilde": "香港電台新聞網",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Mb0hRbEdXdXVOZ3dXUERyRmlyQldDNmpNblhEY001SExjVExhbGRUTlQtSWlTR05nUVM2TllYVE43WXZ2M3R4bTR0MnNaSDZTYkhwc2x4RFMySnhqQjZuSTlMdXI1QW5HY3JYUXc5cw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T02:32:46.227Z"
     },
     {
      "id": "20261228-putin-admits-russian-missile-violated-finnish-airs",
