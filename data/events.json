@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-29T10:16:55.872Z",
+ "opdateret": "2026-12-29T10:32:44.891Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "10 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261229-russian-navy-edges-closer-to-latvian-sea-border-ar",
