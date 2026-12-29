@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T11:03:08.877Z",
+ "opdateret": "2026-12-29T11:17:26.113Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-russian-navy-edges-closer-to-latvian-sea-border-ar",
@@ -8534,6 +8534,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T11:03:08.669Z"
+    },
+    {
+     "id": "20261229-finlands-fa18s-intercept-cruise-missile-as-putin-a",
+     "ts": "2026-12-29T11:03:00.000Z",
+     "titel": "Finland's F/A-18s intercept cruise missile as Putin apologises",
+     "resume": "",
+     "kilde": "Aerospace Global News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVQyUGF1SFVVTENFZ3hJZU1sblNxM0hQZ09PdlJsNVhFRENFRk9KbnozYUdUM01FU2RQTE0ta3BYVUV4VlJoR1hjYkVmdFNaOUVUekRWUV9SeUlDR2JaYlZrTjljckVmVE1OLTZrd3pwcFFlT1JJeGpZdGRJMEFjZW5vazA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:17:25.997Z"
+    },
+    {
+     "id": "20261229-putin-acknowledges-responsibility-for-finnish-airs",
+     "ts": "2026-12-29T11:07:25.000Z",
+     "titel": "Putin acknowledges responsibility for Finnish airspace missile incursion",
+     "resume": "",
+     "kilde": "Airforce Technology",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vU2dQb1hncUFOZVY5WGhJV1VlQndfcTlNOXpudTRPN1hEamJpX2lzQXZxVmtjMFJsMHNBMnp4Zl82aHZsOUhBUUxzMk90WTZlZGFfdzR4YmF6Wm5JN005b1hDQWxIVVZSVFBLUzNZUTBZak5pR2twTXh0dW5VY00?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:17:25.997Z"
+    },
+    {
+     "id": "20261229-putin-acknowledges-russian-missile-incursion-into-",
+     "ts": "2026-12-29T11:11:18.000Z",
+     "titel": "Putin Acknowledges Russian Missile Incursion Into Finnish Airspace, Cites Technical Malfunction",
+     "resume": "",
+     "kilde": "The Diplomatic Insight",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTThJSW9Ubi1FR0tSTTY3cm1tZnhvZGlBX0RUaHVUWmV3WVFLcjFGODRpSFlNNVQtTlZfMTJwb2Q4NDFMWGZSNkVuSEE0STJZMEU5MXhyb25iWDVRSTFoQkdKdFZrd01yZEgzR1JzaVpkSkJZRHBJbV9CaVROSmNFbWRCVEN4dnBQRVpqcWd6TGdDZkRNLUx3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:17:25.998Z"
     }
    ]
   },
