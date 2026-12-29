@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-29T18:17:15.267Z",
+ "opdateret": "2026-12-29T18:32:21.404Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-can-putin-split-nato-by-treating-poland-and-finlan",
@@ -9524,6 +9523,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T17:47:01.336Z"
+    },
+    {
+     "id": "20261229-experts-split-on-whether-to-believe-putins-claim-t",
+     "ts": "2026-12-29T18:19:20.000Z",
+     "titel": "Experts split on whether to believe Putin’s claim that Russian missile over Finland simply malfunctioned",
+     "resume": "",
+     "kilde": "https://theins.press/en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNdlpnenkwTmhDMER3MXdHUi1RclluZ2FwdDQ4T291bDNxWDU0bzhxTWt0MmJVMklhbkZHeXpJZWM3c1ZNZm5GeEpWaw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T18:32:21.049Z"
     }
    ]
   },
