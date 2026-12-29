@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T10:32:44.891Z",
+ "opdateret": "2026-12-29T10:46:25.728Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-russian-navy-edges-closer-to-latvian-sea-border-ar",
@@ -8492,6 +8492,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T10:16:52.218Z"
+    },
+    {
+     "id": "20261229-finland-to-buy-80-million-dronedetection-radars-fr",
+     "ts": "2026-12-29T10:31:03.000Z",
+     "titel": "Finland to buy €80 million drone-detection radars from Dutch supplier",
+     "resume": "",
+     "kilde": "EU Today",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DN0tOY1JaVTVUS0R6ZG9mYVk5UnlUc2pIdkd4UGJOZHB3MlRYNHVzWlFVME5QNTR0ZTdsZTZIaU5wck53ZTIwX2dGd1hHQjQ1ZHFsTTFYTERTV0haMmY5azI0b0ZpOTJvX1U0amhyRmIxbHQ0bmc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:46:25.572Z"
+    },
+    {
+     "id": "20261229-putin-insists-cruise-missile-that-crossed-into-fin",
+     "ts": "2026-12-29T10:32:50.000Z",
+     "titel": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
+     "resume": "",
+     "kilde": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVX3BQLVdzU05UT2pCUnNiaVZpQ3F4VjkyXzhUOUowM2dXRW1VbXpvejBUUlNhaWE4c1FqOUVmd0hnRW1PMGRlNnVwbERhMS1IbFlEamxQbVd5elgwY2hnRVY0cXNJdmRDNTdDX2FDYjRFS1paeFVudlJfaFRLUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:46:25.571Z"
     }
    ]
   },
