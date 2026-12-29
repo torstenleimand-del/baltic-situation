@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T14:32:32.800Z",
+ "opdateret": "2026-12-29T14:47:10.460Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -9042,6 +9042,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T14:32:32.576Z"
+    },
+    {
+     "id": "20261229-russia-trying-to-divide-nato-allies-over-airspace-",
+     "ts": "2026-12-29T14:36:00.000Z",
+     "titel": "Russia trying to ‘divide’ NATO allies over airspace violations, warns Poland",
+     "resume": "",
+     "kilde": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjJVLWNZRVprNHhBczNJQTVlVHlKS0RqcWg5dGxBbXZ5c1JaYVF3dTM0ZmE0WUZEUm12RF9hTS04V0tFdk51dHpoTl9Rd0JHaDdiNi1iTGRrdFZyQ2thYlNIdU9Dclh6MGNCMUUzSXBDSDZZc3ZCM3g3MGRpbnpxTFlKLUZIVkQwNjNaMXpWMWxkSnRnOGFYbG5BbnR4cUEtZkE?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T14:47:10.230Z"
     }
    ]
   },
