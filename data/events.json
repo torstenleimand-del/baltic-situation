@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T11:17:26.113Z",
+ "opdateret": "2026-12-29T11:32:21.530Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russian-navy-edges-closer-to-latvian-sea-border-ar",
@@ -8562,6 +8562,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T11:17:25.997Z"
+    },
+    {
+     "id": "20261229-finland-to-spend-80-million-on-antidrone-radars-am",
+     "ts": "2026-12-29T11:10:09.000Z",
+     "titel": "Finland to spend €80 million on anti-drone radars amid reports of airspace violation by Russia",
+     "resume": "",
+     "kilde": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ1l6TWlvREpadjNMS0NYSG91WmlvQmNITFEzTnFUS184djdkU1lja195TzJ5N29JZHVNRy1QVm1iV2pKR3FqVDU4MVczeG9uSFZBbmdqZXRHT29jcTI0SEhLOWFvUUJmbmlKWE1OVk50c2hHT2pmelJPVGQzWGdJRlVpNjJlSzg1NGliVWV3dnNpcG52RlRZamFFTWk3LUE0UXlfZjZrRjA1OS1nTzV3WklUbXBUY1FXMWpUQWQ5UC0zT3lKSlI4Ml8yYldVNlp4bVpSeDVXTdIB3AFBVV95cUxOX2J6MW1KTHJfYV9HVE1pNzl1VUl5RkhUN09vYkZadHdNbFp3eldKV0t6djgxRjVFMDdIQ0VLYm5YMGtCM3hZdUdKTVF4LWxvemxzakxReGhFejlwNmNoTXZwLUFxY2lSNm14aHJGT2tPU0FNRXJEZHk0NG1ZS1AtbU5MMUpyaFR4aFpSS0VIaHl6YzNtU0xzQVc3dW1GOG1yMXFLczdFX082WDRVUExqWHFxZjVWNXQxay0tQjlUcjVtaldPYzVwV3RBRGtTSFNnT0cwLTNYNTZJVFoy?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T11:32:21.401Z"
     },
     {
      "id": "20261229-putin-acknowledges-russian-missile-incursion-into-",
