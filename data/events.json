@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-28T23:48:06.055Z",
+ "opdateret": "2026-12-29T00:03:10.948Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261228-путин-объяснил-нарушение-российским-самолетом-возд",
@@ -7444,6 +7443,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-28T23:18:09.610Z"
+    },
+    {
+     "id": "20261228-vladimir-putin-apologises-to-finland-over-missile-",
+     "ts": "2026-12-28T23:05:30.000Z",
+     "titel": "Vladimir Putin apologises to Finland over missile incursion",
+     "resume": "",
+     "kilde": "Verkkouutiset",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1ZhX0x3TVJYOEp2MnB6YnlfYV9oLW9DVHl4V1RzbnU1RFhwdWc2blZnM0djblptZ090OHRzczVvVmVtYUFoak1MTy01ZnlwODh4N19TcWEzVmdOOFZleTZQdHU4bVZsVVdqTEl0eHpQNWR3T0cya1ZXRjFnLTdLVE1PejRGc1E1SmFZOWtRM0J3a19rWkN5Z1Nn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T00:03:10.817Z"
     },
     {
      "id": "20261228-putin-admits-russian-missile-violated-finnish-airs",
