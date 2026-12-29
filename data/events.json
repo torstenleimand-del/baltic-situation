@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T07:47:38.085Z",
+ "opdateret": "2026-12-29T08:02:58.522Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
@@ -7951,6 +7951,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T06:32:32.859Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-missile-crossed-into-finland-",
+     "ts": "2026-12-29T06:29:00.000Z",
+     "titel": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+     "resume": "",
+     "kilde": "WHQR",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLW96NlR4SUJIRlZOS1hKQjF0SWdaZlk1RG9yaXdlaUxaeU82bHNUV3YwT2ctVkRLTFY1TjN1QUtIRzYydzdXUlo5ektZQnJBWHNVZU9nNnRYWWhpcmhDVk9WOFIwQXhxRWh2am5VVGQwSG44ZHJ0aU85dTlVMndwdGR4U19GbXFBa1dydFVXOEhFM0Z5dGVDMkpMMmtodFFfbkE4ejh4em9PUkpoaVpn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T08:02:58.325Z"
     },
     {
      "id": "20261229-putin-acknowledges-russias-responsibility-for-miss",
