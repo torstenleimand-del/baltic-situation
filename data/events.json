@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T17:17:10.898Z",
+ "opdateret": "2026-12-29T17:32:38.534Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-inside-nuclear-bunkers-beneath-helsinki-where-finn",
@@ -9245,6 +9245,20 @@
      "tilfoejet": "2026-12-29T14:47:10.230Z"
     },
     {
+     "id": "20261229-in-rare-admission-putin-tells-finlands-stubb-a-rus",
+     "ts": "2026-12-29T14:49:07.000Z",
+     "titel": "In Rare Admission, Putin Tells Finland's Stubb a Russian Missile Strayed Into Its Airspace",
+     "resume": "",
+     "kilde": "Sacramento Bee",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10b1BRdzIxbHA0QWl2elRvWDhBX1JFNjZpbmNZQ2pGM19yeXpLMDFCdmFzTV9ISVQ2VERNMVAwQmh1Ulk2RVVCX2paZUVSSEN6SDVnR3V2enNKb3NNSFMtanptbDRaQmdEUWQ3Z1ptT3ZxUmowTHVPV190VQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:32:38.300Z"
+    },
+    {
      "id": "20261229-nato-nations-warned-over-russias-differing-respons",
      "ts": "2026-12-29T14:50:00.000Z",
      "titel": "Nato nations warned over Russia’s differing response to airspace incursions",
@@ -9383,6 +9397,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T16:33:22.126Z"
+    },
+    {
+     "id": "20261229-tusk-warns-russia-is-trying-to-divide-nato-over-ai",
+     "ts": "2026-12-29T16:57:00.000Z",
+     "titel": "Tusk warns Russia is trying to divide NATO over airspace violations in Finland and Poland",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0VJRUt4Y0MyOVExUkJlQkdDeVVLd3pTTlV3TlBzYVl0SE1faTFBaXE3SUhIRy1hNUc4V0pMbFRoWmRUZlR0VS1LbmdXSkQxMXBXS1JKdDNKQnlGX3BMQXZsQkQ4Y2RMZTd3Z053NFE5dVBMTDJOcThPQ3JUeWpmbTdFVkg0ODJ2NEJINW5EblhadldtWUdGbkJFS2RxR2J5R05QRWsxajJhQk91d2fSAaoBQVVfeXFMT1BiM3lESG8wSUFCRW9ueTBrV2d3SUxUczZMaE5NdFdMRm1vMHNadHpfUnpiS01fV1VvLXRxVkRiTGdldVZIN2kyRFdrc1dHeDZkc1dEN2dLaEZYdFMybjkxZFpYb2NKU0o1dXNvT2N3dzE1NkNudkJnWGprUzlMMk5RZVI1TFZ5NkdKSHo2N2hvbEhIbzE3WUpIeTAtSWJiSE1UR0lIdVF6TVE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:32:38.301Z"
     },
     {
      "id": "20261229-a-russian-missile-attacks-finland-what-is-putin-up",
