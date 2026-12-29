@@ -1,12 +1,11 @@
 {
- "opdateret": "2026-12-29T16:47:04.169Z",
+ "opdateret": "2026-12-29T17:03:26.668Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -1006,6 +1005,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T14:32:32.578Z"
+    },
+    {
+     "id": "20261229-finland-turns-to-dutch-firm-robin-radar-for-multim",
+     "ts": "2026-12-29T15:03:02.000Z",
+     "titel": "Finland turns to Dutch firm Robin Radar for multi-million drone hunter system",
+     "resume": "",
+     "kilde": "AeroTime",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVBMUVc2MG1xMnJ0QzdMR05pUkNtQUNNLTcxZnJfQUUwMUNJZnJUTEFUbkRHSnJjMThNWlRSME9UYjJjXzF1ZTVvX3FobkZuZV9EY1Z3cXREbDZBZ29wc0xHWTV4RjVCY3pxemM0V0IzMEV5bUsxMDIzaUhfeTQ4MG9pWHBUY0FuZjRBSTdn0gGTAUFVX3lxTFBwT2p4OFY4RE9GTjR0ODVsSUowNnZJTnd4eHBEbUtmTkhGakl0cG56YUctZUdmOGwwM1FFY215SGFQRk14ZnpHeGlfeFhnY2VZbWNyS0xUblY5UTlwa3pteGpoY09iLUY1S2lXTkx3WDFGYXVmTEVKS3dlZVRDS2NtSXZoOWktMnRrWFNydEo1OWVtMA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:03:26.498Z"
+    },
+    {
+     "id": "20261229-finland-to-buy-radar-after-russian-missile-incursi",
+     "ts": "2026-12-29T16:00:00.000Z",
+     "titel": "Finland to buy radar after Russian missile incursion",
+     "resume": "",
+     "kilde": "Taipei Times",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93eXRmSkN6dWpMQUh6VDg3TEh2RjVWUjB4VE51VkU1OFV6ZmxyRXl6U3Y3dmdHZzR6MkRFRE9lRzNydFREdFRrN1Z6T3ozSEcyQmd6aDgwSGJnZ0RRRm9uYTdBaXdJLTE2RlNRMGN5Mm8xN0pqeExubA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T17:03:26.497Z"
     },
     {
      "id": "20261229-finland-boosts-air-defences-after-shooting-down-ru",
