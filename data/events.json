@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T09:47:33.321Z",
+ "opdateret": "2026-12-29T10:03:35.624Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
@@ -8247,6 +8247,20 @@
      "tilfoejet": "2026-12-29T09:32:37.478Z"
     },
     {
+     "id": "20261229-putin-says-russian-military-failed-to-shoot-down-m",
+     "ts": "2026-12-29T09:25:41.000Z",
+     "titel": "Putin Says Russian Military Failed to Shoot Down Missile Heading Towards Finland in Time",
+     "resume": "",
+     "kilde": "REFORM.news",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjNEeWRhTkpEX0lVLTVSaUJ3NzFZc1ZMSklWM09FTExvM1liTzV1X2pGU3FXQW9UR1VKLUxnSlBpWWxwNnJmWDZ0cElBbGZiRTJfUlB4TzhJRlE4YlIxcHBlZ1QzX19rM3FTRExmTVduRFVYUDNoNmVoWGNIYkkwV0lMWmkwTkVYU1FqVlNqUFRVVVB1TUNSUG1IZkpZSEVmUElpYlZjeVZPWlFYT0g5ZjVR0gG3AUFVX3lxTE0ySWxUdk9md2l3eVYxanFLci1nbEZZUl8wcmdHVGtLQ1U4MU01VHVEclRWWmxNdFU2U1BPNTNnbFhudmFDMHZ6VmdMblp4WlNQVnozOTBLZ0RSSGZBOXVoWVl4OUxKZk1WeTVwSkhxOU1qWGpRUGNjN05rb3FSZW9kWi1pTHVURXZMMGtzSnpqc2lwVjdsR25idm9JRjM5ZzU4QzYtOVF0UkxmRjlFWE5ZeS1LRkM0RQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:03:35.473Z"
+    },
+    {
      "id": "20261229-finland-holds-russia-responsible-for-missile-incur",
      "ts": "2026-12-29T09:28:00.000Z",
      "titel": "Finland holds Russia responsible for missile incursion as Putin apologizes — Stubb",
@@ -8275,6 +8289,20 @@
      "tilfoejet": "2026-12-29T09:32:37.479Z"
     },
     {
+     "id": "20261229-putin-denies-russian-drone-entered-polish-airspace",
+     "ts": "2026-12-29T09:34:15.000Z",
+     "titel": "Putin Denies Russian Drone Entered Polish Airspace",
+     "resume": "",
+     "kilde": "REFORM.news",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OMEh5WDRCaXZ6bjhSTXdYMnRHU1YzbnJKY1pjam8zUEdCTjM3eXgwdWpiNmVEbnRPM3pjLUpyRW1RTlVTajJrclRKZkR2MWdPMzZRQ2daeWkyZW81ejVZTVNqbEFsMC0wQkExZGJwT0YyYlg5NFZhSTJibFItajDSAYQBQVVfeXFMTnNfVlZuYThYRExKbnpjUFV6MmZzOUQ2dXZLaW5uWk5pSWNzTTVVa2QxaDlrMkRPajNvSWxYRmw1TXNMaWc3by04OWo1NFIzUUx6d2Q1SnlUcWdHcTZnN1pnbVdFUzBtR21mOGUzdlpmRDhIRTZ5dk9KMUdPb2haYzA0OThz?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:03:35.474Z"
+    },
+    {
      "id": "20261229-finland-will-purchase-an-antidrone-radar-system-wo",
      "ts": "2026-12-29T09:42:35.000Z",
      "titel": "Finland will purchase an anti-drone radar system worth 80 million euros after a Russian missile entered its airspace",
@@ -8287,6 +8315,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T09:47:33.157Z"
+    },
+    {
+     "id": "20261229-finland-to-buy-667-million-antidrone-radar-system-",
+     "ts": "2026-12-29T09:51:00.000Z",
+     "titel": "Finland to buy £66.7 million anti-drone radar system following Russian violation",
+     "resume": "",
+     "kilde": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWm44amlXWElqQWJSTG91OFozVFBWQ3RYSVZlVGRSZUZYcGpDUzkzZ2MtZDItU3Y5Z3RjaUtxVld4c0NoWkFEM2swd2NTNzhYSjFjM1hXWUVtcEFlcV9pUW1EOV9NOFVWMDdfZGRXWW1UWTNaQjJWQWl2MmVTRnBwM3pEaXYzOE9KeWw5Z2R5MFNZMUwwQUZZWGJTc0owU2E0Qy15Wg?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:03:35.473Z"
+    },
+    {
+     "id": "20261229-finland-unveils-66-million-move-after-shooting-dow",
+     "ts": "2026-12-29T09:56:00.000Z",
+     "titel": "Finland unveils £66 million move after shooting down Russian missile",
+     "resume": "",
+     "kilde": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUwzYV93VFh6Uk90YXlFcVhJanYyODBZSTZmNC1tdkphN0pDVzZ1NFNRSEt3c0Y5WU05S0dUM19TeHJ4c1VSUFBLczNHSjZISDFNWW5FSjZhejZZcDRTRUVWbXJoQ2tyaGtFR05wTDlNbVNQa2I5Ri14M3ptWG1Eb3M4STFZUlZQWHh1SENDenpOYzNPYUNZQnVqcjg?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T10:03:35.473Z"
     }
    ]
   },
