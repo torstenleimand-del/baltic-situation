@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-29T12:47:33.622Z",
+ "opdateret": "2026-12-29T13:03:08.687Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -8677,6 +8678,20 @@
      "tilfoejet": "2026-12-29T11:47:11.582Z"
     },
     {
+     "id": "20261229-finland-to-spend-80-million-on-drone-detection-rad",
+     "ts": "2026-12-29T11:19:50.000Z",
+     "titel": "Finland to spend €80 million on drone detection radars",
+     "resume": "",
+     "kilde": "Helsinki Times",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0lKX0NoTVFUc1FXakZxcWo1SHFjTHNhVXdzeTRrRV9kc0ExdDhJcGdDZTdld1lXR21pN21oYkFyQlFfUk9VTWw1Ul9RWWVRTHgycjBYWnpFaThpRUFNR2FZbVk1WGJBRkVfeEVyMHdkWWRiT3VmeERnSExrMU9uRGd6S1l5SHNRZHc1UzNkcl9QMGU3SmpTZXh4QXNrNXBpU0JmaUlsU0ZKQks3dWNwME04OXk1WVloVFdwX2FUU2JmQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T13:03:08.483Z"
+    },
+    {
      "id": "20261229-russia-admits-cruise-missile-entered-finnish-airsp",
      "ts": "2026-12-29T11:22:00.000Z",
      "titel": "Russia Admits Cruise Missile Entered Finnish Airspace",
@@ -8815,6 +8830,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T12:47:33.410Z"
+    },
+    {
+     "id": "20261229-putin-issues-nuclear-threat-to-finland-after-missi",
+     "ts": "2026-12-29T12:48:00.000Z",
+     "titel": "Putin Issues Nuclear Threat to Finland After Missile Incursion: Analysts",
+     "resume": "",
+     "kilde": "Newsweek",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFlGZkFtcS1QZGd0eTZNcE1iV1VHNWJIWXdUZ0RzOXZyajc1WTF5UDFTTTg4Sk5kMXh2aF9WbFl0c2RYQUNyR0Y3ZXkwc3d1N0J3akNhWDN4STQtREZCOEx5U093VURrWDJuNkQ3Ul85MnlMUUdYY1lsdm56ZGVKaFpqSHZ1aWc?oc=5",
+     "zone": "finland",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T13:03:08.482Z"
     }
    ]
   },
