@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T19:32:26.830Z",
+ "opdateret": "2026-12-29T19:47:31.377Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261229-putin-boosts-flight-subsidies-for-kaliningrad-amid",
+   "ts": "2026-12-29T19:29:00.000Z",
+   "titel": "Putin boosts flight subsidies for Kaliningrad amid tensions with NATO neighbors",
+   "resume": "",
+   "kilde": "TVP World",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmdPSFJ3aUdibFFEbGg3MzNmR1BKTWwxY2tSbTRhX3Q5aGpJLTJjU21OdFN6bncwaGM5dHJseXQyS2ctby1rd3llZnpRNm9wYWVHYmI3d3Bzd080NldwSTFTWFA3V3NLSDZKUmNsR1lZRG5xMk1zYlhXek5mOVlaSHlZTkoxMnNSWmdvRTNGNkRodw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T19:47:31.141Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-can-putin-split-nato-by-treating-poland-and-finlan",
    "ts": "2026-12-29T17:50:00.000Z",
