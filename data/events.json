@@ -1,13 +1,10 @@
 {
- "opdateret": "2026-12-29T02:56:19.585Z",
+ "opdateret": "2026-12-29T03:03:29.479Z",
  "kilder": [
   "Google News",
-  "DR Indland",
-  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
-  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "NAVTEX",
@@ -7695,6 +7692,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T02:48:11.142Z"
+    },
+    {
+     "id": "20261229-in-a-call-with-stubb-putin-admits-russian-cruise-m",
+     "ts": "2026-12-29T02:57:30.000Z",
+     "titel": "In a call with Stubb, Putin admits Russian cruise missiles entered Finland, cites technical glitch",
+     "resume": "",
+     "kilde": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUE03Q2hjcG1XLTlPVGFNQkF1dnBvOWI3czYycEx3MnBBR1pSdUFNenJOVXFEaVJXWGo5b1FlNHVob2o1aEY4LTZvNkY2TzBCanVwTDBjUk1xOHIxLUJBaUFvcllQdHh3R2lGUFc1c0VNQkt4TzE2QzNSNS1DazhyTHNobmJta2RNdlFvMG9oLW1haGxmSWhCazU1OVBkUE9PdVNXekNBZ2JGUlBSR1diSV95RlU3RkVDRk4wTlFLdFFuVXhPc2hpNHRiODBXZUc2SnFrRlBTd0tSQdIB2gFBVV95cUxPUE03Q2hjcG1XLTlPVGFNQkF1dnBvOWI3czYycEx3MnBBR1pSdUFNenJOVXFEaVJXWGo5b1FlNHVob2o1aEY4LTZvNkY2TzBCanVwTDBjUk1xOHIxLUJBaUFvcllQdHh3R2lGUFc1c0VNQkt4TzE2QzNSNS1DazhyTHNobmJta2RNdlFvMG9oLW1haGxmSWhCazU1OVBkUE9PdVNXekNBZ2JGUlBSR1diSV95RlU3RkVDRk4wTlFLdFFuVXhPc2hpNHRiODBXZUc2SnFrRlBTd0tSQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T03:03:29.347Z"
     }
    ]
   },
