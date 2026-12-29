@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-29T05:32:10.895Z",
+ "opdateret": "2026-12-29T06:17:16.072Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -7894,6 +7893,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T05:02:40.459Z"
+    },
+    {
+     "id": "20261229-putin-missile-crossed-into-finland-in-unintentiona",
+     "ts": "2026-12-29T06:00:00.000Z",
+     "titel": "Putin: Missile crossed into Finland in ‘unintentional’ incident",
+     "resume": "",
+     "kilde": "timesdaily.com",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFJRc1JWN3YwYTdaOWJrdFRnaVJVWUpXMmhvV0Zqck5IVXZDSGNpQ1NOaG53M25NZEJtT3Z6OTN1eTNsaGhJb1VERkFJaFRkMmpaT1RrTEVSYkx3N2tCWjM4Qk9FalhCMExDTERXOGpfd3d2MWpxcUFPby1WYTIyblYyQm42U2xDRWJyZmdfQy1BeEJPYkllcEFnbXlTa1RMUG5DRllvR09uZTVQTnd6S3JqWEszNlA3VV9FcXhQdDZROXpyTjRnNjRJNWtydUY3N3VPTXhfTHpKTWlwLTBsbzlR?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T06:17:15.969Z"
     }
    ]
   },
