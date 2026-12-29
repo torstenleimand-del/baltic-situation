@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T14:47:10.460Z",
+ "opdateret": "2026-12-29T15:02:57.179Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
@@ -7172,6 +7172,20 @@
      "tilfoejet": "2026-12-28T19:32:46.092Z"
     },
     {
+     "id": "20261228-putin-confirms-missile-crossed-into-finland",
+     "ts": "2026-12-28T19:18:00.000Z",
+     "titel": "Putin Confirms Missile Crossed Into Finland",
+     "resume": "",
+     "kilde": "Newser",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdmtBSUpfN05GUUZ4aTBUTzk3aXRaRmNrQUZsNXpyaF9zRnp6dGZjSnROMXZZNG0yemZYdk9mY3RXb2JaNk9mU0dheGNEQWJmTV9fcWN6Tnd6VjhlVGZRYldNSENvaTIyU2xBM0Z5aTFlQVFjbkw1ZWZOTl83TXEtWmdoYkppdUVXakM0Nw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T15:02:57.050Z"
+    },
+    {
      "id": "20261228-putin-acknowledges-russian-missile-violated-finnis",
      "ts": "2026-12-28T19:32:00.000Z",
      "titel": "Putin Acknowledges Russian Missile Violated Finnish Airspace, Cites Technical Malfunction",
@@ -9056,6 +9070,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T14:47:10.230Z"
+    },
+    {
+     "id": "20261229-nato-nations-warned-over-russias-differing-respons",
+     "ts": "2026-12-29T14:50:00.000Z",
+     "titel": "Nato nations warned over Russia’s differing response to airspace incursions",
+     "resume": "",
+     "kilde": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZTRfdUpuUEt2Sk5yWF92ZUhSbkMwaHJYN0dXMkZIRllyMlZMQzBZaHpyUTRacTFMTjJrRXhLWlZUOGZTcEg3NkxqN3F5OFZxcGxaTmMtOGM4TFB3Yy10MUN0OG02bGlXV0RIMUpCc19ZTVd5aVhRa0tPakduWHA3bXZCbHZiNTkzVld1cWxqT0p5TDFFMzNGNG1ZenM?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T15:02:57.050Z"
     }
    ]
   },
