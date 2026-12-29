@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T05:02:40.604Z",
+ "opdateret": "2026-12-29T05:17:51.659Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7698,6 +7698,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T04:17:24.558Z"
+    },
+    {
+     "id": "20261229-full-putins-shock-admission-russian-kh101-missile-",
+     "ts": "2026-12-29T02:15:13.000Z",
+     "titel": "FULL: Putin's Shock Admission! Russian Kh-101 Missile Strayed Into NATO Finland | WORLD NEWS",
+     "resume": "",
+     "kilde": "YouTube",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDY01hVXdPY3gyQVQ0dnlVbUxiZm5wN1lRcXJZd0g4ejVGdUg5YU1RbmFUZ292UHZ2N1BkNC05WkZMbFJaNDZmX3V5QWxtRk9GNjV1emlTbTdpaC11?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T05:17:51.514Z"
     },
     {
      "id": "20261229-putin-acknowledges-russias-responsibility-for-miss",
