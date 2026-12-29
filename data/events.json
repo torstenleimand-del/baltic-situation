@@ -1,12 +1,11 @@
 {
- "opdateret": "2026-12-29T16:17:08.386Z",
+ "opdateret": "2026-12-29T16:33:22.304Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -16,6 +15,21 @@
  ],
  "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261229-russias-kaliningrad-airport-suspends-flights-after",
+   "ts": "2026-12-29T16:18:00.000Z",
+   "titel": "Russia’s Kaliningrad airport suspends flights after aircraft incident",
+   "resume": "",
+   "kilde": "Apa.az",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkpMaHlscm1mYmpLMmNkZlJfZWt4TkROUEcySlRXbmE1ZzZ1cGRWT1ViRGl2MlJKTFhSb0JQZi04Q0pnYWc5VGVzYjZ5aHJyTjF5bTFVcTl2b0drTUtLbDgtdXU5QWVnVk1QNngwbnZaS1NYbEdVZW1mMG5FdlZpcHJVQmV2aWcxbUk3NFA0R1pZbV9OdWx2dE8waVFDUzBXaWhhMGRQb0lodk0?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T16:33:22.124Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
    "ts": "2026-12-29T11:30:49.000Z",
@@ -8242,6 +8256,20 @@
      "tilfoejet": "2026-12-29T04:32:23.911Z"
     },
     {
+     "id": "20261229-ukrainerussia-war-latest-putin-threatened-europe-w",
+     "ts": "2026-12-29T04:15:22.000Z",
+     "titel": "Ukraine-Russia war latest: Putin threatened Europe with missile crossing into Finland, says UK",
+     "resume": "",
+     "kilde": "inkl",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckphQnY2TWVSV1FrcUlPWjJMaDNBQVY3c2FKQ04tcXFBMUtuOGd1QVRiTGZMUVg5UnVkRW1vbDRjZ2pocjdYNHp3MndyR3pxWWJrTDJob3RTNU40ZHZtSzV2LTM2TXY2bVNJTnFoNGJCWUtEMmRjXzBXU0VDZFhCZjRrQzRpWUJnVUZKQy1KU19acXM5Zi1PWEw5dnJaeEpOdjBNVWxaLVloMFdYeFhVNEx3QQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T16:33:22.126Z"
+    },
+    {
      "id": "20261229-putin-issues-rare-apology-to-finland-amid-escalati",
      "ts": "2026-12-29T04:19:00.000Z",
      "titel": "Putin issues rare apology to Finland amid escalating Russia-NATO tensions",
@@ -9252,6 +9280,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T16:17:08.258Z"
+    },
+    {
+     "id": "20261229-russia-trying-to-divide-nato-over-airspace-incursi",
+     "ts": "2026-12-29T16:30:48.000Z",
+     "titel": "Russia 'trying to divide NATO over airspace incursions'",
+     "resume": "",
+     "kilde": "Blue Mountains Gazette",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTVtakgzN2pVZC1YaUgwT0hYVUg5YXY0Zjc5Ymg0UTY1RGRXa2VGaUJKOFp5UzdkZ3pYR25wblBxNmZKNGJoNldyVXhWTE9NdkxSXy14Rmc5TXE5bGFBZFFqamJXLWhKUmVmT3FSMGdHdnBPT1BHNFFybTAyd2w0enhXZzFFMGZfX3N6MFlGUE04eXFGSUdha0N4TElNeDVya1NFdW82a0w1a1lM?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T16:33:22.126Z"
     }
    ]
   },
