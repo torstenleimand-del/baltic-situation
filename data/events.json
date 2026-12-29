@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-29T04:17:31.700Z",
+ "opdateret": "2026-12-29T04:32:25.776Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -17,22 +16,6 @@
  ],
  "note": "3 nye hændelser",
  "events": [
-  {
-   "id": "20261229-путин-заявил-что-вс-рф-получили-команду-сбить-случ",
-   "ts": "2026-12-29T02:00:00Z",
-   "titel": "Путин заявил , что ВС РФ получили команду сбить случайно залетевшую в Финляндию ракету : военные не успели",
-   "resume": "",
-   "kilde": "news.mail.ru",
-   "url": "https://news.mail.ru/politics/73649005/",
-   "zone": "finland",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-29T04:17:24.559Z",
-   "orig": "Путин заявил , что ВС РФ получили команду сбить случайно залетевшую в Финляндию ракету : военные не успели",
-   "ogsaa": []
-  },
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
    "ts": "2026-12-29T00:28:23.000Z",
@@ -7687,6 +7670,22 @@
      "tilfoejet": "2026-12-29T01:47:53.890Z"
     },
     {
+     "id": "20261229-путин-заявил-что-вс-рф-получили-команду-сбить-случ",
+     "ts": "2026-12-29T02:00:00Z",
+     "titel": "Putin har udtalt, at de russiske væbnede styrker fik ordre til at skyde et missil ned, der ved et uheld var fløjet ind over Finland: militæret nåede det ikke",
+     "resume": "",
+     "kilde": "news.mail.ru",
+     "url": "https://news.mail.ru/politics/73649005/",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T04:17:24.559Z",
+     "orig": "Путин заявил , что ВС РФ получили команду сбить случайно залетевшую в Финляндию ракету : военные не успели",
+     "oversat": true
+    },
+    {
      "id": "20261229-putin-does-something-rare-apologises-to-finland-ov",
      "ts": "2026-12-29T02:05:00.000Z",
      "titel": "Putin does something rare: Apologises to Finland over Russian missile incursion",
@@ -7783,6 +7782,48 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-29T04:17:24.559Z"
+    },
+    {
+     "id": "20261229-ukrainerussia-war-latest-putin-says-russian-missil",
+     "ts": "2026-12-29T04:10:00.000Z",
+     "titel": "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland ‘malfunctioned’",
+     "resume": "",
+     "kilde": "Yahoo News UK",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45N3d5azBXN1NWVVRXQWJaYkpfa092OVNETmpMT04zeWR0VVRyMlZiR0dGRk1BcVNZdVZVZ1A1ZEk0RThDN05qekw5amUtZmtuYWZOQWV6blc2ZU1PWEJCTENRdFNEQWVWUnEyVG8ySDNPbm5VMHVOaFZHVHI?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T04:32:23.911Z"
+    },
+    {
+     "id": "20261229-putin-issues-rare-apology-after-russian-cruise-mis",
+     "ts": "2026-12-29T04:14:54.000Z",
+     "titel": "Putin issues rare 'apology' after Russian cruise missile crosses into Finland",
+     "resume": "",
+     "kilde": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY1Z5ZTkya2poT2xqdUk2akpxdmZoYkVST0F6NHRfRW1lMjJqaHFoZ2hVcWxvNTU3R202cHhPZ1YxTGNNam5CRUpxXzZJM0g2WHFxVDVJNEZFd3JmczdGNmt5NmFUb0R1d3B2SjFDR2hvSmExc3ktN0s1TTU1d0c4bHkzOTRRdFdIcFg5WTEwek5xWVNhWS1XalpVblQzWnFzRDRyMW9RUUhtT0dBNkNoakJJcVFaeWk0bTFFR041QVNPRTRnZ3ZwQzRYeUzSAdIBQVVfeXFMTmJhT2tHWVNzTlN0YmFDZ1V1M01jMGtyQ3BBQzZ0SU1ZN2lsbnRSQlpmalN3WjlITS1kSk81NEFqZzFyeUtxbENKZHdLVWY2Z21zd01iSVE0Smd2aDJfX3VjSEY2Vk5keEJJU2VuY2RGZGNHSXpibVVlbC15T1FGeGVDV214a1VqVEZENldrcU9qai1ZLUIzbksxUzFDSEpZVmhSaWpGcHl5bWRUWVlXTVQ2VUJYQ1BUS0NuMkhRUlVRZGprMGUwS01meTRsSEIzWUVn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T04:32:23.912Z"
+    },
+    {
+     "id": "20261229-putin-cites-technical-malfunction-in-finnish-airsp",
+     "ts": "2026-12-29T04:15:10.000Z",
+     "titel": "Putin cites technical malfunction in Finnish airspace violation",
+     "resume": "",
+     "kilde": "The Hans India",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1dzcXNCcV9EZ2puQ21lX1U1eG80ODM2M3BockQyZXJsWHE2MzBYbENkcmx2RWlKODhnWVJRNjR1S0Z4TnNzc2x5bjVDY295SGNYaXUtQUsyQW5mWHVfY0l2V0JfekFvSC0tY09DLVliLTl6MmNSZWdNb1ppcDVnVVpuNzlmLTBJZjZHZlRiMW13UHlaay1POE5nd3dhcUJiOFlkOGhVMG4zc1M5SjREOEpaQWszWU5jVU1R0gHAAUFVX3lxTFBnYjlxdGpMVWE0TTBzTDJHWklWVlNWX2VSYjUzSmdreEZaZkZnVWExeWFDcnZTUHU3TG5ldHF1NDMwS3p1cjFXWTN5LTBhS1BwTDg2Sk01UVRWVlVmbDNwTFJiX2FkdHNmRTV6NS1MMUJCOVlrSHllWVkzT0FFYlFYNHlBQURCaTJrd2RGeF9VblJwRGtBNEN0MDBEbnc3RUc2a3BBbGxDbjE3N1gxbzJIQ1B2WC1VS0MtR1hRNHFRQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T04:32:23.911Z"
     }
    ]
   },
