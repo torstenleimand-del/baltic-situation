@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-29T11:47:11.791Z",
+ "opdateret": "2026-12-29T12:03:10.562Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261229-russias-missile-goes-rogue-wanders-100-miles-off-u",
+   "ts": "2026-12-29T11:30:49.000Z",
+   "titel": "Russia’s Missile Goes Rogue, Wanders 100 Miles Off Ukraine. What Went Wrong With Kh-101 ALCM?",
+   "resume": "",
+   "kilde": "EurAsian Times",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YemctcGZYUTNoUmpSR3pXVkFQWWtwR1JuMXpRdUktbUxJczl4ZHBZaGNlWW1zZmszakRwVXRJa2EtYWxNeWdOOHJEUkZTWkdvUlpKejFaX3lBMGZBNk5Bb2pPRk1CYzVlaUZGazlfekxfU1VqajBaa9IBeEFVX3lxTE5YemctcGZYUTNoUmpSR3pXVkFQWWtwR1JuMXpRdUktbUxJczl4ZHBZaGNlWW1zZmszakRwVXRJa2EtYWxNeWdOOHJEUkZTWkdvUlpKejFaX3lBMGZBNk5Bb2pPRk1CYzVlaUZGazlfekxfU1VqajBaaw?oc=5",
+   "zone": "",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-29T12:03:10.381Z",
+   "ogsaa": []
+  },
   {
    "id": "20261229-nyheder-problemstillingen-indgår-i-det-bornholmske",
    "ts": "2026-12-29T10:00:00Z",
@@ -8608,6 +8622,20 @@
      "tilfoejet": "2026-12-29T11:32:21.401Z"
     },
     {
+     "id": "20261229-russia-apologises-to-finland-over-airspace-violati",
+     "ts": "2026-12-29T11:10:57.000Z",
+     "titel": "Russia apologises to Finland over airspace violation. Could it trigger a NATO response?",
+     "resume": "",
+     "kilde": "ThePrint",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeHBCX1VlaXkyQk5ZVEQwM0dWSlZsTGVzbThicGxKNEZ3aDVvcGhlVzh3V1lWc1htd2lIZjFDUkVTOUhxTDk1T19WYjBtV3NzSjhHYklzSzdpWUZHREcyMUx1WjZiaWJPNEluQjBMUUl6UUxsa2Z4M2xCbWlTQUVIUUJ0QTFmSmFOS1daSDVLY2lYSFM1S2x0N1A2UkJSbFRFX042NjFmNzkzM0RqYzB6eG1iUjRJbUVkbmxGU2g3RVFOcU5pZlNha2ozU0Z4Z9IB0wFBVV95cUxOZFMyYlhDZFcxU0pIYjFNaHpKX2daZ0Y2d1AxY3hGLXJrZjM5ZVhZN25DaVlCUURqUkhURTcwejZncTJnLU9sSVZ0WElHTnU5Z3FpZkg4cU1fTDUwbnd3YkZkbDc0RDNGWF9lYWFUemc3RGR2Y2g4ZWJEemdOdDlGRUk5enZaOTRFaXlnc21tQUZnanNHSW9ONFRqR2psd0NTblZWakFCM0lVbFpKU2tNaEw4dG82dXZfZ1pxV09jOVl1TU5aQ1hBemdKSkdGOE1MRjBN?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T12:03:10.380Z"
+    },
+    {
      "id": "20261229-putin-acknowledges-russian-missile-incursion-into-",
      "ts": "2026-12-29T11:11:18.000Z",
      "titel": "Putin Acknowledges Russian Missile Incursion Into Finnish Airspace, Cites Technical Malfunction",
@@ -8662,6 +8690,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T11:47:11.583Z"
+    },
+    {
+     "id": "20261229-technical-matter-putin-admits-second-breach-of-fin",
+     "ts": "2026-12-29T11:53:48.000Z",
+     "titel": "'Technical Matter': Putin Admits Second Breach of Finnish Airspace Two Days After Russia's Missile Was Downed",
+     "resume": "",
+     "kilde": "International Business Times UK",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0dQZ1FyUnBOZmdvZFRoRl92N0EtT0phQjRHTEIxWVF0THl2enotcUUxWnEzN3lKT3EwUDhYOHg1N2VxTEZiM2ZXTVNMZW54cWV4OWhaSk5PcHg1M0JUSXpTR2pSYXFNdXlLM1AtU2FxeTA1UE5xdDExcWNaUXp3NEp6NV9HSEx5NW1BRGpPU2NMRkMya0JOR2xTNS00cTM0bzRpdnpNMDFPa19RZVB4NHpLZVRzbm95WXUxYkR2VF9nMTQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T12:03:10.380Z"
     }
    ]
   },
