@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T09:17:08.806Z",
+ "opdateret": "2026-12-29T09:32:37.620Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
@@ -8203,6 +8203,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T09:02:47.230Z"
+    },
+    {
+     "id": "20261229-putin-admits-russian-missile-violated-finnish-airs",
+     "ts": "2026-12-29T09:14:50.000Z",
+     "titel": "Putin admits russian missile violated finnish airspace and apologises to Finland",
+     "resume": "",
+     "kilde": "Plataforma Media",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX08tLW9FSURoXzQ3MjhVLS1adXdQclBBNXYwTnE0Rk1aQkJmNVo1bV9EbWdtc0pTRXN2WmYyVWlMeUlkSEJLQkJIai1nNk1vM2dTNXdDOFk2RGs1dU9hZVFiTGpIS2pKZFlWcHJfcXRtb1ZUWHVNQ1VLOFpwQ0gzUjlxWl9BY1F3STlFUFU3NG1wdEd0MzVsazI3c2FBY0RiY2l0dC12Z0YwM1FYa0JHemtiaWxjN0lTRTVrVTNlTnpBUXBXdFE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T09:32:37.478Z"
+    },
+    {
+     "id": "20261229-finland-to-buy-80mn-antidrone-radar-after-russian-",
+     "ts": "2026-12-29T09:19:22.000Z",
+     "titel": "Finland to buy €80mn anti-drone radar after Russian missile incursion",
+     "resume": "",
+     "kilde": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1p3VUphSWlvN1l3TlNpYjhURWkxR1IwcHpNOVp3bGctWFd2NFVNcEJCZ3p2RDNQaktnOHJBbGZVR1UwN1pzQzNQSzRrQ2YySVg1WE5uRVdndkcxTVYtS1huM1AyQ3FKcVRPNXdFVDFHVElOcXBJNjdSYWpxSUxPVkg3Y1phNU9UTlN2RFNsUGpudTlYRlREWnUxSmp5dWIxb0I3ME5PcjBBYjN5Wm95azBndzVUUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T09:32:37.478Z"
+    },
+    {
+     "id": "20261229-finland-buys-85-million-antidrone-radar-system-aft",
+     "ts": "2026-12-29T09:28:04.000Z",
+     "titel": "Finland buys $85 million anti-drone radar system after airspace incursions",
+     "resume": "",
+     "kilde": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVVLOUJDZ2dmR05Ta1BIVXRucmtsdWhBNnBuazZCNGpoMUpKLXlIVlhqNTBUQmlseVpqS1VSdmRTd1puNm1rWDlzbGRiT0J6aGxqVkFmcmdJdVhldDA2ckV4RkxKeDk1b1RhbjNlZlhUdWhOczFLcEMyX3ZyaGx6RThJS3BTZVp1QjU3MlZLSkotaVZZODdvRm02OWNqY3h5TGVLalNPSkxCbFVDc3lfUVRkQjJLSlVKWTlPSVV3ci1CSEt1cWNN?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T09:32:37.479Z"
     }
    ]
   },
