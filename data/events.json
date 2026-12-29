@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T09:02:47.421Z",
+ "opdateret": "2026-12-29T09:17:08.806Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261229-estonian-politicians-russian-boundarytesting-deman",
@@ -8133,6 +8133,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T08:32:50.364Z"
+    },
+    {
+     "id": "20261229-putin-apologizes-to-finland-citing-technical-failu",
+     "ts": "2026-12-29T08:20:11.000Z",
+     "titel": "Putin Apologizes to Finland, Citing Technical Failure for Missile Incursion",
+     "resume": "",
+     "kilde": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZelIwVXB6U1hRUUhUQmsxbndUY0dzWFEtajhQNl9SZWVybVhjeko0SVBNazhZQ1RrRHNhaTVYR1FuS19rbUI2bkxvMFFTUDg?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T09:17:08.659Z"
     },
     {
      "id": "20261229-putin-admits-missile-shot-unintentionally-at-finla",
