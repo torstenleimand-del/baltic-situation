@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T06:47:02.791Z",
+ "opdateret": "2026-12-29T07:03:11.761Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261229-russia-warns-of-consequences-if-eu-blockads-kalini",
@@ -7936,6 +7936,48 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T06:32:32.859Z"
+    },
+    {
+     "id": "20261229-putin-acknowledges-russias-responsibility-for-miss",
+     "ts": "2026-12-29T06:43:29.000Z",
+     "titel": "Putin Acknowledges Russia’s Responsibility for Missile Breach of Finnish Airspace",
+     "resume": "",
+     "kilde": "Jordan News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTlNwYkxqT0pVcXpwQU1NVWpiTUstS25uVDVjdEo2WTRMWFpnNGYyTzJZODg4SlJpcDg1enl6ZTZrRDl2MkMwcGpoc1h2MWRmeVhwM0F2anFUelBualpiX19mRTJ3S0pSbktQQl9ISG85V3lHUUI5eUJNQl9wVkZtcFczN190VExJbUxEWlRYU2VzeUw4cUdZRkloVnZWUEFBVWhuNWJEbjcwajEwMXhFR0t5LVNId2g4c0E0NHA0MTc4MW4xdWJFN3phTQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T07:03:11.608Z"
+    },
+    {
+     "id": "20261229-ukraine-war-day-1769-putin-our-missile-entered-fin",
+     "ts": "2026-12-29T06:51:39.000Z",
+     "titel": "Ukraine War, Day 1,769: Putin — Our Missile Entered Finland’s Airspace",
+     "resume": "",
+     "kilde": "EA WorldView",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV19kU2pzR3M2RXB5eUtaeG9qblhTZGtlZFBPdEplU3ZDbm1lU2N1MnA5VW96eGEzemI0UUNZQng0cTgySEVGY3VCcTJYMXRVdUNYUkZVUkFsNUVCSlNwbnYyaEoxZUFwZ09JWlZwREZFMVgtT29YdnZmcjNmZGRQOGxzRTRVYkZzRWxLZDhSWGQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T07:03:11.608Z"
+    },
+    {
+     "id": "20261229-putin-dismisses-polands-russian-drone-claim-explai",
+     "ts": "2026-12-29T06:51:51.000Z",
+     "titel": "Putin dismisses Poland’s Russian drone claim, explains missile incursion into Finland | Videos",
+     "resume": "",
+     "kilde": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQzNfZWVHNEQtd2dpZzJXUUFZS1N6bXVJbUFOU01UdkFHSEFIdW5NR29pT0YzWkxORndieEppYXlfenZnczlUNnZZdU1FZzg1dk52UUdvX2ZaS01vNlU1MHdwWUpfM0xOaDRaM3hiTnBhbTBxcGpyMExYcUlzRE4zVUtPSzF4VTJ1RzZFN0NBVHlwNXN3Vzg3TzVtajFGWldiaEVCRzJEMHAyUDhkLXd2bm1mS0l5WTIzRTFiWDU0ZVVvQllBdGRVRXdkblg0dEdxSVoydmx2MDFtWTjSAeABQVVfeXFMTmxtRkVHTGFwZWtET0lpOUFOTDIxNGJPWkEybVJSTlNiTVIyWmtjcU1PQW1VaUtPeW4wQ1pINGdNcjlqZnlVdENHY3JCNGxJcFdyTnc4RnN4TjdHbHVYZ0VpaG1mX3puZUx1aWNyc1I2Umx6LUFlTGRCX1gydU8zZTNSWW5MM3hmNDFqZmluWi1pS3daeWl5MnBoZ2pPeUZyLWt3MFNaa2JxVzhGYklfUlhKNy1XWjloREdjR29HSFRoZGJrRmYyVVJRTG9MazBuVUdNVDN0dEYyWFZ3MldMRGY?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T07:03:11.609Z"
     }
    ]
   },
