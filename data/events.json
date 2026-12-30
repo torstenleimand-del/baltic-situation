@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-30T22:32:38.404Z",
+ "opdateret": "2026-12-30T22:47:28.984Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,8 +14,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261230-zelenskyj-hovoril-o-armáde-40-tisíc-mužov-generál-",
+   "ts": "2026-12-30T21:15:00Z",
+   "titel": "Zelenskyj hovoril o armáde 40 - tisíc mužov . Generál NATO predstavil iný odhad ruských síl v Kaliningrade",
+   "resume": "",
+   "kilde": "fmg.sk",
+   "url": "https://fmg.sk/spravy/slovensko/zelenskyj-hovoril-o-armade-40-tisic-muzov-general-nato-predstavil-iny-odhad-ruskych-sil-v-kaliningrade-90512.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T22:47:27.205Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-uppgifter-4-000-soldater-till-östersjön",
    "ts": "2026-12-30T20:50:44.000Z",
@@ -45,7 +61,24 @@
    "tilfoejet": "2026-12-30T21:17:03.268Z",
    "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
    "oversat": true,
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-в-естонії-на-узбережжі-балтійського-моря-виявляють",
+     "ts": "2026-12-30T20:45:00Z",
+     "titel": "I Estland bliver der fundet vragdele fra droner langs Østersøkysten",
+     "resume": "",
+     "kilde": "internetua.com",
+     "url": "",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T22:47:27.205Z",
+     "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
+     "oversat": true
+    }
+   ]
   },
   {
    "id": "20261230-moscow-is-trying-to-scare-russians-with-talk-of-a-",
@@ -413,6 +446,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T21:17:03.268Z"
+    },
+    {
+     "id": "20261230-moscova-va-trimite-până-la-4-000-de-soldați-suplim",
+     "ts": "2026-12-30T21:15:00Z",
+     "titel": "Moscova va trimite până la 4 . 000 de soldați suplimentari în Kaliningrad , afirmă un oficial NATO",
+     "resume": "",
+     "kilde": "ziarulnational.md",
+     "url": "https://www.ziarulnational.md/moscova-va-trimite-pana-la-4000-de-soldati-suplimentari-in-kaliningrad-afirma-un-oficial-nato/",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T22:47:27.204Z"
     }
    ]
   },
