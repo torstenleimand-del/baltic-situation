@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T16:47:03.027Z",
+ "opdateret": "2026-12-30T17:03:28.637Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "4 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
@@ -48,6 +48,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T16:17:13.828Z"
+    },
+    {
+     "id": "20261230-nato-general-russia-plans-to-send-up-to-4000-more-",
+     "ts": "2026-12-30T16:45:15.000Z",
+     "titel": "NATO General: Russia Plans to Send Up to 4000 More Troops to Kaliningrad",
+     "resume": "",
+     "kilde": "upday News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFEwTjhnWHlUQk1tX01rb19sbVBiMTB4RWdBcUFRT3ZjM1NXajlZZ0RYWHc5cnczZDNLNTJENmFWZzhQdTdCSzJSalVIcmt3OE5jeUdtVEtGb2VfMWdCdkxTQ1g4VTJ1N2JMVF9rbjhZbFBoV3VDdTZWTkVfd0tUWkZmd3RLYkl1ZWlmU1RiZGc2ZFBmbzkyTnlsMmJvOFMxZkU1eUd6WQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T17:03:28.343Z"
     }
    ]
   },
@@ -426,7 +443,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T23:48:09.128Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261229-finland-expands-civil-defense-shelters-beneath-hel",
+     "ts": "2026-12-29T20:16:00.000Z",
+     "titel": "Finland Expands Civil Defense Shelters Beneath Helsinki",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9POGdPWHNBQ3dBOWd0aF9pZlJzbi10NzBGV1VNbEExeUR2bkFOc1BRaGNiQ2RiMy1qRzVtVXFWN3JjVTFORXF1UnA5bXlSY1pWa3BzdHE4cDUyejJVU0VtZmI5bw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T17:03:28.345Z"
+    }
+   ]
   },
   {
    "id": "20261229-putinundskyldning-er-bemærkelsesværdig",
