@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T14:17:03.602Z",
+ "opdateret": "2026-12-30T14:32:47.561Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -82,6 +82,21 @@
      "tilfoejet": "2026-12-30T13:48:26.139Z"
     }
    ]
+  },
+  {
+   "id": "20261230-putin-accuses-europe-of-prolonging-war-until-2029-",
+   "ts": "2026-12-30T11:04:51.000Z",
+   "titel": "Putin Accuses Europe of Prolonging War Until 2029 as Russia Prepares Hybrid Strikes from Kaliningrad",
+   "resume": "",
+   "kilde": "Inkorr",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUxfUndyZ1FmcTVleFFzYUtaSDgyUmRIV3pnM21hSUI1T25tTmp1N2pPUEZWSW9zMlJHbU5CYW5leElHNkx0TG9SaWZVTl9XOThwODNLU3ZJR0VmaVRERnpaQlg1dkFCdG1YaXg4VFhUMGFNSm5GcnR0Z2lVV3ZRNENXNGpmeEpvazRWaWdDaTlmU0tVbjI3YmxlR3p2djVSMjRwTXFSZ0FuWFQ2NTBWSFlRekJoUdIBuwFBVV95cUxQcDFVRDlfMEVJVDZpM1dMUVd2UEQ5R2dJTm1sYVBVSGF3ODh6NWFSdlZZNjhfaW02eVBGUUZWcnAzVVJsU1k4NVFFLThaS0gtTUFocE9RRkZrM1MtNXJXYnR5SVhFcjZBN3E5S3hDbVl5SU1EeWNxcDBaTmpiWkMtdmYzNFNhMEp5eS1OM0lMelp5ejVZcHNubjl0YWZWbHllb0xhNnh5cEFxNGJxRlJiVDR4cnA3QjF6Sjhr?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T14:32:47.398Z",
+   "ogsaa": []
   },
   {
    "id": "20261230-finland-strengthens-protection-of-submarine-cables",
@@ -10628,6 +10643,20 @@
      "tilfoejet": "2026-12-30T12:32:32.726Z"
     },
     {
+     "id": "20261230-tusk-warns-russia-seeks-to-divide-nato-over-airspa",
+     "ts": "2026-12-30T12:29:40.000Z",
+     "titel": "Tusk Warns Russia Seeks to Divide NATO Over Airspace Incidents",
+     "resume": "",
+     "kilde": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40T1ZZSUhGajI2cUQzdXJkdHc5N0thcS1sZjZualVuTTE1V05OYkZ0UWZZQlo1WEE1NEVRc3lnTmp6amN5WGxNai1wMWVQTmFqbl9fZDhlSzRyOTZEYzNDV3VZWERES2V6TkNr?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T14:32:47.399Z"
+    },
+    {
      "id": "20261230-tusk-warns-russia-is-dividing-nato-over-airspace-i",
      "ts": "2026-12-30T12:34:41.000Z",
      "titel": "Tusk Warns Russia Is Dividing NATO Over Airspace Incidents",
@@ -10710,6 +10739,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T13:32:40.780Z"
+    },
+    {
+     "id": "20261230-opensource-analysts-have-found-that-russia-is-buil",
+     "ts": "2026-12-30T14:13:17.000Z",
+     "titel": "Open-source analysts have found that Russia is building roads and clearing forests and old airfields near its borders with Estonia and Finland. Here's what satellite images can — and can't — tell us.",
+     "resume": "",
+     "kilde": "mamul.am",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40emZNZmRaZmNERWxtelRyalh0WTdYX2FvLS1vMFFJTFVhaTZuSU5uNmR0ODZ5NDBCaEstdTFLNGl2RnBpbEE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T14:32:47.398Z"
     }
    ]
   },
