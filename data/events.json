@@ -1,12 +1,10 @@
 {
- "opdateret": "2026-12-30T16:17:19.090Z",
+ "opdateret": "2026-12-30T16:32:21.343Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "14 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
@@ -123,38 +121,21 @@
    "ogsaa": []
   },
   {
-   "id": "20261230-литва-придбає-10-морських-дронів-magura-для-захист",
+   "id": "20261230-литва-приобретет-10-морских-дронов-magura-для-защи",
    "ts": "2026-12-30T13:30:00Z",
    "titel": "Litauen køber 10 Magura-sødroner til at beskytte Østersøen",
    "resume": "",
    "kilde": "24tv.ua",
-   "url": "https://24tv.ua/military/litva-pridbaye-10-morskih-droniv-magura-dlya-zahistu-baltiyskogo_n3236005",
+   "url": "https://24tv.ua/military/ru/litva-priobretet-10-morskih-dronov-magura-dlja-zashhity-baltijskogo-morja_n3236016",
    "zone": "ostersoen",
    "scen": [],
    "ind": "",
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-30T16:17:13.833Z",
-   "orig": "Литва придбає 10 морських дронів Magura для захисту Балтійського моря",
+   "orig": "Литва приобретет 10 морских дронов Magura для защиты Балтийского моря",
    "oversat": true,
-   "ogsaa": [
-    {
-     "id": "20261230-литва-приобретет-10-морских-дронов-magura-для-защи",
-     "ts": "2026-12-30T13:30:00Z",
-     "titel": "Litauen køber 10 Magura-sødroner til at beskytte Østersøen",
-     "resume": "",
-     "kilde": "24tv.ua",
-     "url": "https://24tv.ua/military/ru/litva-priobretet-10-morskih-dronov-magura-dlja-zashhity-baltijskogo-morja_n3236016",
-     "zone": "ostersoen",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2026-12-30T16:17:13.833Z",
-     "orig": "Литва приобретет 10 морских дронов Magura для защиты Балтийского моря",
-     "oversat": true
-    }
-   ]
+   "ogsaa": []
   },
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -169,23 +150,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T12:32:32.724Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261230-угрозы-блокады-внимание-путина-и-небольшие-провалы",
-   "ts": "2026-12-30T12:00:00Z",
-   "titel": "Trusler om blokade, Putins opmærksomhed og små fiaskoer: De vigtigste begivenheder i Kaliningrads politik i 2026",
-   "resume": "",
-   "kilde": "klops.ru",
-   "url": "https://klops.ru/kaliningrad/2026-12-30/397952-ugrozy-blokady-vnimanie-putina-i-nebolshie-provaly-klyuchevye-sobytiya-kaliningradskoy-politiki-v-2026-godu",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-30T16:17:13.833Z",
-   "orig": "Угрозы блокады , внимание Путина и небольшие провалы : ключевые события калининградской политики в 2026 году",
-   "oversat": true,
    "ogsaa": []
   },
   {
@@ -408,6 +372,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T03:17:06.695Z"
+    },
+    {
+     "id": "20261230-new-year-truce-in-sight-but-zelensky-warns-of-loom",
+     "ts": "2026-12-30T01:23:02.000Z",
+     "titel": "New Year truce in sight, but Zelensky warns of looming Russian missile attack",
+     "resume": "",
+     "kilde": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWwzQkRwWl9peHp1Tmt0dGpHdkJDTTZ4MHhGblg0VWp2UW5qZEtpWWJWS2dWQktmQ1dMNTVuRHhkbnNHMU5WUHlDdkFJOHBHaFJjOUdwNi1MQXJPZHZ5RC1lbFVVLUF6S3ZZUnI3VWVaWWRGYkRPbml1NXlvOWRqRmsxZzNxd3MxNjg3Z2xGd0diY3c3WkJhT3dKVmY2b3pVR1FUTHppcHRaSFM5WF9LQk10TkZZd2c?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:32:21.169Z"
     }
    ]
   },
@@ -10919,6 +10901,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T06:46:58.746Z"
+    },
+    {
+     "id": "20261230-putin-admits-apologizes-for-missile-entering-finni",
+     "ts": "2026-12-30T04:56:55.000Z",
+     "titel": "Putin admits, apologizes for missile entering Finnish airspace",
+     "resume": "",
+     "kilde": "24 News HD",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlJSZjlxTnh4MlkzdUxVVXZodmlfSnFkbEVteTVqUnJLX2dwbG1zV1F3SEJkT1pkNlNTTHprX05VQjZJdXdLTWp3R2RoTGRJUUZ1cEtHRVpTcXlIc1A4S3RheUkxMU4zVm5wZlJHZlBPeElsLXlYVERqZ2tNcTFiYWY3U3UzSW1FVm04dHFiS2VhODFfY1BITQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:32:21.169Z"
     },
     {
      "id": "20261230-why-did-putin-admit-so-quickly-to-the-incursion-of",
