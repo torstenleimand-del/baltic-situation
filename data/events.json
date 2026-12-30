@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-30T16:32:21.343Z",
+ "opdateret": "2026-12-30T16:47:03.027Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
@@ -99,7 +100,26 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-30T16:17:13.833Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-fresh-strikes-cloud-hopes-for-peace-as-russiaukrai",
+     "ts": "2026-12-30T15:31:00.000Z",
+     "titel": "Fresh strikes cloud hopes for peace as Russia-Ukraine truce begins tonight",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVRudVl3a2VHLUhxTWFmSTdQNFVNdmNFQld6d2szd2xCcnlNcXVMNVhFSUUzSVVGbEpHZ2g5Y1VuOW5SNklrNWFPdmVmNFdmUkZpcFh3by1PT3ZKZGxKX3MtR3VLanNacERJNDBwck1USzltTHB2cEdCUHVNVk9LSTVRcEJJWGN4NFVOOUEwZjhnek9QUjZCRk5pcjTSAZsBQVVfeXFMTXZCd283NlZnN01reDJ4dWIxY3U4WTF6RGVaSUgyRmMyckFFV1VrOXoyYnNZSE5sZ2tXVWNxa1NxY3Jua3ZGY1ZQQjZSZ2dfTlpyd0VkOXZOSWh3MjFRR3I4bVdNLUhXeXM0bDNUdWltWE55X1pVWjVMdXlQNEd6bWNkNVJtdHZYSmxHNUVNdmFCRE1iOFBmbDl3MGM?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:47:02.857Z"
+    }
+   ]
   },
   {
    "id": "20261230-from-assassination-to-a-peace-deal-ten-ways-the-ru",
@@ -1847,6 +1867,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T22:32:21.530Z"
+    },
+    {
+     "id": "20261230-finland-approves-80-million-euro-antidrone-radar-p",
+     "ts": "2026-12-30T00:06:50.000Z",
+     "titel": "Finland Approves 80 Million Euro Anti-Drone Radar Purchase",
+     "resume": "",
+     "kilde": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGTThFbmkyTFFWVUwyaG02NnEtMjZkYlMzMXRWcGowMmdEVi1lanlHWTNfbTl5YjZEVmNGRHd1anZwZktrMXFkeElDSVFoU0JQcmJ1dGRqMksweVh3dEJEQzVVUUgwRDhh?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:47:02.858Z"
     },
     {
      "id": "20261230-finland-approves-80-million-euro-anti-drone-radar-",
@@ -10659,6 +10693,20 @@
      "tilfoejet": "2026-12-30T13:03:01.768Z"
     },
     {
+     "id": "20261229-putin-admits-finland-missile-breach-as-russia-face",
+     "ts": "2026-12-29T19:31:00.000Z",
+     "titel": "Putin Admits Finland Missile Breach as Russia Faces Security Scrutiny",
+     "resume": "",
+     "kilde": "www.suaralandak.co.id",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZSDBKSUR4MmlHb0QyOW03dldSdnV3YzFBMjlsd1lMZzRjLTcteG9CWk1LWDFTa0NEUC05cjc2QUhUd2ExSmVjY3lmS1NoSHVVaEtuaFlnU2RPeXZEWDc4WFRJQmFxeFBoVWNBWE8wTGtVLW92WVN0bldXeFU?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:47:02.858Z"
+    },
+    {
      "id": "20261229-putin-admits-finland-missile-incursion-blames-tech",
      "ts": "2026-12-29T20:15:00Z",
      "titel": "Putin admits Finland missile incursion , blames technical fault",
@@ -10901,6 +10949,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T06:46:58.746Z"
+    },
+    {
+     "id": "20261230-russiafinland-airspace-incident-raises-questions-a",
+     "ts": "2026-12-30T04:04:00.000Z",
+     "titel": "Russia-Finland Airspace Incident Raises Questions About Military Risk Management",
+     "resume": "",
+     "kilde": "kalkine.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHZvSU9XaVhqQWRWbi1kZGt6NFFXZVFpN2RQQlkyVFAwY3dHS0NudGVQc2tsWmVRZGN6eklRTnI2b1FzdWY2TC1ubXNxcTdCbkhRNmVGbksxZld4OGZqdjA2YWdCdm83SG9zd3pTRUk4dHJFeGIwOHIyZEtmWVRiQk12OVk5TC1qX18tRjlYS2lGN1FpWkt0REVMSDgzNkE0VUVJZFVPNF9HU2YwQl9zQ1JIZlJrX0RDQjlFVUZR?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:47:02.858Z"
     },
     {
      "id": "20261230-putin-admits-apologizes-for-missile-entering-finni",
