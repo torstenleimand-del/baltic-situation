@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T13:48:26.346Z",
+ "opdateret": "2026-12-30T14:02:50.529Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -264,7 +264,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T19:47:31.141Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-russia-to-boost-kaliningrad-defences-amid-tensions",
+     "ts": "2026-12-30T13:40:00.000Z",
+     "titel": "Russia to boost Kaliningrad defences amid tensions with NATO",
+     "resume": "",
+     "kilde": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WWmNKdm1zbC1iazc0U21OeUFzb3llX2lFTGlhRngtU3ZERlBaU0s2Vmt5LW9QakpFWFM0c1JQTmpSdHdBWkRkcUllNy1GOEZFMjM1T0t5ekpWY3NVTW8tTHVQSENoZEHSAVxBVV95cUxQVnlvYWVUWkw0Nkx4Uk5OZ3k4M0o4aEkwQ3hqaEZKbFk5d0dXbmF2ZnFndU5aQXBrbVZvdWZBVnJpVnhlcTU2TzczbnVmZFo3d3NwQTh1WFVKaVVxQQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T14:02:50.253Z"
+    }
+   ]
   },
   {
    "id": "20261229-can-putin-split-nato-by-treating-poland-and-finlan",
