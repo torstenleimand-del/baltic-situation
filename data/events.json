@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T03:02:45.497Z",
+ "opdateret": "2026-12-30T03:17:06.848Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-расширение-с-ядерным-риском-в-финляндии-нашли-спос",
@@ -51,7 +51,26 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T23:48:09.129Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-russia-targets-ukraines-capital-with-missile-attac",
+     "ts": "2026-12-30T01:10:54.000Z",
+     "titel": "Russia targets Ukraine's capital with missile attack hours before New Year truce",
+     "resume": "",
+     "kilde": "TRT World",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lMDlWS1hBMlpiaVZVcDVhNnV0ckJhVzRmRTVUZGhfcnJnMk9ZaEJYczNlbk1rNDZieHRMU2Rmb0xITmhLbUlCVmFEQlhTSXBsMGxYSGx0ZG0?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T03:17:06.695Z"
+    }
+   ]
   },
   {
    "id": "20261229-finland-expands-civilian-shelters-amid-russian-sec",
@@ -10099,6 +10118,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T03:02:45.236Z"
+    },
+    {
+     "id": "20261230-putin-admitted-the-missile-in-finland-why-not-the-",
+     "ts": "2026-12-30T03:00:04.000Z",
+     "titel": "Putin Admitted the Missile in Finland. Why Not the Ones in Poland?",
+     "resume": "",
+     "kilde": "Modern Diplomacy",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQczR3Y3NNbkIyWVM2ZFA4Z3VTN013V1ctSkxUT2M3SEVMUThaWXdCQjVRRUhUb1dpQTU0NjNoeXlrVDFDZU5sS0pNNGpEWU9QanZOWjhTTW8yUXFjRWZvZVdlcFhzY2hrdi1feWdUWkpyTU85WU1FZ3ZKMWwwa1p4V200eTVvYnJjbUlKN2JCTUhwVlpoUDNJVG9FLWctSkFmdlJ1cDZR?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T03:17:06.695Z"
     }
    ]
   },
