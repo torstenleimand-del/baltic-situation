@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-30T16:02:45.649Z",
+ "opdateret": "2026-12-30T16:17:19.090Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "6 nye hændelser",
+ "note": "14 nye hændelser",
  "events": [
   {
    "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
@@ -31,7 +32,129 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T16:02:45.404Z",
+   "ogsaa": [
+    {
+     "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
+     "ts": "2026-12-30T16:07:00.000Z",
+     "titel": "Russia to redeploy up to 4,000 troops to Kaliningrad, says NATO general",
+     "resume": "",
+     "kilde": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbW1mVEdDd3FTdDdTbDhWelhUNWFad2MwSVhxaUM4c3J1SWhwTzJhanJGOTlXN2pycEkyVzVBbXN1WXBldXA4YnNxUkNhTm0wNnFRaEZPaXdvQ1NScFEtd0l3RDFQMzhxd1lnUDhPdXlQZEk1Z2t1NFdXZTFhdVlkQUpYekYzT1ZhZVVzcnNEeEJXS0lqTWpnUDNtcjhHZVZHdEFVeXVpS1lPZmdqU1VhZg?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:17:13.828Z"
+    }
+   ]
+  },
+  {
+   "id": "20261230-рф-може-збільшити-чисельність-військ-у-калінінград",
+   "ts": "2026-12-30T15:30:00Z",
+   "titel": "Rusland kan øge antallet af tropper i Kaliningrad til 10.000",
+   "resume": "",
+   "kilde": "espreso.tv",
+   "url": "https://espreso.tv/svit-rf-mozhe-zbilshiti-chiselnist-viysk-u-kaliningradi-do-10-tis-general-nato-baltrenas",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T16:17:13.832Z",
+   "orig": "РФ може збільшити чисельність військ у Калінінграді до 10 тисяч",
+   "oversat": true,
    "ogsaa": []
+  },
+  {
+   "id": "20261230-julgeolekuolukord-ei-liigu-õiges-suunas-nato-kindr",
+   "ts": "2026-12-30T15:15:00Z",
+   "titel": " « Julgeolekuolukord ei liigu õiges suunas »: NATO kindral olukorrast Kaliningradis ja Vene rakettidest alliansis",
+   "resume": "",
+   "kilde": "maailm.postimees.ee",
+   "url": "https://maailm.postimees.ee/8609637/julgeolekuolukord-ei-liigu-oiges-suunas-nato-kindral-olukorrast-kaliningradis-ja-vene-rakettidest-alliansis",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T16:17:13.833Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-fresh-strikes-cloud-hopes-for-peace-as-russia-ukra",
+   "ts": "2026-12-30T14:30:00Z",
+   "titel": "Fresh strikes cloud hopes for peace as Russia - Ukraine truce begins tonight",
+   "resume": "",
+   "kilde": "aol.co.uk",
+   "url": "https://www.aol.co.uk/articles/fresh-strikes-cloud-hopes-peace-134542000.html",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T16:17:13.833Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-from-assassination-to-a-peace-deal-ten-ways-the-ru",
+   "ts": "2026-12-30T13:45:00Z",
+   "titel": "From assassination to a peace deal : Ten ways the Russia - Ukraine war could end",
+   "resume": "",
+   "kilde": "mirror.co.uk",
+   "url": "https://www.mirror.co.uk/news/world-news/how-ukraine-russia-war-ends-37985261",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T16:17:13.833Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-литва-придбає-10-морських-дронів-magura-для-захист",
+   "ts": "2026-12-30T13:30:00Z",
+   "titel": "Litauen køber 10 Magura-sødroner til at beskytte Østersøen",
+   "resume": "",
+   "kilde": "24tv.ua",
+   "url": "https://24tv.ua/military/litva-pridbaye-10-morskih-droniv-magura-dlya-zahistu-baltiyskogo_n3236005",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T16:17:13.833Z",
+   "orig": "Литва придбає 10 морських дронів Magura для захисту Балтійського моря",
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20261230-литва-приобретет-10-морских-дронов-magura-для-защи",
+     "ts": "2026-12-30T13:30:00Z",
+     "titel": "Litauen køber 10 Magura-sødroner til at beskytte Østersøen",
+     "resume": "",
+     "kilde": "24tv.ua",
+     "url": "https://24tv.ua/military/ru/litva-priobretet-10-morskih-dronov-magura-dlja-zashhity-baltijskogo-morja_n3236016",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T16:17:13.833Z",
+     "orig": "Литва приобретет 10 морских дронов Magura для защиты Балтийского моря",
+     "oversat": true
+    }
+   ]
   },
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -46,6 +169,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T12:32:32.724Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-угрозы-блокады-внимание-путина-и-небольшие-провалы",
+   "ts": "2026-12-30T12:00:00Z",
+   "titel": "Trusler om blokade, Putins opmærksomhed og små fiaskoer: De vigtigste begivenheder i Kaliningrads politik i 2026",
+   "resume": "",
+   "kilde": "klops.ru",
+   "url": "https://klops.ru/kaliningrad/2026-12-30/397952-ugrozy-blokady-vnimanie-putina-i-nebolshie-provaly-klyuchevye-sobytiya-kaliningradskoy-politiki-v-2026-godu",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T16:17:13.833Z",
+   "orig": "Угрозы блокады , внимание Путина и небольшие провалы : ключевые события калининградской политики в 2026 году",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -167,6 +307,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T09:03:53.635Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-suspected-drone-destroyed-in-lithuania-as-it-appro",
+   "ts": "2026-12-30T08:29:35.000Z",
+   "titel": "Suspected drone destroyed in Lithuania as it approached Latvia / Article",
+   "resume": "",
+   "kilde": "Latvian Public Service Media",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2ppUUVGWExVT29PdDdlU1RSQXlFQjdfWTU5Mlcwb2NlZ0xXUkZtQWtXVUdEa2stQVE1SnB1aGI3SmQzT3lUT0FSMEVsQUpwTUpNclVfalZQZXd5UUZwbUs3SHVSVUxKM0dRUWJqN3JvZEE3aHNZUVhIQnFnUzM1TkF3TElBY2xZaDhVcVpabTY2ZVBGYVgtZUlqVlNmUy1wZVhnV0pUTHNUZjViWXJ4OHVfSXM5NmNGUVkwcGNBcU5YX2s?oc=5",
+   "zone": "riga",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T16:17:13.832Z",
    "ogsaa": []
   },
   {
@@ -1710,6 +1865,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T22:32:21.530Z"
+    },
+    {
+     "id": "20261230-finland-approves-80-million-euro-anti-drone-radar-",
+     "ts": "2026-12-30T00:32:10.000Z",
+     "titel": "Finland Approves 80 Million Euro Anti Drone Radar Purchase",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FaVJGWDV1aGRzOHo5RUZ0QzhCVTdubG5MZDNIbjlXRHU3Q2VqcjQ3RW9PMXlIa0lDZHd5ZzNlNUkyVFF1cHZxemNQZU1GUnVBcWE0dkpxMWtuRWtlVjg4MzlLWWFVdEU?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:17:13.831Z"
     },
     {
      "id": "20261230-finland-strengthens-its-air-defenses-after-an-inci",
@@ -11024,6 +11193,62 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T14:32:47.398Z"
+    },
+    {
+     "id": "20261230-putin-acknowledged-missile-incursion-blamed-techni",
+     "ts": "2026-12-30T14:30:00Z",
+     "titel": "Putin acknowledged missile incursion , blamed technical fault , Finland says",
+     "resume": "",
+     "kilde": "theglobeandmail.com",
+     "url": "https://www.theglobeandmail.com/world/article-putin-acknowledged-missile-incursion-blamed-technical-fault-finland/",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T16:17:13.833Z"
+    },
+    {
+     "id": "20261230-putin-admits-russian-missile-entered-finland-by-mi",
+     "ts": "2026-12-30T15:15:00Z",
+     "titel": "Putin admits Russian missile entered Finland by mistake",
+     "resume": "",
+     "kilde": "bignewsnetwork.com",
+     "url": "",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T16:17:13.832Z"
+    },
+    {
+     "id": "20261230-russia-blames-technical-fault-for-missile-crossing",
+     "ts": "2026-12-30T15:30:00Z",
+     "titel": "Russia blames technical fault for missile crossing into Finland",
+     "resume": "",
+     "kilde": "arabherald.com",
+     "url": "",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T16:17:13.832Z"
+    },
+    {
+     "id": "20261230-putin-acknowledges-russian-airspace-violations-ove",
+     "ts": "2026-12-30T15:30:00Z",
+     "titel": "Putin acknowledges Russian airspace violations over Finland",
+     "resume": "",
+     "kilde": "britainnews.net",
+     "url": "",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T16:17:13.832Z"
     }
    ]
   },
