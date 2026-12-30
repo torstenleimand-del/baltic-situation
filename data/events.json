@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T04:03:37.393Z",
+ "opdateret": "2026-12-30T04:17:28.151Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261230-why-russia-has-its-sights-set-on-latvia-estonia-an",
+   "ts": "2026-12-30T04:00:09.000Z",
+   "titel": "Why Russia has its sights set on Latvia, Estonia and Lithuania: 'In the Russian narrative, once you belonged to it, you must belong to it again'",
+   "resume": "",
+   "kilde": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSUtJb2EtOGpIYWMtWUFra0lueTkxVDhPNWdtQzFlc3RMQU1RaXJTR3lCajNyYi1XNjFaWTFZaV9kdG1aSnRPNU1TenZZNFFDM25hUzV0ZHhGNWlpWERtdnlTOGZEdERDR0FsZTJkUjBCeFdDTmhyd196TVFSRUlXWkRRdU9TZF9VNUtCX0pNczJQYlliVmF1U1hzc3ZjTHkyeXYxX3ptSGhLMjNfNGJ6dXhQMFU2Q2NTUjhrbGExalF2Y09JMU05N1ZKZV9YbmRJQUtibmJmSTMwX1NqWVUtU1BwdFVJVVc4MjVveGw1dFVGaEdwdmNFWUZsNjNKTXhtQlNINFhlR3VoUVNwQkVpRVNwalFpUnZOOTN2c1BKOG00Rm1UdmgyWmI0eERJUWtlSzhkaTZKOA?oc=5",
+   "zone": "riga",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T04:17:27.930Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-расширение-с-ядерным-риском-в-финляндии-нашли-спос",
    "ts": "2026-12-30T00:15:00Z",
