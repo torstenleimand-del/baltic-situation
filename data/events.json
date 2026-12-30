@@ -1,18 +1,19 @@
 {
- "opdateret": "2026-12-30T01:32:37.272Z",
+ "opdateret": "2026-12-30T01:47:29.495Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-расширение-с-ядерным-риском-в-финляндии-нашли-спос",
@@ -1328,6 +1329,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T22:32:21.530Z"
+    },
+    {
+     "id": "20261230-finland-strengthens-its-air-defenses-after-an-inci",
+     "ts": "2026-12-30T01:37:09.000Z",
+     "titel": "Finland strengthens its air defenses after an incident involving a Russian missile and will spend 80 million euros on a new system",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV09USkl5U0wxREZxenhGeGJRYkVEU1kzbm5DMWxxNmgxUl9lOS1FS1pkT3ZSQjVaRnJMdGhxakNleldqSnJQRG9XZ09TblRaaWJzdzh0ZVhfcVpBaHpqNWJKNi05VHhRQl9jSzVsc3hQR1VwUzF5SU1IWkJ6bTRSMFdrOUhOUzlLWkpJM0J6N0FIRTlLVkY3VkNpem50M1V0d3BfTXNTQ3AyVXFCRzZ5cWJ5eG0ybktHOUEzRDV6bDZGX0hEQzhnVmZYeDhjT2xWaUIxdDdleUQ1bmhnR042Q3NyX1BFMGlX0gHnAUFVX3lxTE9EVmJBUmc2Y011cHR2RnMyMm94OVlpQWxDTGpZNi1ZRlotZkJ2Q3JTaElsdEpyaDZRT19jejhkSjRlSEhqV0ZJVjFCV2lfb243TDNpbFRmc0l5TEd6R1RzZnRXM01FOWNRaDcycHdWQ1ZPUlItSHZTeEVfS1NqT3VBMjJHOFB2SVcyc2ttVlpscjR6c3VQVnpfTlJhekNqZmJTTXZDUGhicTB0X1VwNzEyamt1SXowRHpVeG5CN2RYZXl3S2RTTVJjci1SbTVwZVJIa2pfR3RtUEZObEJab1JBc0Rwa0JGRQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T01:47:29.352Z"
     }
    ]
   },
@@ -10042,6 +10057,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T01:32:37.081Z"
+    },
+    {
+     "id": "20261230-russian-missile-enters-finland-putin-apologizes",
+     "ts": "2026-12-30T01:34:18.000Z",
+     "titel": "Russian Missile Enters Finland, Putin Apologizes",
+     "resume": "",
+     "kilde": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNldFTlgtU3ZyWXdzVmpnM2tVbWlDVmlSbktVci1UNDBlUURSYS1PblZwZmh6bFVQQ1hhNWNCRjdvVnpuU2c5Y3JNaFdmQmlhZXJmNU41NUc5ZHA0X2NIdWJncDRycFB2X193S1BTcmhES01ZS2N0RXJNXzFyRHBTOUFaRGs?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T01:47:29.352Z"
     }
    ]
   },
