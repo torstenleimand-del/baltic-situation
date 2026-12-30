@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-30T12:03:11.661Z",
+ "opdateret": "2026-12-30T12:17:04.378Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -1557,6 +1558,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T10:32:40.775Z"
+    },
+    {
+     "id": "20261230-finland-adds-80-million-worth-of-new-eyes-against-",
+     "ts": "2026-12-30T10:50:00.000Z",
+     "titel": "Finland adds €80 million worth of new eyes against drones along NATO's longest land border with Russia. Its new Dutch-made radars already work in Ukraine",
+     "resume": "",
+     "kilde": "Euromaidan Press",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPOW9JSURva2w2T01hQ3RRWlZRUElNbnFDV1JMY19HZU0ydWxuY3V2WGVCdVBxV25NMUFDX0dISlVoUnFFYzh1Z2VXaE5Zdk00RzduaWFfTXAyczA3WWZuc0UzZFRGWDQyNjZ5YnVkQ19nOFZPQ3Izc1RkMjNIYy1oQUwtTTJuMkFEc21QLXJjc3JZc1I0alk5MnEycUZMNjlOQlMybXVfbnZoSlZjSmpCVWRwbzh5b29YOTEyWEgwUi13YmxEVkdYcEdEM3NOMmhCaWFJODd4ZXZZSk9wT1JVUlR0OGxKZEY0TG4wMlZhbDVhS3B2RU5odFJXaW9qb1Nfb3lnV1hrMzlqOWpKVkRMb0FKeEJQajEzRjkw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T12:17:04.224Z"
     }
    ]
   },
@@ -10421,6 +10436,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T11:32:34.321Z"
+    },
+    {
+     "id": "20261230-russia-apologizes-to-finland-over-cruise-missile-a",
+     "ts": "2026-12-30T11:41:00.000Z",
+     "titel": "Russia apologizes to Finland over cruise missile airspace violation",
+     "resume": "",
+     "kilde": "Hromadske",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0tzV0ttWjhYX3BzRjJEbWlCZVZSd1RGWFhDa0VGeXJMUUxYSUdtUjRlSjRHeFNScUxIOU5YcHBUNlVDb3I3bjRtMmZ1N1VUd2ZNSFR2Z2h4d1VTSjloSEptYXc2YUE1aTVIU2N4REFnTWdaUE9BN1JzTmZEWFdpT1NnX2JVM0MxYXhjTjl5emlxRVZ6S09rQzhhdnFITGRxMUxZdnhGdkrSAa4BQVVfeXFMTWpHaENHX0E1YWllQ0diU2I5NUxQZWhXaDRYNEcwaUZYYk1RUUpaQW5qY21DSkRKWG5WR1pvQWVTZGMwTmYzZnlHTXhlbTdST0NYN1g4cFlFcnJuWnFwMUJyLWt2UlpIR2c4NG5OUmFHWHBPdW13blZ5dm5oMjY1a3NISWRfWDUtdWdYLVFESjdhZjVaLWc2TEE4UHhjWjJXem5DeFQ3VEJ6UnJmRF9n?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T12:17:04.224Z"
     }
    ]
   },
