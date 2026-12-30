@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T17:32:22.374Z",
+ "opdateret": "2026-12-30T17:47:27.351Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
@@ -10849,6 +10849,20 @@
      "tilfoejet": "2026-12-29T23:48:09.129Z"
     },
     {
+     "id": "20261229-russia-trying-to-divide-nato-over-airspace-incursi",
+     "ts": "2026-12-29T22:26:26.000Z",
+     "titel": "Russia 'trying to divide NATO over airspace incursions' - The Advocate",
+     "resume": "",
+     "kilde": "The Advocate - Hepburn",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUdGRGcxS3pKTXlENEI5UWJOQ3NVUkVjMjNvdWNVMndjdk9VM2N3MjZUOEE2enk3LTJwX09KbjQwa08yWllSOS1HWlhsUy1ndk5fSVRxM3pGeU1JZEYtamxmUEtMZUp4T2ljRGY4alJsVmFzUGoweUlac1FGeVcya0h0cEpTOFZ5N2N0Mk1TLTNUZGFFN1AyQnl0dFlqOG5BVTZZbHZ3?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T17:47:27.076Z"
+    },
+    {
      "id": "20261229-putin-acknowledges-russian-missile-entered-finland",
      "ts": "2026-12-29T22:29:35.000Z",
      "titel": "Putin acknowledges Russian missile entered Finland as Helsinki seeks a full account",
@@ -11379,6 +11393,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T16:17:13.832Z"
+    },
+    {
+     "id": "20261230-finland-missile-incident-unpacking-putins-apology",
+     "ts": "2026-12-30T16:13:32.000Z",
+     "titel": "Finland missile incident: Unpacking Putin's apology",
+     "resume": "",
+     "kilde": "DW.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUNSelduU1JhcWUxTXNNb21XNjVpQmZ6X2ZTN05CQ3hMTlhVaHNHVHZ3T19QZ3NrSVZLckNPMXlsOWhnVWRBNXQ2cDJuYkRUeDVPSzVCN2pRRkFFbFVYOWlvZ19adHJxNFBuMUVIcEV3V01tZ2RRQmZpeUROSVI2YnNpQWs4S2VhSVlURThaYw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T17:47:27.074Z"
     }
    ]
   },
