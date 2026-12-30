@@ -1,19 +1,16 @@
 {
- "opdateret": "2026-12-30T18:03:14.199Z",
+ "opdateret": "2026-12-30T18:17:30.895Z",
  "kilder": [
   "Google News",
-  "DR Indland",
-  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
-  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
@@ -10567,6 +10564,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-29T18:43:52.509Z"
+    },
+    {
+     "id": "20261229-russia-apologizes-to-finland-over-x101-missile-bor",
+     "ts": "2026-12-29T18:17:26.000Z",
+     "titel": "Russia apologizes to Finland over X-101 missile border violation",
+     "resume": "",
+     "kilde": "Operativ Məlumat Mərkəzi",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbHFYZDY1dUZUdng1dU9TRUZPcFVOTTFyVGV6OUM1cGx6UDFjWklfeVdvOHg0ZkxzLTBqV3p3WThzUnZOM1lBb3VqTnRNYlNRWW8zb2xtZnVmMk93ZUdCeXZtUVlmZVJlWDd0WEZObTVkQl9CWElESXRSV0JaR2stRUs3V2F5R2g4aHNuUUNjSmJ1RzNUa2lWd1c3RzF4VUdFM0E?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T18:17:30.667Z"
     },
     {
      "id": "20261229-experts-split-on-whether-to-believe-putins-claim-t",
