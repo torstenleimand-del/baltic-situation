@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-30T18:32:26.656Z",
+ "opdateret": "2026-12-30T18:47:08.312Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "5 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-us-army-artemis-ii-returns-to-natos-eastern-flank-",
@@ -1940,6 +1941,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T16:17:13.831Z"
+    },
+    {
+     "id": "20261230-finland-orders-80-million-euro-anti-drone-radar-sy",
+     "ts": "2026-12-30T01:34:35.000Z",
+     "titel": "Finland Orders 80 Million Euro Anti Drone Radar System",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ub1ZFRjA1OGthY2VJTnRvN2N2Sm1DTndTNlJwVE93UV9wUEozczRtbFNETzlXSjlVX2d0SVNXeHMxOGljbFdiQk55a2tVU0NONlVtb1FkMzRVMmh2Si1BeVR0NTYzaXoyZW9aS2RB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T18:47:08.101Z"
     },
     {
      "id": "20261230-finland-strengthens-its-air-defenses-after-an-inci",
