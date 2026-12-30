@@ -1,20 +1,32 @@
 {
- "opdateret": "2026-12-30T07:17:48.678Z",
+ "opdateret": "2026-12-30T07:48:46.889Z",
  "kilder": [
   "Google News",
-  "DR Indland",
-  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
-  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261230-man-kan-altid-gøre-mere",
+   "ts": "2026-12-30T07:30:00.000Z",
+   "titel": "Man kan altid gøre mere",
+   "resume": "Gør politikerne nok for at sikre Bornholm mod angreb og for, at bornholmerne føler sig trygge? - I Danmark er vi altså på en stejl indlæringskurve både på forsvaret og på beredskabsområdet. Man kan aldrig gøre nok, når det kommer til de to ting, men vi kan gøre mere, og det gør vi i fællesskab, siger han. Sådan lyder svaret fra folketingsmedlem i venstre, Peter Juel-Jensen. Der er god grund til at",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/man-kan-altid-gore-mere-9dd42",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2026-12-30T07:48:46.696Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-why-russia-has-its-sights-set-on-latvia-estonia-an",
    "ts": "2026-12-30T04:00:09.000Z",
