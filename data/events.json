@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T15:03:33.661Z",
+ "opdateret": "2026-12-30T15:17:05.265Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "5 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -10228,6 +10228,20 @@
      "tilfoejet": "2026-12-29T17:47:01.336Z"
     },
     {
+     "id": "20261229-cruise-missile-strayed-into-finnish-airspace-by-mi",
+     "ts": "2026-12-29T17:36:12.000Z",
+     "titel": "Cruise missile strayed into Finnish airspace by mistake, says Putin",
+     "resume": "",
+     "kilde": "Peoples Gazette Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcXpQczV2T2Nrbk11S2JNSGl4YXp0T2dldzFmUVlzdXEyYkl3VjZ3b3AwME9rakhMS2pmT2RBOS11WjU3SElqSDdlT3VFWk0tb1lWcHVWMDZnNUdWSXJINGc3ZWdBS3dsWmtPVXhvRUhBZDJhOFc4REgyZk5tOXhRUlctVndtV09qcUE2SUJ3aGl4cEZp?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:17:05.046Z"
+    },
+    {
      "id": "20261229-putin-apology-cannot-shield-finland-from-russia-ne",
      "ts": "2026-12-29T18:00:00Z",
      "titel": "Putin Apology Cannot Shield Finland from Russia Next Missile – Ghanamma . com",
@@ -10478,6 +10492,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T22:47:29.398Z"
+    },
+    {
+     "id": "20261229-finland-probes-suspected-russian-military-aircraft",
+     "ts": "2026-12-29T22:30:48.000Z",
+     "titel": "Finland Probes Suspected Russian Military Aircraft Breach",
+     "resume": "",
+     "kilde": "BW Businessworld",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzd6UmswM0dhQWJ0VjRDSTFNdU1Tb2FjOVFtQVp2NElieGFsZ0EwOW5DVlFrUk0yTW1tdktKNGdlOGZmRFc2QVloOGcxMkdYY1ZqU2VSU1dGR3FabU9WTmZGMjMxUldFR2dPMUJteGJZODMwR0xYRXNOZVBSdUhyQzNOM1gyazZGWGplM0ZxdlFDQjR6YzZFZjc2enYyT0k1ZWE4?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:17:05.046Z"
     },
     {
      "id": "20261229-polands-pm-airspace-violations-are-a-russian-plot-",
