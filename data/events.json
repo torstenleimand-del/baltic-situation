@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-30T12:32:32.876Z",
+ "opdateret": "2026-12-30T12:47:03.200Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "3 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -28,6 +28,38 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T12:32:32.724Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-угрозы-блокады-внимание-путина-и-небольшие-провалы",
+   "ts": "2026-12-30T12:00:00Z",
+   "titel": "Trusler om blokade, Putins opmærksomhed og små fiaskoer: De vigtigste begivenheder i Kaliningrads politik i 2026",
+   "resume": "",
+   "kilde": "klops.ru",
+   "url": "https://klops.ru/kaliningrad/2026-12-30/397952-ugrozy-blokady-vnimanie-putina-i-nebolshie-provaly-klyuchevye-sobytiya-kaliningradskoy-politiki-v-2026-godu",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T12:47:01.232Z",
+   "orig": "Угрозы блокады , внимание Путина и небольшие провалы : ключевые события калининградской политики в 2026 году",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-natonun-abd-tescilli-keşif-uçağı-kaliningrad-üzeri",
+   "ts": "2026-12-30T11:45:00Z",
+   "titel": "NATOnun ABD tescilli keşif uçağı Kaliningrad üzerinde bu hafta ikinci kez uçtu",
+   "resume": "",
+   "kilde": "haberler.com",
+   "url": "https://www.haberler.com/3-sayfa/nato-nun-abd-tescilli-kesif-ucagi-kaliningrad-20575713-haberi/",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T12:47:01.232Z",
    "ogsaa": []
   },
   {
@@ -10435,6 +10467,20 @@
      "tilfoejet": "2026-12-30T12:03:11.398Z"
     },
     {
+     "id": "20261230-putin-apologises-to-finland-for-the-russian-missil",
+     "ts": "2026-12-30T09:59:56.000Z",
+     "titel": "Putin apologises to Finland for the Russian missile – a rare step back by the Kremlin",
+     "resume": "",
+     "kilde": "la Repubblica",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUmxrYXhKbHBMTjZPcHNZSVRnZTFDWEMzTTNHSmRJVkE0MlRiSTZaSmVuUnpjMGRLMGtZQVhLU2pDYVNhRjh2WVVkOEFNa01veEZBT3JUa1pOTU1aWFBNWDFIbWJSRHV4dWh4UWFla3lUYURxRnpvNXFhZ3FRcEFiNi1RMEN4WTJjQmhJOUNkdWgzZzBzSWlwU0ROVWNEOG95RXBLNHpzTlRCWkxwdEJNYTdYN1J0eHMzVzQ0c29US2pxQzBNUUc1VVdpOEFqMkZJX1gtRWVuVVhTVEZJbXBN?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T12:47:01.231Z"
+    },
+    {
      "id": "20261230-ukraine-war-latest-casualties-reported-as-russia-s",
      "ts": "2026-12-30T11:15:00.000Z",
      "titel": "Ukraine war latest: Casualties reported as Russia strikes Kyiv ahead of New Year ceasefire",
@@ -10493,6 +10539,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T12:32:32.726Z"
+    },
+    {
+     "id": "20261230-tusk-warns-russia-is-dividing-nato-over-airspace-i",
+     "ts": "2026-12-30T12:34:41.000Z",
+     "titel": "Tusk Warns Russia Is Dividing NATO Over Airspace Incidents",
+     "resume": "",
+     "kilde": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3NHFud0p5c1FwNlBpQVFIT1NLS1FNdXhhZ3JrSWFrbm9fUlFERGtzWWQ3UkpZZVZkVUxiMmdmRHpta3hac0ROSlBpVEt6OHI3MDRqVXFlQ01DOVRMSDlvNlZwSVcwaXpFNHRqRXl6SEs?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T12:47:01.232Z"
+    },
+    {
+     "id": "20261230-tusk-warns-russia-is-trying-to-divide-nato-over-ai",
+     "ts": "2026-12-30T12:37:26.000Z",
+     "titel": "Tusk Warns Russia Is Trying to Divide NATO Over Airspace Incidents",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9URGtVNE5yUzVvUEdXVnMwMENjRmF0Z0RueEd3UXlia09EZmNKNnBoOUpSaER4Z2VhWVZ4dVFnTXc2UW1IclplelYtYjR1VXJYQW43SWhCaThkRlJtX01FTVlR?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T12:47:01.230Z"
     }
    ]
   },
