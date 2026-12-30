@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T20:03:08.451Z",
+ "opdateret": "2026-12-30T20:17:16.998Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261230-nato-jets-intercept-russian-spy-planes-over-baltic",
+   "ts": "2026-12-30T20:00:13.000Z",
+   "titel": "NATO jets intercept Russian spy planes over Baltic Sea",
+   "resume": "",
+   "kilde": "UK Defence Journal",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0ZHWE10ZENYZzZSLXBhTzR0blJaQzdTT2V6aVN6UVlhMldCU0VxdHFfdUpNNW1ocTRXeVlCR3MxUFlyVmV1ZlhzWmhvSEFfNUlob1ExWkdJbXNnZTA5WFVuRk5kWTBPS0E1WnhJbkdUZnFhZDZELWZ3U1IzdlJsb3ZoN0ZtQzh2Qnp3bkkzY1U?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T20:17:16.614Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-us-army-artemis-ii-returns-to-natos-eastern-flank-",
    "ts": "2026-12-30T18:27:13.000Z",
@@ -219,6 +234,37 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T20:03:08.147Z"
+    },
+    {
+     "id": "20261230-russia-will-deploy-up-to-4000-additional-soldiers-",
+     "ts": "2026-12-30T19:59:11.000Z",
+     "titel": "Russia will deploy up to 4,000 additional soldiers in Kaliningrad, according to a NATO general",
+     "resume": "",
+     "kilde": "Informat.ro",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0N3MnpPRGFDUzRpXzA4ZHczQndhUFVLUEZWM2o3MmZtV01Hb3JqX3JsbXdWc1JRaGpXT2l2SkVTZDZ0TjJUbExYakNLTFJjbVphYmRVVGNiLXBaQ1NzMVMtbVhFdVF1ZHB2bmVZTDZBX2Y2S1ltNmp5LXh0dWpXN2RYVkNMUnZTR2ZZWDdzMUFFd2JPVWV4NA?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T20:17:16.614Z"
+    },
+    {
+     "id": "20261230-nato-russia-set-to-deploy-around-4000-additional-t",
+     "ts": "2026-12-30T20:02:24.000Z",
+     "titel": "NATO: Russia Set to Deploy Around 4,000 Additional Troops in Kaliningrad Enclave",
+     "resume": "",
+     "kilde": "Daily Beirut",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjh3VWc1VHlySVhiQnJvaGduSHBwU3o4ajdjeGRJekJfTWxTNjFiYWk1TE1oLV9kaS1uc1RIWGdrY0JTLTRoNWYyaUtpX2xhY1I4dnlXRFo5S0RCaVFJRHYyUGhBcExSOXRFVzMwUlh5S0VYTk9BSGd0aWZmdi1IU2djQ2V2TlROMXFtRms5RzFvQzZhaEtXekF0RkMxZk51Y1RrczFyNXBRQkh1cGZJTTV3?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T20:17:16.614Z"
     }
    ]
   },
