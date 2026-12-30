@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T15:17:05.265Z",
+ "opdateret": "2026-12-30T15:35:14.954Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -343,7 +343,24 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T17:17:10.682Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-nato-prepares-for-possible-russian-nuclear-weapons",
+     "ts": "2026-12-30T13:10:45.000Z",
+     "titel": "NATO Prepares for Possible Russian Nuclear Weapons in Space",
+     "resume": "",
+     "kilde": "Tempo.co English",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGl0NFowTVgxeTRvWVFGQXhfZmNVeElRT2FKRmFaWlJmdHdQTkZXeFYzaE50TVl0UFZIQVA3eDBadVlfb3dWcEJLYkVSbW1uUEhibm1CSlkyZG5wSTZBX0ZuZjRxTFNuaVYwRmpVSko1ZHY0X1FORlNRaGxrX0dtbUJ5UUhlMU9ReS1iUXRnUll1ZmxsZDcw?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:35:14.672Z"
+    }
+   ]
   },
   {
    "id": "20261229-russias-historic-ultimatum-to-nato-return-to-1997-",
@@ -485,19 +502,33 @@
    "ogsaa": []
   },
   {
-   "id": "20261229-nyheder-problemstillingen-indgår-i-det-bornholmske",
+   "id": "20261230-topforsker-kalder-måling-om-frygt-for-russisk-angr",
    "ts": "2026-12-29T10:00:00Z",
-   "titel": "Nyheder » Problemstillingen indgår i det bornholmske frontløberprojekt om totalberedskab : Cheflæge bekymret for lægedækningen under en krise » Bornholm . nu",
-   "resume": "",
-   "kilde": "bornholm.nu",
-   "url": "https://bornholm.nu/nyheder/cheflaege-bekymret-for-laegedaekningen-under-en-krise/145151",
+   "titel": "Topforsker kalder måling om frygt for russisk angreb \"bemærkelsesværdig\"",
+   "resume": "28 procent svarer i en meningsmåling lavet af Norstat for TV2 Bornholm, at de er bekymret eller meget bekymret for et egentligt russisk angreb mod Bornholm. Det er en procentsats, der får seniorforsker ved Dansk Institut for Internationale Studier Flemming Splidsboel til at hæve øjenbrynene i et interview med TV2 News. - Jeg har været på Bornholm flere gange i år og sidste år blandt andet for at t",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/topforsker-kalder-maling-om-frygt-for-russisk-angreb-bemaerkelsesvaerdig-7688b",
    "zone": "bornholm",
    "scen": [],
    "ind": "",
    "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-29T11:47:11.585Z",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2026-12-30T15:35:14.676Z",
    "ogsaa": [
+    {
+     "id": "20261229-nyheder-problemstillingen-indgår-i-det-bornholmske",
+     "ts": "2026-12-29T10:00:00Z",
+     "titel": "Nyheder » Problemstillingen indgår i det bornholmske frontløberprojekt om totalberedskab : Cheflæge bekymret for lægedækningen under en krise » Bornholm . nu",
+     "resume": "",
+     "kilde": "bornholm.nu",
+     "url": "https://bornholm.nu/nyheder/cheflaege-bekymret-for-laegedaekningen-under-en-krise/145151",
+     "zone": "bornholm",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-29T11:47:11.585Z"
+    },
     {
      "id": "20261230-mere-end-hver-fjerde-er-bekymret-for-russiske-angr",
      "ts": "2026-12-30T06:03:00.000Z",
