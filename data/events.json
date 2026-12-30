@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T17:03:28.637Z",
+ "opdateret": "2026-12-30T17:17:16.930Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -11069,6 +11069,20 @@
      "tilfoejet": "2026-12-30T12:03:11.398Z"
     },
     {
+     "id": "20261230-tusk-warns-nato-after-putins-apology-to-finland",
+     "ts": "2026-12-30T09:28:00.000Z",
+     "titel": "Tusk warns NATO after Putin's apology to Finland",
+     "resume": "",
+     "kilde": "Gazeta Express",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTJ1S2hadXMzMFNaTmVMWTByb2JzdnpEMzdVYWR6d2F6eXg3aExOSFdVLWxhSkNtN1JiclV0dmlRQ04wM1pNb25tRVRsbTZvR1MwV0NRRnJBc2lkbWxmMHQ0YllOdjlNZEVia3NhdnhadTM4MDZJZHgxYVVWdlRTMVZlS0Z6QTRIYjljOA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T17:17:16.723Z"
+    },
+    {
      "id": "20261230-putin-says-russian-missile-entered-finnish-airspac",
      "ts": "2026-12-30T09:50:46.000Z",
      "titel": "Putin Says Russian Missile Entered Finnish Airspace Due to Technical Malfunction",
@@ -11297,6 +11311,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T16:17:13.833Z"
+    },
+    {
+     "id": "20261230-finland-shot-down-a-russian-kh101-cruise-missile-a",
+     "ts": "2026-12-30T14:41:55.000Z",
+     "titel": "Finland Shot Down a Russian Kh-101 Cruise Missile. A Missile Expert Suspects Putin Was Testing NATO",
+     "resume": "",
+     "kilde": "19FortyFive",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2t5QzVWbDE5WW85T0tSNi1mMzB5N1U5RGF1dzVhWUNDYjBzbGk5LTI5eEQyR19rbEhZUVVtM3hobEpzN1lOX2kzZ3ljVDlQZVB1NDlqeDdpOHVLM2VIWWFrWTE1VUFnU3h6REl6bENPc1dfNktWNGFFMklPLVNRR1FTN0hGdEk2Q0NIalpfYThsSXpOWkpjbG1fenNHSXplNjNtdDZzeDRFcjh5SmVSZXBQMXRYUWpXWVlMd1Y3Qzl2QkdHdTF5bkRGX3hwaFlS?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T17:17:16.722Z"
     },
     {
      "id": "20261230-putin-admits-russian-missile-entered-finland-by-mi",
