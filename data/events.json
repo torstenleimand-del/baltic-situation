@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T10:17:24.504Z",
+ "opdateret": "2026-12-30T10:32:41.033Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-finland-strengthens-protection-of-submarine-cables",
@@ -1471,6 +1471,20 @@
      "tilfoejet": "2026-12-30T01:47:29.352Z"
     },
     {
+     "id": "20261230-finland-rushes-antidrone-upgrade-after-russian-air",
+     "ts": "2026-12-30T08:43:19.000Z",
+     "titel": "Finland Rushes Anti-Drone Upgrade After Russian Airspace Breach",
+     "resume": "",
+     "kilde": "Mena FN",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2FzRUNBbkJwWERHSE1kcVFyVzBxbGxZS2NiSnFRNGs4SEt0LXRmQkFIZnlzUlpHakhKd0M1d24xOXJFazNJQ21udHoxa3NUbVJ1Ujk4MkdjdXM0elpDSlloVUhJcEhFaExxTEp1V0k2bXBSeGF5SENZOC1hU0RsRmZPTXhCR2R6dS1yS2JiN3gtbm1qT1ZKZg?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T10:32:40.775Z"
+    },
+    {
      "id": "20261230-finland-to-buy-about-85-million-in-dronedetection-",
      "ts": "2026-12-30T09:56:34.000Z",
      "titel": "Finland to buy about $85 million in drone-detection radars after a year of airspace breaches. Dutch maker honed its technology in Ukraine",
@@ -1483,6 +1497,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T10:04:17.709Z"
+    },
+    {
+     "id": "20261230-finland-to-buy-85-million-antidrone-radar-system-a",
+     "ts": "2026-12-30T10:10:00.000Z",
+     "titel": "Finland to buy $85 million anti-drone radar system after airspace incursions",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWWkxcFZ4Ni1ERzZhX2gtckRtMlJFWXBaYmVMd0VyYWhOenliNHhqYWRxOE0xMC1ObG9RVUpwUjJmWG1jQ3NJeUhWS1FFTG5RSnctNldCSHRpUGFrM19NcEIxUXZxVjJISFE4ZXZMcjdQRWNkQ0x1TmFhdWtqZ3dLRnRvdUgwTFJ4aXY0RHgxeVVXS0dWQzRnbWdXcVFtQW5OQWMwRFZWaHF5Y1Y2NEphaGFfSnRUMXM0aTJqNXNjX1dmY1HSAb8BQVVfeXFMUHU3dUJYMGItTkFVY3dCM2p0anM1YWllSDc0a21sMk53dTB0UGROXzVYQTlQZ1dlcHVIYk9kRzFnS1V4OWRSX0JrdV9PXzM1a0xWYVJRV0NqWkIwOFl3OEFBZmdkVV9qUE5sQWIzTndwcjd5ZmlNUnc3YTlVM2RtMnhkZC1qNllPdkxUejV0di1PVXE5Rm16ZzFya3pGWU5NYUsxazNaQ3pMUXFOVXRlZTNWa20wTW43ZW5sUTVVbU0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T10:32:40.775Z"
     }
    ]
   },
