@@ -1,9 +1,10 @@
 {
- "opdateret": "2026-12-30T09:03:53.888Z",
+ "opdateret": "2026-12-30T09:17:36.212Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
+  "TV2 Bornholm",
   "ERR News",
   "LRT English",
   "SVT Nyheter",
@@ -12,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261230-finland-strengthens-protection-of-submarine-cables",
