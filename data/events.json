@@ -1,17 +1,49 @@
 {
- "opdateret": "2026-12-30T18:17:30.895Z",
+ "opdateret": "2026-12-30T18:32:26.656Z",
  "kilder": [
   "Google News",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
+  {
+   "id": "20261230-us-army-artemis-ii-returns-to-natos-eastern-flank-",
+   "ts": "2026-12-30T18:27:13.000Z",
+   "titel": "US Army ARTEMIS II Returns to NATO’s Eastern Flank, Operating Close to Kaliningrad and the Baltic States",
+   "resume": "",
+   "kilde": "itamilradar",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGhYbGh0S0FtU0I4SnBuMlk5dTczbmtMRDg5WjYwZXkyVVFZNnhWS3c0R0Q2UkE0cWJVdFRYdmItS1lkZVczZy1qb2xZd0VRZmFWU3J4WWFwVlF5TlVYem0zbTJnZUJKM1JUaWRad095Z2VET19qTXNuX2I3Z2hvbmpjY2RIc1FtZmdKcHQ3T2VtT3kyaEluZk90dndncGpuQU9qN05HVnVDNUt1LXFsSGRIa1d6R2JTWjV6WWhaMFk1WmFEdjZ4RWs1QnRRU1ZIOGUxUTBvVFdpZw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T18:32:26.391Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-debris-from-drones-has-been-found-on-baltic-sea-co",
+   "ts": "2026-12-30T16:18:00.000Z",
+   "titel": "Debris from drones has been found on Baltic Sea coast in Estonia",
+   "resume": "",
+   "kilde": "Цензор.НЕТ",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQV84OVdyY21WVHNCVnFPZDVNcFRyRUNaRkxIcW16RGJHdmx5dmlmTWFkOV9QR2ppb3llQjRQbVRsaXhnSVU2bjh0T21URGtGWFIwaEdYSjFZRURqUkdqLVFHRWhWcmxTV09FNEk1Mm1TbXZNa0xuY0h5Vl9EOUR6M1J4c1BjM012VVZyTWVGM1RwZUVjMkxDT1JaSF9ORUFP?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T18:32:26.391Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
    "ts": "2026-12-30T15:55:08.000Z",
@@ -62,6 +94,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T17:03:28.343Z"
+    },
+    {
+     "id": "20261230-nato-russia-plans-to-deploy-up-to-4000-troops-to-k",
+     "ts": "2026-12-30T18:15:49.000Z",
+     "titel": "NATO: Russia plans to deploy up to 4,000 troops to Kaliningrad",
+     "resume": "",
+     "kilde": "Report.az",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOODdnQjBiaFBuOFNkRkRZNXFkZV9LdHpxWmVVTS1qc1YwZlg3ckNxTEN6dWhOQkh2SHBIdjRKWlVNTU4yd3hya3VhYmdXZXFjNnltWVV3V2l2RkhRanl1YTNhVWhTdE1EbjRQT0lPNUNfTEh3WWVGV21rdXhjT2FVNzVXWVRrUldoTFhtdUVkMDV4RXpMZkd0dnFIWGgwSEU?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T18:32:26.391Z"
     }
    ]
   },
@@ -536,24 +585,7 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T17:17:10.682Z",
-   "ogsaa": [
-    {
-     "id": "20261230-nato-prepares-for-possible-russian-nuclear-weapons",
-     "ts": "2026-12-30T13:10:45.000Z",
-     "titel": "NATO Prepares for Possible Russian Nuclear Weapons in Space",
-     "resume": "",
-     "kilde": "Tempo.co English",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGl0NFowTVgxeTRvWVFGQXhfZmNVeElRT2FKRmFaWlJmdHdQTkZXeFYzaE50TVl0UFZIQVA3eDBadVlfb3dWcEJLYkVSbW1uUEhibm1CSlkyZG5wSTZBX0ZuZjRxTFNuaVYwRmpVSko1ZHY0X1FORlNRaGxrX0dtbUJ5UUhlMU9ReS1iUXRnUll1ZmxsZDcw?oc=5",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-30T15:35:14.672Z"
-    }
-   ]
+   "ogsaa": []
   },
   {
    "id": "20261229-russias-historic-ultimatum-to-nato-return-to-1997-",
@@ -10791,6 +10823,20 @@
     },
     {
      "id": "20261229-finland-expands-underground-shelters-to-prepare-fo",
+     "ts": "2026-12-29T20:17:00.000Z",
+     "titel": "Finland Expands Underground Shelters to Prepare for War",
+     "resume": "",
+     "kilde": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ock9LQVRFU25COUgyNEUxNlNtOWs4R0U4d1VrTWNYZEZUWlBtYm5YOHM0ZXNRNW5LbmloYWVXYW55Zk1ncTR1Z0JVY25IcGlMZERRc0pmb1ZrS3BOOWJmemQwQ01XYzhtS2NB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T18:32:26.393Z"
+    },
+    {
+     "id": "20261229-finland-expands-underground-shelters-to-prepare-fo",
      "ts": "2026-12-29T20:18:00.000Z",
      "titel": "Finland Expands Underground Shelters to Prepare for Russian Threat",
      "resume": "",
@@ -10802,6 +10848,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T18:03:13.952Z"
+    },
+    {
+     "id": "20261229-finland-expands-nuclear-shelters-to-prepare-for-ru",
+     "ts": "2026-12-29T20:18:00.000Z",
+     "titel": "Finland Expands Nuclear Shelters to Prepare for Russian Threats",
+     "resume": "",
+     "kilde": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ydE5tTTFoTjFNVlBTVXhvNnZ6anFJcTFDMXMybTZibGNIZDVPQ2E1TG1veFQ3ZWxTSHJTQVZZVjhPSkcxOEs3bXltcE40akRJTE1OVTFIT3BOOS1oMlI0MHdlcw?oc=5",
+     "zone": "finland",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T18:32:26.393Z"
     },
     {
      "id": "20261229-polands-accusations-against-russia-over-airspace-v",
@@ -11334,6 +11396,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T13:16:58.030Z"
+    },
+    {
+     "id": "20261230-nato-prepares-for-possible-russian-nuclear-weapons",
+     "ts": "2026-12-30T13:10:45.000Z",
+     "titel": "NATO Prepares for Possible Russian Nuclear Weapons in Space",
+     "resume": "",
+     "kilde": "Tempo.co English",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGl0NFowTVgxeTRvWVFGQXhfZmNVeElRT2FKRmFaWlJmdHdQTkZXeFYzaE50TVl0UFZIQVA3eDBadVlfb3dWcEJLYkVSbW1uUEhibm1CSlkyZG5wSTZBX0ZuZjRxTFNuaVYwRmpVSko1ZHY0X1FORlNRaGxrX0dtbUJ5UUhlMU9ReS1iUXRnUll1ZmxsZDcw?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:35:14.672Z"
     },
     {
      "id": "20261230-a-russian-jet-drone-has-once-again-violated-moldov",
