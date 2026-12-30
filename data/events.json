@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T14:32:47.561Z",
+ "opdateret": "2026-12-30T14:47:35.197Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -10321,6 +10321,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T20:47:31.858Z"
+    },
+    {
+     "id": "20261229-putin-admits-responsibility-for-missile-entering-f",
+     "ts": "2026-12-29T20:48:45.000Z",
+     "titel": "Putin admits ‘responsibility’ for missile entering Finland | Khaleej Times - newspaper",
+     "resume": "",
+     "kilde": "Magzter",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEhyZVE1M0pWNU13d3p1b01CdUhFNTdreU11ZzQzQVdsU244a0FSdG5jbFA4cV9DcFUxVmxxSnBZYXNrSXZwQlBTbG1wM0ZIYk9jUWcyaVEtQnVBdFVRZ0hJeEg3TlVLNUh0ZFNkcVVKMGw2eTBEUUI4Mms3ejlPV0xpQkhqSmlKM2c2djdTQkN4S1dRalhMVVEyRENfcjRjMWNMV255UHJVMUtkSUZCZ3NB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T14:47:35.038Z"
     },
     {
      "id": "20261229-finland-shoots-down-russian-missile-what-did-putin",
