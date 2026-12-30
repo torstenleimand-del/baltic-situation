@@ -1,20 +1,16 @@
 {
- "opdateret": "2026-12-30T00:47:09.773Z",
+ "opdateret": "2026-12-30T01:03:47.281Z",
  "kilder": [
   "Google News",
-  "GDELT",
-  "DR Indland",
-  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
-  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-расширение-с-ядерным-риском-в-финляндии-нашли-спос",
@@ -114,23 +110,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T19:47:31.141Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261229-волки-стали-подходить-к-машинам-на-границе-польши-",
-   "ts": "2026-12-29T18:15:00Z",
-   "titel": "Ulve er begyndt at nærme sig bilerne ved grænsen mellem Polen og Kaliningrad-regionen",
-   "resume": "",
-   "kilde": "nvdaily.ru",
-   "url": "https://nvdaily.ru/info/321537.html",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-30T00:47:06.770Z",
-   "orig": "Волки стали подходить к машинам на границе Польши с Калининградской областью",
-   "oversat": true,
    "ogsaa": []
   },
   {
@@ -9877,6 +9856,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T19:03:12.826Z"
+    },
+    {
+     "id": "20261229-norway-two-russian-airspace-violations-in-2026",
+     "ts": "2026-12-29T18:47:09.000Z",
+     "titel": "Norway: Two Russian Airspace Violations in 2026",
+     "resume": "",
+     "kilde": "MiGFlug",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0Y1VzFIOVhCdXNmZVB0Y2xHZVhRQmJiNnpWbDFvaHZfV1E1UFVqdlRpM2otY0VIRHA0bzVsR3hyZGpoMUFRMnlwN3djdTFYSGRPN0ZLdFhPZjkzY0wwcGhKekQzWi1ack1IVW5rV1g2MXVOdXkxMWtaUmR4OUlWSWlDYXlzZjhvODVOUUFlRjhUV09ONm9UT2t0SEVRMUZ1NHRzQg?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T01:03:47.094Z"
     },
     {
      "id": "20261229-putin-apologized-for-missile-over-finland-heres-wh",
