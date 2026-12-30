@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T20:47:03.282Z",
+ "opdateret": "2026-12-30T21:03:07.964Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,38 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261230-uppgifter-4-000-soldater-till-östersjön",
+   "ts": "2026-12-30T20:50:44.000Z",
+   "titel": "UPPGIFTER: 4 000 soldater till Östersjön",
+   "resume": "",
+   "kilde": "Marcus Oscarsson",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwS3M2aWRZRFU2eTk4YzVvWmM5U0pYTmU1aFdkUG5OS2Etem1NRTFVQ1N0UE92S0R5OWNhdklrYXVSV2x6ejJ5WW5VVHY0OFpfUk1nOVRuRF8tX2x5Z0pnQTJQQ1R5ZlROeTB5bTM2bkJoSFdwb1E?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T21:03:07.663Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-moscow-is-trying-to-scare-russians-with-talk-of-a-",
+   "ts": "2026-12-30T20:34:00.000Z",
+   "titel": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist.",
+   "resume": "",
+   "kilde": "Meduza",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNVWlQeFh2QXpHcmFMNmtFZzF0LWlSQ05RZ0VNeGNKSU9DaXVwZHVzZy1FXzJJYjJmTHhKM0hzQzI3TTFSeDRLNnBySkV3Sk1tYnhjRmNOTzlRYklwX0hrZXpwYkdwS1Z1QUZFZzktSldMZ2lTMEdrYjNlVjRPZ2JhZjVvZEV2dFRyNFpjbWpTUzVsT0xvNmNPeVc4NEpaRURBbmpwQ1J6SVkzakl1WFoyc3lzVnJJU0FGdzUxMlNEc1lIR1Q1NXpkeEJlLUFqRVloMGUxMWZaU212ak9xb29TcWxmWnFVbllkS2ZqcEF6RkZlOEJMQWd5b2RkSERtT3hLUUh1aEVtYjlDRFZJVkp6dEhfa3VadTBpRmxWVEdnSWNJMWV3LWJHNmlXZXVsTE9nZHlXMFhMaHdkbFVFeWthQi1LcjNxVFo4dGdfUjU2ZkZPNGl3S0HSAdsCQVVfeXFMTmNNX256OHlSYnR1VWFLYVpDRXhaemswXzdUMXhlY0tfMENSMHVmdFRHNGZWR0J2bHRNQmNzek00cnNhSG95SDIwQTY3YVEzUWEyUHBKakNLNHlDaDlzUV9DeUtXb3RvbWlnZVQway15U2E5LWt1XzZnSDZzYmllU1R3cFFhMHZHMFI5US13YkVIOGFYYllhU1l2aEwwSnkzRkVKQ2pzZU9WSW83bUpNMWNnb2dmWTZFUkpzWUV3NGZfdzBkYmhENUdfY0RLZnpFVlVoOFV1eFRzeWp0U1NpWVMycnFKUXlHTHlZcUNWeS1sNDdVUi1FNk52OHo1NDRBZ0ZZV1RfeHdNMEpZcXBuOE15YTFab2ZzZTBsWHVqeGVqUU9wUnJpMjN6RWYyNGhHMzhaWE0zSW1YdnZJSzVzTldBZEFSRVpQLV80WUxIOWpLUEg5Q251ZlBCUVU?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T21:03:07.662Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-droneskjold-skal-beskytte-bornholm",
    "ts": "2026-12-30T20:29:00.000Z",
@@ -28,6 +58,21 @@
    "sikkerhed": "ubekræftet",
    "via": "TV2 Bornholm",
    "tilfoejet": "2026-12-30T20:32:21.425Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-poland-scrambles-fighter-jets-and-finland-on-alert",
+   "ts": "2026-12-30T20:13:15.000Z",
+   "titel": "Poland scrambles fighter jets and Finland on alert after massive Russia strikes",
+   "resume": "",
+   "kilde": "Daily Express US",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemxOamRpNXJiZFVqNlF2U0E1QWwyZHBUV1F4WDNsWExhdlMzZHI2Sk5XdWZUUlFoOUZZdUJtYm5VSGFZOVliN2xrOEIxUW0yWm1uVlhwQlNWaUdfbk8tZ2p2ak1ELXVMZzBydWZoZ2hOVEh6Z0RnRXMzTi1UaE9LcFh4bG1OUlZvODJoRi1hNjhXd9IBlwFBVV95cUxPUEpuS2hrQWJuZXIweUVWRU4tdEhzUG02SGdub2ZrelhjajdwaWxSb2hDWjZsOW53dVlkVFVfZURVQTVsTGZ6VFNiNlZyTnFiVndFVlhVa05rclhvT054QU5KNm01RUhBRXFxY1plTW1FaFF2YjJncHJrdE5GeDV2MUNZcWFRUGEwRjRrLUtpTk5aYjNkSVEw?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T21:03:07.665Z",
    "ogsaa": []
   },
   {
