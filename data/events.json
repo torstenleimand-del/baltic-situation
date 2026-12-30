@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-30T19:02:48.881Z",
+ "opdateret": "2026-12-30T19:17:17.172Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "7 nye hændelser",
  "events": [
   {
    "id": "20261230-us-army-artemis-ii-returns-to-natos-eastern-flank-",
@@ -28,6 +28,68 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T18:32:26.391Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-nato-lähde-venäj-lähett-jopa-4-000-sotilasta-lis-k",
+   "ts": "2026-12-30T18:00:00Z",
+   "titel": "Nato - lähde : Venäj lähett jopa 4 000 sotilasta lis Kaliningradiin",
+   "resume": "",
+   "kilde": "hameensanomat.fi",
+   "url": "https://www.hameensanomat.fi/uutissuomalainen/10083796",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T19:17:15.028Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-rusia-pregătește-trimiterea-a-până-la-4-000-de-mil",
+   "ts": "2026-12-30T17:45:00Z",
+   "titel": "Rusia pregătește trimiterea a până la 4 . 000 de militari în Kaliningrad . Ce urmărește Putin , potrivit unui general NATO",
+   "resume": "",
+   "kilde": "adevarul.ro",
+   "url": "https://adevarul.ro/stiri-externe/rusia/rusia-pregateste-trimiterea-a-pana-la-4000-de-2582867.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T19:17:15.028Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-новогодний-ажиотаж-подошёл-к-концу-пробки-на-грани",
+   "ts": "2026-12-30T17:15:00Z",
+   "titel": "Det nye års travlhed er ovre: Køerne ved grænsen mellem Polen og Kaliningrad-regionen er helt forsvundet.",
+   "resume": "",
+   "kilde": "klops.ru",
+   "url": "https://klops.ru/kaliningrad/2026-12-30/398001-novogodniy-azhiotazh-podoshyol-k-kontsu-probki-na-granitse-polshi-i-kaliningradskoy-oblasti-polnostyu-rassosalis",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T19:17:15.028Z",
+   "orig": "Новогодний ажиотаж подошёл к концу : пробки на границе Польши и Калининградской области полностью рассосались",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-un-general-al-nato-dezvăluie-viitoarea-mișcare-a-l",
+   "ts": "2026-12-30T17:00:00Z",
+   "titel": "Un general al NATO dezvăluie viitoarea mișcare a lui Putin în Kaliningrad : „ Trebuie să arate că deține controlul  ",
+   "resume": "",
+   "kilde": "news.yam.md",
+   "url": "https://news.yam.md/ro/story/102154497",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T19:17:15.029Z",
    "ogsaa": []
   },
   {
@@ -95,6 +157,51 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T17:03:28.343Z"
+    },
+    {
+     "id": "20261230-russland-will-laut-nato-general-bis-zu-4000-zusätz",
+     "ts": "2026-12-30T17:15:00Z",
+     "titel": "Russland will laut Nato - General bis zu 4000 zusätzliche Soldaten nach Kaliningrad entsenden",
+     "resume": "",
+     "kilde": "welt.de",
+     "url": "https://www.welt.de/politik/article6b352d3c5a25007e0a371bc8/russland-will-laut-nato-general-bis-zu-4000-zusaetzliche-soldaten-nach-kaliningrad-entsenden.html",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T19:17:15.028Z"
+    },
+    {
+     "id": "20261230-russia-to-redeploy-up-to-4-000-troops-to-kaliningr",
+     "ts": "2026-12-30T18:00:00Z",
+     "titel": "Russia to redeploy up to 4 , 000 troops to Kaliningrad",
+     "resume": "",
+     "kilde": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/russia-to-redeploy-up-to-4-000-troops-to-kaliningrad",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T19:17:15.028Z"
+    },
+    {
+     "id": "20261230-nato-general-moskau-schickt-bis-zu-4-000-soldaten-",
+     "ts": "2026-12-30T18:15:00Z",
+     "titel": "NATO - General : Moskau schickt bis zu 4 . 000 Soldaten nach Kaliningrad",
+     "resume": "",
+     "kilde": "kurier.at",
+     "url": "https://kurier.at/politik/ausland/moskau-schickt-bis-zu-4000-soldaten-nach-kaliningrad-nato/403216353",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T19:17:15.028Z"
     },
     {
      "id": "20261230-nato-russia-plans-to-deploy-up-to-4000-troops-to-k",
