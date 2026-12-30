@@ -1,10 +1,9 @@
 {
- "opdateret": "2026-12-30T08:47:50.534Z",
+ "opdateret": "2026-12-30T09:03:53.888Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
-  "TV2 Bornholm",
   "ERR News",
   "LRT English",
   "SVT Nyheter",
@@ -13,8 +12,42 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261230-finland-strengthens-protection-of-submarine-cables",
+   "ts": "2026-12-30T08:52:55.000Z",
+   "titel": "Finland strengthens protection of submarine cables in the Baltic Sea",
+   "resume": "",
+   "kilde": "Nordic Defence Sector",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMURXTHpwTUhMM1MxNUVXOElEcUlMaHlwLTFhT1BLNklIZUxPV180MExtWXZNb1M1MFN3WDYzNkExRkxmdm9JdDlncEs0TVd3aDdvclpkTjZVd1VtYWctUFFTYTh3TWFuQVhFUFNJWlZTZnMzSndxOF83RXhobHcwbEpBQTRHTzFUaFVycndlc3g2d2Njc1J4YTBxRzNCMVUyUjVyUi1VSmltRWtuT2tRWlZ3?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T09:03:53.635Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-svt-nyheter-direkt-ukraina-intensiva-ryska-anfall-",
+   "ts": "2026-12-30T08:50:34.000Z",
+   "titel": "SVT Nyheter Direkt – Ukraina: Intensiva ryska anfall timmar före vapenvilan",
+   "resume": "",
+   "kilde": "SVT Play",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1VvUWxnWUN1Ty1mc0t0SWtMMUUyNnB2NnltU3VadmlKMDBHUUdyTUtHRG5yaTNwUmxjTk1xUnJ6Ym9uVUNUS1ZsRDNXT1NvM3h0bDYxa0Z2ZFJ6SlVhbVRLMkZRMVd1dGpkTEh6ZFIybHlHRVM4ckxhdkxiOFFwOWk0cHJ4Nm1pZWU0RVZVUnBDcWVyeGl3al9OSkcta3B6LU9VNUd5REVhSnI4a3c?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T09:03:53.635Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-man-kan-altid-gøre-mere",
    "ts": "2026-12-30T07:30:00.000Z",
