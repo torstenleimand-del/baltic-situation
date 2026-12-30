@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T17:17:16.930Z",
+ "opdateret": "2026-12-30T17:32:22.374Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
@@ -427,36 +427,6 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T16:32:21.169Z"
-    }
-   ]
-  },
-  {
-   "id": "20261229-finland-expands-civilian-shelters-amid-russian-sec",
-   "ts": "2026-12-29T20:16:00.000Z",
-   "titel": "Finland Expands Civilian Shelters Amid Russian Security Threat",
-   "resume": "",
-   "kilde": "Demokratis.co.id",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02NUxNaC03MkNzTjBYZ2dpYlktdVhER2Z0YlFDMFRGUmhaSGw2NXFNZEQxZzhtVE42RVdoTW94OVZjVTNoQjBCdm85cHFhVW0zcUlmSk5FdjNBcjVHZlRUSzZOczlaSllUNWtmUHN5QWNvUzg2dWc?oc=5",
-   "zone": "finland",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-29T23:48:09.128Z",
-   "ogsaa": [
-    {
-     "id": "20261229-finland-expands-civil-defense-shelters-beneath-hel",
-     "ts": "2026-12-29T20:16:00.000Z",
-     "titel": "Finland Expands Civil Defense Shelters Beneath Helsinki",
-     "resume": "",
-     "kilde": "cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9POGdPWHNBQ3dBOWd0aF9pZlJzbi10NzBGV1VNbEExeUR2bkFOc1BRaGNiQ2RiMy1qRzVtVXFWN3JjVTFORXF1UnA5bXlSY1pWa3BzdHE4cDUyejJVU0VtZmI5bw?oc=5",
-     "zone": "finland",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-30T17:03:28.345Z"
     }
    ]
   },
@@ -10669,6 +10639,20 @@
      "tilfoejet": "2026-12-29T19:18:44.909Z"
     },
     {
+     "id": "20261229-analysis-russia-expands-military-sites-near-finlan",
+     "ts": "2026-12-29T19:04:11.000Z",
+     "titel": "ANALYSIS - Russia expands military sites near Finland as tensions with Europe mount",
+     "resume": "",
+     "kilde": "Awani International",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcG9WbnFrSmdTUjlvV3lNWTFkc0NodTQzM05BRFFBYW16MGMyYTR2SWhrdHBPRFp4cXRtY2ljSDUteFF0enRNbDBSYzVld3ExYUhCenZPV1BiNXdjbUg5ZkxGNU5WTlZ3SzEtS1BtTzItRWZFMkp6aEFQZ2YtNWxTa09obGpfUUdIWHg5VUYxa1EzUWJRRjllTEMteXYyeVZNUlZPbVhFNHltU3RKSlJPN1hsYlN1bTBtaTFUcWZ1bw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T17:32:22.071Z"
+    },
+    {
      "id": "20261229-russia-admits-violation-of-finnish-airspace",
      "ts": "2026-12-29T19:07:26.000Z",
      "titel": "Russia admits violation of Finnish airspace",
@@ -10751,6 +10735,34 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T00:17:41.813Z"
+    },
+    {
+     "id": "20261229-finland-expands-civilian-shelters-amid-russian-sec",
+     "ts": "2026-12-29T20:16:00.000Z",
+     "titel": "Finland Expands Civilian Shelters Amid Russian Security Threat",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02NUxNaC03MkNzTjBYZ2dpYlktdVhER2Z0YlFDMFRGUmhaSGw2NXFNZEQxZzhtVE42RVdoTW94OVZjVTNoQjBCdm85cHFhVW0zcUlmSk5FdjNBcjVHZlRUSzZOczlaSllUNWtmUHN5QWNvUzg2dWc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-29T23:48:09.128Z"
+    },
+    {
+     "id": "20261229-finland-expands-civil-defense-shelters-beneath-hel",
+     "ts": "2026-12-29T20:16:00.000Z",
+     "titel": "Finland Expands Civil Defense Shelters Beneath Helsinki",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9POGdPWHNBQ3dBOWd0aF9pZlJzbi10NzBGV1VNbEExeUR2bkFOc1BRaGNiQ2RiMy1qRzVtVXFWN3JjVTFORXF1UnA5bXlSY1pWa3BzdHE4cDUyejJVU0VtZmI5bw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T17:03:28.345Z"
     },
     {
      "id": "20261229-polands-accusations-against-russia-over-airspace-v",
