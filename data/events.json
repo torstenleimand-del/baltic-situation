@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T09:32:31.850Z",
+ "opdateret": "2026-12-30T09:47:29.204Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-finland-strengthens-protection-of-submarine-cables",
@@ -1385,6 +1385,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T17:17:10.682Z"
+    },
+    {
+     "id": "20261229-finland-authorizes-antidrone-radar-purchase",
+     "ts": "2026-12-29T17:13:00.000Z",
+     "titel": "Finland authorizes anti-drone radar purchase",
+     "resume": "",
+     "kilde": "AzerNews",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wTVRQYUxaQVpCVzUyMUQ2XzVuUDJGUE5pY2VvLWJEei1kUnRINU52YzRBYW5jaHA1Vl9sdl9tOUhONXBVYndiSm82SFJfVWJrTzlOOA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T09:47:28.943Z"
     },
     {
      "id": "20261229-finland-to-buy-80-million-antidrone-radar-after-ru",
