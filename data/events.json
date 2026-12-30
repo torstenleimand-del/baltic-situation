@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-30T13:03:02.039Z",
+ "opdateret": "2026-12-30T13:17:00.010Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -28,6 +29,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T12:32:32.724Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-угрозы-блокады-внимание-путина-и-небольшие-провалы",
+   "ts": "2026-12-30T12:00:00Z",
+   "titel": "Trusler om blokade, Putins opmærksomhed og små fiaskoer: De vigtigste begivenheder i Kaliningrads politik i 2026",
+   "resume": "",
+   "kilde": "klops.ru",
+   "url": "https://klops.ru/kaliningrad/2026-12-30/397952-ugrozy-blokady-vnimanie-putina-i-nebolshie-provaly-klyuchevye-sobytiya-kaliningradskoy-politiki-v-2026-godu",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T13:16:58.031Z",
+   "orig": "Угрозы блокады , внимание Путина и небольшие провалы : ключевые события калининградской политики в 2026 году",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -10592,6 +10610,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T13:03:01.766Z"
+    },
+    {
+     "id": "20261230-france-ready-to-consider-intercepting-russian-miss",
+     "ts": "2026-12-30T13:02:00.000Z",
+     "titel": "France ready to consider intercepting Russian missiles over Ukraine",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTRFcEJWbElqNGhpSEE3QldyamJQUDV2dk02bU5TazNibFJKbWppRmdrQkpHcmRxb1lCTUxzbmstSlpfU0NNM1VwVVdCQXNuc1pFbUJ4dHlGWlFZbURJaklWTEQ2TUdRTXVobnpzYkVxY2NJLWljUktrUlVLOUo4cHJRQ3JyVDRhQmhXSnRCMmVLWHVpd19zWEdWOEwtQmtoekhuY2ZzOWtrdU1LdlNr0gGrAUFVX3lxTE84MmFRb0lickFXOEs3QnllcVZvOUdEaEtNVmNRYVRGM0NJUXk0Q3JnaDNZeDhTNTZqaTZTNVNoSGpreU9fb2tJcUJxbzhBUzdZXzVZMVRQRmxSQldKVFg0VXFkZ1lVWmFtN3hpZTg4R21sZGVfSzNocWJJVEwxdnZONkY2LUZ5NHd2Wkk3SjJDNl9yaHJ2YnJCcVZINTF5UlMybXlTMVBTYkRqRQ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T13:16:58.030Z"
     }
    ]
   },
