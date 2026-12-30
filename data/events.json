@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-30T11:47:02.578Z",
+ "opdateret": "2026-12-30T12:03:11.661Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +12,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-putin-tells-stubb-he-opposes-inviting-poland-italy",
@@ -1516,6 +1515,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T10:32:40.775Z"
+    },
+    {
+     "id": "20261230-finland-approves-85-radar-deal-after-russian-missi",
+     "ts": "2026-12-30T09:41:40.000Z",
+     "titel": "Finland approves $85 radar deal after Russian missile airspace breach",
+     "resume": "",
+     "kilde": "Army Technology",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qdmt1RXNsd190OVlGZENOdllYeEdGUk1VdkdEVlI0N0VzTDR0OGl1a1RwLXRWeUV1S2JkVzZTcHlkM3R5b0p5NVNRUG1BRUZZbXNLbks2c3RyNkhPV3kxWWh1ZnFBRDVVMnNrcVVFX0NHMHpwUFhLYU9R?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T12:03:11.399Z"
     },
     {
      "id": "20261230-finland-to-buy-about-85-million-in-dronedetection-",
@@ -10376,6 +10389,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T09:32:31.707Z"
+    },
+    {
+     "id": "20261230-putin-threatened-europe-when-missile-crossed-into-",
+     "ts": "2026-12-30T08:58:32.000Z",
+     "titel": "Putin threatened Europe when missile crossed into Finland, says UK | The Independent - newspaper",
+     "resume": "",
+     "kilde": "Magzter",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSUR3aWlrd2owUkoybHNMeDFHSWZkWHdoNjJvdE5udUZ2VjNMczdORC1ISEZEVW5KelBhLWktbEtyYTlmV0hTN0dzZkF2MW5GWXphMHl2OFF2Q0hKcnU1dnozbGw3Ul9aNmNUdWVNbkdqREpHMER2VFVpbUtWS29vOEFsYkR6a2RDNXlnU2JuWXlvaXRXcUJDdy01SlVJLVAteThfZ256a0lwRUkxYVlnM2NjZHpDN2hCOGg5b2tOX1Y?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T12:03:11.398Z"
     },
     {
      "id": "20261230-ukraine-war-latest-casualties-reported-as-russia-s",
