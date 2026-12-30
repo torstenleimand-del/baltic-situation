@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-30T13:17:00.010Z",
+ "opdateret": "2026-12-30T13:32:40.984Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -29,23 +28,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T12:32:32.724Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261230-угрозы-блокады-внимание-путина-и-небольшие-провалы",
-   "ts": "2026-12-30T12:00:00Z",
-   "titel": "Trusler om blokade, Putins opmærksomhed og små fiaskoer: De vigtigste begivenheder i Kaliningrads politik i 2026",
-   "resume": "",
-   "kilde": "klops.ru",
-   "url": "https://klops.ru/kaliningrad/2026-12-30/397952-ugrozy-blokady-vnimanie-putina-i-nebolshie-provaly-klyuchevye-sobytiya-kaliningradskoy-politiki-v-2026-godu",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-30T13:16:58.031Z",
-   "orig": "Угрозы блокады , внимание Путина и небольшие провалы : ключевые события калининградской политики в 2026 году",
-   "oversat": true,
    "ogsaa": []
   },
   {
@@ -10222,6 +10204,20 @@
      "tilfoejet": "2026-12-29T19:18:44.909Z"
     },
     {
+     "id": "20261229-finnish-and-russian-border-officials-meet-over-dow",
+     "ts": "2026-12-29T19:20:49.000Z",
+     "titel": "Finnish and Russian Border Officials Meet Over Downed Missile",
+     "resume": "",
+     "kilde": "MY.UA",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0pUdjlsaFk0ZHJXT3QzQnQtUnpRSExueUQ1X0Qtb1pMUnVWQzdkSElrSnVKSnY4ZnA1aHJTSU5uaXE5cWZ2bWZhSHk4Z3p6Z05kbVoxM0Z4ams2djJkUkVxWkVDRmFMVFcwZkFKR1ZMMGswN2o5X3JramZFRUdZRkJ0dURhRjJfT3cydWJITzFfQXZRbnZaUjhKSnJoclZSbDExN9IBpgFBVV95cUxQX1BhcU1UNjRuS2NteWVzWU5aSTI1ZDFjRXZwWG5sNG4wNjNZeWtOZmN2c3pLWGlsN2t3b2s1aGdMOEI3QVdCLTJBWUdWc2Fqd2hBS3ZYSDF4VVVQN0hyWnl5MXh3cTVwYmcwWVNGTXVxcVh0cEpEdVNEWjNnWUZFTk9ZVGp4b2lFXy1aLTc1MnlIdWVqX09kdEVrUlk0MWNIX1plQXl3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T13:32:40.780Z"
+    },
+    {
      "id": "20261229-moscow-apologizes-to-finland-over-kh101-missile-in",
      "ts": "2026-12-29T19:22:00.000Z",
      "titel": "Moscow apologizes to Finland over Kh-101 missile incursion - RBC-Ukraine",
@@ -10452,6 +10448,20 @@
      "tilfoejet": "2026-12-30T06:46:58.746Z"
     },
     {
+     "id": "20261230-why-did-putin-admit-so-quickly-to-the-incursion-of",
+     "ts": "2026-12-30T05:36:00.000Z",
+     "titel": "Why did Putin admit so quickly to the incursion of a Russian missile into Finland?",
+     "resume": "",
+     "kilde": "Spotmedia.ro",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGh3NklYMWFyV195TGtHY0VjRER1cm9BNkJtUDh1d2ZRdU45MDNqVHQ1YW5jMTdxT2xHbG1oWkhfekNvNEhrREg4X08xSTlYNmliMEY3YlY5WGJkcXJPbHVsUUFJY0RtRUlVRERad0R4bkhIYjIycy12SXMwS0VUVWs3dkNFQzh0WmxnbG9LN1Vsc1F1SnNzbm94UGtObE1CcmxkaVpMOV9pa2JsaG9FbGxQQ0x6VElDS2gyNzBoZlNwc1FmSVBMbEpzRUY?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T13:32:40.779Z"
+    },
+    {
      "id": "20261230-finland-shoots-down-nuclear-capable-russian-missil",
      "ts": "2026-12-30T08:15:00Z",
      "titel": "Finland shoots down nuclear - capable Russian missile in first since WWII amid Putin warning",
@@ -10624,6 +10634,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T13:16:58.030Z"
+    },
+    {
+     "id": "20261230-a-russian-jet-drone-has-once-again-violated-moldov",
+     "ts": "2026-12-30T13:16:32.000Z",
+     "titel": "A Russian jet drone has once again violated Moldova's airspace",
+     "resume": "",
+     "kilde": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSjI3dVJvM0F3d0hkREd4RWtCT0dkX0dLRk9RUXlDUHlYVC00Q1BiVS1zZDZlRVhkMnJ5TUF0aXNHWHlmVEcwVGJKNnhHVXlLOWtfRjg0eFhKaGcyWFZQMTdZZERwbGY0UHZZTU03WmZDZ2JiYmFGenZ4MGtmbXU3VmF4QjdWLXZROFV3UVRfdkJsUmhETk96TA?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T13:32:40.780Z"
     }
    ]
   },
