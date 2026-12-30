@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T14:47:35.197Z",
+ "opdateret": "2026-12-30T15:03:33.661Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -295,6 +295,23 @@
      "tilfoejet": "2026-12-30T14:02:50.253Z"
     }
    ]
+  },
+  {
+   "id": "20261229-putin-issues-nato-chilling-nuclear-threat-as-tyran",
+   "ts": "2026-12-29T18:12:00.000Z",
+   "titel": "Putin issues NATO chilling nuclear threat as tyrant ‘apologises’ over terrifying near miss",
+   "resume": "",
+   "kilde": "Daily Express",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1JuYm1faVROUmxBblFaT1V1TnM5M1haMUg3bWhNNHlTM3NsbWNMei1kcUpiaVpGb3lQc1pBS1NJOU1FQ0NmUTNadE8wbUlYbnJXYlpkZmxGNmUtYUxldHA2MjFzOGlicExmVUY1U25rNkdIdUZhbWtENE9JLUtOalQwc2dZZ0VabEp1aUs3dEVJRWZjN2fSAZsBQVVfeXFMTlRycU55YTN4TmplZ0hlSC1qclI0MXIzLXVRSU5ucVdtSjF3MzhCSTVTWGZoTmdHYVVoRWN3UWI0YURKcWZ2Q0Vyam0yd3poVEFqVWRTQ0lUT3pWRm9pMGNOT1puakx5M00taExIem8zdUhoV3dNMDlvcFM3bVBER3BiU2Vya3FPMlltbUZMWTl6QjhzaEViemgxRW8?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T15:03:33.432Z",
+   "ogsaa": []
   },
   {
    "id": "20261229-can-putin-split-nato-by-treating-poland-and-finlan",
@@ -1499,6 +1516,20 @@
      "tilfoejet": "2026-12-30T14:17:03.370Z"
     },
     {
+     "id": "20261229-finland-to-spend-85-million-on-new-antidrone-radar",
+     "ts": "2026-12-29T16:36:58.000Z",
+     "titel": "Finland to Spend $85 Million on New Anti-Drone Radar",
+     "resume": "",
+     "kilde": "tovima.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVdubkFCQktZMGdwUXNhOUJzWTYxNW1meEx2Z0hOVU1wYjdyc0VLRE5tcDVzX3I5azFZZnlidjlTZVJUWEIzRTBCd0xHVHdnTDV3WFNMYV9CZHpVQklnSlhCRlZHM1oycnZ6bTBocF9RRm9ac252bDlveWpIX1BlbDI4UUY3OU1X?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:03:33.432Z"
+    },
+    {
      "id": "20261229-finland-to-buy-80m-antidrone-radar-system-days-aft",
      "ts": "2026-12-29T17:10:56.000Z",
      "titel": "Finland to buy €80M anti-drone radar system days after Russian missile incursion",
@@ -1679,6 +1710,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T12:17:04.224Z"
+    },
+    {
+     "id": "20261230-finland-to-buy-80-million-counterdrone-radar-from-",
+     "ts": "2026-12-30T11:48:25.000Z",
+     "titel": "Finland to buy €80 million counter-drone radar from Dutch firm Robin Radar",
+     "resume": "",
+     "kilde": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVJ2azBpcFRmQzBpSktuM2RNYUh1X1FvN3pyZmpjZ0IxWUYybTJIcXU4WEtab0dHZlczaFFmTzRleVhuMl8ydFhfd05mZ0c3TEhOSmFzbno3cFRNUjc3THY0eDk0RjBPdnBKLVdiQnp5em9hc05TemgzWG9fYTJoS0xDZHhRMmJtRUF3SFNUY3l1R2hCWXJfNzZn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:03:33.432Z"
     }
    ]
   },
@@ -10027,6 +10072,20 @@
      "tilfoejet": "2026-12-29T16:17:08.259Z"
     },
     {
+     "id": "20261229-putin-admits-responsibility-for-cruise-missile-vio",
+     "ts": "2026-12-29T16:08:00.000Z",
+     "titel": "Putin admits ‘responsibility’ for cruise missile violating Finnish airspace",
+     "resume": "",
+     "kilde": "Manila Standard",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1hYRTJwNGY1VmYwc2FIbzJ6TXlrRkNON184d2kydnBSSnotSXRaUmQtLTk5amZJLUEwOEhvNDZNWmpoaHZPdFl5bEJoNTRNZmdhSWc4RDVWVkJ2TG9ONlZJTXRkZ0tXZGdYbHVGdHcxR3F4RUQyVzYzWUNGbzYwX3h2Y1FWXzVkcDVwN1hYN0lodDFwWExOUkZVVWpmVDRqckY3M3NtbGxBQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:03:33.432Z"
+    },
+    {
      "id": "20261229-putin-admits-the-missile-in-finland-was-russian-bu",
      "ts": "2026-12-29T16:12:57.000Z",
      "titel": "Putin admits the missile in Finland was Russian but denies a Russian drone entered Poland. Polish Prime Minister answers with photos of the wreckage",
@@ -10069,6 +10128,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T16:33:22.126Z"
+    },
+    {
+     "id": "20261229-finlands-president-tells-bbc-how-putin-apologised-",
+     "ts": "2026-12-29T16:44:39.000Z",
+     "titel": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "resume": "",
+     "kilde": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUE2N2daUmt4dmNxa3ItYTZvZTk1TGNKRnM2OW94V0lXaHo4UFBNcnZXN0pwRHE4YnZWTll4ZVl0ajFxS0lQcVMxaHBJWkRjY2kxUnVMSlpDMlAtZHBtSjEtRzJfXzdkS3R6R3hOWS0xTlNrUVFXNkZ4MjFDdkNUWVNVeXVCXzNoeXZn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:03:33.432Z"
     },
     {
      "id": "20261229-finlands-president-says-putin-apologised-for-downe",
