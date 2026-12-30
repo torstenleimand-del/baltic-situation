@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T19:47:02.936Z",
+ "opdateret": "2026-12-30T20:03:08.451Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-us-army-artemis-ii-returns-to-natos-eastern-flank-",
@@ -202,6 +202,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T18:32:26.391Z"
+    },
+    {
+     "id": "20261230-russia-to-send-up-to-4000-more-troops-to-kaliningr",
+     "ts": "2026-12-30T19:40:00.000Z",
+     "titel": "Russia to send up to 4,000 more troops to Kaliningrad, NATO general says",
+     "resume": "",
+     "kilde": "TVP World",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVE1lVDI3d3lRSDVBM0N5eWU2bTQ0NW1zNXVwSlpVMUd0YWJIelczcUFLOHlYRlNKRndxSHRQX3ZodkpnaTd3QXZhTDkwQWppbUZ2YTdJb2FoSmpldHRVU3pUM0QtV0NsVW1JakJYYzVra0JncDMzbVF2cW4tdFN6TFZ2eVduYzFFblg0eg?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T20:03:08.147Z"
     }
    ]
   },
