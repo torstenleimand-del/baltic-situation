@@ -1,12 +1,11 @@
 {
- "opdateret": "2026-12-30T01:17:48.530Z",
+ "opdateret": "2026-12-30T01:32:37.272Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -10027,6 +10026,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T01:17:48.373Z"
+    },
+    {
+     "id": "20261230-finland-shoots-down-nuclearcapable-russian-missile",
+     "ts": "2026-12-30T01:22:47.000Z",
+     "titel": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+     "resume": "",
+     "kilde": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSzkzdlRjZUl3ci01d1R1di1fWEhITzBhNFRLZElRakZteFpmekJwYU1tdW0tZzZuc2R1ZDF4N3NvS1JwVFJlbkN5bE9sQko2eldqQ3R0bjU0T0Q3VEhxNWV4YXp2cVBuMVVsQThvdG9EV3doNmctbW40VVZkUlIyVjRkSlVOQ1JKSzIzRm82eHVoOHd2SWdIT0h5ZllLdHNrckRJ0gGoAUFVX3lxTFBKUW1MeHBYUXY1MU9zVEZUaDA3TG8zWC1uRFhVM2hhajhTd1ZacWZQMWQ4MjA0TnFTaXBpV2JXSDZRV2FpcW85TDU2MlZ2QkV6Z1IxRW9JUHdsaWRZOU9KdTlwMDR3VlE3YWpxcVhNd3I3YUhNZmFub29RM1hWakQ2R3FIZFYxc1ZKWmlONjh4NTA4Wi1JOTh1c2FmQllndk5wSWthVU5hcQ?oc=5",
+     "zone": "finland",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T01:32:37.081Z"
     }
    ]
   },
