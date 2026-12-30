@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-30T23:02:30.459Z",
+ "opdateret": "2026-12-30T23:17:58.150Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-zelenskyj-hovoril-o-armáde-40-tisíc-mužov-generál-",
@@ -60,6 +61,22 @@
    "tilfoejet": "2026-12-30T22:47:27.205Z",
    "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
    "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-в-естонії-на-узбережжі-балтійського-моря-виявляють",
+   "ts": "2026-12-30T20:45:00Z",
+   "titel": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
+   "resume": "",
+   "kilde": "internetua.com",
+   "url": "",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T23:17:50.950Z",
+   "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
    "ogsaa": []
   },
   {
@@ -150,7 +167,22 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-30T19:17:15.028Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-general-nato-rusia-va-trimite-în-exclava-kaliningr",
+     "ts": "2026-12-30T22:45:00Z",
+     "titel": "General NATO : „ Rusia va trimite în exclava Kaliningrad până la 4 . 000 de soldaţi suplimentari  ",
+     "resume": "",
+     "kilde": "stiripesurse.ro",
+     "url": "https://www.stiripesurse.ro/noi-mutari-militare-pregatite-de-putin-dezvaluiri-facute-de-un-inalt-general-nato_3948203",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T23:17:50.949Z"
+    }
+   ]
   },
   {
    "id": "20261230-un-general-al-nato-dezvăluie-viitoarea-mișcare-a-l",
