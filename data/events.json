@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T06:03:23.782Z",
+ "opdateret": "2026-12-30T06:17:30.224Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-why-russia-has-its-sights-set-on-latvia-estonia-an",
@@ -333,7 +333,22 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-29T11:47:11.585Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-mere-end-hver-fjerde-er-bekymret-for-russiske-angr",
+     "ts": "2026-12-30T06:03:00.000Z",
+     "titel": "Mere end hver fjerde er bekymret for russiske angreb mod Bornholm",
+     "resume": "28,7 procent af bornholmerne er bekymrede eller meget bekymrede for, at Bornholm kan blive udsat for et egentligt russisk angreb. Det viser en ny meningsmåling, som analysebureauet Norstat har foretaget blandt 1.011 bornholmere for TV2 Bornholm. En frygt, der ikke nødvendigvis er helt ubegrundet. Få dage efter meningsmålingen blev afsluttet, udgav Forsvarets Efterretningstjeneste den 16. december ",
+     "kilde": "TV2 Bornholm",
+     "url": "https://www.tv2bornholm.dk/bornholm/mere-end-hver-fjerde-er-bekymret-for-russisk-angreb-mod-bornholm-86da3",
+     "zone": "bornholm",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "TV2 Bornholm",
+     "tilfoejet": "2026-12-30T06:17:30.078Z"
+    }
+   ]
   },
   {
    "id": "20261229-russian-navy-edges-closer-to-latvian-sea-border-ar",
