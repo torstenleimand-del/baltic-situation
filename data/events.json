@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T01:47:29.495Z",
+ "opdateret": "2026-12-30T02:03:15.924Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-расширение-с-ядерным-риском-в-финляндии-нашли-спос",
@@ -1301,6 +1301,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T17:47:01.337Z"
+    },
+    {
+     "id": "20261229-finland-buys-85-million-antidrone-radar-system-aft",
+     "ts": "2026-12-29T19:48:01.000Z",
+     "titel": "Finland buys $85 million anti-drone radar system after airspace violations",
+     "resume": "",
+     "kilde": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlZQTEdlaGhwUVo0WGpnZzhMSW9WekFpQ2VMSkZqSy1Jc0I0NGpuVEl5YVdaQWVDeGtwNmZ5SWN1VDZyZWtzWUVKTndzTTA0MDNIclVoaXhYYnhfTFdOSzVmZkJ0VHpUMDFyc0YxdGlreUlGYmpWbFU1Y1dpWjV4SlRfZ3FEblZIWXZuWFBNWXhyUVNhSU9RRkgyTDg4ZGdUUlU4dWg4TU1ONUtDTFp3cQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T02:03:15.779Z"
     },
     {
      "id": "20261229-days-after-downing-a-russian-missile-finland-order",
