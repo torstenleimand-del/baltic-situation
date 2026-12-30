@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-30T00:33:10.171Z",
+ "opdateret": "2026-12-30T00:47:09.773Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,8 +14,27 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261230-расширение-с-ядерным-риском-в-финляндии-нашли-спос",
+   "ts": "2026-12-30T00:15:00Z",
+   "titel": "Udvidelse med atomrisiko: I Finland har man fundet en måde at forhindre en konflikt mellem NATO og Rusland på",
+   "resume": "",
+   "kilde": "news.mail.ru",
+   "url": "https://news.mail.ru/society/73662043/",
+   "zone": "finland",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T00:47:06.769Z",
+   "orig": "Расширение с ядерным риском : в Финляндии нашли способ предотвратить конфликт НАТО и России",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20261229-russia-fires-ballistic-missiles-at-kyiv-on-the-nig",
    "ts": "2026-12-29T22:43:00.000Z",
@@ -94,6 +114,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-29T19:47:31.141Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261229-волки-стали-подходить-к-машинам-на-границе-польши-",
+   "ts": "2026-12-29T18:15:00Z",
+   "titel": "Ulve er begyndt at nærme sig bilerne ved grænsen mellem Polen og Kaliningrad-regionen",
+   "resume": "",
+   "kilde": "nvdaily.ru",
+   "url": "https://nvdaily.ru/info/321537.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-30T00:47:06.770Z",
+   "orig": "Волки стали подходить к машинам на границе Польши с Калининградской областью",
+   "oversat": true,
    "ogsaa": []
   },
   {
