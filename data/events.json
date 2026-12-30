@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T09:17:36.212Z",
+ "opdateret": "2026-12-30T09:32:31.850Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-finland-strengthens-protection-of-submarine-cables",
@@ -9959,6 +9959,20 @@
      "tilfoejet": "2026-12-29T18:32:21.049Z"
     },
     {
+     "id": "20261229-putin-admits-finland-missile-incursion-blames-tech",
+     "ts": "2026-12-29T18:24:23.000Z",
+     "titel": "Putin admits Finland missile incursion, blames technical fault - Honolulu Star-Advertiser",
+     "resume": "",
+     "kilde": "Honolulu Star-Advertiser",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXIxbTZPekhTTnhoSl9PTDRaQTRESlk2NFpsaWdWQ0s3bE9Pa1VnTXh1cHU5bWhCanc5aHFpRGN6TFR1eVdUaHYyYWw4T3RXelBYMXFvQXA1LWp3VUVNam1wV2otaXhLMWRPSm5YMks5ajNCSlcyRVFMV0tWaTJiaVppNmFxTmx5MS01THhUakVKcVdjTF9iVUItdXlObzFwS04wM2hhdmFLM0gwZ2Y0YXN2MXZ0NXVCQkE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T09:32:31.706Z"
+    },
+    {
      "id": "20261229-uk-responds-to-putin-after-russian-missile-shot-do",
      "ts": "2026-12-29T18:33:00.000Z",
      "titel": "UK responds to Putin after Russian missile shot down over Finland",
@@ -10225,6 +10239,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T06:46:58.746Z"
+    },
+    {
+     "id": "20261230-putin-admits-russian-missile-violation-of-finnish-",
+     "ts": "2026-12-30T08:19:16.000Z",
+     "titel": "Putin Admits Russian Missile Violation of Finnish Airspace",
+     "resume": "",
+     "kilde": "The News Agency",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdTFwRE9iQW5FT2toVnVzUFI4Z2x1WXlfR1FsSDEzb2xxQnNteWdTenlhdVRyX2FQcXNmMWI4V0V4RF9iYjZVVEM0a0RfZmZrbE50VEx1WHktSE0yT2hWa3lLNGlPRWRXUDJNc2VXRUFmYWtzalQ1QmU2aUkwaEVMMzFUdDRVLWhvT1N4V0d6dzhyQ2JvY21kOWlqaDBNeXZOU09Fcw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T09:32:31.707Z"
     }
    ]
   },
