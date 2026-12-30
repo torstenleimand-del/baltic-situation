@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-30T11:32:34.486Z",
+ "opdateret": "2026-12-30T11:47:02.578Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,6 +15,25 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261230-putin-tells-stubb-he-opposes-inviting-poland-italy",
+   "ts": "2026-12-30T11:13:00.000Z",
+   "titel": "Putin tells Stubb he opposes inviting Poland, Italy, EU and NATO to peace talks — FT",
+   "resume": "",
+   "kilde": "The New Voice of Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXJVVHV4ekhtbERGQXNabG9lTUZzR181Z0Z3WVV5Ym5fcGxOWE9TQ0ZXTGhUUmJOWmlsakp4Y1VfdzdPSGJSY1loZmU2bUpCTHJtODJrazd2Rk0wY3dTVVIyN3dwSWZybHV6b2xtaHExY19UWjM1RmhIekdfRHpYTEVuQkVpbXRUbU13UXlfZDhPVmMyZWVGTVVoSUZ0ZktYakk3LXI4bUNzMG5pUTVWb3lMUXNoZmPSAbMBQVVfeXFMUEh1ZDVRbjhvRDVHMHlhTkZRQ1gwV1hyTTJUbUNsUjFaYjFUaENxVGkyYzEyS21QUEI0RENtZ2t3Sk1Qd3dsT2JHTkVfZmx0aFhaR1pTMVdzd2FUeWloOHdoeGgxRFk0b05Fa2x1UXY0S0l3aWlOeWc5dzVEVlFtWERHcjlvckRyV2JxaU42VkxVa0I2X0hjT3hvbUtoQTdXMi1IVW1xWUJVX184MEVuMGJteUE?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T11:47:02.311Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-finland-strengthens-protection-of-submarine-cables",
    "ts": "2026-12-30T08:52:55.000Z",
