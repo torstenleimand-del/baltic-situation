@@ -1,10 +1,12 @@
 {
- "opdateret": "2026-12-30T23:32:32.090Z",
+ "opdateret": "2026-12-30T23:46:56.260Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,7 +14,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "0 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
   {
    "id": "20261230-zelenskyj-hovoril-o-armáde-40-tisíc-mužov-generál-",
@@ -56,7 +58,7 @@
    "ind": "",
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
-   "tilfoejet": "2026-12-30T22:47:27.205Z",
+   "tilfoejet": "2026-12-30T23:17:50.950Z",
    "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
    "oversat": true,
    "ogsaa": [
@@ -72,7 +74,7 @@
      "ind": "",
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
-     "tilfoejet": "2026-12-30T23:17:50.950Z",
+     "tilfoejet": "2026-12-30T23:46:53.347Z",
      "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
      "oversat": true
     }
@@ -473,6 +475,39 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T22:47:27.204Z"
+    },
+    {
+     "id": "20261230-russia-to-deploy-up-to-4-000-more-troops-to-kalini",
+     "ts": "2026-12-30T23:00:00Z",
+     "titel": "Russia to Deploy Up to 4 , 000 More Troops to Kaliningrad , NATO Says",
+     "resume": "",
+     "kilde": "kyivpost.com",
+     "url": "https://www.kyivpost.com/post/94251",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T23:46:53.347Z"
+    },
+    {
+     "id": "20261230-генерал-нато-россия-разместит-в-калининградской-об",
+     "ts": "2026-12-30T23:15:00Z",
+     "titel": "NATO-general: Rusland vil placere 4000 soldater i Kaliningrad-regionen",
+     "resume": "",
+     "kilde": "rus.delfi.lv",
+     "url": "https://rus.delfi.lv/57862/v-mire/120148301/general-nato-rossiya-razmestit-v-kaliningradskoy-oblasti-4000-voennosluzhashchih",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T23:46:53.347Z",
+     "orig": "Генерал НАТО : Россия разместит в Калининградской области 4000 военнослужащих",
+     "oversat": true
     }
    ]
   },
@@ -12000,6 +12035,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T22:17:05.321Z"
+    },
+    {
+     "id": "20261230-ukraine-prepares-round-the-clock-energy-repairs-du",
+     "ts": "2026-12-30T23:00:00Z",
+     "titel": "Ukraine Prepares Round - the - Clock Energy Repairs During New Year Ceasefire",
+     "resume": "",
+     "kilde": "kyivpost.com",
+     "url": "https://www.kyivpost.com/post/94255",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-30T23:46:53.347Z"
     }
    ]
   },
