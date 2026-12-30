@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T15:47:30.114Z",
+ "opdateret": "2026-12-30T16:02:45.649Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,26 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "2 nye hændelser",
+ "note": "6 nye hændelser",
  "events": [
+  {
+   "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
+   "ts": "2026-12-30T15:55:08.000Z",
+   "titel": "Russia to redeploy up to 4,000 troops to Kaliningrad",
+   "resume": "",
+   "kilde": "Free Malaysia Today",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV21aaldndW43SEx1ZGY4MGk4S0pwMW9scDBJeno0ZzhwMmhBN3cyOU5TeXRGa3pmeERXZXdBbE1YMFdKQnQ1QU1maS1YMXUyaEFSR3hiOXFzWWk0QjRKZ0lNTlRDR2YzZHFHckVQTVdRaDVNMlFwUGpGbk1lSXQ2eDJhV1ZRXzZla3dLUThmNFotRmxCRXdRNW1EVmpPX2g1cVhzNVVpdVVXREZkRHBKcTF3?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T16:02:45.404Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
    "ts": "2026-12-30T12:26:32.000Z",
@@ -96,6 +114,25 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T14:32:47.398Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-russia-hits-ukrainian-military-and-energy-sites-ah",
+   "ts": "2026-12-30T09:59:54.000Z",
+   "titel": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+   "resume": "",
+   "kilde": "Stuff",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclpRUXR2bEloU3lxSXRSYktHbDBFejBMOURaTVdzYjBLa3l1MHNLNS1WQU95NHNtQVVOX1Mwa2RPOVpfS0J4bVpSMmo2QWt2QkRJUHk4M0pqeGk1YjhQeUdZbVdyNWNKRkp6cEtkRHZGMk1DY0Y1MDBMa09HeUxzYUJWVS1PRlZlcjZsVEhBN3lYRVVRendTNUE2MWMtV2U0aVZiMw?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-30T16:02:45.407Z",
    "ogsaa": []
   },
   {
@@ -1631,6 +1668,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T02:03:15.779Z"
+    },
+    {
+     "id": "20261229-finland-buys-85-million-drone-radar-after-russian-",
+     "ts": "2026-12-29T21:50:10.000Z",
+     "titel": "Finland buys $85 million drone radar after Russian missile incursion",
+     "resume": "",
+     "kilde": "Digg",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uTFdMOEF5dkF1S18xRlliMklaeW0yNXMzWDFlY2k2RHQ3dDNwS1RxR1hWT19YQ2RJTkEweXJNQ0Q4RG4zMm5VdU1TcUlNbmFoR1E?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:02:45.407Z"
     },
     {
      "id": "20261229-days-after-downing-a-russian-missile-finland-order",
@@ -10105,6 +10156,20 @@
      "tilfoejet": "2026-12-29T16:17:08.259Z"
     },
     {
+     "id": "20261229-sweden-summons-russian-ambassador-over-breach-of-f",
+     "ts": "2026-12-29T16:04:39.000Z",
+     "titel": "Sweden summons Russian ambassador over breach of Finnish airspace",
+     "resume": "",
+     "kilde": "Report.az",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSHMtM0tqejNsMWRoTlQtNkZjUGdmdndRcGR6S003Vm1qM000QWsxWjB0d2VOX0EyWmpYQ2h3dC14MGNTbEJzeS1VWjV6RnNfbW53RHp3ZVlOMkkwUkluS2w1N05qb2FRbUYzRzlxM2pjNDdxS3RadzdCSGdiZjYtYm9lemxNTHduSmx6dFZ1S2pHcEhlOU5tekZzalFrSTJYT01WVQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:02:45.407Z"
+    },
+    {
      "id": "20261229-putin-admits-responsibility-for-cruise-missile-vio",
      "ts": "2026-12-29T16:08:00.000Z",
      "titel": "Putin admits ‘responsibility’ for cruise missile violating Finnish airspace",
@@ -10161,6 +10226,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T16:33:22.126Z"
+    },
+    {
+     "id": "20261229-putin-threatened-europe-when-russian-missile-cross",
+     "ts": "2026-12-29T16:32:27.000Z",
+     "titel": "Putin threatened Europe when Russian missile crossed into Finland, says UK",
+     "resume": "",
+     "kilde": "AOL.ca",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeGJzcENfWHVRU3ZFMkplemY3RWJkVFN5dk1GTjFwbEdtUnJvYmN4S21mZWpYMVdJdk12S3R1eURjMVR3cnlDRnNSQS1UVnRlVWI3U3Y3WVFTbl9qYUxINU1fVF9XMWFTXzdJd25LZElNNW9MZV9LbU1yQUVZY0ZwRzFDTWdqX05nOUE?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:02:45.407Z"
     },
     {
      "id": "20261229-finlands-president-tells-bbc-how-putin-apologised-",
@@ -10385,6 +10464,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T19:18:44.909Z"
+    },
+    {
+     "id": "20261229-is-russia-still-at-war-with-ukraine-map-poland-and",
+     "ts": "2026-12-29T19:18:57.000Z",
+     "titel": "Is Russia Still at War With Ukraine? Map, Poland and Finland Claims",
+     "resume": "",
+     "kilde": "www.mcgoo.com.au",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjNETnQ5RDhvX3RaYnZMTzBDSEp4dEVPUjNuWjBvT0twRC1tT2haUlR3d3RhX0JHX2t0anFhb2dFVVNhengtUk9oYW9GZS04VDg1Q25sVXhicXRaNUQzWl9WVVByRFlGRl9rdTdyVmFKellxLWl2WG1TSFcxQnVDMThhMEJXSkU0cTRDUXcyLXZzQk1zamc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:02:45.406Z"
     },
     {
      "id": "20261229-finnish-and-russian-border-officials-meet-over-dow",
