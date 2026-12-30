@@ -1,19 +1,18 @@
 {
- "opdateret": "2026-12-30T11:17:02.308Z",
+ "opdateret": "2026-12-30T11:32:34.486Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
   "NAVTEX"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-finland-strengthens-protection-of-submarine-cables",
@@ -10357,6 +10356,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T09:32:31.707Z"
+    },
+    {
+     "id": "20261230-ukraine-war-latest-casualties-reported-as-russia-s",
+     "ts": "2026-12-30T11:15:00.000Z",
+     "titel": "Ukraine war latest: Casualties reported as Russia strikes Kyiv ahead of New Year ceasefire",
+     "resume": "",
+     "kilde": "Latest news from Azerbaijan",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0h2ZFlTZEZLek1fMHB4c1I0Nm9FVU94UHQ5WHY3YzVDQXdiSEM1RUNHbUk5NHo5TGk0THpUdVlhaV8yalJ2OVFnRGREQXVILVRIeTU5U0UtWThtdnRsUkZUZnRPUVZQeFRzODhNVjZ6cVNFTko0cnRlNDctdUs1NExQdVZZMnBoQ21wVnB6dG9HS3VuYUFTd1VUcFNGaUpQOENuX1FUMWpkYk5qbEo0?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T11:32:34.321Z"
     }
    ]
   },
