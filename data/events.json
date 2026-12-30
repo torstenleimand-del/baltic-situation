@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T13:32:40.984Z",
+ "opdateret": "2026-12-30T13:48:26.346Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "3 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-kaliningrad-allt-mer-utsatt-rysslands-nya-oro",
@@ -62,7 +62,26 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T11:47:02.311Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-putin-opposes-poland-italy-eu-and-nato-joining-ukr",
+     "ts": "2026-12-30T13:23:00.000Z",
+     "titel": "Putin opposes Poland, Italy, EU and NATO joining Ukraine peace talks",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcE5fUjU0MlNHQkJ2QlA0V1E5cTRHMi1BUVFTbEVaWXdxeTkydlMxelNZZTdtd0NQMHNGdzIwZDdRdkxPOTZNU2lwczJrT0thODJteHdsWHlVRjZOT29mcV82QjRSWDM5SFFVbnJTN3JmSUJwT3FCbFZzY1ZVb3VoWWFmN2RCQ2NIekd1clN1RVZleV9JT2E5NEYteTY0c1ZJQmRfbGI0OXF2bTVxc3VfUVdoMmHSAaoBQVVfeXFMTW9pSzZTNnBKN2VacUt5eHRZalBvd041RUlfZkNuTjZ5a1FsQkZXLWNjM05LRU1WQmMxMmJOMXkwNnBvLU10MDNiOXdvQ2d4Z24wcmNaZWsxQnFVekpLWDMtcUpycjRpTW41czNTd2dMdmJVS2V0bXEwRU41RWlXSG1iWWNBcnk5eGJqNUxPc2lfS3RrY3plZ2J3UWc0OGhrQmF0bENlOVp6ZkE?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T13:48:26.139Z"
+    }
+   ]
   },
   {
    "id": "20261230-finland-strengthens-protection-of-submarine-cables",
@@ -10606,6 +10625,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T12:47:01.230Z"
+    },
+    {
+     "id": "20261230-tusk-says-russias-contrasting-airspace-responses-a",
+     "ts": "2026-12-30T12:38:40.000Z",
+     "titel": "Tusk Says Russia’s Contrasting Airspace Responses Aim to Divide NATO",
+     "resume": "",
+     "kilde": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1FKOG15Q21URlJaQ1Jab0dVanZCSEJ2Sk5lbnoyVTR4bEJLaUk2eUV4MU1GTHJlZzA0dVRyQl9jLW9oVHozYU1lRTlDSnAyZUt6d29RNHIybl94bW0xWEpGUzZURGhvVU9BOUFZejhKOXhVZEFSbUFTY1FfSWdHUTJuVWtldU81U01fMklSblRKbWlJ?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T13:48:26.140Z"
     },
     {
      "id": "20261230-putin-acknowledges-russias-responsibility-for-miss",
