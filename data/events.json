@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T15:35:14.954Z",
+ "opdateret": "2026-12-30T15:47:30.114Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -516,19 +516,35 @@
    "tilfoejet": "2026-12-30T15:35:14.676Z",
    "ogsaa": [
     {
-     "id": "20261229-nyheder-problemstillingen-indgår-i-det-bornholmske",
-     "ts": "2026-12-29T10:00:00Z",
-     "titel": "Nyheder » Problemstillingen indgår i det bornholmske frontløberprojekt om totalberedskab : Cheflæge bekymret for lægedækningen under en krise » Bornholm . nu",
+     "id": "20261230-ny-måling-viser-bornholmerne-frygter-russisk-angre",
+     "ts": "2026-12-30T10:00:00Z",
+     "titel": "Ny måling viser : Bornholmerne frygter russisk angreb",
      "resume": "",
-     "kilde": "bornholm.nu",
-     "url": "https://bornholm.nu/nyheder/cheflaege-bekymret-for-laegedaekningen-under-en-krise/145151",
+     "kilde": "ekstrabladet.dk",
+     "url": "https://ekstrabladet.dk/nyheder/samfund/ny-maaling-viser-bornholmerne-frygter-russisk-angreb/11397811",
      "zone": "bornholm",
      "scen": [],
      "ind": "",
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
-     "tilfoejet": "2026-12-29T11:47:11.585Z"
-    },
+     "tilfoejet": "2026-12-30T11:17:02.109Z"
+    }
+   ]
+  },
+  {
+   "id": "20261229-nyheder-problemstillingen-indgår-i-det-bornholmske",
+   "ts": "2026-12-29T10:00:00Z",
+   "titel": "Nyheder » Problemstillingen indgår i det bornholmske frontløberprojekt om totalberedskab : Cheflæge bekymret for lægedækningen under en krise » Bornholm . nu",
+   "resume": "",
+   "kilde": "bornholm.nu",
+   "url": "https://bornholm.nu/nyheder/cheflaege-bekymret-for-laegedaekningen-under-en-krise/145151",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-29T11:47:11.585Z",
+   "ogsaa": [
     {
      "id": "20261230-mere-end-hver-fjerde-er-bekymret-for-russiske-angr",
      "ts": "2026-12-30T06:03:00.000Z",
@@ -542,20 +558,6 @@
      "sikkerhed": "ubekræftet",
      "via": "TV2 Bornholm",
      "tilfoejet": "2026-12-30T06:17:30.078Z"
-    },
-    {
-     "id": "20261230-ny-måling-viser-bornholmerne-frygter-russisk-angre",
-     "ts": "2026-12-30T10:00:00Z",
-     "titel": "Ny måling viser : Bornholmerne frygter russisk angreb",
-     "resume": "",
-     "kilde": "ekstrabladet.dk",
-     "url": "https://ekstrabladet.dk/nyheder/samfund/ny-maaling-viser-bornholmerne-frygter-russisk-angreb/11397811",
-     "zone": "bornholm",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2026-12-30T11:17:02.109Z"
     }
    ]
   },
@@ -10715,6 +10717,20 @@
      "tilfoejet": "2026-12-30T12:03:11.398Z"
     },
     {
+     "id": "20261230-putin-says-russian-missile-entered-finnish-airspac",
+     "ts": "2026-12-30T09:50:46.000Z",
+     "titel": "Putin Says Russian Missile Entered Finnish Airspace Due to Technical Malfunction",
+     "resume": "",
+     "kilde": "Aviamost",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzBwOEtJb3IwT2tvUjVzSW9MWUFMRTJLODhXLTRWLTlnUnZ6aWo4dXNfOGZpMUxYd3VhcWpMM2Zkd1VJMXpGWEtYbGdJVzlXa1BiaFgxMTdtVmRnWXh4MFZpTk83NlhOYzRqamQ3SDVrQzQ4Z0NSTjJEQ3VacnZtU2xEUWM4MFN1aUxDQzBxSHIzanBMM1Z5bDdYQ0JWU1YxQjB3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:47:29.934Z"
+    },
+    {
      "id": "20261230-putin-apologises-to-finland-for-the-russian-missil",
      "ts": "2026-12-30T09:59:56.000Z",
      "titel": "Putin apologises to Finland for the Russian missile – a rare step back by the Kremlin",
@@ -10745,6 +10761,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T11:32:34.321Z"
+    },
+    {
+     "id": "20261230-putin-raises-nuclear-concerns-after-finnish-missil",
+     "ts": "2026-12-30T11:33:01.000Z",
+     "titel": "Putin Raises Nuclear Concerns After Finnish Missile Intercept",
+     "resume": "",
+     "kilde": "www.suaralandak.co.id",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hTmZkUUd3MHg0ak1JN1g5Q0JzRHZmQXhsQzFFbTZ1RllRT1ZRTXhJUDlkZmJpUWZwaHBuS3c0eGtLb2Y4bnp3a1AybHhWY2pxRGp0RjB3RkI4YjdzZk42eXlTZkRWZDBzSW9qaGRDSQ?oc=5",
+     "zone": "finland",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T15:47:29.934Z"
     },
     {
      "id": "20261230-russia-apologizes-to-finland-over-cruise-missile-a",
