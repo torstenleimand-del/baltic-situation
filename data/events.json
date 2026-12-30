@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T21:32:21.183Z",
+ "opdateret": "2026-12-30T21:39:43.668Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261230-uppgifter-4-000-soldater-till-östersjön",
@@ -135,23 +135,6 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-30T19:17:15.028Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261230-новогодний-ажиотаж-подошёл-к-концу-пробки-на-грани",
-   "ts": "2026-12-30T17:15:00Z",
-   "titel": "Det nye års travlhed er ovre: Køerne ved grænsen mellem Polen og Kaliningrad-regionen er helt forsvundet.",
-   "resume": "",
-   "kilde": "klops.ru",
-   "url": "https://klops.ru/kaliningrad/2026-12-30/398001-novogodniy-azhiotazh-podoshyol-k-kontsu-probki-na-granitse-polshi-i-kaliningradskoy-oblasti-polnostyu-rassosalis",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-30T21:17:03.269Z",
-   "orig": "Новогодний ажиотаж подошёл к концу : пробки на границе Польши и Калининградской области полностью рассосались",
-   "oversat": true,
    "ogsaa": []
   },
   {
