@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T20:17:16.998Z",
+ "opdateret": "2026-12-30T20:32:21.732Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261230-droneskjold-skal-beskytte-bornholm",
+   "ts": "2026-12-30T20:29:00.000Z",
+   "titel": "Droneskjold skal beskytte Bornholm",
+   "resume": "Lige nu spiller droner en meget central rolle i krigen i Ukraine og planen er også, at netop droner bliver afgørende for det fremtidige forsvar af Bornholm. Det fortæller forsvarsminister Jeppe Bruus (S) til TV2 Bornholm. Blandt andet bliver Østersøen nu patruljeret af havdroner. - Vi er mere til stede med dem og kommer til at intensivere det også i Østersøen. Vi er ved at opbygge regimentet på Bo",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/droneskjold-skal-beskytte-bornholm-1244b",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2026-12-30T20:32:21.425Z",
+   "ogsaa": []
+  },
   {
    "id": "20261230-nato-jets-intercept-russian-spy-planes-over-baltic",
    "ts": "2026-12-30T20:00:13.000Z",
