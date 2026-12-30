@@ -1,10 +1,13 @@
 {
- "opdateret": "2026-12-30T01:03:47.281Z",
+ "opdateret": "2026-12-30T01:17:48.530Z",
  "kilder": [
   "Google News",
+  "DR Indland",
+  "DR Udland",
   "TV2 Bornholm",
   "ERR News",
   "LRT English",
+  "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "Analyse",
@@ -10010,6 +10013,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-29T23:48:09.130Z"
+    },
+    {
+     "id": "20261230-putin-says-russian-missile-entered-finland-by-mist",
+     "ts": "2026-12-30T00:57:00.000Z",
+     "titel": "Putin says Russian missile entered Finland by mistake",
+     "resume": "",
+     "kilde": "KGW",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaG5BNGVkczdXYjBKV2F1czR3ZE5pOVZONE1kakVKUDdNYXIxNjRCUHNuUjNYTDNfV1pUajVacmM5dGc1OFR0VVZCV1o5X3YxbG5ZTUsyRWNVV0RlNE1kMXJnMUxjSWRKZ2RvcU5xTTlQT3pScHhqWWpDOGJOZl9sejFKVklnTE56X1BZQmVGeHctcy1QUTAxWVFVTFlDMWEtTG9HSUppelY4YU1EZTU4ci1UaTdqbmRTaWJmcWZZMzVELUFKRXc0VFpUWEo3SGVP?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T01:17:48.373Z"
     }
    ]
   },
