@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T10:47:09.790Z",
+ "opdateret": "2026-12-31T11:03:19.357Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-сигнал-услышан-но-учения-не-прекратились-что-москв",
@@ -47,6 +47,25 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T10:33:31.880Z",
    "orig": "МИД пообещал напоминать НАТО о необходимости деэскалации у Калининграда",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
+   "ts": "2026-12-31T07:30:00Z",
+   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+   "resume": "",
+   "kilde": "news.liga.net",
+   "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T09:16:59.455Z",
+   "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
    "oversat": true,
    "ogsaa": []
   },
@@ -97,44 +116,6 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-31T10:33:31.880Z"
-    }
-   ]
-  },
-  {
-   "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
-   "ts": "2026-12-31T07:00:00Z",
-   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-   "resume": "",
-   "kilde": "news.liga.net",
-   "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T10:33:31.880Z",
-   "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
-   "oversat": true,
-   "ogsaa": [
-    {
-     "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
-     "ts": "2026-12-31T07:30:00Z",
-     "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-     "resume": "",
-     "kilde": "news.liga.net",
-     "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2026-12-31T09:16:59.455Z",
-     "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
-     "oversat": true
     }
    ]
   },
@@ -878,6 +859,23 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-30T12:32:32.724Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261230-russia-outlines-conditions-for-new-nuclear-talks-w",
+   "ts": "2026-12-30T12:20:00.000Z",
+   "titel": "Russia outlines conditions for new nuclear talks with US",
+   "resume": "",
+   "kilde": "www.irishsun.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTWktTXJBdGd1dENoRWFTYklrb0lmYkRRcTlSc01GUW9sSGNjeGlQaERGMW9BcVVHS1NEbXRBam5WQkF4TmNORXduYmpISElKQVZ2WFpzWXR1Vm40XzdMV2dVZzM1cm9zVTBMcmMydVBZV0Q1eGFtWlB0ek9aamoyTVF1N2pUUkY1WDI4c1lqelVXejNIOUNhSWtnWXY?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T11:03:19.163Z",
    "ogsaa": []
   },
   {
