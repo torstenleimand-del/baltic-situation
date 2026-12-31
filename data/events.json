@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-31T03:32:26.207Z",
+ "opdateret": "2026-12-31T03:47:02.868Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261230-zelenskyj-hovoril-o-armáde-40-tisíc-mužov-generál-",
