@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T09:50:34.824Z",
+ "opdateret": "2026-12-31T10:03:08.098Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
@@ -329,25 +329,6 @@
      "tilfoejet": "2026-12-31T09:16:59.455Z"
     }
    ]
-  },
-  {
-   "id": "20261230-update-russia-announces-new-year-truce-along-entir",
-   "ts": "2026-12-30T17:45:00.000Z",
-   "titel": "Update: Russia announces New Year truce along entire Ukraine conflict frontline",
-   "resume": "",
-   "kilde": "www.irishsun.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUEZhTUdoaWZweWNoZmNMZEJmb1I0aTVNNGNNSWVjd0s2WHB3QktpdUNUejBndXI1Z1ZwZllTOGdGLUpqcVRvaDBQWVNRUzIzZVRhTjhVN3RCVlB1SF9vYnM1cmdLdGNHSmNESUVHSUEzcGpSNVFoVFdnbEdRUFhTWmhldmlOTUIxNWloSnNMZGJ6SWdJNlV6YzlrRERZQXQzMmh0VjFOcHZsbnpiLUM2Nl9KQ0ZVdFVsMUE?oc=5",
-   "zone": "",
-   "scen": [
-    "C",
-    "D",
-    "F"
-   ],
-   "ind": "i3",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-31T03:32:25.958Z",
-   "ogsaa": []
   },
   {
    "id": "20261230-un-general-al-nato-dezvăluie-viitoarea-mișcare-a-l",
@@ -12262,6 +12243,42 @@
      "tilfoejet": "2026-12-30T17:47:27.074Z"
     },
     {
+     "id": "20261230-russiaukraine-new-year-truce-comes-into-effect",
+     "ts": "2026-12-30T16:33:00.000Z",
+     "titel": "Russia-Ukraine New Year truce comes into effect",
+     "resume": "",
+     "kilde": "www.irishsun.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWJkdlc4ek84T2cyZUFMbWdnSGpmaHVOZzBiZWZWTXp0elpCMXNhOGxoM2NkeUZJOWFqS0d0amVpbGY5Z2tvZjY3Zkh2a0JZR1ZCUGtkV3FRTWpIRmhXQ1lRRFpPOVc5MVYtRDE2ZWZtdWY4bnZ4Vzh5ZWdndHpoRzlKRkdWUkpnb1F0UkhaaHM?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T10:03:07.783Z"
+    },
+    {
+     "id": "20261230-update-russia-announces-new-year-truce-along-entir",
+     "ts": "2026-12-30T17:45:00.000Z",
+     "titel": "Update: Russia announces New Year truce along entire Ukraine conflict frontline",
+     "resume": "",
+     "kilde": "www.irishsun.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUEZhTUdoaWZweWNoZmNMZEJmb1I0aTVNNGNNSWVjd0s2WHB3QktpdUNUejBndXI1Z1ZwZllTOGdGLUpqcVRvaDBQWVNRUzIzZVRhTjhVN3RCVlB1SF9vYnM1cmdLdGNHSmNESUVHSUEzcGpSNVFoVFdnbEdRUFhTWmhldmlOTUIxNWloSnNMZGJ6SWdJNlV6YzlrRERZQXQzMmh0VjFOcHZsbnpiLUM2Nl9KQ0ZVdFVsMUE?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T03:32:25.958Z"
+    },
+    {
      "id": "20261230-france-reviews-direct-interception-of-russian-miss",
      "ts": "2026-12-30T21:38:10.000Z",
      "titel": "France Reviews Direct Interception of Russian Missiles Over Ukraine",
@@ -15732,21 +15749,6 @@
      "tilfoejet": "2026-12-19T13:15:00.796Z"
     }
    ]
-  },
-  {
-   "id": "20261217-1-killed-in-idaviru-county-after-suspected-ordnanc",
-   "ts": "2026-12-17T10:01:00.000Z",
-   "titel": "1 killed in Ida-Viru County after suspected ordnance explosion",
-   "resume": "One person was killed and another suffered non-life-threatening injuries in an explosion in Ida-Viru County last week, Estonian authorities said Wednesday.",
-   "kilde": "ERR News",
-   "url": "https://news.err.ee/1610227282/1-killed-in-ida-viru-county-after-suspected-ordnance-explosion",
-   "zone": "narva",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "ERR News",
-   "tilfoejet": "2026-12-19T08:55:33.736Z",
-   "ogsaa": []
   }
  ]
 }
