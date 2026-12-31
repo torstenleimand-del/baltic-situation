@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T17:17:49.492Z",
+ "opdateret": "2026-12-31T17:32:27.218Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-kaliningrad-could-be-russias-weak-point-in-a-war-w",
@@ -89,23 +89,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-31T14:33:03.823Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261231-калінінград-путін-відправить-в-регіон-4-000-військ",
-   "ts": "2026-12-31T14:00:00Z",
-   "titel": "Kaliningrad – Putin sender 4.000 soldater til regionen",
-   "resume": "",
-   "kilde": "unian.ua",
-   "url": "https://www.unian.ua/world/kaliningrad-putin-vidpravit-v-region-4-000-viyskovih-13608471.html",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T15:47:09.799Z",
-   "orig": "Калінінград - Путін відправить в регіон 4 000 військових",
-   "oversat": true,
    "ogsaa": []
   },
   {
@@ -12961,6 +12944,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T16:32:31.117Z"
+    },
+    {
+     "id": "20261231-nytårsvåbenhvile-giver-ro-hos-ukrainer",
+     "ts": "2026-12-31T17:18:26.000Z",
+     "titel": "Nytårsvåbenhvile giver ro hos ukrainer",
+     "resume": "",
+     "kilde": "DR Udland",
+     "url": "https://www.dr.dk/nyheder/udland/reels/nytaarsvaabenhvile-giver-ro-hos-ukrainer",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "DR Udland",
+     "tilfoejet": "2026-12-31T17:32:26.954Z"
     }
    ]
   },
