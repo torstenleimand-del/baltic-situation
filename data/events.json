@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T03:47:02.868Z",
+ "opdateret": "2026-12-31T04:02:22.585Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-zelenskyj-hovoril-o-armáde-40-tisíc-mužov-generál-",
@@ -2542,6 +2542,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T02:47:21.165Z"
+    },
+    {
+     "id": "20261231-putin-confirms-unintentional-incursion-by-russian-",
+     "ts": "2026-12-31T03:40:56.000Z",
+     "titel": "Putin confirms 'unintentional' incursion by Russian missile into Finland",
+     "resume": "",
+     "kilde": "1News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSF9GcTJoUHdZMEpDWEdseE4tZkdWa1NjajJ6aHF6YVdrVHlxLUhVaWRnYjRXNG40cjZPd2VxM290X2lsclV6aHFjTkR0NHV5U01semdwM2RDMm9Mb25EMHo4T2NVZ0Q2aXhkeDNTTWJnWlNRY1AtYzI3cFpCZXNUeVJtNlVWSXp6OXhvdUUzZ1FQMUxWZ1ZYdEZrLUw1bmFMUzQzS2dBajJRZw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T04:02:22.382Z"
     }
    ]
   },
