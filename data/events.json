@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T12:47:27.885Z",
+ "opdateret": "2026-12-31T13:03:18.567Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -16,6 +16,21 @@
  ],
  "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261231-finnish-police-release-new-photos-of-downed-russia",
+   "ts": "2026-12-31T12:57:29.000Z",
+   "titel": "Finnish police release new photos of downed Russian missile wreckage",
+   "resume": "",
+   "kilde": "Yle",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xZXpfTTdmcXYtc1VOQW53OGNuc0x6Z1dFeno0UFZRRE03MFdPWHNlZlQwZzZfVGkyLVFBbHNFMzZSZw?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T13:03:18.231Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-kaliningrads-troop-buildup-may-conceal-a-bigger-th",
    "ts": "2026-12-31T11:37:00.000Z",
@@ -84,6 +99,25 @@
    "ogsaa": []
   },
   {
+   "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
+   "ts": "2026-12-31T07:30:00Z",
+   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+   "resume": "",
+   "kilde": "news.liga.net",
+   "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T09:16:59.455Z",
+   "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
    "id": "20261231-планы-нато-на-калининград-возможность-блокады-отве",
    "ts": "2026-12-31T07:00:00Z",
    "titel": "NATOs planer for Kaliningrad: Muligheden for en blokade, Ruslands svar, måden at forsvare sig på",
@@ -130,44 +164,6 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-31T10:33:31.880Z"
-    }
-   ]
-  },
-  {
-   "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
-   "ts": "2026-12-31T07:00:00Z",
-   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-   "resume": "",
-   "kilde": "news.liga.net",
-   "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T12:17:25.778Z",
-   "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
-   "oversat": true,
-   "ogsaa": [
-    {
-     "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
-     "ts": "2026-12-31T07:30:00Z",
-     "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-     "resume": "",
-     "kilde": "news.liga.net",
-     "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2026-12-31T09:16:59.455Z",
-     "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
-     "oversat": true
     }
    ]
   },
@@ -768,6 +764,23 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-31T09:16:59.454Z"
+    },
+    {
+     "id": "20261231-nato-general-says-russia-may-deploy-up-to-4000-mor",
+     "ts": "2026-12-31T11:50:00.000Z",
+     "titel": "NATO general says Russia may deploy up to 4,000 more troops in Kaliningrad Oblast",
+     "resume": "",
+     "kilde": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdU5yaG9EZXdrSndITzZQMTFaZXlKNkVseVAzZ0xJVWRreXk1OVhybnY4SXpzUmw3aGNha0xtOEU4bS0yU21UdG5lcHVuMmMxVmlmOFZBS0wxdTdEUDNNa1lUTWdrb011RDMzalFxUzktUnlVVHh0eFNSc1BLaWRSaGZRY0N1Z2ZvZ1g5aGZn?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T13:03:18.230Z"
     }
    ]
   },
@@ -2821,6 +2834,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T15:03:33.432Z"
+    },
+    {
+     "id": "20261230-nato-to-strengthen-security-in-northern-and-easter",
+     "ts": "2026-12-30T15:04:00.000Z",
+     "titel": "NATO To Strengthen Security In Northern And Eastern Europe: What Will Be The Focus After The Finland Incident",
+     "resume": "",
+     "kilde": "uatv.ua",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOU9weWNzaWVyNWNOejI0TTFRNkR5MzdJd0xuQlRLM2lVRjdtOTBKeFBrb0FGM1VnWTQzSHJPV2lZckN0anZ3RUJsNllaeFBCSDl4ZXNON2FhVk1KYVFXbS05R1B6VWRYNG1WUXpWbXhMbjFMRUV3TmhpSlh0WXNHUGt2cEVtSFlCalNIT2l5SmR4b1Q1S2hxV0QyVm1wVS15X2NOd3ZlVDB6dHBlS2xFdFdyOTllVzZkOG03QnBYU1RURlRjMlJn?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T13:03:18.231Z"
     },
     {
      "id": "20261230-finland-approves-80m-radar-deal-after-missile-inci",
@@ -12413,6 +12440,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T03:32:25.958Z"
+    },
+    {
+     "id": "20261230-second-48hour-holiday-ceasefire-takes-effect-in-ru",
+     "ts": "2026-12-30T20:28:00.000Z",
+     "titel": "Second 48-hour holiday ceasefire takes effect in Russia-Ukraine war; Moscow says Ukrainian strike killed over dozen ahead of truce",
+     "resume": "",
+     "kilde": "www.irishsun.com",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPT2dCMkRfUTFvNEpnVzNjZ1VRa0dRcVBUb0EzYjFac2tpYkFUbFFzclZVakNQanRvbV9BVndvMUpfV3JzSkV6ekoxU2ozYU80Xy1yYU1WdVZ4djNxTzZ2cHNMd3RNNElqYlRaRUo5ZUZxZkVVUXRoYVVvbmtnd05oOS01bC1UYlJkTGJBTkFtbEIxNUV4aHgxVllkZno2cHZQRk5HVXJhcTNLWkpxYmRza3pYZFM0cFR4RmlnWWFpbExZR0ZhZlhQLWlCOWdmSl9udC1PaURBUmpkSDBqd1g2azVlZ19VZmllYS1Id0ZSOWIxdDNJSEs2QkZHT0pKZw?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T13:03:18.232Z"
     },
     {
      "id": "20261230-france-reviews-direct-interception-of-russian-miss",
