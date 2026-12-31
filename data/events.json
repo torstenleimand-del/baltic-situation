@@ -1,11 +1,12 @@
 {
- "opdateret": "2026-12-31T17:03:49.455Z",
+ "opdateret": "2026-12-31T17:17:49.492Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -76,22 +77,6 @@
    "ogsaa": []
   },
   {
-   "id": "20261231-війська-рф-у-калінінградській-області-чисельність-",
-   "ts": "2026-12-31T15:30:00Z",
-   "titel": "Війська РФ у Калінінградській області - чисельність зросте приблизно до 10 тисяч осіб",
-   "resume": "",
-   "kilde": "rbc.ua",
-   "url": "https://www.rbc.ua/rus/news/putin-perekine-kaliningradskoyi-oblasti-shche-1798726537.html",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T16:47:42.419Z",
-   "orig": "Війська РФ у Калінінградській області - чисельність зросте приблизно до 10 тисяч осіб",
-   "ogsaa": []
-  },
-  {
    "id": "20261231-ukrainian-magura-usvs-could-soon-operate-in-the-ba",
    "ts": "2026-12-31T14:22:37.000Z",
    "titel": "Ukrainian Magura USVs Could Soon Operate in the Baltic Sea as Lithuania Eyes Purchase — Which russian Targets Would Be Within Reach?",
@@ -126,7 +111,7 @@
   {
    "id": "20261231-калининград-путин-направит-в-регион-4-000-военных",
    "ts": "2026-12-31T14:00:00Z",
-   "titel": "Калининград - Путин направит в регион 4 000 военных",
+   "titel": "Kaliningrad – Putin sender 4.000 soldater til regionen",
    "resume": "",
    "kilde": "unian.net",
    "url": "https://www.unian.net/world/kaliningrad-putin-napravit-v-region-4-000-voennyh-13608468.html",
@@ -137,6 +122,7 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T16:47:42.419Z",
    "orig": "Калининград - Путин направит в регион 4 000 военных",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -1092,6 +1078,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T21:17:03.265Z"
+    },
+    {
+     "id": "20261231-війська-рф-у-калінінградській-області-чисельність-",
+     "ts": "2026-12-31T15:30:00Z",
+     "titel": "Det russiske militær i Kaliningrad-regionen – antallet vil stige til omkring 10.000 personer",
+     "resume": "",
+     "kilde": "rbc.ua",
+     "url": "https://www.rbc.ua/rus/news/putin-perekine-kaliningradskoyi-oblasti-shche-1798726537.html",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T16:47:42.419Z",
+     "orig": "Війська РФ у Калінінградській області - чисельність зросте приблизно до 10 тисяч осіб",
+     "oversat": true
     }
    ]
   },
