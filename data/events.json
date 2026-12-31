@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-30T23:46:56.260Z",
+ "opdateret": "2026-12-31T00:03:26.616Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +13,7 @@
   "Analyse",
   "NAVTEX"
  ],
- "note": "4 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261230-zelenskyj-hovoril-o-armáde-40-tisíc-mužov-generál-",
@@ -58,27 +57,10 @@
    "ind": "",
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
-   "tilfoejet": "2026-12-30T23:17:50.950Z",
+   "tilfoejet": "2026-12-30T23:46:53.347Z",
    "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
    "oversat": true,
-   "ogsaa": [
-    {
-     "id": "20261230-в-естонії-на-узбережжі-балтійського-моря-виявляють",
-     "ts": "2026-12-30T20:45:00Z",
-     "titel": "I Estland bliver der fundet vragdele fra droner langs Østersøkysten",
-     "resume": "",
-     "kilde": "internetua.com",
-     "url": "",
-     "zone": "ostersoen",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2026-12-30T23:46:53.347Z",
-     "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
-     "oversat": true
-    }
-   ]
+   "ogsaa": []
   },
   {
    "id": "20261230-moscow-is-trying-to-scare-russians-with-talk-of-a-",
@@ -11661,6 +11643,20 @@
      "tilfoejet": "2026-12-30T12:03:11.398Z"
     },
     {
+     "id": "20261230-estonia-invokes-nato-article-4-after-russian-airsp",
+     "ts": "2026-12-30T09:17:58.000Z",
+     "titel": "Estonia invokes Nato Article 4 after Russian airspace violation",
+     "resume": "",
+     "kilde": "IntelliNews",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZGRPYUZxZGh1MEhPRjVQVEdzOE9TSW93SGpZMFFJX2tDLVgyWFNqRmdpME9tTlVUcHdfQ1VXMlFnMXRXdGE1MXcxQVhWZlBuTHN3TENhN1hNMUlyVUppX2dYTmRJSjFkVWs2ZEQybnRCdzBHelh5dHRZVE5JcmJiSEEybmJvUHgtNWVNYmxod3FvVHhrYl8wWW1ud1poVlha?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T00:03:26.382Z"
+    },
+    {
      "id": "20261230-tusk-warns-nato-after-putins-apology-to-finland",
      "ts": "2026-12-30T09:28:00.000Z",
      "titel": "Tusk warns NATO after Putin's apology to Finland",
@@ -12053,6 +12049,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T23:46:53.347Z"
+    },
+    {
+     "id": "20261230-finland-shoots-down-russian-missile-as-putin-ackno",
+     "ts": "2026-12-30T23:56:00.000Z",
+     "titel": "Finland Shoots Down Russian Missile as Putin Acknowledges Incursion",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aUWQ2a3NhME40VmxDRVIySkVMbUM5SVVsYjNSZ245QnJGUDIyN3V1T1NQUENDTEtwaDBMYXJKY0UyeWx6ekRLdHpTMTJWUnVxWUZFTklSV2ZSeG83aGZfWFFkQjJZLU0?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T00:03:26.381Z"
     }
    ]
   },
