@@ -1,12 +1,12 @@
 {
- "opdateret": "2026-12-31T12:17:32.860Z",
+ "opdateret": "2026-12-31T12:47:27.885Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -14,8 +14,26 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261231-kaliningrads-troop-buildup-may-conceal-a-bigger-th",
+   "ts": "2026-12-31T11:37:00.000Z",
+   "titel": "Kaliningrad's troop buildup may conceal a bigger threat to NATO",
+   "resume": "",
+   "kilde": "TVP World",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WVjFvcHpQdWwtb1ZlWEl4bVdLZUtsdHh1V1BkTTk2bDgzZUdvbUd5VGlnTjM3ck4yQ1hFdzF6TEhHMS1DOUdDSlM0VWYzbXd1WFlmX2tmcWxlcjd4ZTdaRw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T12:47:25.757Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-finnish-president-alexander-stubb-we-do-not-want-t",
    "ts": "2026-12-31T11:00:06.000Z",
@@ -62,25 +80,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T10:33:31.880Z",
    "orig": "МИД пообещал напоминать НАТО о необходимости деэскалации у Калининграда",
-   "oversat": true,
-   "ogsaa": []
-  },
-  {
-   "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
-   "ts": "2026-12-31T07:30:00Z",
-   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-   "resume": "",
-   "kilde": "news.liga.net",
-   "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T09:16:59.455Z",
-   "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
    "oversat": true,
    "ogsaa": []
   },
@@ -137,7 +136,7 @@
   {
    "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
    "ts": "2026-12-31T07:00:00Z",
-   "titel": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
+   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
    "resume": "",
    "kilde": "news.liga.net",
    "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
@@ -150,7 +149,27 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T12:17:25.778Z",
    "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
-   "ogsaa": []
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
+     "ts": "2026-12-31T07:30:00Z",
+     "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+     "resume": "",
+     "kilde": "news.liga.net",
+     "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T09:16:59.455Z",
+     "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
+     "oversat": true
+    }
+   ]
   },
   {
    "id": "20261231-ranskan-ilmavoimien-komentaja-haluaa-torjua-venälä",
@@ -12476,6 +12495,56 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T00:03:26.381Z"
+    },
+    {
+     "id": "20261231-ukrainerussia-war-latest-new-year-ceasefire-begins",
+     "ts": "2026-12-31T04:34:05.000Z",
+     "titel": "Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap",
+     "resume": "",
+     "kilde": "inkl",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ1d0UE9felJiTW9EQlh2X3pETHZsVG56WHY2TWVxX0hDbE5HaldERXBuNnNKQllEZkY5SWp3TkliVDRRUU0tSGJkNFVmaDVsREd1UjBBNXFUWHlmcFctR29LcmIxdlRZaS1jLUpQeXNqTC11UVdNU3VYU0FLWTMwNzNTakNZZGdGa2ZERk5mOVA2M0FFVERielRLVmNWdWZSN2djNndLck1Ka282aTJOSXZzOEJXdjg?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T12:47:25.759Z"
+    },
+    {
+     "id": "20261231-abscbn-news-second-twoday-ceasefire-between-ukrain",
+     "ts": "2026-12-31T06:04:39.000Z",
+     "titel": "ABS-CBN News. . Second two-day ceasefire between Ukraine, Russia now in effect #ANCHeadlines",
+     "resume": "",
+     "kilde": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnAtS3lackI0UFRJdWlMbVpNT0hEdU5wbjRCRktqT3VXN1lhUWttYWhPS2NIRWJZLVFHRElHRC1pdWhLMkZXeTh5NENLcUtvX2NtYkdFTDFpbnhIMzZ0c1dxZ21HZFJnR3dHN2hIT3VBUDZXUWJGdk90OFpMS3pzb3daVlV2SWZVRXhVZUxUNnZUcXBqeUp5S1Fwa1JheDB0aTVGZEQ1d3dQam42SnZMc2Q1ZS1hTGxNV3drb0NrTQ?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T12:47:25.758Z"
+    },
+    {
+     "id": "20261231-finland-and-russia-discussed-russian-x101-missiles",
+     "ts": "2026-12-31T12:30:10.000Z",
+     "titel": "Finland and Russia discussed Russian X-101 missile’s violation of Finnish airspace",
+     "resume": "",
+     "kilde": "Прямий",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcFNUemtLbWVOUHl4U1JnczFaUjVvQjU4YVhvb3ZGZmhEeFZqS05vcWZsV2lxQXVINmtPaE1JbVNpNjRjSFZ6RldJOXNudGxwZ2xnaUtOTDdTQk45UWx0bXVqeUtEdHprTlZkSmZFYjFnOEh2OHViSlhYLUpKM2N1SllUNno2TFFpZ1dMZkRxcjlnNGNqWDZMbGNocmJvbzlvdXpN?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T12:47:25.758Z"
     }
    ]
   },
