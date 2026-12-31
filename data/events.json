@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-31T09:17:03.666Z",
+ "opdateret": "2026-12-31T09:32:51.860Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,8 +14,27 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "6 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
+  {
+   "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
+   "ts": "2026-12-31T07:30:00Z",
+   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+   "resume": "",
+   "kilde": "news.liga.net",
+   "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T09:16:59.455Z",
+   "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20261231-планы-нато-на-калининград-возможность-блокады-отве",
    "ts": "2026-12-31T07:00:00Z",
@@ -35,44 +54,6 @@
    "orig": "Планы НАТО на Калининград : возможность блокады , ответ России , способ защиты",
    "oversat": true,
    "ogsaa": []
-  },
-  {
-   "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
-   "ts": "2026-12-31T07:00:00Z",
-   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-   "resume": "",
-   "kilde": "news.liga.net",
-   "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T09:16:59.455Z",
-   "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
-   "oversat": true,
-   "ogsaa": [
-    {
-     "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
-     "ts": "2026-12-31T07:30:00Z",
-     "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-     "resume": "",
-     "kilde": "news.liga.net",
-     "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2026-12-31T09:16:59.455Z",
-     "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
-     "oversat": true
-    }
-   ]
   },
   {
    "id": "20261231-boligmangel-under-anden-verdenskrig-blev-startskud",
