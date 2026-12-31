@@ -1,11 +1,12 @@
 {
- "opdateret": "2026-12-31T15:02:51.579Z",
+ "opdateret": "2026-12-31T15:17:34.220Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261231-ukrainian-magura-usvs-could-soon-operate-in-the-ba",
