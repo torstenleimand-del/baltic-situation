@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-31T14:33:04.079Z",
+ "opdateret": "2026-12-31T14:47:30.539Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +15,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
   {
    "id": "20261231-ukrainian-magura-usvs-could-soon-operate-in-the-ba",
@@ -29,6 +30,40 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-31T14:33:03.823Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-калінінград-путін-відправить-в-регіон-4-000-військ",
+   "ts": "2026-12-31T14:00:00Z",
+   "titel": "Kaliningrad – Putin sender 4.000 soldater til regionen",
+   "resume": "",
+   "kilde": "unian.ua",
+   "url": "https://www.unian.ua/world/kaliningrad-putin-vidpravit-v-region-4-000-viyskovih-13608471.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T14:47:23.351Z",
+   "orig": "Калінінград - Путін відправить в регіон 4 000 військових",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-калининград-путин-направит-в-регион-4-000-военных",
+   "ts": "2026-12-31T14:00:00Z",
+   "titel": "Kaliningrad – Putin sender 4.000 soldater til regionen",
+   "resume": "",
+   "kilde": "unian.net",
+   "url": "https://www.unian.net/world/kaliningrad-putin-napravit-v-region-4-000-voennyh-13608468.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T14:47:23.351Z",
+   "orig": "Калининград - Путин направит в регион 4 000 военных",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -59,6 +94,40 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-31T13:03:18.231Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-катастрофа-на-границе-с-калининградом-почему-литов",
+   "ts": "2026-12-31T12:30:00Z",
+   "titel": "Katastrofe ved grænsen til Kaliningrad: Hvorfor flygter de litauiske grænsevagter fra grænseposten \"Kibartai\"?",
+   "resume": "",
+   "kilde": "runews24.ru",
+   "url": "https://runews24.ru/world/31/12/2026/katastrofa-na-granicze-s-kaliningradom-pochemu-litovskie-pogranichniki-begut-s-zastavyi-kibartaj",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T14:47:23.351Z",
+   "orig": "Катастрофа на границе с Калининградом : почему литовские пограничники бегут с заставы « Кибартай » ",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-рф-может-начать-необъявленную-воздушную-войну-прот",
+   "ts": "2026-12-31T12:15:00Z",
+   "titel": "Rusland kan indlede en uanmeldt luftkrig mod NATO: En politolog har analyseret hændelsen med missilet over Finland",
+   "resume": "",
+   "kilde": "vesti-ua.net",
+   "url": "https://vesti-ua.net/experts/293752-rf-mozhet-nachat-neobjavlennuju-vozdushnuju-vojnu-protiv-nato-politolog-proanaliziroval-incident-s-raketoj-nad-finljandiej.html",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T14:47:23.351Z",
+   "orig": "РФ может начать необъявленную воздушную войну против НАТО : политолог проанализировал инцидент с ракетой над Финляндией",
+   "oversat": true,
    "ogsaa": []
   },
   {
@@ -242,6 +311,22 @@
      "via": "GDELT",
      "tilfoejet": "2026-12-31T06:17:25.708Z",
      "orig": "Грушко : НАТО услышала сигнал России по Калининграду :: Новости дня / ВЗГЛЯД",
+     "oversat": true
+    },
+    {
+     "id": "20261231-александр-грушко-нато-услышала-предупреждения-росс",
+     "ts": "2026-12-31T12:00:00Z",
+     "titel": "Aleksandr Grushko: NATO har hørt Ruslands advarsler vedrørende Kaliningrad",
+     "resume": "",
+     "kilde": "ria.ru",
+     "url": "https://ria.ru/20261231/nato-2142555704.html",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T14:47:23.352Z",
+     "orig": "Александр Грушко : НАТО услышала предупреждения России по Калининграду",
      "oversat": true
     }
    ]
