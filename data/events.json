@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T21:47:47.061Z",
+ "opdateret": "2026-12-31T22:02:41.236Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
@@ -13019,6 +13019,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T13:47:34.355Z"
+    },
+    {
+     "id": "20261231-russia-and-ukraine-set-to-begin-temporary-ceasefir",
+     "ts": "2026-12-31T09:57:48.000Z",
+     "titel": "Russia and Ukraine set to begin temporary ceasefire",
+     "resume": "",
+     "kilde": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOFdabUcxLWV5bGk5eVM4VHV4NzhoRC00cDZXd3BmeENjNGlGMUZkTU4tUzFMa3M5T0M0cmxKZm04Y2tUa0R2aE9vM0ZjMDAtVTNIdHBSMW9BZkVKMS0yRHBFc3M5OWxzcFZrbG9FcFBIcDAwR2VVOE9SR2RpTVV4cjc4R240LWdpd2NyQWkydWJFMlRfY0RWQVVvSDhzN3NhVG9aa0E5WQ?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T22:02:41.040Z"
     },
     {
      "id": "20261231-finland-and-russia-discussed-russian-x101-missiles",
