@@ -1,12 +1,12 @@
 {
- "opdateret": "2026-12-31T12:02:41.538Z",
+ "opdateret": "2026-12-31T12:17:32.860Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -133,6 +133,24 @@
      "tilfoejet": "2026-12-31T10:33:31.880Z"
     }
    ]
+  },
+  {
+   "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
+   "ts": "2026-12-31T07:00:00Z",
+   "titel": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
+   "resume": "",
+   "kilde": "news.liga.net",
+   "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T12:17:25.778Z",
+   "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
+   "ogsaa": []
   },
   {
    "id": "20261231-ranskan-ilmavoimien-komentaja-haluaa-torjua-venälä",
@@ -15505,22 +15523,102 @@
    "ogsaa": []
   },
   {
-   "id": "20261218-lithuania-says-putin-lacks-troops-to-reinforce-kal",
-   "ts": "2026-12-18T11:21:00.000Z",
-   "titel": "Lithuania Says Putin Lacks Troops to Reinforce Kaliningrad",
+   "ind": "",
+   "kilde": "TV2 Bornholm",
+   "resume": "Et bornholmsk projekt har fået over otte millioner kroner og tre år til at udvikle lokale løsninger for forsvaret.",
+   "scen": [],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Millionprojekt på Bornholm skal styrke samarbejdet mellem virksomheder og forsvar",
+   "ts": "2026-12-18T11:10:00Z",
+   "url": "https://www.tv2bornholm.dk/bornholm/samarbejde-mellem-virksomheder-og-forsvar-skal-styrkes-44fb4",
+   "zone": "bornholm",
+   "id": "20261218-tv2b-forsvarssamarbejde",
+   "via": "Claude",
+   "ogsaa": []
+  },
+  {
+   "id": "20261218-nuclear-weapons-ready-putin-loads-nuclear-icbm-as-",
+   "ts": "2026-12-18T10:50:02.000Z",
+   "titel": "'Nuclear Weapons Ready': Putin Loads Nuclear ICBM as Russian Forces Move Into Kaliningrad| Watch",
    "resume": "",
-   "kilde": "JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVdBd1N0M3dUYWlvZ2d1cmtaa2tPSTd4cGlqbHBZMUhqZXQwTEtJTnI0WUxqcF9vQi1wNllud0hQaXdBTVpOOUprSmFkbUNxbHJWM0llckFrSVY1YTQ3NVpMRHVwMlRsdVFZYkFLRl9tMUthZC1NdTJXN1Vzc0dOZU0zOHpidWwxcjBzWlNFaXNWdw?oc=5",
+   "kilde": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDVhT0tWaGMteWZhLVZTY1BsV1huLUJUOVY3VUJNd0owcjhTelVGWWE1RWV1Wjl6bHlPa05DZUcyYVNkZmlBWjM5ckZwZHlDRFZub2tFQ2JQQmFsb2tGWUtiZ183emNzZVZ6dHVNVnA2aGxHUWQ0MnVIejlzdXNvX3pJaGY5NHVhUTk5eGY1czltSHlNNkFUMzB0RkJvbDNKLTJObGdaUU1IV0hkSTVxaFdQTWw2V3BaOG5ycmxwT0czekVVQ01vck0tRHBHcHBGOU5fT0RCdzhOQnBTazVzLUt6UE9wNEx5LTlsdGFuRG51YTl6aFhJ0gH8AUFVX3lxTE9OTGM2R3QtOGY1d3BOUVlXSUdweVJTaTZWMUNJblZGUFk0bUdkcG1mZ3VOVzNRcmxKTEdfZlJ1UlJFX3o5S0llZTY1Z0k3aHJzOWZ0Q3M2U3BPNmx6QjItQ1Iwb1RxMFVjdWJfcXVudmdVWG9Rd004NllwU2xURnpQamFPdFBHZEJNYlZGOXNGSzlkV2lUVU5OWFplejkycVY2Y3pXRWtXNG1Yek85anh4TjY0RldYY2hkRF82R0U0VWVFNjh5QWlVUzJoU3E1NUhYTUctQ1kzUlJFTU9SU2x1RlRNTW9GWm8zcnpFaV9jYmEwMGZoQUpFODBlRg?oc=5",
    "zone": "kaliningrad",
    "scen": [
-    "B",
-    "C"
+    "B"
    ],
-   "ind": "i1",
+   "ind": "i7",
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.643Z",
    "ogsaa": [
+    {
+     "id": "20261219-russia-says-neighbouring-countries-are-ready-to-ho",
+     "ts": "2026-12-19T06:41:04.000Z",
+     "titel": "Russia says neighbouring countries are ready to host nuclear weapons",
+     "resume": "",
+     "kilde": "Военное дело",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDZjS1ZBT2NMN1lnTllubHg0MWNabEhZdWdZVDUyM055V3Z5MFNkSUcydUtVbjBvb1RYc2JUVW1LQThkX3ZBWHFRNGROVFVEMERxekM1X200MWpTRDZXOG9iRUt3Y2M5eGo1aVNidEE3a3FxZWluaGs4NDFkTk5Qb0RNRFRiZ0w5Ung4UkZIWC1BRE9Xc2NuX0prQ29TOHhLT1ppVjY2M3pDT3VpNGc?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T15:47:34.378Z"
+    }
+   ]
+  },
+  {
+   "ind": "i1",
+   "kilde": "UNN",
+   "resume": "Modstemme til meldingerne om opbygning: Budrys siger, at styrkerne fra Kaliningrad er sendt til fronten i Ukraine.",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "sikkerhed": "ubekræftet",
+   "tilfoejet": "2026-12-19T08:15:00Z",
+   "titel": "Litauens udenrigsminister: Kaliningrads hovedstyrker er flyttet til Ukraine",
+   "ts": "2026-12-18T10:32:55.000Z",
+   "url": "",
+   "zone": "kaliningrad",
+   "id": "20261218-litauen-kaliningrad-styrker",
+   "via": "Claude",
+   "ogsaa": [
+    {
+     "id": "20261218-russia-may-redeploy-some-assets-from-africa-to-kal",
+     "ts": "2026-12-18T10:32:55.000Z",
+     "titel": "Russia may redeploy some assets from Africa to Kaliningrad, Lithuanian PM says",
+     "resume": "",
+     "kilde": "Yeni Safak English",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ01SWEREZ3k0VVN3NFZ0bGVXQnlpcS1XaWgzU0dDU0VUa01jR1VGY0hpX1ZsQlVDaXhHSWVfVGpRajFZY0lBS3lXUHVTYkZVVkZIb2NkUVVvakFXSXhEdi0yY0s2RmRQZ0F5Q0MzNGxNS05FNHlWNmlkdDF1VWU0UU9yRVZVVzF5UDVwbHdITEpqb2lRX0hOQjVsN0F3S21hamhDU2JMQlFsNWtpMXpRVjc2R1FKSGM?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T08:27:24.643Z"
+    },
+    {
+     "id": "20261218-lithuania-says-putin-lacks-troops-to-reinforce-kal",
+     "ts": "2026-12-18T11:21:00.000Z",
+     "titel": "Lithuania Says Putin Lacks Troops to Reinforce Kaliningrad",
+     "resume": "",
+     "kilde": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVdBd1N0M3dUYWlvZ2d1cmtaa2tPSTd4cGlqbHBZMUhqZXQwTEtJTnI0WUxqcF9vQi1wNllud0hQaXdBTVpOOUprSmFkbUNxbHJWM0llckFrSVY1YTQ3NVpMRHVwMlRsdVFZYkFLRl9tMUthZC1NdTJXN1Vzc0dOZU0zOHpidWwxcjBzWlNFaXNWdw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T08:27:24.643Z"
+    },
     {
      "id": "20261218-russia-prepares-kaliningrad-for-additional-troops-",
      "ts": "2026-12-18T14:45:11.000Z",
@@ -15537,6 +15635,51 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T08:27:24.643Z"
+    },
+    {
+     "id": "20261218-russias-main-forces-from-kaliningrad-have-been-tra",
+     "ts": "2026-12-18T15:58:05.000Z",
+     "titel": "Russia’s main forces from Kaliningrad have been transferred to Ukraine, where the Ukrainian Armed Forces are successfully destroying them – Lithuania’s foreign minister",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbmdINXFtZGJaTlZ3VDV4OUdwN0xSLVAzTVJWTG1Wa3RXcU91VnNnX3QweHNvaWNCZExYNmVLM0JGbk0xby13bDhyd09GVnN0OGxPUm0xYTl5TUN2N0UxaUx2dFMzd2xqRWxCUTVHOFJoZ1NTRC11WUh4QW9JYVRQNnhtbk11U2c4dUZZVEx3WEZ6U1RqaG0za3FLNXBoZFk1MWtKWVFxYnVrZWhBZUlFVzNaNktONTZVXzRZbC1iZFc1NjJzT1cyeWdHbS01ZEc5Sm1yZXRnUDVjTnpJOUtFcnVlY250RnVUMmJVV0tKU2tXdklIbXZBQ3FjU2dlaWhHXzhvSHBDSzZidjRpRkJzeS1zbjLSAZMCQVVfeXFMT09NTGg2S2dITmZfRjgxLXFJUWFlTGxCajE3M0NzbGJscWtFSkN1ejZ5bDN2YWhEbWxJcmM3S1JLX2M1OVhoQjNEeDF6YzlPNUVSTGNGb2loZGpxME55b1RvVDJKSTVsWk9adjduQ2MyZUxXeTc2N3pqNmNpNHdhazc0TF9tWU5oMzJvbzNmaTVHTU01dmlPZmdBUUMtQkFuc25wVEdYVmlsemtFUnBvNGFkRjFnU2RtV0hSUkJpT2dhYThuUkRHMzJlUndpN1RTeFVRdFFhUExqSjBpNXBiNWR2RnVnejRRdkNFYUNkZVBjS1VXZVNSMjZPQ1cwWnJXS3N6ZTRZbXUzYjhkajdCdTdUT1U?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T08:27:24.643Z"
+    },
+    {
+     "id": "20261219-ukraina-40-000-ryska-soldater-ska-förstärka-kalini",
+     "ts": "2026-12-19T09:58:20.000Z",
+     "titel": "Ukraina: 40 000 ryska soldater ska förstärka Kaliningrad",
+     "resume": "",
+     "kilde": "https://morgonbladet.se/",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXF3VDdQMWxvSk9vc0hNMzBKSUp2Nnd6YjdLaUQ1S1NYTWNnT1dLeWJXT3A4dkRkcmppZTgxVzNmTnNzTlNuY2x5UDR5NU96ZVQ0YjBFeUhuSVpYcDFuNDhWZnhzclRqVGs2Z1BPWE5jLTVOT1cySkFMNmVra3hQLXZlUzBrYUdfZzJVUUN6Skw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T13:15:00.800Z"
+    },
+    {
+     "id": "20261219-russia-has-transferred-most-of-its-forces-from-kal",
+     "ts": "2026-12-19T12:05:00.000Z",
+     "titel": "Russia Has Transferred Most of Its Forces From Kaliningrad to Ukraine, Where They Are Being Destroyed — Lithuanian Foreign Minister",
+     "resume": "",
+     "kilde": "uatv.ua",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkxJcl9DWVRtN2Y3UzU0UEhYQXp3Um5VdFd3cGNKU2trQ2ZzNVgzQnIwdE5ScC1taTIxWWV2YkRraUlMZGZiYXk3bm5tVGV3dmpGMVNIYXV2X1JGY190UE5BWWxDR0FSaS15MW1yS2ZUWkxNeUJCLTBKaUFjSTgxUnBNMlFHcW8xanJDWWhLSTR6TzF4Z2RQaHcxdVhEdTM2VExEc1FJMTY5czFhZ0s1NzB1b2RYOHE4V2NVd19fQWtzVWV2NVA2dGI1aGNGM2xvMk5HaTJqRjFQdzZ0dk5HTHNn?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T13:15:00.796Z"
     },
     {
      "id": "20261219-russian-ruslan-an124-delivered-unknown-cargo-to-ka",
@@ -15619,133 +15762,6 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T19:32:20.169Z"
-    }
-   ]
-  },
-  {
-   "ind": "",
-   "kilde": "TV2 Bornholm",
-   "resume": "Et bornholmsk projekt har fået over otte millioner kroner og tre år til at udvikle lokale løsninger for forsvaret.",
-   "scen": [],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Millionprojekt på Bornholm skal styrke samarbejdet mellem virksomheder og forsvar",
-   "ts": "2026-12-18T11:10:00Z",
-   "url": "https://www.tv2bornholm.dk/bornholm/samarbejde-mellem-virksomheder-og-forsvar-skal-styrkes-44fb4",
-   "zone": "bornholm",
-   "id": "20261218-tv2b-forsvarssamarbejde",
-   "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-nuclear-weapons-ready-putin-loads-nuclear-icbm-as-",
-   "ts": "2026-12-18T10:50:02.000Z",
-   "titel": "'Nuclear Weapons Ready': Putin Loads Nuclear ICBM as Russian Forces Move Into Kaliningrad| Watch",
-   "resume": "",
-   "kilde": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDVhT0tWaGMteWZhLVZTY1BsV1huLUJUOVY3VUJNd0owcjhTelVGWWE1RWV1Wjl6bHlPa05DZUcyYVNkZmlBWjM5ckZwZHlDRFZub2tFQ2JQQmFsb2tGWUtiZ183emNzZVZ6dHVNVnA2aGxHUWQ0MnVIejlzdXNvX3pJaGY5NHVhUTk5eGY1czltSHlNNkFUMzB0RkJvbDNKLTJObGdaUU1IV0hkSTVxaFdQTWw2V3BaOG5ycmxwT0czekVVQ01vck0tRHBHcHBGOU5fT0RCdzhOQnBTazVzLUt6UE9wNEx5LTlsdGFuRG51YTl6aFhJ0gH8AUFVX3lxTE9OTGM2R3QtOGY1d3BOUVlXSUdweVJTaTZWMUNJblZGUFk0bUdkcG1mZ3VOVzNRcmxKTEdfZlJ1UlJFX3o5S0llZTY1Z0k3aHJzOWZ0Q3M2U3BPNmx6QjItQ1Iwb1RxMFVjdWJfcXVudmdVWG9Rd004NllwU2xURnpQamFPdFBHZEJNYlZGOXNGSzlkV2lUVU5OWFplejkycVY2Y3pXRWtXNG1Yek85anh4TjY0RldYY2hkRF82R0U0VWVFNjh5QWlVUzJoU3E1NUhYTUctQ1kzUlJFTU9SU2x1RlRNTW9GWm8zcnpFaV9jYmEwMGZoQUpFODBlRg?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": [
-    {
-     "id": "20261219-russia-says-neighbouring-countries-are-ready-to-ho",
-     "ts": "2026-12-19T06:41:04.000Z",
-     "titel": "Russia says neighbouring countries are ready to host nuclear weapons",
-     "resume": "",
-     "kilde": "Военное дело",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDZjS1ZBT2NMN1lnTllubHg0MWNabEhZdWdZVDUyM055V3Z5MFNkSUcydUtVbjBvb1RYc2JUVW1LQThkX3ZBWHFRNGROVFVEMERxekM1X200MWpTRDZXOG9iRUt3Y2M5eGo1aVNidEE3a3FxZWluaGs4NDFkTk5Qb0RNRFRiZ0w5Ung4UkZIWC1BRE9Xc2NuX0prQ29TOHhLT1ppVjY2M3pDT3VpNGc?oc=5",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T15:47:34.378Z"
-    }
-   ]
-  },
-  {
-   "ind": "i1",
-   "kilde": "UNN",
-   "resume": "Modstemme til meldingerne om opbygning: Budrys siger, at styrkerne fra Kaliningrad er sendt til fronten i Ukraine.",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Litauens udenrigsminister: Kaliningrads hovedstyrker er flyttet til Ukraine",
-   "ts": "2026-12-18T10:32:55.000Z",
-   "url": "",
-   "zone": "kaliningrad",
-   "id": "20261218-litauen-kaliningrad-styrker",
-   "via": "Claude",
-   "ogsaa": [
-    {
-     "id": "20261218-russia-may-redeploy-some-assets-from-africa-to-kal",
-     "ts": "2026-12-18T10:32:55.000Z",
-     "titel": "Russia may redeploy some assets from Africa to Kaliningrad, Lithuanian PM says",
-     "resume": "",
-     "kilde": "Yeni Safak English",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ01SWEREZ3k0VVN3NFZ0bGVXQnlpcS1XaWgzU0dDU0VUa01jR1VGY0hpX1ZsQlVDaXhHSWVfVGpRajFZY0lBS3lXUHVTYkZVVkZIb2NkUVVvakFXSXhEdi0yY0s2RmRQZ0F5Q0MzNGxNS05FNHlWNmlkdDF1VWU0UU9yRVZVVzF5UDVwbHdITEpqb2lRX0hOQjVsN0F3S21hamhDU2JMQlFsNWtpMXpRVjc2R1FKSGM?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T08:27:24.643Z"
-    },
-    {
-     "id": "20261218-russias-main-forces-from-kaliningrad-have-been-tra",
-     "ts": "2026-12-18T15:58:05.000Z",
-     "titel": "Russia’s main forces from Kaliningrad have been transferred to Ukraine, where the Ukrainian Armed Forces are successfully destroying them – Lithuania’s foreign minister",
-     "resume": "",
-     "kilde": "Українські Національні Новини (УНН)",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbmdINXFtZGJaTlZ3VDV4OUdwN0xSLVAzTVJWTG1Wa3RXcU91VnNnX3QweHNvaWNCZExYNmVLM0JGbk0xby13bDhyd09GVnN0OGxPUm0xYTl5TUN2N0UxaUx2dFMzd2xqRWxCUTVHOFJoZ1NTRC11WUh4QW9JYVRQNnhtbk11U2c4dUZZVEx3WEZ6U1RqaG0za3FLNXBoZFk1MWtKWVFxYnVrZWhBZUlFVzNaNktONTZVXzRZbC1iZFc1NjJzT1cyeWdHbS01ZEc5Sm1yZXRnUDVjTnpJOUtFcnVlY250RnVUMmJVV0tKU2tXdklIbXZBQ3FjU2dlaWhHXzhvSHBDSzZidjRpRkJzeS1zbjLSAZMCQVVfeXFMT09NTGg2S2dITmZfRjgxLXFJUWFlTGxCajE3M0NzbGJscWtFSkN1ejZ5bDN2YWhEbWxJcmM3S1JLX2M1OVhoQjNEeDF6YzlPNUVSTGNGb2loZGpxME55b1RvVDJKSTVsWk9adjduQ2MyZUxXeTc2N3pqNmNpNHdhazc0TF9tWU5oMzJvbzNmaTVHTU01dmlPZmdBUUMtQkFuc25wVEdYVmlsemtFUnBvNGFkRjFnU2RtV0hSUkJpT2dhYThuUkRHMzJlUndpN1RTeFVRdFFhUExqSjBpNXBiNWR2RnVnejRRdkNFYUNkZVBjS1VXZVNSMjZPQ1cwWnJXS3N6ZTRZbXUzYjhkajdCdTdUT1U?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T08:27:24.643Z"
-    },
-    {
-     "id": "20261219-ukraina-40-000-ryska-soldater-ska-förstärka-kalini",
-     "ts": "2026-12-19T09:58:20.000Z",
-     "titel": "Ukraina: 40 000 ryska soldater ska förstärka Kaliningrad",
-     "resume": "",
-     "kilde": "https://morgonbladet.se/",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXF3VDdQMWxvSk9vc0hNMzBKSUp2Nnd6YjdLaUQ1S1NYTWNnT1dLeWJXT3A4dkRkcmppZTgxVzNmTnNzTlNuY2x5UDR5NU96ZVQ0YjBFeUhuSVpYcDFuNDhWZnhzclRqVGs2Z1BPWE5jLTVOT1cySkFMNmVra3hQLXZlUzBrYUdfZzJVUUN6Skw?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T13:15:00.800Z"
-    },
-    {
-     "id": "20261219-russia-has-transferred-most-of-its-forces-from-kal",
-     "ts": "2026-12-19T12:05:00.000Z",
-     "titel": "Russia Has Transferred Most of Its Forces From Kaliningrad to Ukraine, Where They Are Being Destroyed — Lithuanian Foreign Minister",
-     "resume": "",
-     "kilde": "uatv.ua",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkxJcl9DWVRtN2Y3UzU0UEhYQXp3Um5VdFd3cGNKU2trQ2ZzNVgzQnIwdE5ScC1taTIxWWV2YkRraUlMZGZiYXk3bm5tVGV3dmpGMVNIYXV2X1JGY190UE5BWWxDR0FSaS15MW1yS2ZUWkxNeUJCLTBKaUFjSTgxUnBNMlFHcW8xanJDWWhLSTR6TzF4Z2RQaHcxdVhEdTM2VExEc1FJMTY5czFhZ0s1NzB1b2RYOHE4V2NVd19fQWtzVWV2NVA2dGI1aGNGM2xvMk5HaTJqRjFQdzZ0dk5HTHNn?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T13:15:00.796Z"
     }
    ]
   },
