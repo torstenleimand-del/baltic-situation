@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T14:17:28.680Z",
+ "opdateret": "2026-12-31T14:33:04.079Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -16,6 +16,21 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261231-ukrainian-magura-usvs-could-soon-operate-in-the-ba",
+   "ts": "2026-12-31T14:22:37.000Z",
+   "titel": "Ukrainian Magura USVs Could Soon Operate in the Baltic Sea as Lithuania Eyes Purchase — Which russian Targets Would Be Within Reach?",
+   "resume": "",
+   "kilde": "Defense Express",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNeUVUQnF3WW1xRlN0alJQWlNXY1YzZnUwOHBkclo5VFVsTjZLR1d0c2RBZzctV2dPV2s1ZmlNNmh3eF9fXzBmZUtKM2paNjZsd0VHNGVBTUxmaG1PcDh4dk9mSXAzY2FiTmJqLVFpRnpRQ2lMMlZ2aTF3SE83bWVCMWdpaWNTUVJOcy1NaFJPUFIzdU42bnZKaWxEN0F4QnpURm5pYUtuWWVsaW9Za0gtRlhRcGVYUld4S1Y1cnM2NF9rNlNyRGFHV3JwTldkWUZ2cVAycnNfWGozRWVEYndsLUVwR1didlhGZFBvU0pXMDVtMGxEX0pLY3gtTkp4R1FL?oc=5",
+   "zone": "ostersoen",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T14:33:03.823Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-klaipeda-residents-adapt-to-kaliningrad-border-ten",
    "ts": "2026-12-31T13:17:05.000Z",
