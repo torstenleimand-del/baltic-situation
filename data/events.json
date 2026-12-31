@@ -1,10 +1,11 @@
 {
- "opdateret": "2026-12-31T06:47:37.759Z",
+ "opdateret": "2026-12-31T07:02:27.543Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20261231-ranskan-ilmavoimien-komentaja-haluaa-torjua-venälä",
+   "ts": "2026-12-31T06:53:00.000Z",
+   "titel": "Ranskan ilmavoimien komentaja haluaa torjua venäläisiä ohjuksia Ukrainan ilmatilassa - MV-lehti",
+   "resume": "",
+   "kilde": "MV-lehti",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVWdjMGxweG1Ta01DdkhDSmhOVFA4ZDdUUExCaEtlc1ZwMUVoVWM5dHBTYzlkM2RJMmZabmc1QnFpTWRzQXJCSXR0SmRCaVNyVlI2ckU1c1B5MHQzbHI2a1dFek53SzFUbGN6OWhKaGZPeC1VcmY1bmNEOGx6Wm94ZzRyZ1VjanM4a1A1UXA4RUVaMFNiaWNoanlHbjdYOWFfeGdseWtYQ3ozMTFzQnhKalZYUUllUTQ?oc=5",
+   "zone": "",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T07:02:27.259Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-грушко-заявил-что-нато-услышала-заявление-рф-по-ка",
    "ts": "2026-12-31T05:30:00Z",
