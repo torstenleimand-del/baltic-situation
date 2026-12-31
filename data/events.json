@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T13:17:30.226Z",
+ "opdateret": "2026-12-31T13:32:56.046Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261231-klaipeda-residents-adapt-to-kaliningrad-border-ten",
+   "ts": "2026-12-31T13:17:05.000Z",
+   "titel": "Klaipeda residents adapt to Kaliningrad border tensions - EFE",
+   "resume": "",
+   "kilde": "EFE - Agencia de noticias",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXZwU0NDVFlpbUgzYlZiNlRZdVNUSUFVSTRyZFduT3hSeWQ4cUVzb2hhZ2t2OGt4bkQtU0ZaU21PbjROSjdkbHNHeTN6MHhHR0U2YVJ1TVBXNnhNTVBGeUgtd3hXOGdYYUpEbzlqZ1lJSnVUaENnT2dCemVDbVdfb2hyUkFSZ2Z3SEVhNzI1aWg2OTYz?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T13:32:55.810Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-finnish-police-release-new-photos-of-downed-russia",
    "ts": "2026-12-31T12:57:29.000Z",
@@ -12442,6 +12457,24 @@
      "tilfoejet": "2026-12-31T03:32:25.958Z"
     },
     {
+     "id": "20261230-ukrainians-hope-for-respite-ahead-of-new-year-ceas",
+     "ts": "2026-12-30T18:34:25.000Z",
+     "titel": "Ukrainians hope for respite ahead of new year ceasefire",
+     "resume": "",
+     "kilde": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YSjByUmM1MHNBc2xmb2hyZmRHTHpkSTl2ck5jRzlVOEZ3NnhHYXJMS1VYTjFpai01SkJlSVVVQWpHNThDNFZhZGNSYkNGLUs2Zkp3cDY2QWVKdkU?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T13:32:55.810Z"
+    },
+    {
      "id": "20261230-second-48hour-holiday-ceasefire-takes-effect-in-ru",
      "ts": "2026-12-30T20:28:00.000Z",
      "titel": "Second 48-hour holiday ceasefire takes effect in Russia-Ukraine war; Moscow says Ukrainian strike killed over dozen ahead of truce",
@@ -12604,6 +12637,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T13:17:29.893Z"
+    },
+    {
+     "id": "20261231-border-guards-from-finland-and-russia-held-a-meeti",
+     "ts": "2026-12-31T13:24:27.000Z",
+     "titel": "Border guards from Finland and Russia held a meeting regarding the missile incident",
+     "resume": "",
+     "kilde": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMW5iaTU0WWJWUjNXd2xadVNqSVNtQVdSY21VRkdPU2IyeVZDZldlMm03ZTBCTTJaQ1pRV2t0SjQxUWsyTEZCd3dlazBPTVVaX2lyakZaN0FwMmllNjlPYXhYTU0zcXdZSC1SZTBDRXl5a1c2cHlDdngwUE5PNzdkZFlzalhoY3lCblZXU1N0MEJwUE5CSlc0M25aS010bWM0VEx3RA?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T13:32:55.810Z"
     }
    ]
   },
