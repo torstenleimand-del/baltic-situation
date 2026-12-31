@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-31T10:33:53.023Z",
+ "opdateret": "2026-12-31T10:47:09.790Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,12 +14,12 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261231-сигнал-услышан-но-учения-не-прекратились-что-москв",
    "ts": "2026-12-31T09:15:00Z",
-   "titel": "Сигнал услышан , но учения не прекратились : что Москва видит за снижением риторики НАТО у Калининграда",
+   "titel": "Signalet er hørt, men øvelserne er ikke stoppet: Hvad ser Moskva bag NATO's mere afdæmpede retorik ved Kaliningrad",
    "resume": "",
    "kilde": "runews24.ru",
    "url": "https://runews24.ru/politics/31/12/2026/signal-uslyishan-no-ucheniya-ne-prekratilis-chto-moskva-vidit-za-snizheniem-ritoriki-nato-u-kaliningrada",
@@ -31,12 +30,13 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T10:33:31.880Z",
    "orig": "Сигнал услышан , но учения не прекратились : что Москва видит за снижением риторики НАТО у Калининграда",
+   "oversat": true,
    "ogsaa": []
   },
   {
    "id": "20261231-мид-пообещал-напоминать-нато-о-необходимости-деэск",
    "ts": "2026-12-31T09:00:00Z",
-   "titel": "МИД пообещал напоминать НАТО о необходимости деэскалации у Калининграда",
+   "titel": "Udenrigsministeriet har lovet at minde NATO om behovet for at nedtrappe spændingerne omkring Kaliningrad",
    "resume": "",
    "kilde": "vedomosti.ru",
    "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425407-mid-poobeschal",
@@ -47,24 +47,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T10:33:31.880Z",
    "orig": "МИД пообещал напоминать НАТО о необходимости деэскалации у Калининграда",
-   "ogsaa": []
-  },
-  {
-   "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
-   "ts": "2026-12-31T07:30:00Z",
-   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-   "resume": "",
-   "kilde": "news.liga.net",
-   "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T09:16:59.455Z",
-   "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
    "oversat": true,
    "ogsaa": []
   },
@@ -121,7 +103,7 @@
   {
    "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
    "ts": "2026-12-31T07:00:00Z",
-   "titel": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
+   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
    "resume": "",
    "kilde": "news.liga.net",
    "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
@@ -134,7 +116,27 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T10:33:31.880Z",
    "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
-   "ogsaa": []
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
+     "ts": "2026-12-31T07:30:00Z",
+     "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+     "resume": "",
+     "kilde": "news.liga.net",
+     "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T09:16:59.455Z",
+     "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
+     "oversat": true
+    }
+   ]
   },
   {
    "id": "20261231-ranskan-ilmavoimien-komentaja-haluaa-torjua-venälä",
