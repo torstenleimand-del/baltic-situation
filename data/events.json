@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T19:47:02.803Z",
+ "opdateret": "2026-12-31T20:03:27.761Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,70 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
+   "ts": "2026-12-31T21:00:00.000Z",
+   "titel": "Rusland (Sankt Petersborg) varsler flådeøvelser i område KR-105",
+   "resume": "EASTERN GULF OF FINLAND 1. SHIPS EXERCISES 312100 UTC DEC THRU 312100 UTC JAN 2027 IN AREA TEMPORARILY DANGEROUS TO SHIPPING KR-105 60-08.50N 029-00.00E 60-08.50N 029-15.00E 60-03.50N 029-15.00E 60-03.50N 029-00.00E 2. CANCEL THIS MESSAGE 312200 UTC JAN 2027",
+   "kilde": "Navigationsvarsel PETERSBURG NAV WARN 263/26",
+   "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#PETERSBURG%20NAV%20WARN%20263%2F26",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "NAVTEX",
+   "tilfoejet": "2026-12-31T20:03:27.422Z",
+   "type": "data",
+   "ogsaa": [
+    {
+     "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
+     "ts": "2026-12-31T21:00:00.000Z",
+     "titel": "Rusland (Sankt Petersborg) varsler flådeøvelser i område KR-107",
+     "resume": "EASTERN GULF OF FINLAND 1. SHIPS EXERCISES 312100 UTC DEC THRU 312100 UTC JAN 2027 IN AREA TEMPORARILY DANGEROUS TO SHIPPING KR-107 60-10.30N 028-45.70E 60-10.30N 028-54.60E 60-04.00N 028-54.60E 60-04.00N 028-34.00E 60-07.00N 028-34.00E 2. CANCEL THIS MESSAGE 312200 UTC JAN 2027",
+     "kilde": "Navigationsvarsel PETERSBURG NAV WARN 264/26",
+     "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#PETERSBURG%20NAV%20WARN%20264%2F26",
+     "zone": "narva",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "NAVTEX",
+     "tilfoejet": "2026-12-31T20:03:27.423Z",
+     "type": "data"
+    },
+    {
+     "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
+     "ts": "2026-12-31T21:00:00.000Z",
+     "titel": "Rusland (Sankt Petersborg) varsler flådeøvelser i område KR-114",
+     "resume": "1. SHIPS EXERCISES 312100 UTC DEC THRU 312100 UTC JAN IN AREA TEMPORARILY DANGEROUS TO SHIPPING KR-114 60-06.30N 027-02.60E 60-07.50N 027-07.50E 60-03.60N 027-11.50E 60-02.20N 027-06.50E 2. CANCEL THIS MESSAGE 312200 UTC JAN 2027",
+     "kilde": "Navigationsvarsel PETERSBURG NAV WARN 265/26",
+     "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#PETERSBURG%20NAV%20WARN%20265%2F26",
+     "zone": "narva",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "NAVTEX",
+     "tilfoejet": "2026-12-31T20:03:27.423Z",
+     "type": "data"
+    },
+    {
+     "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser",
+     "ts": "2026-12-31T21:00:00.000Z",
+     "titel": "Rusland (Sankt Petersborg) varsler flådeøvelser",
+     "resume": "1. SHIPS EXERCISES 312100 UTC DEC THRU 312100 UTC JAN 2027 IN AREA TEMPORARILY DANGEROUS TO SHIPPING 59-53.43N 027-05.35E 59-53.43N 027-09.63E 59-46.43N 027-09.63E 59-46.43N 027-05.35E 2. CANCEL THIS MESSAGE 312200 UTC JAN 2027",
+     "kilde": "Navigationsvarsel PETERSBURG NAV WARN 266/26",
+     "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#PETERSBURG%20NAV%20WARN%20266%2F26",
+     "zone": "narva",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "NAVTEX",
+     "tilfoejet": "2026-12-31T20:03:27.423Z",
+     "type": "data"
+    }
+   ]
+  },
   {
    "id": "20261231-det-tænker-bornholmerne-om-truslen-fra-rusland",
    "ts": "2026-12-31T17:45:00Z",
