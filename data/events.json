@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-31T06:17:30.186Z",
+ "opdateret": "2026-12-31T06:32:51.944Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261231-грушко-заявил-что-нато-услышала-заявление-рф-по-ка",
@@ -123,27 +122,10 @@
    "ind": "",
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
-   "tilfoejet": "2026-12-30T23:46:53.347Z",
+   "tilfoejet": "2026-12-31T06:17:25.709Z",
    "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
    "oversat": true,
-   "ogsaa": [
-    {
-     "id": "20261230-в-естонії-на-узбережжі-балтійського-моря-виявляють",
-     "ts": "2026-12-30T20:45:00Z",
-     "titel": "I Estland bliver der fundet vragdele fra droner langs Østersøkysten",
-     "resume": "",
-     "kilde": "internetua.com",
-     "url": "",
-     "zone": "ostersoen",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2026-12-31T06:17:25.709Z",
-     "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
-     "oversat": true
-    }
-   ]
+   "ogsaa": []
   },
   {
    "id": "20261230-moscow-is-trying-to-scare-russians-with-talk-of-a-",
