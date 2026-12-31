@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T08:17:28.771Z",
+ "opdateret": "2026-12-31T08:32:33.111Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-ranskan-ilmavoimien-komentaja-haluaa-torjua-venälä",
@@ -64,6 +64,21 @@
      "oversat": true
     }
    ]
+  },
+  {
+   "id": "20261231-russia-says-nato-military-activity-around-kalining",
+   "ts": "2026-12-31T05:00:02.000Z",
+   "titel": "Russia Says NATO Military Activity Around Kaliningrad Remains High Despite Warning",
+   "resume": "",
+   "kilde": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOalozS05QOWhNUTJUN2hFeTlIWGEwN0lPTlBSSERvSkVoSTI1REo4bl9wVVVLc1FhWFRnRlQzNWNPZ0wxNDN4OC1nb3gyTlMwLWlJUjNmZ0pXMldxc1FVMzRPUmdCQkRJSWxrS2FmcUtCTVE4YkdvX21uVmYtZ1ZaY1UxRDhNc2ZHeF9nTGdQeTJQVWpabmNrUkdPeGJUM3NWdzdhVHNGeFQ5djVHYk0yd3plS1FtbEVFaEZ6aHFBRFU?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T08:32:32.790Z",
+   "ogsaa": []
   },
   {
    "id": "20261231-nato-heard-warning-over-kaliningrad-russian-deputy",
