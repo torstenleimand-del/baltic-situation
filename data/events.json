@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T14:02:32.406Z",
+ "opdateret": "2026-12-31T14:17:28.680Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-klaipeda-residents-adapt-to-kaliningrad-border-ten",
@@ -12669,6 +12669,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T13:32:55.810Z"
+    },
+    {
+     "id": "20261231-ukraine-war-latest-news-mayor-of-kharkiv-russian-d",
+     "ts": "2026-12-31T14:05:19.000Z",
+     "titel": "Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",
+     "resume": "",
+     "kilde": "Il Sole 24 ORE",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXVHYXJaYlA5eFpoY2VpdEtyQjh1NU5fbnFMdEdOTnBUSWdvYW9jLXZpblhoSEF6UHlFdXN2UW9nT00tWEdCemI3QTM1X0FTblV5Qk5SS2lra0NfS3Z3cFN2U3BRc2ZuV3pGS0F6NkRKbTJoSERqV1U1WGRfdmlFeVNTM0Y2OTJfWjJiNTZjVDR5dkU4VnNzZ2tQYlNmUEhySTA1RjZCOUhzR29BUENHR1pWZEhBLTVTV0tyMlU2U0xhSHUzX014YmwyOA?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T14:17:28.347Z"
     }
    ]
   },
