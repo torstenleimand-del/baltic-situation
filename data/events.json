@@ -1,13 +1,11 @@
 {
- "opdateret": "2026-12-31T16:47:56.625Z",
+ "opdateret": "2026-12-31T17:03:49.455Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -15,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261231-kaliningrad-could-be-russias-weak-point-in-a-war-w",
