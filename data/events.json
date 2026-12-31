@@ -1,8 +1,7 @@
 {
- "opdateret": "2026-12-31T15:47:11.547Z",
+ "opdateret": "2026-12-31T16:03:07.918Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20261231-as-lithuania-leads-the-eu-council-rising-russian-a",
+   "ts": "2026-12-31T15:43:27.000Z",
+   "titel": "As Lithuania Leads the EU Council, Rising Russian Activity in Kaliningrad Raises Regional Concerns",
+   "resume": "",
+   "kilde": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2FsYWRsTXB0ZmRRcnRGUlNCRGJnQ0pubGdURFItcUh5QVM3NkxseXVIUjkwdlpnR1RTY1I5Vjh2My1VMWNEc1VNUGRJYlhuSlNDS2I1NmNLZFBQcmpJcHFDT0tfMzZLclQ5VTF0cEJxbVZvQXptQl9qTjB1czg0MWo0WWc?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T16:03:07.577Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-ukrainian-magura-usvs-could-soon-operate-in-the-ba",
    "ts": "2026-12-31T14:22:37.000Z",
@@ -30,23 +44,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-31T14:33:03.823Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261231-калининград-путин-направит-в-регион-4-000-военных",
-   "ts": "2026-12-31T14:00:00Z",
-   "titel": "Kaliningrad – Putin sender 4.000 soldater til regionen",
-   "resume": "",
-   "kilde": "unian.net",
-   "url": "https://www.unian.net/world/kaliningrad-putin-napravit-v-region-4-000-voennyh-13608468.html",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T14:47:23.351Z",
-   "orig": "Калининград - Путин направит в регион 4 000 военных",
-   "oversat": true,
    "ogsaa": []
   },
   {
@@ -128,6 +125,21 @@
    "tilfoejet": "2026-12-31T14:47:23.351Z",
    "orig": "РФ может начать необъявленную воздушную войну против НАТО : политолог проанализировал инцидент с ракетой над Финляндией",
    "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-after-zelenskys-lies-about-40-thousand-nato-is-wai",
+   "ts": "2026-12-31T12:00:00.000Z",
+   "titel": "After Zelensky's lies about 40 thousand: NATO is waiting for up to 4,000 military personnel in Kaliningrad",
+   "resume": "",
+   "kilde": "EADaily",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZE5mLWtPbkhqSXVBOXBqZnc5YkxIeTBQbVlmSFc0TFB3dTVxemg2enQzVFd5ZDU0QldzM1pldTlmelI5eFhsY0VFc3h6VDZ3YXlWVWhtTzlrQVhmd1d6aXl6Qk1hWElkUXFtTnoxcTZac0lCU3g2UnZDdlBpMGo2Rk1tQWpCUWVxTlFaQlJMczVQb2xLOExFRzBQU01jWFIyZFkzcEc1MVBtRkRkYVpsVHZjSnpfTk5fSEVtSk9yd2ZqTkRPSzdLcmIxWVNuRlhQb0ZTMkZhOXgxZ2NVVEE00gHfAUFVX3lxTE9kTmYta09uSGpJdUE5cGpmdzliTEh5MFBtWWZIVzRMUHd1NXF6aDZ6dDNUV3lkNTRCV3MzWmV1OWZ6Ujl4WGxjRUVzeHpUNndheVZVaG1POWtBWGZ3V3ppeXpCTWFYSWRRcW1OejFxNlpzSUJTeDZSdkN2UGkwajZGTW1BakJRZXFOUVpCUkxzNVBvbEs4TEVHMFBTTWNYUjJkWTNwRzUxUG1GRGRhWmxUdmNKel9OTl9IRW1KT3J3ZmpORE9LN0tyYjFZU25GWFBvRlMyRmE5eDFnY1VUQTQ?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T16:03:07.577Z",
    "ogsaa": []
   },
   {
