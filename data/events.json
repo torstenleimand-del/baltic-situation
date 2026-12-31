@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T15:17:34.220Z",
+ "opdateret": "2026-12-31T15:32:16.419Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261231-ukrainian-magura-usvs-could-soon-operate-in-the-ba",
@@ -897,6 +897,40 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T13:03:18.230Z"
+    },
+    {
+     "id": "20261231-putin-to-deploy-additional-4000-troops-to-kalining",
+     "ts": "2026-12-31T15:10:51.000Z",
+     "titel": "Putin to deploy additional 4,000 troops to Kaliningrad region - NATO general - RBC-Ukraine",
+     "resume": "",
+     "kilde": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTjg5UjZ6QlpHQmFwWWl0cTZmOEh1Zm9ZbC1RMEVJT1BQWXZ3dG5qVnRXc1VWc2RRWkVkbGhLWjlHUnd2TFdoM3o4RVJyZ1VzVXlmS0pmUFg3RW5ZQ21MbG01QXJzUUthTERia3NBcTkyclJWVi02X1BVU2VrRHIyRXJuXzNtUkhJLWFuQTl1bGRjREE4?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T15:32:16.216Z"
+    },
+    {
+     "id": "20261231-russia-plans-to-send-up-to-4000-troops-to-the-kali",
+     "ts": "2026-12-31T15:20:56.000Z",
+     "titel": "Russia plans to send up to 4,000 troops to the Kaliningrad region — NATO",
+     "resume": "",
+     "kilde": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUJVM3NDUU9oM19zUkQzWktadk00V1pBa0VUcF91TDZ5Y0pvT3dfN0pQZ1JnU0hTMVEtYkRIWTUtVVViUEQ1c3otc0phYzBlcVZlbWJjOFZTRUp6NjVfRHhWdl9nS19pOW13RnRLODc4enhLamZQR1dYM2VFTWVhczNBVjJEVy1WOTNBcTRLOWpiU1lqdVdnb1JzdGcxRVJJ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T15:32:16.216Z"
     }
    ]
   },
