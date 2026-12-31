@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T02:32:20.573Z",
+ "opdateret": "2026-12-31T02:47:21.350Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-zelenskyj-hovoril-o-armáde-40-tisíc-mužov-generál-",
@@ -2491,6 +2491,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T15:03:33.432Z"
+    },
+    {
+     "id": "20261230-finland-approves-80m-radar-deal-after-missile-inci",
+     "ts": "2026-12-30T23:23:02.000Z",
+     "titel": "Finland Approves €80M Radar Deal After Missile Incident",
+     "resume": "",
+     "kilde": "Военное дело",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb3h5c0lUZm91bWp3dlE2RU9uU1VKcEo0SEtpZlRpZDIxckVTZjRmUm9TNTA1dTlzMEVKbkdibFRCNE5XV3Vub3J3NkxZNG04NzBhSVhxblMxaFJrZjY0cURETFFWanNVN2pncE9WMTJhYjk0VUt4bHpHWFphNDhmM0RrV2JoekoyYU4yQTR6QlF0WnZuYlJzMjJRaw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T02:47:21.165Z"
     }
    ]
   },
