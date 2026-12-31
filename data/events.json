@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-31T06:02:28.709Z",
+ "opdateret": "2026-12-31T06:17:30.186Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,57 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261231-грушко-заявил-что-нато-услышала-заявление-рф-по-ка",
+   "ts": "2026-12-31T05:30:00Z",
+   "titel": "Grushko sagde, at NATO har hørt Ruslands erklæring om Kaliningrad",
+   "resume": "",
+   "kilde": "life.ru",
+   "url": "https://life.ru/p/grushko-zayavil-chto-nato-uslyshala-zayavlenie-rf-po-kaliningradu",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T06:17:25.708Z",
+   "orig": "Грушко заявил , что НАТО услышала заявление РФ по Калининграду",
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20261231-грушко-нато-услышала-сигнал-россии-по-калининграду",
+     "ts": "2026-12-31T05:45:00Z",
+     "titel": "Grushko: NATO har hørt Ruslands signal vedrørende Kaliningrad:: Dagens nyheder / VZGLYAD",
+     "resume": "",
+     "kilde": "vz.ru",
+     "url": "https://vz.ru/news/2026/12/31/1496084.html",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T06:17:25.708Z",
+     "orig": "Грушко : НАТО услышала сигнал России по Калининграду :: Новости дня / ВЗГЛЯД",
+     "oversat": true
+    }
+   ]
+  },
+  {
+   "id": "20261231-nato-heard-warning-over-kaliningrad-russian-deputy",
+   "ts": "2026-12-31T03:00:00Z",
+   "titel": "NATO Heard Warning Over Kaliningrad - Russian Deputy Foreign Minister",
+   "resume": "",
+   "kilde": "sputnikglobe.com",
+   "url": "https://sputnikglobe.com/20261231/nato-heard-warning-over-kaliningrad---russian-deputy-foreign-minister-1125331948.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T06:17:25.708Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-russia-restricts-airspace-around-khrabrovo-airport",
    "ts": "2026-12-31T00:08:23.000Z",
@@ -76,7 +126,24 @@
    "tilfoejet": "2026-12-30T23:46:53.347Z",
    "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
    "oversat": true,
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261230-в-естонії-на-узбережжі-балтійського-моря-виявляють",
+     "ts": "2026-12-30T20:45:00Z",
+     "titel": "I Estland bliver der fundet vragdele fra droner langs Østersøkysten",
+     "resume": "",
+     "kilde": "internetua.com",
+     "url": "",
+     "zone": "ostersoen",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T06:17:25.709Z",
+     "orig": "В Естонії на узбережжі Балтійського моря виявляють уламки дронів",
+     "oversat": true
+    }
+   ]
   },
   {
    "id": "20261230-moscow-is-trying-to-scare-russians-with-talk-of-a-",
