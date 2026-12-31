@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T13:03:18.567Z",
+ "opdateret": "2026-12-31T13:17:30.226Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-finnish-police-release-new-photos-of-downed-russia",
@@ -12590,6 +12590,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T12:47:25.758Z"
+    },
+    {
+     "id": "20261231-finland-and-russia-hold-talks-over-kh101-missile-i",
+     "ts": "2026-12-31T13:10:21.000Z",
+     "titel": "Finland and Russia hold talks over Kh-101 missile incursion - RBC-Ukraine",
+     "resume": "",
+     "kilde": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRzA3Vm10UVVoSkFZQk9GRGtzWWY1RTVyUlVrQlhvMU9DOFZ3dWRZV1BWMElUU19feFFsNjBpVENhZTJDSFA4ZjJETkF1WlBxLVQyNzM5d2JiMnEzMThmZG11SEtSWXEwRkdLR2MzUzd6OUxSeEY0OUFqR2pUYWJxeDZmVzlCU1NNVjc2aTNUdTV6d1U?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T13:17:29.893Z"
     }
    ]
   },
