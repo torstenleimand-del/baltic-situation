@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T16:03:07.918Z",
+ "opdateret": "2026-12-31T16:17:12.080Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-as-lithuania-leads-the-eu-council-rising-russian-a",
@@ -666,6 +666,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T16:17:13.828Z"
+    },
+    {
+     "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
+     "ts": "2026-12-30T16:23:56.000Z",
+     "titel": "Russia to redeploy up to 4,000 troops to Kaliningrad: NATO general",
+     "resume": "",
+     "kilde": "Bangladesh Sangbad Sangstha (BSS)",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UcVlkdlAteXpPMVpyZTBPQzRzYUVxeUpNcUlaeV9BbWp1c3JBckZJNFhmSjExMzFuVnNaMThYY2U4cHowNGZFM1dHRUhlcVRPQUZnenIyVQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T16:17:11.741Z"
     },
     {
      "id": "20261230-nato-general-russia-plans-to-send-up-to-4000-more-",
