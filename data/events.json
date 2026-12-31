@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-31T09:02:43.670Z",
+ "opdateret": "2026-12-31T09:17:03.666Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,8 +14,81 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "6 nye hændelser",
  "events": [
+  {
+   "id": "20261231-планы-нато-на-калининград-возможность-блокады-отве",
+   "ts": "2026-12-31T07:00:00Z",
+   "titel": "NATOs planer for Kaliningrad: Muligheden for en blokade, Ruslands svar, måden at forsvare sig på",
+   "resume": "",
+   "kilde": "lenta.ru",
+   "url": "https://lenta.ru/news/2026/12/31/long-rossiya-sdelala-preduprezhdenie-nato-iz-za-voinstvennoy-ritoriki-po-kaliningradu-kak-otreagiroval-alyans/",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T09:16:59.455Z",
+   "orig": "Планы НАТО на Калининград : возможность блокады , ответ России , способ защиты",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
+   "ts": "2026-12-31T07:00:00Z",
+   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+   "resume": "",
+   "kilde": "news.liga.net",
+   "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T09:16:59.455Z",
+   "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
+     "ts": "2026-12-31T07:30:00Z",
+     "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+     "resume": "",
+     "kilde": "news.liga.net",
+     "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T09:16:59.455Z",
+     "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
+     "oversat": true
+    }
+   ]
+  },
+  {
+   "id": "20261231-boligmangel-under-anden-verdenskrig-blev-startskud",
+   "ts": "2026-12-31T07:00:00Z",
+   "titel": "Boligmangel under Anden Verdenskrig blev startskuddet til Bornholms største almene boligorganisation : Bo42 kan fejre 85 - års jubilæum » Bornholm . nu",
+   "resume": "",
+   "kilde": "bornholm.nu",
+   "url": "https://bornholm.nu/?Id=145232",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T09:16:59.455Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-ranskan-ilmavoimien-komentaja-haluaa-torjua-venälä",
    "ts": "2026-12-31T06:53:00.000Z",
@@ -259,6 +332,20 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-30T23:17:50.949Z"
+    },
+    {
+     "id": "20261231-rusia-trimite-încă-4-000-de-soldați-în-kaliningrad",
+     "ts": "2026-12-31T07:30:00Z",
+     "titel": "Rusia trimite încă 4 . 000 de soldați în Kaliningrad , la graniţele NATO .  Putin trebuie să arate oligarhilor că exercită un control  ",
+     "resume": "",
+     "kilde": "antena3.ro",
+     "url": "https://www.antena3.ro/externe/planul-lui-putin-in-apropierea-granitelor-nato-4-000-de-soldati-in-plus-in-kaliningrad-avertismentul-lansat-de-un-oficial-al-aliantei-816595.html",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T09:16:59.455Z"
     }
    ]
   },
@@ -604,6 +691,20 @@
      "tilfoejet": "2026-12-30T23:46:53.347Z",
      "orig": "Генерал НАТО : Россия разместит в Калининградской области 4000 военнослужащих",
      "oversat": true
+    },
+    {
+     "id": "20261231-kaliningrad-laut-nato-general-plant-putin-bis-zu-4",
+     "ts": "2026-12-31T08:00:00Z",
+     "titel": "Kaliningrad : Laut Nato - General plant Putin bis zu 4000 Soldaten mehr",
+     "resume": "",
+     "kilde": "bild.de",
+     "url": "https://www.bild.de/politik/ausland-und-internationales/kaliningrad-laut-nato-general-plant-putin-bis-zu-4000-soldaten-mehr-6b35f94ea11b8fcd3184fe68",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T09:16:59.454Z"
     }
    ]
   },
