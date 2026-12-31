@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-31T22:02:41.236Z",
+ "opdateret": "2026-12-31T22:16:59.670Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +15,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
@@ -182,6 +183,23 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T19:16:58.489Z",
    "orig": "Калининград - Путин направит в регион 4 000 военных",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-калінінград-путін-відправить-в-регіон-4-000-військ",
+   "ts": "2026-12-31T14:00:00Z",
+   "titel": "Kaliningrad – Putin sender 4.000 soldater til regionen",
+   "resume": "",
+   "kilde": "unian.ua",
+   "url": "https://www.unian.ua/world/kaliningrad-putin-vidpravit-v-region-4-000-viyskovih-13608471.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T22:16:56.744Z",
+   "orig": "Калінінград - Путін відправить в регіон 4 000 військових",
    "oversat": true,
    "ogsaa": []
   },
@@ -1154,6 +1172,36 @@
      "tilfoejet": "2026-12-31T19:16:58.488Z",
      "orig": "Генерал НАТО : РФ може розгорнути в Калінінградській області ще до 4000 військових",
      "oversat": true
+    },
+    {
+     "id": "20261231-blackseanews-генерал-нато-рф-може-розгорнути-в-кал",
+     "ts": "2026-12-31T20:15:00Z",
+     "titel": "BlackSeaNews | NATO-general: Rusland kan indsætte op til 4.000 soldater mere i Kaliningrad-regionen",
+     "resume": "",
+     "kilde": "blackseanews.net",
+     "url": "https://www.blackseanews.net/read/252130",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T22:16:56.742Z",
+     "orig": "BlackSeaNews | Генерал НАТО : РФ може розгорнути в Калінінградській області ще до 4000 військових",
+     "oversat": true
+    },
+    {
+     "id": "20261231-putin-opruster-vil-have-4000-ekstra-soldater-i-kal",
+     "ts": "2026-12-31T21:30:00Z",
+     "titel": "Putin opruster : Vil have 4000 ekstra soldater i Kaliningrad",
+     "resume": "",
+     "kilde": "bt.dk",
+     "url": "https://www.bt.dk/udland/putin-opruster-vil-have-4000-ekstra-soldater-i-kaliningrad",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T22:16:56.742Z"
     }
    ]
   },
