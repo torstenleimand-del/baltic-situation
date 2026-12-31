@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T20:17:23.414Z",
+ "opdateret": "2026-12-31T20:32:17.356Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
@@ -1382,6 +1382,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T13:48:26.139Z"
+    },
+    {
+     "id": "20261231-new-round-of-trilateral-ukraine-peace-talks-to-be-",
+     "ts": "2026-12-31T00:02:00.000Z",
+     "titel": "New round of trilateral Ukraine peace talks to be held in Abu Dhabi in January: Kremlin aide",
+     "resume": "",
+     "kilde": "https://www.irishsun.com/",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWFaa2ROdlBsOENid2kyMF9HblMwbmM3UmhjYmVfNFE4R212MTJqQjlXRXVwYi1UVmNkNnY2cWtqajJzS2Y5OGhUVE5ORWZTaE0tZEhNWFVDVDJvNGJlYWFWank5VDhkeWJlc1ltUWMxS0JRel9vM3FQQWRPb2hndUktSzdKZzNOb0ZibVlsUTdXTXJhVHZ0RGtQVlNTc054czBSeDZ4VE9IMEJyVC1RUDRSOEo2X1Y0X2RlRm9BQ3NnQUV5eVFZOXFMdw?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T20:32:17.027Z"
     }
    ]
   },
