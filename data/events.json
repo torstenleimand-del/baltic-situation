@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-31T19:02:53.402Z",
+ "opdateret": "2026-12-31T19:17:02.815Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
+  {
+   "id": "20261231-det-tænker-bornholmerne-om-truslen-fra-rusland",
+   "ts": "2026-12-31T17:45:00Z",
+   "titel": "Det tænker bornholmerne om truslen fra Rusland . ",
+   "resume": "",
+   "kilde": "tv2bornholm.dk",
+   "url": "https://www.tv2bornholm.dk/det-taenker-bornholmerne-om-truslen-fra-rusland",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T19:16:58.489Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-войска-рф-в-калининграде-сколько-солдат-ещё-перебр",
    "ts": "2026-12-31T16:45:00Z",
@@ -125,6 +141,23 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T17:47:18.952Z",
    "orig": "Калінінград - Путін відправить в регіон 4 000 військових",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-калининград-путин-направит-в-регион-4-000-военных",
+   "ts": "2026-12-31T14:00:00Z",
+   "titel": "Kaliningrad – Putin sender 4.000 soldater til regionen",
+   "resume": "",
+   "kilde": "unian.net",
+   "url": "https://www.unian.net/world/kaliningrad-putin-napravit-v-region-4-000-voennyh-13608468.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T19:16:58.489Z",
+   "orig": "Калининград - Путин направит в регион 4 000 военных",
    "oversat": true,
    "ogsaa": []
   },
@@ -699,12 +732,12 @@
    "ogsaa": []
   },
   {
-   "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
+   "id": "20261231-росія-планує-направити-до-калінінградської-області",
    "ts": "2026-12-30T15:55:08.000Z",
-   "titel": "Russia to redeploy up to 4,000 troops to Kaliningrad",
+   "titel": "Rusland planlægger at sende op til 4.000 ekstra soldater til Kaliningrad-regionen – general Remigijus Baltrenas",
    "resume": "",
-   "kilde": "Free Malaysia Today",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV21aaldndW43SEx1ZGY4MGk4S0pwMW9scDBJeno0ZzhwMmhBN3cyOU5TeXRGa3pmeERXZXdBbE1YMFdKQnQ1QU1maS1YMXUyaEFSR3hiOXFzWWk0QjRKZ0lNTlRDR2YzZHFHckVQTVdRaDVNMlFwUGpGbk1lSXQ2eDJhV1ZRXzZla3dLUThmNFotRmxCRXdRNW1EVmpPX2g1cVhzNVVpdVVXREZkRHBKcTF3?oc=5",
+   "kilde": "obozrevatel.com",
+   "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-rosiya-perekyne-do-kalininhradskoyi-oblasti-shche-4-tys-viyskovykh-heneral-nato-skazav-na-shcho-tse-vplyne-31-12-2026.html",
    "zone": "kaliningrad",
    "scen": [
     "B",
@@ -712,9 +745,28 @@
    ],
    "ind": "i1",
    "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-30T16:02:45.404Z",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T19:16:58.488Z",
+   "orig": "Росія планує направити до Калінінградської області до 4 тисяч додаткових військових – генерал Ремігіюс Балтренас",
+   "oversat": true,
    "ogsaa": [
+    {
+     "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
+     "ts": "2026-12-30T15:55:08.000Z",
+     "titel": "Russia to redeploy up to 4,000 troops to Kaliningrad",
+     "resume": "",
+     "kilde": "Free Malaysia Today",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV21aaldndW43SEx1ZGY4MGk4S0pwMW9scDBJeno0ZzhwMmhBN3cyOU5TeXRGa3pmeERXZXdBbE1YMFdKQnQ1QU1maS1YMXUyaEFSR3hiOXFzWWk0QjRKZ0lNTlRDR2YzZHFHckVQTVdRaDVNMlFwUGpGbk1lSXQ2eDJhV1ZRXzZla3dLUThmNFotRmxCRXdRNW1EVmpPX2g1cVhzNVVpdVVXREZkRHBKcTF3?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-30T16:02:45.404Z"
+    },
     {
      "id": "20261230-russia-to-redeploy-up-to-4000-troops-to-kaliningra",
      "ts": "2026-12-30T16:07:00.000Z",
@@ -1043,6 +1095,22 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T15:32:16.216Z"
+    },
+    {
+     "id": "20261231-генерал-нато-рф-може-розгорнути-в-калінінградській",
+     "ts": "2026-12-31T18:45:00Z",
+     "titel": "NATO-general: Rusland kan indsætte op til yderligere 4.000 soldater i Kaliningrad-regionen",
+     "resume": "",
+     "kilde": "eurointegration.com.ua",
+     "url": "https://www.eurointegration.com.ua/news/2026/12/31/7253104/",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T19:16:58.488Z",
+     "orig": "Генерал НАТО : РФ може розгорнути в Калінінградській області ще до 4000 військових",
+     "oversat": true
     }
    ]
   },
@@ -12982,6 +13050,25 @@
      "sikkerhed": "ubekræftet",
      "via": "DR Udland",
      "tilfoejet": "2026-12-31T17:32:26.954Z"
+    },
+    {
+     "id": "20261231-russia-plans-kaliningrad-troop-buildup-as-ukraine-",
+     "ts": "2026-12-31T18:45:00Z",
+     "titel": "Russia Plans Kaliningrad Troop Buildup As Ukraine Truce Begins",
+     "resume": "",
+     "kilde": "worthynews.com",
+     "url": "https://www.worthynews.com/120130-russia-kaliningrad-troop-buildup-ukraine-ceasefire",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T19:16:58.488Z"
     }
    ]
   },
