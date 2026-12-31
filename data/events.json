@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T03:03:25.014Z",
+ "opdateret": "2026-12-31T03:17:30.129Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261230-zelenskyj-hovoril-o-armáde-40-tisíc-mužov-generál-",
@@ -893,6 +893,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T16:32:21.169Z"
+    },
+    {
+     "id": "20261231-before-new-years-ceasefire-russia-plunges-most-of-",
+     "ts": "2026-12-31T03:08:19.000Z",
+     "titel": "Before New Year’s ceasefire, Russia plunges most of Kyiv into darkness",
+     "resume": "",
+     "kilde": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGhkSHRLNmhTVm5fV1NYZjk4cG5CSWpPUU56LWRGSGhaRFp0b0NlYU5rZ1B1ZU1pYV81aWw4NkpPZDVSb3J1NG84V0NxRU1BeHBieHF4My1HWkh2R3pUNEt2U0NUWURwaWdWR2lMZDNPQ0p4QkFKRVRTR0Q2WFc5c3ZHS2g3Y29fNURRcnU1eVJpOVZmdmdNUDhQMEdOcU43ZkNVR2FMd0NVaklHbjZsWHpGc1hqeWd3eFJrd0VVeHdjY1lnN3EzTtIByAFBVV95cUxNeGhkSHRLNmhTVm5fV1NYZjk4cG5CSWpPUU56LWRGSGhaRFp0b0NlYU5rZ1B1ZU1pYV81aWw4NkpPZDVSb3J1NG84V0NxRU1BeHBieHF4My1HWkh2R3pUNEt2U0NUWURwaWdWR2lMZDNPQ0p4QkFKRVRTR0Q2WFc5c3ZHS2g3Y29fNURRcnU1eVJpOVZmdmdNUDhQMEdOcU43ZkNVR2FMd0NVaklHbjZsWHpGc1hqeWd3eFJrd0VVeHdjY1lnN3EzTg?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T03:17:29.814Z"
     }
    ]
   },
