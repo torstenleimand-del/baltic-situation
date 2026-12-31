@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-31T23:28:05.897Z",
+ "opdateret": "2026-12-31T23:32:38.148Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
@@ -13108,6 +13108,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T13:32:55.810Z"
+    },
+    {
+     "id": "20261231-russia-and-ukraine-trade-ceasefire-violation-accus",
+     "ts": "2026-12-31T13:37:14.000Z",
+     "titel": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged",
+     "resume": "",
+     "kilde": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEJzdFo0ZURzbkg1RzM4QVhRZ21jRnZvMDUtakNoY3dYR2tjMzVvcDV4ZXgyeEk3UTdOMlpXd2RPR3phZmM2Qk1SWG1QQUxKZnRzLTRRUjNTcFI2VkxVaFVMZnFReWtCN1JHM0c1Z0UtdlIzeHlRR3pxZ1lteFJPc3lITUlwWUdSOExhZWF2bGZoUGlZYWhGdEQxcFVvMUhfSGt0OWNkaHNoRk9oc05Id0plOURBUHdXMnJZeDlmTFZoVm1ZM2wyWEFB?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T23:32:37.903Z"
     },
     {
      "id": "20261231-ukraine-war-latest-news-mayor-of-kharkiv-russian-d",
