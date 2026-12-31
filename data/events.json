@@ -1,7 +1,8 @@
 {
- "opdateret": "2026-12-31T10:17:49.661Z",
+ "opdateret": "2026-12-31T10:33:53.023Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,40 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20261231-сигнал-услышан-но-учения-не-прекратились-что-москв",
+   "ts": "2026-12-31T09:15:00Z",
+   "titel": "Сигнал услышан , но учения не прекратились : что Москва видит за снижением риторики НАТО у Калининграда",
+   "resume": "",
+   "kilde": "runews24.ru",
+   "url": "https://runews24.ru/politics/31/12/2026/signal-uslyishan-no-ucheniya-ne-prekratilis-chto-moskva-vidit-za-snizheniem-ritoriki-nato-u-kaliningrada",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T10:33:31.880Z",
+   "orig": "Сигнал услышан , но учения не прекратились : что Москва видит за снижением риторики НАТО у Калининграда",
+   "ogsaa": []
+  },
+  {
+   "id": "20261231-мид-пообещал-напоминать-нато-о-необходимости-деэск",
+   "ts": "2026-12-31T09:00:00Z",
+   "titel": "МИД пообещал напоминать НАТО о необходимости деэскалации у Калининграда",
+   "resume": "",
+   "kilde": "vedomosti.ru",
+   "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425407-mid-poobeschal",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T10:33:31.880Z",
+   "orig": "МИД пообещал напоминать НАТО о необходимости деэскалации у Калининграда",
+   "ogsaa": []
+  },
   {
    "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
    "ts": "2026-12-31T07:30:00Z",
@@ -68,6 +101,39 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2026-12-31T09:16:59.455Z",
+   "ogsaa": [
+    {
+     "id": "20261231-nyheder-boligmangel-under-anden-verdenskrig-blev-s",
+     "ts": "2026-12-31T09:00:00Z",
+     "titel": "Nyheder » Boligmangel under Anden Verdenskrig blev startskuddet til Bornholms største almene boligorganisation : Bo42 kan fejre 85 - års jubilæum » Bornholm . nu",
+     "resume": "",
+     "kilde": "bornholm.nu",
+     "url": "https://bornholm.nu/nyheder/bo42-kan-fejre-85-aars-jubilaeum/145232",
+     "zone": "bornholm",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T10:33:31.880Z"
+    }
+   ]
+  },
+  {
+   "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
+   "ts": "2026-12-31T07:00:00Z",
+   "titel": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
+   "resume": "",
+   "kilde": "news.liga.net",
+   "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T10:33:31.880Z",
+   "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
    "ogsaa": []
   },
   {
