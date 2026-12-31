@@ -1,11 +1,10 @@
 {
- "opdateret": "2026-12-31T03:17:30.129Z",
+ "opdateret": "2026-12-31T03:32:26.207Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -167,6 +166,25 @@
      "tilfoejet": "2026-12-30T23:17:50.949Z"
     }
    ]
+  },
+  {
+   "id": "20261230-update-russia-announces-new-year-truce-along-entir",
+   "ts": "2026-12-30T17:45:00.000Z",
+   "titel": "Update: Russia announces New Year truce along entire Ukraine conflict frontline",
+   "resume": "",
+   "kilde": "www.irishsun.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUEZhTUdoaWZweWNoZmNMZEJmb1I0aTVNNGNNSWVjd0s2WHB3QktpdUNUejBndXI1Z1ZwZllTOGdGLUpqcVRvaDBQWVNRUzIzZVRhTjhVN3RCVlB1SF9vYnM1cmdLdGNHSmNESUVHSUEzcGpSNVFoVFdnbEdRUFhTWmhldmlOTUIxNWloSnNMZGJ6SWdJNlV6YzlrRERZQXQzMmh0VjFOcHZsbnpiLUM2Nl9KQ0ZVdFVsMUE?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T03:32:25.958Z",
+   "ogsaa": []
   },
   {
    "id": "20261230-un-general-al-nato-dezvăluie-viitoarea-mișcare-a-l",
