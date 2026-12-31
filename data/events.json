@@ -1,11 +1,11 @@
 {
- "opdateret": "2026-12-31T11:03:19.357Z",
+ "opdateret": "2026-12-31T11:17:12.952Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
+  {
+   "id": "20261231-finnish-president-alexander-stubb-we-do-not-want-t",
+   "ts": "2026-12-31T11:00:06.000Z",
+   "titel": "Finnish President Alexander Stubb: “We Do Not Want the War to Spread to the Baltic”",
+   "resume": "",
+   "kilde": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWJkdzg2Sjd0Ml9tMnBQcVp2OVUzMWdvdG5qRjhmLXRhZG5WZmpSdmotd09aOWE4Q09MLWVFbFBkeDA4aHNjdTNFRlVYM2Y4U2NaZGhkTzktZEpMOTY3THB5aXg5Ny0zODRPdlJKNEVFaUc2eFNOOFp4OGZKOW5ta1ZLUUF3QkpTVWs3ZlVOUm1ONHJPUFFIWlpXei03MzZRMEpLLWNTZGxtdmdQRWdiT2UtZEl4dDJKWFNmRUpiNA?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-31T11:17:11.086Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-сигнал-услышан-но-учения-не-прекратились-что-москв",
    "ts": "2026-12-31T09:15:00Z",
@@ -47,25 +62,6 @@
    "via": "GDELT",
    "tilfoejet": "2026-12-31T10:33:31.880Z",
    "orig": "МИД пообещал напоминать НАТО о необходимости деэскалации у Калининграда",
-   "oversat": true,
-   "ogsaa": []
-  },
-  {
-   "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
-   "ts": "2026-12-31T07:30:00Z",
-   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
-   "resume": "",
-   "kilde": "news.liga.net",
-   "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2026-12-31T09:16:59.455Z",
-   "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
    "oversat": true,
    "ogsaa": []
   },
@@ -116,6 +112,44 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-31T10:33:31.880Z"
+    }
+   ]
+  },
+  {
+   "id": "20261231-ядерное-оружие-сикорский-ответил-лаврову-новости-у",
+   "ts": "2026-12-31T07:00:00Z",
+   "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+   "resume": "",
+   "kilde": "news.liga.net",
+   "url": "https://news.liga.net/politics/news/rossiya-mogla-by-vernut-ukraine-yadernye-boegolovki-glava-mid-polshi-otvetil-lavrovu",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2026-12-31T11:17:11.089Z",
+   "orig": "Ядерное оружие – Сикорский ответил Лаврову | Новости Украины",
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20261231-ядерна-зброя-сікорський-відповів-лаврову-новини-ук",
+     "ts": "2026-12-31T07:30:00Z",
+     "titel": "Atomvåben – Sikorski svarede Lavrov | Nyheder fra Ukraine",
+     "resume": "",
+     "kilde": "news.liga.net",
+     "url": "https://news.liga.net/ua/politics/news/rosiia-mohla-b-povernuty-ukraini-iaderni-boieholovky-hlava-mzs-polshchi-vidpoviv-lavrovu",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2026-12-31T09:16:59.455Z",
+     "orig": "Ядерна зброя – Сікорський відповів Лаврову | Новини України",
+     "oversat": true
     }
    ]
   },
@@ -1135,6 +1169,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-30T16:32:21.169Z"
+    },
+    {
+     "id": "20261231-russia-fires-missiles-on-kyiv-hours-before-new-yea",
+     "ts": "2026-12-31T00:41:03.000Z",
+     "titel": "Russia fires missiles on Kyiv, hours before New Year truce",
+     "resume": "",
+     "kilde": "Daily Tribune",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNG8zejNTVUFOZDhZbDl1OWRLQ2VJcGZkVkRZU29GM2tGU21uZmNZZVNZOTFuLVhfOGNJQ2xGSFEzRVFxQnhnRDR1c2JLVTVoMnBiTmFwcXhtdm5qQVVuc3owSDlpWG1wZ0xjcFd0dUlYV29zN3NHQzIwbTFuc3p0c3dDalI0SkRjVHJmUGI5M21oTXBMU1E?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T11:17:11.087Z"
     },
     {
      "id": "20261231-before-new-years-ceasefire-russia-plunges-most-of-",
