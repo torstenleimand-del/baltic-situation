@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T13:32:56.046Z",
+ "opdateret": "2026-12-31T13:47:34.693Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-klaipeda-residents-adapt-to-kaliningrad-border-ten",
@@ -12609,6 +12609,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T12:47:25.758Z"
+    },
+    {
+     "id": "20261231-intense-russian-bombardment-in-ukraine-precedes-2n",
+     "ts": "2026-12-31T08:30:35.000Z",
+     "titel": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+     "resume": "",
+     "kilde": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd1BwZVU2cmhRTDlHTVpRSno3S2MxSUs5QVJUcS1FeGcxZUVRd29HcVgzTXZmZTY3ZWQyM05FSnpkakw1S1FDVWJkZ3plc0xhNGV2ZllwVk1SeG5HTi1IOEtpQUhZNWw0allETVRidnhpbGIyWUpZVm5YRTBuTFZTVFR3?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-31T13:47:34.355Z"
     },
     {
      "id": "20261231-finland-and-russia-discussed-russian-x101-missiles",
