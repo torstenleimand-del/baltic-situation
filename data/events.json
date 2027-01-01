@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T17:32:08.478Z",
+ "opdateret": "2027-01-01T17:47:24.176Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-війська-росії-в-калінінграді-плани-путіна-щодо-пос",
@@ -293,19 +293,33 @@
    ]
   },
   {
-   "id": "20270101-beredskabsstyrelsen-og-en-helikopter-måtte-hjælpe-",
+   "id": "20270101-sådan-blev-17årig-reddet-fra-stenbrud",
    "ts": "2027-01-01T05:30:00Z",
-   "titel": "Beredskabsstyrelsen og en helikopter måtte hjælpe brandvæsenet med redningsaktionen : Ung mand reddet op fra stenbrud nytårsnat » Bornholm . nu",
-   "resume": "",
-   "kilde": "bornholm.nu",
-   "url": "https://bornholm.nu/?Id=145275",
+   "titel": "Sådan blev 17-årig reddet fra stenbrud",
+   "resume": "Der var både en helikopter, en drone og en megafon til stede for at lokalisere, kommunikere med og redde den 17-årige dreng, der nytårsnat faldt omkring 20 meter ned i stenbruddet Stubbeløkken i Knudsker. - Vi er lidt uheldige i situationen, fordi han ligger på et område, hvor vi ikke kan komme til hverken oppefra eller nedefra, siger indsatslederen hos Bornholms Brandvæsen, Per Zarzycki. Efter at",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/sadan-blev-17-arig-reddet-fra-stenbrud-2cef1",
    "zone": "bornholm",
    "scen": [],
    "ind": "",
    "sikkerhed": "ubekræftet",
-   "via": "GDELT",
-   "tilfoejet": "2027-01-01T05:46:31.657Z",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2027-01-01T17:47:23.835Z",
    "ogsaa": [
+    {
+     "id": "20270101-beredskabsstyrelsen-og-en-helikopter-måtte-hjælpe-",
+     "ts": "2027-01-01T05:30:00Z",
+     "titel": "Beredskabsstyrelsen og en helikopter måtte hjælpe brandvæsenet med redningsaktionen : Ung mand reddet op fra stenbrud nytårsnat » Bornholm . nu",
+     "resume": "",
+     "kilde": "bornholm.nu",
+     "url": "https://bornholm.nu/?Id=145275",
+     "zone": "bornholm",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T05:46:31.657Z"
+    },
     {
      "id": "20270101-nyheder-beredskabsstyrelsen-og-en-helikopter-måtte",
      "ts": "2027-01-01T09:30:00Z",
