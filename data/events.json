@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T22:03:34.252Z",
+ "opdateret": "2027-01-01T22:17:28.945Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -16335,6 +16335,25 @@
    "ogsaa": []
   },
   {
+   "id": "20261219-zelenskyj-tror-på-gode-chancer-for-permanent-våben",
+   "ts": "2026-12-19T19:44:00.000Z",
+   "titel": "Zelenskyj tror på 'gode chancer' for permanent våbenhvile",
+   "resume": "Tre midlertidige våbenhviler hen over jul og nytår skal give russerne og ukrainerne et tiltrængt pusterum, men ifølge den ukrainske præsident, kan det være begyndelsen på en permanent aftale.",
+   "kilde": "DR Udland",
+   "url": "https://www.dr.dk/nyheder/udland/zelenskyj-tror-paa-gode-chancer-permanent-vaabenhvile",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "DR Udland",
+   "tilfoejet": "2026-12-19T19:47:59.934Z",
+   "ogsaa": []
+  },
+  {
    "id": "20261219-poland-questions-russias-airlift-capacity-in-kalin",
    "ts": "2026-12-19T18:03:00.000Z",
    "titel": "Poland Questions Russia's Airlift Capacity in Kaliningrad",
@@ -16941,61 +16960,6 @@
    "url": "",
    "zone": "suwalki",
    "id": "20261219-polen-oestflanke",
-   "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "ind": "i3",
-   "kilde": "Anadolu (aNews)",
-   "resume": "Zelenskyj siger, at USA-mæglede fredsforhandlinger med Rusland kan genoptages i Abu Dhabi efter nytår, og Ukraine støtter en våbenhvile i julen og nytåret. USA skal først drøfte forslaget med Rusland.",
-   "scen": [
-    "C",
-    "D",
-    "F"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:20:00Z",
-   "titel": "Zelenskyj foreslår helligdagsvåbenhvile og nye fredsforhandlinger i Abu Dhabi",
-   "ts": "2026-12-18T22:15:00Z",
-   "url": "https://www.anews.com.tr/world/2026/12/18/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year",
-   "zone": "",
-   "id": "20261218-zelenskyj-abu-dhabi",
-   "via": "Claude",
-   "ogsaa": [
-    {
-     "id": "20261219-zelenskyj-tror-på-gode-chancer-for-permanent-våben",
-     "ts": "2026-12-19T19:44:00.000Z",
-     "titel": "Zelenskyj tror på 'gode chancer' for permanent våbenhvile",
-     "resume": "Tre midlertidige våbenhviler hen over jul og nytår skal give russerne og ukrainerne et tiltrængt pusterum, men ifølge den ukrainske præsident, kan det være begyndelsen på en permanent aftale.",
-     "kilde": "DR Udland",
-     "url": "https://www.dr.dk/nyheder/udland/zelenskyj-tror-paa-gode-chancer-permanent-vaabenhvile",
-     "zone": "",
-     "scen": [
-      "C",
-      "D",
-      "F"
-     ],
-     "ind": "i3",
-     "sikkerhed": "ubekræftet",
-     "via": "DR Udland",
-     "tilfoejet": "2026-12-19T19:47:59.934Z"
-    }
-   ]
-  },
-  {
-   "ind": "",
-   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
-   "resume": "Myndighederne siger, at Natos og EU's østgrænse blev opgraderet, netop da der var mest brug for det.",
-   "scen": [
-    "A"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Estland har afsluttet 10-årigt projekt for at styrke grænsen til Rusland",
-   "ts": "2026-12-18T22:10:00Z",
-   "url": "",
-   "zone": "narva",
-   "id": "20261218-estland-graense",
    "via": "Claude",
    "ogsaa": []
   }
