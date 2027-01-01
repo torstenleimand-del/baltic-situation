@@ -1,8 +1,7 @@
 {
- "opdateret": "2027-01-01T09:46:53.070Z",
+ "opdateret": "2027-01-01T10:02:42.841Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-nyt-bornholmsk-reservekraftværk-skal-kunne-genetab",
@@ -16764,24 +16763,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-russia-is-recruiting-foreigners-to-carry-out-sabot",
-   "ts": "2026-12-18T09:54:53.000Z",
-   "titel": "Russia Is Recruiting Foreigners to Carry Out Sabotage Operations in Europe Using the Schengen Area — Latvian Ministry of the Interior",
-   "resume": "",
-   "kilde": "UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHluVG5xR0hmYVJzSHZnMkpJNEFsdi1rZFBHaV9UMlpjdGRqQjVyTDVVSlNxQTc2RUVsMkRHZnFqajJ6dFJuaU9VcjBaUnplQS04X1ZaX3NYVUZObWRYMVRoblNmUE5MMkRxU0l3VDVxd1VPUGJQcEF6RGJaVVFwaW9HckdzUHV4MG00STNtdmQ1cnBkcGtwclJuVV94eWJBcXJQcVZITjJpY2pZUjFz?oc=5",
-   "zone": "riga",
-   "scen": [
-    "A",
-    "B"
-   ],
-   "ind": "i8",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.644Z",
    "ogsaa": []
   }
  ]
