@@ -1,12 +1,10 @@
 {
- "opdateret": "2027-01-01T16:17:09.879Z",
+ "opdateret": "2027-01-01T16:32:33.029Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -15,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "4 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-війська-росії-в-калінінграді-плани-путіна-щодо-пос",
@@ -1586,25 +1584,6 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T14:47:27.704Z"
-    },
-    {
-     "id": "20270101-россия-хочет-нарастить-войска-в-калининграде-и-пер",
-     "ts": "2027-01-01T15:30:00Z",
-     "titel": "Rusland ønsker at øge antallet af tropper i Kaliningrad og indsætte yderligere styrker der – Bild",
-     "resume": "",
-     "kilde": "unn.ua",
-     "url": "https://unn.ua/ru/news/rossiya-khochet-narastit-voiska-v-kaliningrade-i-perebrosit-tuda-dopolnitelnie-sili-bild",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2027-01-01T16:17:04.060Z",
-     "orig": "Россия хочет нарастить войска в Калининграде и перебросить туда дополнительные силы - Bild",
-     "oversat": true
     },
     {
      "id": "20270101-росія-хоче-наростити-війська-у-калінінграді-та-пер",
