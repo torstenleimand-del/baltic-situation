@@ -1,10 +1,11 @@
 {
- "opdateret": "2027-01-01T23:02:35.452Z",
+ "opdateret": "2027-01-01T23:17:21.861Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
@@ -261,6 +262,24 @@
      "tilfoejet": "2027-01-01T17:32:08.118Z"
     }
    ]
+  },
+  {
+   "id": "20270101-estonia-reforms-military-conscription-six-months-o",
+   "ts": "2027-01-01T09:00:00.000Z",
+   "titel": "Estonia reforms military conscription. Six months of training and six months of combat readiness",
+   "resume": "",
+   "kilde": "Defence24.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2FJd2ZvVmhDdjNXRnZBNjhkeXpBUkRQS0lBZkNRTWxjcVpsbFJ6RjZtY2hqRUdoY05hSzAzeWh6di1GZ3BkbHFWOXBtWUpwcThFOGtYbEdiYml1dUxHVjhlQmZ6NUtfamR6b2tDMnlBVW9BY2xnTk0yM21fZzRVWGh1ZnhWNnVxLWpfSkpEZkkwcG5jSHlmWjF6QXFiX090Vk9TNkZvVFJod1hkdm1MV2Jpd1VpN1JZbGI4QlI4LVkzeW9QM1hid0ZR?oc=5",
+   "zone": "",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i2",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-01T23:17:21.566Z",
+   "ogsaa": []
   },
   {
    "id": "20270101-nyt-bornholmsk-reservekraftværk-skal-kunne-genetab",
@@ -14109,6 +14128,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T20:02:36.773Z"
+    },
+    {
+     "id": "20270101-poland-sends-russia-formal-protest-note-over-dec-2",
+     "ts": "2027-01-01T22:49:00.000Z",
+     "titel": "Poland sends Russia formal protest note over Dec. 26 drone incursion into its airspace",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXBUS1dhcENNX2NfTkZyanhXRGpPR0YwYU9mVmJPUVkzaXM0ZWVwcVJmVzJHSGVXVDdRWUhxcWkxS2pZc29yT3p6NTZxTUgwWDNtdElrelB2WTBSYkxkZE1VMW0zSEF0RGE2WG10cHk3NTNiZ3FVQlluTWZ4T0ZmRU1lNHJYZDFPYktGTjJ0NWsybV9EWFpTR2E5blZEZWlJTHZ2ZG5Cc0V2UTIzVzZReDdjVlA3VUlvVzVKWmpKdDNwSlhQ0gHAAUFVX3lxTE5DYXJVTHhsN0hqb1I5YWNGUTFNUThzbWllS1B5eXRSTnlrZjN3TG4tM1JKTG9nRVRCUktaVENvQlhFWFZxc0tSVEZJZTM0YnBsOEJoZVhoZ1hFX1RwZXpYMTB6NlYyVTdxSnQ1UTVJQzVIOEhZSGlVWERoRXdoOWFUUno4alE0RkhMSGNuVm9MaUx0Mm41NXFudDBFLV9JZ05POVBleVRFQmRJd1RuYlVJeVJMLUJyN3JjTnpQM1dpVA?oc=5",
+     "zone": "",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T23:17:21.567Z"
     }
    ]
   },
