@@ -1,7 +1,8 @@
 {
- "opdateret": "2027-01-01T12:37:07.130Z",
+ "opdateret": "2027-01-01T12:46:54.840Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +15,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
   {
    "id": "20270101-suomi-liittyi-naton-ohjuspuolustukseen-jos-venäjän",
@@ -62,7 +63,25 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2027-01-01T09:46:51.137Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20270101-nyheder-nyt-bornholmsk-reservekraftværk-skal-kunne",
+     "ts": "2027-01-01T09:30:00Z",
+     "titel": "Nyheder » Nyt bornholmsk reservekraftværk skal kunne genetablere elforsyningen efter et totalt strømsvigt : GPS - forstyrrelser kan vanskeliggøre genstart af elnettet » Bornholm . nu",
+     "resume": "",
+     "kilde": "bornholm.nu",
+     "url": "https://bornholm.nu/nyheder/gps-forstyrrelser-kan-vanskeliggoere-genstart-af-elnettet/145271",
+     "zone": "kabel",
+     "scen": [
+      "A",
+      "B"
+     ],
+     "ind": "i11",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T12:46:50.615Z"
+    }
+   ]
   },
   {
    "id": "20270101-vennerne-slog-alarm-da-17årig-faldt-ned-i-stenbrud",
@@ -124,6 +143,38 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T08:47:53.693Z"
+    },
+    {
+     "id": "20270101-пехотная-бригада-вс-эстонии-заступила-на-дежурство",
+     "ts": "2027-01-01T09:45:00Z",
+     "titel": "En infanteribrigade fra de estiske væbnede styrker er trådt til tjeneste i Narva ved grænsen til Rusland",
+     "resume": "",
+     "kilde": "rg.ru",
+     "url": "https://rg.ru/2027/01/01/pehotnaia-brigada-vs-estonii-zastupila-na-dezhurstvo-v-narve-na-granice-s-rf.html",
+     "zone": "narva",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T12:46:50.615Z",
+     "orig": "Пехотная бригада ВС Эстонии заступила на дежурство в Нарве на границе с РФ",
+     "oversat": true
+    },
+    {
+     "id": "20270101-эстония-разместила-военных-на-постоянной-основе-в-",
+     "ts": "2027-01-01T12:15:00Z",
+     "titel": "Estland har permanent stationeret militær i Narva ved grænsen til Rusland",
+     "resume": "",
+     "kilde": "br.az",
+     "url": "https://www.br.az/inworld/142504/estoniya-razmestila-voennyh-na-postoyannoy-osnove-v-narve-u-granicy-s-rossiey/",
+     "zone": "narva",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T12:46:50.614Z",
+     "orig": "Эстония разместила военных на постоянной основе в Нарве у границы с Россией",
+     "oversat": true
     }
    ]
   },
@@ -140,7 +191,22 @@
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2027-01-01T05:46:31.657Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20270101-nyheder-beredskabsstyrelsen-og-en-helikopter-måtte",
+     "ts": "2027-01-01T09:30:00Z",
+     "titel": "Nyheder » Beredskabsstyrelsen og en helikopter måtte hjælpe brandvæsenet med redningsaktionen : 17 - årig dreng faldt i stenbrud ved Knudsker » Bornholm . nu",
+     "resume": "",
+     "kilde": "bornholm.nu",
+     "url": "https://bornholm.nu/nyheder/17-aarig-dreng-faldt-i-stenbrud-ved-knudsker/145275",
+     "zone": "bornholm",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T12:46:50.615Z"
+    }
+   ]
   },
   {
    "id": "20270101-ulykke-i-knudsker-sender-helikopter-på-vingerne",
@@ -1325,6 +1391,22 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-31T22:16:56.742Z"
+    },
+    {
+     "id": "20270101-рф-планує-перекинути-до-калінінградської-області-щ",
+     "ts": "2027-01-01T11:30:00Z",
+     "titel": "Rusland planlægger at indsætte yderligere 4.000 soldater i Kaliningrad-regionen, siger en NATO-general",
+     "resume": "",
+     "kilde": "wz.lviv.ua",
+     "url": "https://wz.lviv.ua/news/564503-rf-planuie-perekynuty-do-kalininhradskoi-oblasti-shche-do-4-tysiach-viiskovykh-heneral-nato",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T12:46:50.615Z",
+     "orig": "рф планує перекинути до Калінінградської області ще до 4 тисяч військових генерал НАТО",
+     "oversat": true
     }
    ]
   },
@@ -16687,23 +16769,6 @@
      "tilfoejet": "2026-12-19T08:27:24.643Z"
     }
    ]
-  },
-  {
-   "ind": "i10",
-   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
-   "resume": "Forbundsdagen vedtog en resolution om at skærpe indsatsen mod skyggeflåden, herunder bording og konfiskation.",
-   "scen": [
-    "E"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Tyskland overvejer at borde skibe fra skyggeflåden",
-   "ts": "2026-12-18T12:40:00Z",
-   "url": "",
-   "zone": "gedser",
-   "id": "20261218-tyskland-bording",
-   "via": "Claude",
-   "ogsaa": []
   }
  ]
 }
