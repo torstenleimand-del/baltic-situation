@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T12:02:52.226Z",
+ "opdateret": "2027-01-01T12:17:01.440Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20270101-suomi-liittyi-naton-ohjuspuolustukseen-jos-venäjän",
+   "ts": "2027-01-01T12:10:07.000Z",
+   "titel": "Suomi liittyi Naton ohjuspuolustukseen – jos Venäjän ohjus tulisi Suomeen nyt, olisi Nato tiiviimmin mukana torjumisessa",
+   "resume": "",
+   "kilde": "Yle",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1pMUpqRVFwRUg1bnVta1ZfQkFqM25HSUJiZlREdUpRajBlS3BGa0hQUVNOV3VBUGpzWE5wOEtQbk9HUQ?oc=5",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-01T12:17:01.224Z",
+   "ogsaa": []
+  },
   {
    "id": "20270101-estonia-and-latvia-extend-funding-for-two-crossbor",
    "ts": "2027-01-01T11:50:00.000Z",
@@ -13494,6 +13509,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T11:03:00.053Z"
+    },
+    {
+     "id": "20270101-missile-war-monitor-russian-drone-kills-a-child-in",
+     "ts": "2027-01-01T11:51:30.000Z",
+     "titel": "Missile War Monitor: Russian drone kills a child in Kharkiv as the New Year truce halts long-range strikes",
+     "resume": "",
+     "kilde": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1pwMEtQUlhaUjRleW1EdUQ1UXZiNXVWbUloY0xISkZJSzBhdE1LakFFVjRRZmk4VVJUeFNaZVVXSGpCVVR1YnA2NEpNNVJ0LWJqZTdWNTVySFNTNU1wbTIxVGhTZE5zSXR1RG5fbnBZR2dvZm54V21RS2ZOaFlUS01weVdZWWU0VEpLRERGTDcxTGN4?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T12:17:01.223Z"
     }
    ]
   },
