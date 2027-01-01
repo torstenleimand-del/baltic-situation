@@ -1,10 +1,11 @@
 {
- "opdateret": "2027-01-01T01:03:46.978Z",
+ "opdateret": "2027-01-01T01:17:23.149Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
@@ -1237,6 +1238,23 @@
      "tilfoejet": "2026-12-31T16:47:42.419Z",
      "orig": "Війська РФ у Калінінградській області - чисельність зросте приблизно до 10 тисяч осіб",
      "oversat": true
+    },
+    {
+     "id": "20270101-russia-could-rebuild-its-kaliningrad-force-to-1000",
+     "ts": "2027-01-01T01:09:00.000Z",
+     "titel": "Russia could rebuild its Kaliningrad force to 10,000 troops, NATO official says",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeWZucFE5NWlEa3Y1ZVVaX2pkQjRoWHh4MTJzU0phOU5HVXU1VzJOaTJYX2NTd2FfRjl3LTVKd0J2QWJydjZtdUNFNmZ3YS1XcF96OFlqZHJkeWw1OUhMaWEzajAxUVMwQThFczhDMGlmb1FoR3dSY2VTVlJCSVkzX0FqT0ZYU1VNS1VZUkhYTDhxU0k4TkoydFV2eldiN1c4WjdjS1F0TWNhZU9EdXVLdXM3YkdEOFFnMTEtVzdR0gG6AUFVX3lxTFBvRGtCQjFLR1VhNFlzYnpsSHVfbDE3V0ZzTEVmSmN1XzktenpvOWZLS0p5VFltcFNPLU8zd2VTVW5CUmF2QmZjVXg4QTNONm1FNGV3Ylo5OU5YMG5EQkdORURHZkI0bVdOQWFzQUNZRU4tRmNjRXd1YXRheDMxc19zdk1iTGdoR0k2b3BqTDFhUEp3RF9ua05DOUlQT1hOMTRKN1ZOZmNLcmtiYm5vblBMbllhc2c4Zzh1UQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T01:17:22.798Z"
     }
    ]
   },
@@ -13214,6 +13232,24 @@
      "sikkerhed": "ubekræftet",
      "via": "GDELT",
      "tilfoejet": "2026-12-31T19:16:58.488Z"
+    },
+    {
+     "id": "20261231-ukraine-russia-allege-truce-violations-as-new-year",
+     "ts": "2026-12-31T18:54:00.000Z",
+     "titel": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
+     "resume": "",
+     "kilde": "www.irishsun.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1hyQjd3YW1rc3lJVFJOREdwOW4tR1ExTTdtdEJ1TklNRDJNZnlkMVdrbHV1b0ktYWVHQ2RudGlBTndWR2J5Ymp4akpTZ3FsYnJNOXV3VkdlSUdHemRIcmxPa1lRRVREVUFTeVBPZERISFg3S0cwVEJhMUtTa05WUTRPbEZqYVB0TDNjS0dYUU84Y0hQMy14OW16Zm9lZkEtbGo3c3VoZjl3UHEx?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T01:17:22.799Z"
     },
     {
      "id": "20261231-poland-sends-russia-protest-note-over-drone-airspa",
