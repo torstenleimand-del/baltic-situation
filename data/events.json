@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T14:18:04.494Z",
+ "opdateret": "2027-01-01T14:32:22.736Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-2027-handlar-först-och-främst-om-överlevnad",
@@ -568,6 +568,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T13:17:21.452Z"
+    },
+    {
+     "id": "20270101-finnish-president-stubb-does-not-expect-the-war-in",
+     "ts": "2027-01-01T14:22:23.000Z",
+     "titel": "Finnish President Stubb does not expect the war in Ukraine to end soon and vows to continue supporting Kyiv",
+     "resume": "",
+     "kilde": "Прямий",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc3hQV2d2c3VON2VsRmdiYzFsZ0xKYzlEWV9hSllBTTBRMVdnR0ZxVC1Od3ctVXB6bHZmUW5oTjNpbFkwWHJ2RHpxRnhyVXphbWZkRldacVlwZzNxQlNPVmZxQW9IX2FRdFljOGRJTEpOUXBwTUNoVnZFVFROWVFDamkyWElVNWxORC1aOWVlRVBQQlJIX2E5dmp4MVRrSVluNU5BS0RMR3BOX1NoWFcxcFJGMFY3bEM2eFBra1dQWHNreFNw?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T14:32:22.457Z"
     }
    ]
   },
