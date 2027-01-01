@@ -1,7 +1,8 @@
 {
- "opdateret": "2027-01-01T05:02:24.504Z",
+ "opdateret": "2027-01-01T05:16:50.091Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +15,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-ulykke-i-knudsker-sender-helikopter-på-vingerne",
@@ -13262,6 +13263,22 @@
      "sikkerhed": "ubekræftet",
      "via": "DR Udland",
      "tilfoejet": "2026-12-31T17:32:26.954Z"
+    },
+    {
+     "id": "20261231-sikorsky-responded-to-lavrovs-desire-to-go-back-to",
+     "ts": "2026-12-31T18:22:05.000Z",
+     "titel": "Sikorsky responded to Lavrov's desire to go back to 1997 by proposing that Ukraine be given back its nuclear weapons",
+     "resume": "",
+     "kilde": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUN5anhlYS1YSFBNeDRVSFNrcFRnSkRRRFIyRkhmTUprOG9PbTl0cVBKTXZNb1VfcEJfZFV2aTRlaURWek5ZN2ZTYXlSV0xrOGc1cnMtSGowdF96VDZpYk9Nd2d5dGE3VEtkTmlFaG5IVlZkWTVFMzRFV0pSdFNOWFdBSWlGUVhxQVc4MDBsWlhENGt1WkZJQVpCcXZpQW9wU1VWZ0ZDSTVRaGdLc2dlWkJjREplRU1sVFUwLW5USlNpOF9yTTRHb1JmV3RGMU9H?oc=5",
+     "zone": "",
+     "scen": [
+      "B"
+     ],
+     "ind": "i7",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T05:16:49.811Z"
     },
     {
      "id": "20261231-russia-plans-kaliningrad-troop-buildup-as-ukraine-",
