@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T11:03:00.247Z",
+ "opdateret": "2027-01-01T11:17:43.317Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-nyt-bornholmsk-reservekraftværk-skal-kunne-genetab",
@@ -16706,21 +16706,6 @@
      "tilfoejet": "2026-12-19T19:32:20.169Z"
     }
    ]
-  },
-  {
-   "ind": "",
-   "kilde": "TV2 Bornholm",
-   "resume": "Et bornholmsk projekt har fået over otte millioner kroner og tre år til at udvikle lokale løsninger for forsvaret.",
-   "scen": [],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Millionprojekt på Bornholm skal styrke samarbejdet mellem virksomheder og forsvar",
-   "ts": "2026-12-18T11:10:00Z",
-   "url": "https://www.tv2bornholm.dk/bornholm/samarbejde-mellem-virksomheder-og-forsvar-skal-styrkes-44fb4",
-   "zone": "bornholm",
-   "id": "20261218-tv2b-forsvarssamarbejde",
-   "via": "Claude",
-   "ogsaa": []
   }
  ]
 }
