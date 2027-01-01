@@ -1,8 +1,7 @@
 {
- "opdateret": "2027-01-01T05:46:31.859Z",
+ "opdateret": "2027-01-01T06:02:22.240Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -17,6 +16,22 @@
  ],
  "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20270101-polen-varsler-militærøvelse-til-8-jan",
+   "ts": "2027-01-01T07:00:00.000Z",
+   "titel": "Polen varsler militærøvelse til 8. jan.",
+   "resume": "SOUTHERN BALTIC. POLISH COAST DUE TO MILITARY EXERCISES ZONE IS CLOSED FOR SHIPPING AND FISHERY:  S-6 CENTERED 54-39.27N 016-36.59E ON 2027-01-04 FROM 07:00 TO 13:00 ON 2027-01-05 FROM 07:00 TO 13:00 ON 2027-01-07 FROM 07:00 TO 13:00 ON 2027-01-07 FROM 18:00 TO 22:59 ON 2027-01-08 FROM 07:00 TO 13:0",
+   "kilde": "Navigationsvarsel POLISH NAV WARN 001/27",
+   "url": "https://navvarn.sjofartsverket.se/en/Navigationsvarningar/Navtex#POLISH%20NAV%20WARN%20001%2F27",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "NAVTEX",
+   "tilfoejet": "2027-01-01T06:02:22.043Z",
+   "type": "data",
+   "ogsaa": []
+  },
   {
    "id": "20270101-beredskabsstyrelsen-og-en-helikopter-måtte-hjælpe-",
    "ts": "2027-01-01T05:30:00Z",
