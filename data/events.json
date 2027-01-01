@@ -1,8 +1,7 @@
 {
- "opdateret": "2027-01-01T12:46:54.840Z",
+ "opdateret": "2027-01-01T13:02:32.737Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-suomi-liittyi-naton-ohjuspuolustukseen-jos-venäjän",
@@ -13541,6 +13540,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T01:17:22.799Z"
+    },
+    {
+     "id": "20261231-russia-ukraine-trade-accusations-of-breaking-ny-tr",
+     "ts": "2026-12-31T20:36:44.000Z",
+     "titel": "Russia, Ukraine trade accusations of breaking NY truce",
+     "resume": "",
+     "kilde": "https://aapnews.aap.com.au/",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWFELVZNZXNkWmJBUFh2bHJ0dTdMWVROWmpQcWhTYUdacWZXc041UjJjYVMyVl9xdmlzaVd4ZnVMX09BOGtvVHVvQjcxdnN0emxzb1R2TkNyYmRab3duR09zbVltTTVjWFJUVTFaY0FpWTRwMzVRSlpJb295cVhnOUU3bVNCLU5LTXNhYkZR?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T13:02:32.387Z"
     },
     {
      "id": "20261231-poland-sends-russia-protest-note-over-drone-airspa",
