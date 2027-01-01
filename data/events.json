@@ -1,8 +1,7 @@
 {
- "opdateret": "2027-01-01T05:16:50.091Z",
+ "opdateret": "2027-01-01T05:32:19.811Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-ulykke-i-knudsker-sender-helikopter-på-vingerne",
