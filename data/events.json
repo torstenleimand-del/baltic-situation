@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T07:32:16.029Z",
+ "opdateret": "2027-01-01T07:47:27.777Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-polen-varsler-militærøvelse-til-8-jan",
@@ -13360,6 +13360,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-31T22:32:34.123Z"
+    },
+    {
+     "id": "20270101-russiaukraine-new-year-truce-appears-to-hold",
+     "ts": "2027-01-01T00:08:32.000Z",
+     "titel": "Russia-Ukraine New Year truce appears to hold",
+     "resume": "",
+     "kilde": "The New Arab",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpTE9rOUhaYmZLU003Y1JWdjBNc25oV1dNclQ4bUQzLXJvT0lWa0FtSjdnZno2SkJ2bXVQOTBzRWpNbHVXTWlMTkxfWnc0eFdqdjZJVVVRZG8wSVZjNlNuYVBBVFRJMVVDdWloRE9KTU5GUmRWcGg0MElxY9IBgAFBVV95cUxOdjhtWDdkQUlhRmFMdnZFcnJWWmZGOGpGTWNYbjh1QklMOEZHVXdPbkZOVVEzOVN5UGsxTFo4UklIV2dXR0g5Y0pmX0ViUHVhSmJXM1c5VXRHMkg0NW93U1BpUjV1WDZGeEdWWGJMRTYtOVNrU2U3aE5VZkVNLUppdw?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T07:47:27.427Z"
     }
    ]
   },
