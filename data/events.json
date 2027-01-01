@@ -1,7 +1,8 @@
 {
- "opdateret": "2027-01-01T09:32:13.632Z",
+ "opdateret": "2027-01-01T09:46:53.070Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,21 +15,24 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
-   "id": "20270101-estonia-establishes-permanent-military-presence-in",
-   "ts": "2027-01-01T08:42:33.000Z",
-   "titel": "Estonia Establishes Permanent Military Presence in Narva Near Russian Border",
+   "id": "20270101-nyt-bornholmsk-reservekraftværk-skal-kunne-genetab",
+   "ts": "2027-01-01T08:30:00Z",
+   "titel": "Nyt bornholmsk reservekraftværk skal kunne genetablere elforsyningen efter et totalt strømsvigt : GPS - forstyrrelser kan vanskeliggøre genstart af elnettet » Bornholm . nu",
    "resume": "",
-   "kilde": "Caspian Post",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHVsb0RpNjV6MERhamJhelNyd2NlMGR6bmlucTNDc2F1UDZ2UENsZmZNTkZfWjctN2thcHU4eDFIZzNMeDE0LWhzdmxlN0tiaEVyZ293STBDQU5IT0hPSC1nZERsZHk2VmdIOVVTLVVBb1lQdDBFRkNvTmIyV2w2aDNWZ1lXT25iRmwyT1NfcGxlTW9XQ29iclREa2QyQjZaTDNTMVF0OHg5UnVr?oc=5",
-   "zone": "narva",
-   "scen": [],
-   "ind": "",
+   "kilde": "bornholm.nu",
+   "url": "https://bornholm.nu/?Id=145271",
+   "zone": "kabel",
+   "scen": [
+    "A",
+    "B"
+   ],
+   "ind": "i11",
    "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2027-01-01T08:47:53.693Z",
+   "via": "GDELT",
+   "tilfoejet": "2027-01-01T09:46:51.137Z",
    "ogsaa": []
   },
   {
@@ -61,6 +65,38 @@
    "tilfoejet": "2027-01-01T06:02:22.043Z",
    "type": "data",
    "ogsaa": []
+  },
+  {
+   "id": "20270101-эстония-усиливает-военное-присутствие-в-приграничн",
+   "ts": "2027-01-01T06:30:00Z",
+   "titel": "Estland styrker sin militære tilstedeværelse i grænsebyen Narva: detaljer",
+   "resume": "",
+   "kilde": "news.mail.ru",
+   "url": "https://news.mail.ru/politics/73682780/",
+   "zone": "narva",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2027-01-01T09:46:51.137Z",
+   "orig": "Эстония усиливает военное присутствие в приграничной Нарве : подробности",
+   "oversat": true,
+   "ogsaa": [
+    {
+     "id": "20270101-estonia-establishes-permanent-military-presence-in",
+     "ts": "2027-01-01T08:42:33.000Z",
+     "titel": "Estonia Establishes Permanent Military Presence in Narva Near Russian Border",
+     "resume": "",
+     "kilde": "Caspian Post",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHVsb0RpNjV6MERhamJhelNyd2NlMGR6bmlucTNDc2F1UDZ2UENsZmZNTkZfWjctN2thcHU4eDFIZzNMeDE0LWhzdmxlN0tiaEVyZ293STBDQU5IT0hPSC1nZERsZHk2VmdIOVVTLVVBb1lQdDBFRkNvTmIyV2w2aDNWZ1lXT25iRmwyT1NfcGxlTW9XQ29iclREa2QyQjZaTDNTMVF0OHg5UnVr?oc=5",
+     "zone": "narva",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T08:47:53.693Z"
+    }
+   ]
   },
   {
    "id": "20270101-beredskabsstyrelsen-og-en-helikopter-måtte-hjælpe-",
