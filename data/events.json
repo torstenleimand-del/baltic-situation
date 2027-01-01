@@ -1,10 +1,11 @@
 {
- "opdateret": "2027-01-01T17:17:02.341Z",
+ "opdateret": "2027-01-01T17:32:08.478Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20270101-війська-росії-в-калінінграді-плани-путіна-щодо-пос",
@@ -129,7 +130,22 @@
    "sikkerhed": "ubekræftet",
    "via": "ERR News",
    "tilfoejet": "2027-01-01T12:02:51.873Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20270101-estonia-and-latvia-extend-funding-for-2-crossborde",
+     "ts": "2027-01-01T11:50:00.000Z",
+     "titel": "Estonia and Latvia extend funding for 2 cross-border bus routes",
+     "resume": "Two bus routes linking border regions in Estonia and Latvia will receive joint funding in 2027, continuing service following an 18-month pilot program.",
+     "kilde": "ERR News",
+     "url": "https://news.err.ee/1610238277/estonia-and-latvia-extend-funding-for-2-cross-border-bus-routes",
+     "zone": "riga",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "ERR News",
+     "tilfoejet": "2027-01-01T17:32:08.118Z"
+    }
+   ]
   },
   {
    "id": "20270101-nyt-bornholmsk-reservekraftværk-skal-kunne-genetab",
@@ -689,6 +705,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T17:17:02.129Z"
+    },
+    {
+     "id": "20270101-stubb-no-early-end-to-russias-war-in-ukraine-finla",
+     "ts": "2027-01-01T17:20:34.000Z",
+     "titel": "Stubb: no early end to Russia’s war in Ukraine, Finland will keep backing Kyiv",
+     "resume": "",
+     "kilde": "Cyprus Inform",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVGRNbkE2SnZJdUJlU25BYkFqR19KRGRkODZ4cHEyNXp3bzJBN0JnZkxuVEJTOUpocVZrOUV3aS11aGxqUmRIRnZtVHdqUlRpWDEwR3pPYjJQNWdpY2M1c3k0VFJpdGdSelQzakhaQmVoaDRlSXZiQUtNdmVyN0JJUE45Rk1hTmU0WVM3X2h4amxnRVo0QThSUFZCc3ViSVpNSUJ6WWxnUzQ4WEdwZ09mWg?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T17:32:08.115Z"
     }
    ]
   },
