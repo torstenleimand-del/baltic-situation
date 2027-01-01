@@ -1,10 +1,11 @@
 {
- "opdateret": "2027-01-01T21:02:42.160Z",
+ "opdateret": "2027-01-01T21:17:21.990Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
@@ -76,6 +77,20 @@
      "tilfoejet": "2027-01-01T20:16:58.884Z",
      "orig": "Финляндия вошла в систему противовоздушной и противоракетной обороны НАТО",
      "oversat": true
+    },
+    {
+     "id": "20270101-finland-joined-natos-integrated-air-defense-system",
+     "ts": "2027-01-01T20:57:00.000Z",
+     "titel": "Finland joined NATO's integrated air defense system. The government explained what this will provide",
+     "resume": "",
+     "kilde": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYWN1aURrQUFfemRXQ20zWHBraC1nbkptaEJ2cU80M3RpS3RwVzlzWGd0OEJ0TTRNNEw5LTVSTl84WWdvWHVNQUlfTXIteHRoRzBwNnBkV1RkT2h2NVBkTlo0eVV4NDE2NkJLNG9UM2FmVlhMWWNESjd4NWlJMWREZkxBdmRyMldMX0U3UzNQQlV5S3ZneHpIOG1WNkE2aXR0cHRNOG0talB3bW04WExJVzYwNTVSYmdYaG84Zm9XRmcwbWZuMURQT3lUQ3F3RVoyb2tB0gHYAUFVX3lxTE92T2ZVcHJobW1BRlVPUEhvTUJfYVBVLUZlX0dueXJYVHkxVDR3bFdpVXZUZVF1YmtUOWlneTBOSDhTdEVLWTMzYnR6eHZKSjNCOE45OGJMbEE5YmNTcGdwaDRUUmJRTkxTYXlTT2t0TXBMMk93c0xqMnB2NVZteDhMN1RwdjN4LW5WRW01Sld2cUZqeTU5bmdVdjZsalJTR3NQbllGc2tGbURnVjM1ZXFyWGFSNUdiRTdCMzVZQ3VITHJLRHF5Nmd6TEt5MXJXUy01Tjh6b2xWRQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T21:17:21.676Z"
     }
    ]
   },
@@ -16981,38 +16996,6 @@
    "url": "",
    "zone": "narva",
    "id": "20261218-estland-graense",
-   "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-hva-pønsker-russerne-på-i-kaliningrad",
-   "ts": "2026-12-18T21:14:46.000Z",
-   "titel": "Hva pønsker russerne på i Kaliningrad?",
-   "resume": "",
-   "kilde": "Aftenposten",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGpIUXNQd0dVRmNNTktEMTRSUENYV09lMy1BOXhCTWxJSzRranZyXzRzWUtFN1J1bzlRWEtmamp4Y0lPekY1TlpnODNKelcxUVFKMEtGbmFvZWxKMndSdG9jSkIzUkVHcnMyTmF5MzYweDc2dUhTU1QwbXJFX0w3dGdWcXk4VmVreHhKMld2Sm9WYnptanZR?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.644Z",
-   "ogsaa": []
-  },
-  {
-   "ind": "i8",
-   "kilde": "Letlands indenrigsministerium",
-   "resume": "Indenrigs- og justitsministre mødtes 17. december om fælles svar på hybride angreb.",
-   "scen": [
-    "A"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Norden, Baltikum, Tyskland og Polen styrker samarbejdet mod hybride trusler",
-   "ts": "2026-12-18T21:10:00Z",
-   "url": "https://www.iem.gov.lv/en/NB81812",
-   "zone": "riga",
-   "id": "20261218-nb8-hybrid",
    "via": "Claude",
    "ogsaa": []
   }
