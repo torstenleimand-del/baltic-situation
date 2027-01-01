@@ -1,7 +1,8 @@
 {
- "opdateret": "2027-01-01T16:02:52.825Z",
+ "opdateret": "2027-01-01T16:17:09.879Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,25 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "4 nye hændelser",
  "events": [
+  {
+   "id": "20270101-війська-росії-в-калінінграді-плани-путіна-щодо-пос",
+   "ts": "2027-01-01T15:00:00Z",
+   "titel": "Ruslands militær i Kaliningrad – Putins planer om styrkelse",
+   "resume": "",
+   "kilde": "zn.ua",
+   "url": "https://zn.ua/ukr/war/rosija-mozhe-rozmistiti-v-kalininhradi-shche-do-4-tisjach-vijskovikh-heneral-nato.html",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2027-01-01T16:17:04.060Z",
+   "orig": "Війська Росії в Калінінграді - плани Путіна щодо посилення",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20270101-message-received-russia-to-nato-dare-to-touch-kali",
    "ts": "2027-01-01T14:33:19.000Z",
@@ -1534,6 +1552,25 @@
      "oversat": true
     },
     {
+     "id": "20270101-россия-перебросит-до-4-тысяч-военных-в-калининград",
+     "ts": "2027-01-01T12:30:00Z",
+     "titel": "Rusland vil indsætte op til 4.000 soldater i Kaliningrad: NATO vurderer truslen ved grænserne til Polen og Litauen",
+     "resume": "",
+     "kilde": "vesti-ua.net",
+     "url": "https://vesti-ua.net/news/world/293818-rossija-perebrosit-do-4-tysjach-voennyh-v-kaliningrad-v-nato-ocenili-ugrozu-u-granic-polshi-i-litvy.html",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T16:17:04.061Z",
+     "orig": "Россия перебросит до 4 тысяч военных в Калининград : в НАТО оценили угрозу у границ Польши и Литвы",
+     "oversat": true
+    },
+    {
      "id": "20270101-russia-wants-to-increase-its-troops-in-kaliningrad",
      "ts": "2027-01-01T14:37:23.000Z",
      "titel": "Russia wants to increase its troops in Kaliningrad and deploy additional forces there - Bild",
@@ -1549,6 +1586,41 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T14:47:27.704Z"
+    },
+    {
+     "id": "20270101-россия-хочет-нарастить-войска-в-калининграде-и-пер",
+     "ts": "2027-01-01T15:30:00Z",
+     "titel": "Rusland ønsker at øge antallet af tropper i Kaliningrad og indsætte yderligere styrker der – Bild",
+     "resume": "",
+     "kilde": "unn.ua",
+     "url": "https://unn.ua/ru/news/rossiya-khochet-narastit-voiska-v-kaliningrade-i-perebrosit-tuda-dopolnitelnie-sili-bild",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T16:17:04.060Z",
+     "orig": "Россия хочет нарастить войска в Калининграде и перебросить туда дополнительные силы - Bild",
+     "oversat": true
+    },
+    {
+     "id": "20270101-росія-хоче-наростити-війська-у-калінінграді-та-пер",
+     "ts": "2027-01-01T15:45:00Z",
+     "titel": "Rusland ønsker at øge antallet af tropper i Kaliningrad og indsætte yderligere styrker der – Bild",
+     "resume": "",
+     "kilde": "unn.ua",
+     "url": "https://unn.ua/news/rosiia-khoche-narostyty-viiska-u-kalininhradi-ta-perekynuty-tudy-dodatkovi-syly-bild",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T16:17:04.060Z",
+     "orig": "Росія хоче наростити війська у Калінінграді та перекинути туди додаткові сили - Bild",
+     "oversat": true
     }
    ]
   },
