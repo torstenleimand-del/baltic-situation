@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T10:47:21.324Z",
+ "opdateret": "2027-01-01T11:03:00.247Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-nyt-bornholmsk-reservekraftværk-skal-kunne-genetab",
@@ -13461,6 +13461,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T07:47:27.427Z"
+    },
+    {
+     "id": "20270101-latest-news-on-the-war-in-ukraine-kyiv-reports-bre",
+     "ts": "2027-01-01T08:18:56.000Z",
+     "titel": "Latest news on the war in Ukraine. Kyiv reports breaches of the ceasefire: six people killed",
+     "resume": "",
+     "kilde": "Il Sole 24 ORE",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlBOWd0aHFDWmM3TjI3VHNBS0dDQ2tHVlByeVB0R0o4dWZXMU4wSDV6NGZ5Zk5HS0dKNy1zbndBT1d3dmkzU1drQk9WVVZ5RWIxRjNDMHdGeTJ6aGdLWE0wZVQ1aUt5LTduTG9XMWN1Vkk1bjJickZWSEEzU05tTlBiMVRhd3VQMUo4OFR2TnVzN01xQk9neU9saWdLMzV3M29MWlZReW53dw?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T11:03:00.053Z"
     }
    ]
   },
@@ -15907,6 +15925,23 @@
    ]
   },
   {
+   "id": "20261219-russia-says-neighbouring-countries-are-ready-to-ho",
+   "ts": "2026-12-19T06:41:04.000Z",
+   "titel": "Russia says neighbouring countries are ready to host nuclear weapons",
+   "resume": "",
+   "kilde": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDZjS1ZBT2NMN1lnTllubHg0MWNabEhZdWdZVDUyM055V3Z5MFNkSUcydUtVbjBvb1RYc2JUVW1LQThkX3ZBWHFRNGROVFVEMERxekM1X200MWpTRDZXOG9iRUt3Y2M5eGo1aVNidEE3a3FxZWluaGs4NDFkTk5Qb0RNRFRiZ0w5Ung4UkZIWC1BRE9Xc2NuX0prQ29TOHhLT1ppVjY2M3pDT3VpNGc?oc=5",
+   "zone": "",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T15:47:34.378Z",
+   "ogsaa": []
+  },
+  {
    "ind": "i1",
    "kilde": "Nyhedssøgning (udgiver ikke angivet)",
    "resume": "Kreml styrker den militære tilstedeværelse i eksklaven, og nabolandene frygter en konfrontation.",
@@ -16686,40 +16721,6 @@
    "id": "20261218-tv2b-forsvarssamarbejde",
    "via": "Claude",
    "ogsaa": []
-  },
-  {
-   "id": "20261218-nuclear-weapons-ready-putin-loads-nuclear-icbm-as-",
-   "ts": "2026-12-18T10:50:02.000Z",
-   "titel": "'Nuclear Weapons Ready': Putin Loads Nuclear ICBM as Russian Forces Move Into Kaliningrad| Watch",
-   "resume": "",
-   "kilde": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDVhT0tWaGMteWZhLVZTY1BsV1huLUJUOVY3VUJNd0owcjhTelVGWWE1RWV1Wjl6bHlPa05DZUcyYVNkZmlBWjM5ckZwZHlDRFZub2tFQ2JQQmFsb2tGWUtiZ183emNzZVZ6dHVNVnA2aGxHUWQ0MnVIejlzdXNvX3pJaGY5NHVhUTk5eGY1czltSHlNNkFUMzB0RkJvbDNKLTJObGdaUU1IV0hkSTVxaFdQTWw2V3BaOG5ycmxwT0czekVVQ01vck0tRHBHcHBGOU5fT0RCdzhOQnBTazVzLUt6UE9wNEx5LTlsdGFuRG51YTl6aFhJ0gH8AUFVX3lxTE9OTGM2R3QtOGY1d3BOUVlXSUdweVJTaTZWMUNJblZGUFk0bUdkcG1mZ3VOVzNRcmxKTEdfZlJ1UlJFX3o5S0llZTY1Z0k3aHJzOWZ0Q3M2U3BPNmx6QjItQ1Iwb1RxMFVjdWJfcXVudmdVWG9Rd004NllwU2xURnpQamFPdFBHZEJNYlZGOXNGSzlkV2lUVU5OWFplejkycVY2Y3pXRWtXNG1Yek85anh4TjY0RldYY2hkRF82R0U0VWVFNjh5QWlVUzJoU3E1NUhYTUctQ1kzUlJFTU9SU2x1RlRNTW9GWm8zcnpFaV9jYmEwMGZoQUpFODBlRg?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": [
-    {
-     "id": "20261219-russia-says-neighbouring-countries-are-ready-to-ho",
-     "ts": "2026-12-19T06:41:04.000Z",
-     "titel": "Russia says neighbouring countries are ready to host nuclear weapons",
-     "resume": "",
-     "kilde": "Военное дело",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDZjS1ZBT2NMN1lnTllubHg0MWNabEhZdWdZVDUyM055V3Z5MFNkSUcydUtVbjBvb1RYc2JUVW1LQThkX3ZBWHFRNGROVFVEMERxekM1X200MWpTRDZXOG9iRUt3Y2M5eGo1aVNidEE3a3FxZWluaGs4NDFkTk5Qb0RNRFRiZ0w5Ung4UkZIWC1BRE9Xc2NuX0prQ29TOHhLT1ppVjY2M3pDT3VpNGc?oc=5",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T15:47:34.378Z"
-    }
-   ]
   }
  ]
 }
