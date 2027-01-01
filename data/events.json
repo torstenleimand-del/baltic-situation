@@ -1,11 +1,10 @@
 {
- "opdateret": "2027-01-01T01:17:23.149Z",
+ "opdateret": "2027-01-01T01:32:17.431Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
@@ -77,6 +76,25 @@
      "type": "data"
     }
    ]
+  },
+  {
+   "id": "20261231-russian-shelling-around-the-holiday-ceasefire-show",
+   "ts": "2026-12-31T19:14:19.000Z",
+   "titel": "Russian shelling around the holiday ceasefire shows that Putin does not want peace — Swedish Prime Minister",
+   "resume": "",
+   "kilde": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON0tnTnI2ckZ6WUFOcnJ3STRwTWIza3QwZnJySkJxaGo2UTRUdzJhNGpJUEtTNTNxNVN5b3hUaC0zN0lDdlpzc3NPdDgtNnR6UWRFWnd2RG40cmVCTTg1Qm5NejVtYVZYWENJWE1iYWtEQi0wRGFhVnhzc2NBTDNsWHF2SmZudHpMNkVqN096YlpDakc1YTl1LU0tZEFEb2h5YjBpZ3lTeUw5dmxOd1U5cU1CWHVGQWtBS19JalVkNjhqaDIt?oc=5",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-01T01:32:17.161Z",
+   "ogsaa": []
   },
   {
    "id": "20261231-det-tænker-bornholmerne-om-truslen-fra-rusland",
