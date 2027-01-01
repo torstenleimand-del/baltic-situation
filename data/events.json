@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T14:32:22.736Z",
+ "opdateret": "2027-01-01T14:47:28.072Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,25 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20270101-message-received-russia-to-nato-dare-to-touch-kali",
+   "ts": "2027-01-01T14:33:19.000Z",
+   "titel": "Message received - Russia to NATO: \"Dare to touch Kaliningrad!\" - Harsh retaliation, Iskanders in position",
+   "resume": "",
+   "kilde": "Bankingnews",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT2ZUMXhKWEQ3T0REV3VUMjdYLUZmemJZazRaYkQwZUF0QzJodllyUU5qbWdEZUlXQUlBM0hDcGljUk9JaHhZT2x2RWhXbjJGWUFBOVczbXZTRUF3WXVaZVhmWVZQSmFMZFpkTUxVYjVMY3VuRzVsa3JjRk80Tk56ajBmN0tlSk9VODVQd1lmRmcwcGJKZ0daaDA3b0NsSjRDV2dndG9sUHA1UTY2b1VQWWt6eTFpRURrZ3NjUGFhOWZPQ3d2UjBqYmQyWXZpbExUaDNTU2ZkM2Q5S0ZCNlJIV29n?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B"
+   ],
+   "ind": "i7",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-01T14:47:27.704Z",
+   "ogsaa": []
+  },
   {
    "id": "20270101-2027-handlar-först-och-främst-om-överlevnad",
    "ts": "2027-01-01T14:09:48.000Z",
@@ -1469,6 +1486,23 @@
      "tilfoejet": "2027-01-01T12:46:50.615Z",
      "orig": "рф планує перекинути до Калінінградської області ще до 4 тисяч військових генерал НАТО",
      "oversat": true
+    },
+    {
+     "id": "20270101-russia-wants-to-increase-its-troops-in-kaliningrad",
+     "ts": "2027-01-01T14:37:23.000Z",
+     "titel": "Russia wants to increase its troops in Kaliningrad and deploy additional forces there - Bild",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm9GMThqVFZlTlNrLWhVSDFBODRRRjhfOGY5LTJEWTRWMzF1YXZ5SGtRNm9sLXpjYjQ3dWRVR1VENm1NdUZnMS1wOFNaY0hoWUtVbHFDb241QUQ2elp5dWJ5a1hWSUtCY2RiLURkUXltajVoWWd5RGxwQVQzNnQ0RE1LTElMUkJSelJBRUVuSlpaNTBZd05nNW5hQTRGSkVzTUtfbVJnNnd3M3ljUVJncGZma9IBsgFBVV95cUxQaWZFeEVKZElBNElkbEdfRnA1RkhEejQxdU0xMjhLQ0JtZDVmQlJWZGtITWxUTHRtcGpQVlJPUXgtR0dpWDFRdUJNcEZna2psZnhhd1NuTEVCUmRkbTFoVlFjX1g1aGhZMl9zQzlyOGR1MXhDWkVGRFlVdVhJSDlrOG1HU2dNUjVuaVFETjBQSk5DQnJBT2NIMElSWjZFcXEteXZZcHdQeG84b2FyRU8yY1Z3?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T14:47:27.704Z"
     }
    ]
   },
@@ -15994,6 +16028,90 @@
    ]
   },
   {
+   "id": "20261219-russian-ruslan-an124-delivered-unknown-cargo-to-ka",
+   "ts": "2026-12-19T15:23:08.000Z",
+   "titel": "Russian Ruslan An-124 Delivered Unknown Cargo to Kaliningrad Amid Preparations to Increase Troop Deployment",
+   "resume": "",
+   "kilde": "Мілітарний",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaC0xemNlRnE1R1NEZUlGa000dzVvV2ZFM1BzclA1SnBaWUJGbncxYlA0RjhXTDR3VnAzMklpQjY4SnQ1aGJ6OXVPOUppcXU1dENjMkJVS0tRZ19yMTNGWEhYOWs0a1RYMlNPM2JLT0huWDdkN3NDczRTRTNmNlJRbVI5d0pTdTdYeEY2ME5KSFBiQWlzMjVRSWkxMnZ3a0k3VDIyZWwzN1hnTl8yUVRtMlJ1c3NGVFk0bC13alR4S0YzbXh1bUxFYWhmRFhzVkpvRks4RGZ3?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T15:47:34.380Z",
+   "ogsaa": [
+    {
+     "id": "20261219-russia-flies-an124-cargo-into-kaliningrad-amid-mil",
+     "ts": "2026-12-19T17:34:00.000Z",
+     "titel": "Russia Flies An-124 Cargo Into Kaliningrad Amid Military Buildup",
+     "resume": "",
+     "kilde": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RdC11aGdJU2MyNGZ1bnlZcnVoVGlQRzdNVGk4aTlDaDh1M0taSjhiTWNBQXFNNl9aMFp5LWxpZ19uR3RwZEJweTRub1BRU0JQZHFZQWtIck9vNlBEOUxabTBnZnNYTU16RWNTbWRLTUtOUQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T17:47:22.303Z"
+    },
+    {
+     "id": "20261219-russia-flies-an124-cargo-to-kaliningrad-amid-milit",
+     "ts": "2026-12-19T17:36:00.000Z",
+     "titel": "Russia Flies An-124 Cargo to Kaliningrad Amid Military Buildup",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51UG9wQ29fZU1jeThCaTAxQXR3RFRlM29uUHZuRlVBemdsU194VDRsdUxPOEltX1JwVnlFWVJQeFVKQkhiOXFZY2tfVWF1elhxaVkwOFVyQkFmWVY2blNldGdCOEd2dw?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T17:47:22.303Z"
+    },
+    {
+     "id": "20261219-russia-sends-an124-cargo-flights-to-reinforce-kali",
+     "ts": "2026-12-19T17:36:00.000Z",
+     "titel": "Russia Sends An-124 Cargo Flights to Reinforce Kaliningrad",
+     "resume": "",
+     "kilde": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sLURXUHpvODlOVFZwNER5OFk3b1JFdWplOVRvYVc1dG9ycTNoSmVacDRpa2NRU3Y0THRkWTV6Ym5TMXFST0RKWWpGcmJFb0hXalpfVlJKcVFjcFZFOC1Xc1U1a3hhNVJJTHkwSXRyZVhrRkhn?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T17:47:22.303Z"
+    },
+    {
+     "id": "20261219-russian-aircraft-deliver-1500-tons-of-cargo-to-kal",
+     "ts": "2026-12-19T18:02:00.000Z",
+     "titel": "Russian Aircraft Deliver 1500 Tons of Cargo to Kaliningrad",
+     "resume": "",
+     "kilde": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oRkFlZXladmVaVWFsQV85Znh0N3h2ZWJhaHY4S2s2Q2ZBdWlCNU1iMHItSDRscUhURDFncUttQ1NQbklIVzZxSXFhNkM5bUgxUEx2bUVxSWppYzdSUUtTYlFkU2FTeTR6?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T19:32:20.169Z"
+    }
+   ]
+  },
+  {
    "id": "20261219-putins-military-manoeuvres-raise-alarm-over-natos-",
    "ts": "2026-12-19T14:56:09.000Z",
    "titel": "Putin’s military manoeuvres raise alarm over NATO’s vulnerable Suwałki corridor",
@@ -16676,122 +16794,6 @@
    "kilde": "ERR News",
    "url": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic",
    "zone": "ostersoen",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "ERR News",
-   "tilfoejet": "2026-12-19T08:27:24.645Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-russia-prepares-kaliningrad-for-additional-troops-",
-   "ts": "2026-12-18T14:45:11.000Z",
-   "titel": "Russia Prepares Kaliningrad for Additional Troops but Lacks Resources to Deploy Them - Lithuanian Foreign Minister",
-   "resume": "",
-   "kilde": "Perspectify",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORjM5STNzNWQ3cWtsa3NCZWo0VEZUbGZlVU5QSWx2dUMzVTdBSUVDcXctdkZTNlhsc2g4YkFuSUM1U254TEVtRGd4OHE5MnVEcERvVFdnT1BQLUMxdVVmWmlxWnFaYVphcGpzVEN1bFF3YXY5bGxIa0c2QUJxemxPeTNsUTdCcTJ5N2lqU0U1X283MzRCRm5Wa3NWek5vY3RZR05RMHBVY21WZldHU2dvaU40aVRhelJXVlpTcE1nUDVtWWRjenlHbGVhT3hqSEJKREZkc2xZa2dYY2xUVXlWdnFucVlXZTZZMjhqSE82N3JTQQ?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "ind": "i1",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": [
-    {
-     "id": "20261219-russian-ruslan-an124-delivered-unknown-cargo-to-ka",
-     "ts": "2026-12-19T15:23:08.000Z",
-     "titel": "Russian Ruslan An-124 Delivered Unknown Cargo to Kaliningrad Amid Preparations to Increase Troop Deployment",
-     "resume": "",
-     "kilde": "Мілітарний",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaC0xemNlRnE1R1NEZUlGa000dzVvV2ZFM1BzclA1SnBaWUJGbncxYlA0RjhXTDR3VnAzMklpQjY4SnQ1aGJ6OXVPOUppcXU1dENjMkJVS0tRZ19yMTNGWEhYOWs0a1RYMlNPM2JLT0huWDdkN3NDczRTRTNmNlJRbVI5d0pTdTdYeEY2ME5KSFBiQWlzMjVRSWkxMnZ3a0k3VDIyZWwzN1hnTl8yUVRtMlJ1c3NGVFk0bC13alR4S0YzbXh1bUxFYWhmRFhzVkpvRks4RGZ3?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T15:47:34.380Z"
-    },
-    {
-     "id": "20261219-russia-flies-an124-cargo-into-kaliningrad-amid-mil",
-     "ts": "2026-12-19T17:34:00.000Z",
-     "titel": "Russia Flies An-124 Cargo Into Kaliningrad Amid Military Buildup",
-     "resume": "",
-     "kilde": "BeritaJejaring.co.id",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RdC11aGdJU2MyNGZ1bnlZcnVoVGlQRzdNVGk4aTlDaDh1M0taSjhiTWNBQXFNNl9aMFp5LWxpZ19uR3RwZEJweTRub1BRU0JQZHFZQWtIck9vNlBEOUxabTBnZnNYTU16RWNTbWRLTUtOUQ?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T17:47:22.303Z"
-    },
-    {
-     "id": "20261219-russia-flies-an124-cargo-to-kaliningrad-amid-milit",
-     "ts": "2026-12-19T17:36:00.000Z",
-     "titel": "Russia Flies An-124 Cargo to Kaliningrad Amid Military Buildup",
-     "resume": "",
-     "kilde": "cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51UG9wQ29fZU1jeThCaTAxQXR3RFRlM29uUHZuRlVBemdsU194VDRsdUxPOEltX1JwVnlFWVJQeFVKQkhiOXFZY2tfVWF1elhxaVkwOFVyQkFmWVY2blNldGdCOEd2dw?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T17:47:22.303Z"
-    },
-    {
-     "id": "20261219-russia-sends-an124-cargo-flights-to-reinforce-kali",
-     "ts": "2026-12-19T17:36:00.000Z",
-     "titel": "Russia Sends An-124 Cargo Flights to Reinforce Kaliningrad",
-     "resume": "",
-     "kilde": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sLURXUHpvODlOVFZwNER5OFk3b1JFdWplOVRvYVc1dG9ycTNoSmVacDRpa2NRU3Y0THRkWTV6Ym5TMXFST0RKWWpGcmJFb0hXalpfVlJKcVFjcFZFOC1Xc1U1a3hhNVJJTHkwSXRyZVhrRkhn?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T17:47:22.303Z"
-    },
-    {
-     "id": "20261219-russian-aircraft-deliver-1500-tons-of-cargo-to-kal",
-     "ts": "2026-12-19T18:02:00.000Z",
-     "titel": "Russian Aircraft Deliver 1500 Tons of Cargo to Kaliningrad",
-     "resume": "",
-     "kilde": "cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oRkFlZXladmVaVWFsQV85Znh0N3h2ZWJhaHY4S2s2Q2ZBdWlCNU1iMHItSDRscUhURDFncUttQ1NQbklIVzZxSXFhNkM5bUgxUEx2bUVxSWppYzdSUUtTYlFkU2FTeTR6?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T19:32:20.169Z"
-    }
-   ]
-  },
-  {
-   "id": "20261218-gallery-estonia-finishes-eastern-border-constructi",
-   "ts": "2026-12-18T14:42:00.000Z",
-   "titel": "Gallery: Estonia finishes eastern border construction",
-   "resume": "Estonia's eastern border construction project, which lasted more than a decade, has been completed, with all planned work along the land border and Narva River finished. The reconstruction of the Luhamaa border guard station also included a new border guard command center.",
-   "kilde": "ERR News",
-   "url": "https://news.err.ee/1610229013/gallery-estonia-finishes-eastern-border-construction",
-   "zone": "narva",
    "scen": [],
    "ind": "",
    "sikkerhed": "ubekræftet",
