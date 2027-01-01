@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T13:02:32.737Z",
+ "opdateret": "2027-01-01T13:17:21.812Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -520,7 +520,22 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-31T11:17:11.086Z",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20270101-alexander-stubb-russia-will-remain-finlands-greate",
+     "ts": "2027-01-01T13:14:18.000Z",
+     "titel": "Alexander Stubb: Russia will remain Finland’s greatest security threat",
+     "resume": "",
+     "kilde": "Verkkouutiset",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHludDc0RGpnUWdIUWxVR054X3d5ZnBiOENsUFdueHRmS2E0WERYV3VKMENmdm5uRlVmU3lXV2k0eXlLOElBVWlZZmNNSkVobkxLN1V2cms2aEViemtxOXZHdUY0bURoRHExTGE5MkNsUHBZT3A0T1VxRWFtdXE3Z2tjckhUYkNaczRGY3ZJTEY0NlFrYUt6c3RxM1hMZVZ6dF9jbzhB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T13:17:21.452Z"
+    }
+   ]
   },
   {
    "id": "20261231-сигнал-услышан-но-учения-не-прекратились-что-москв",
@@ -15976,6 +15991,21 @@
    ]
   },
   {
+   "id": "20261219-danske-og-svenske-kampfly-har-trænet-sammen-omkrin",
+   "ts": "2026-12-19T14:25:00.000Z",
+   "titel": "Danske og svenske kampfly har trænet sammen omkring Bornholm",
+   "resume": "Danske og svenske kampfly har tidligere på ugen gennemført en fælles militærøvelse i luftrummet omkring Bornholm. Det oplyser Forsvaret i en pressemeddelelse. Her trænede danske F-35 og svenske Gripen-fly blandt andet i at rykke ud og identificere et ukendt fly på radaren. Et dansk Challenger-fly spillede rollen som det ukendte fly. Udbygger samarbejdet Som en del af øvelsen landede de danske kamp",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/danske-og-svenske-kampfly-har-traenet-sammen-omkring-bornholm-ec778",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2026-12-19T14:39:02.809Z",
+   "ogsaa": []
+  },
+  {
    "id": "20261219-kamertonmissilen-rysslands-nya-trumfkort-i-arktis-",
    "ts": "2026-12-19T13:11:19.000Z",
    "titel": "Kamerton-missilen: Rysslands nya trumfkort i Arktis och Östersjön.",
@@ -16722,70 +16752,22 @@
    "ogsaa": []
   },
   {
-   "ind": "",
-   "kilde": "Forsvaret",
-   "resume": "Forsvaret oplyser, at danske og svenske kampfly træner beredskab sammen over Østersøen ved Bornholm. Svenske Gripen har tidligere landet i Rønne Lufthavn som led i afprøvning af alternative landingspladser.",
-   "scen": [],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:20:00Z",
-   "titel": "Danske og svenske jagerpiloter træner sammen over Østersøen",
-   "ts": "2026-12-18T13:15:00Z",
-   "url": "https://www.forsvaret.dk/da/nyheder/2026/dansk-svensk-qra/",
-   "zone": "bornholm",
-   "id": "20261218-dk-se-jagerfly",
-   "via": "Claude",
-   "ogsaa": [
-    {
-     "id": "20261219-danske-og-svenske-kampfly-har-trænet-sammen-omkrin",
-     "ts": "2026-12-19T14:25:00.000Z",
-     "titel": "Danske og svenske kampfly har trænet sammen omkring Bornholm",
-     "resume": "Danske og svenske kampfly har tidligere på ugen gennemført en fælles militærøvelse i luftrummet omkring Bornholm. Det oplyser Forsvaret i en pressemeddelelse. Her trænede danske F-35 og svenske Gripen-fly blandt andet i at rykke ud og identificere et ukendt fly på radaren. Et dansk Challenger-fly spillede rollen som det ukendte fly. Udbygger samarbejdet Som en del af øvelsen landede de danske kamp",
-     "kilde": "TV2 Bornholm",
-     "url": "https://www.tv2bornholm.dk/bornholm/danske-og-svenske-kampfly-har-traenet-sammen-omkring-bornholm-ec778",
-     "zone": "bornholm",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "TV2 Bornholm",
-     "tilfoejet": "2026-12-19T14:39:02.809Z"
-    }
-   ]
-  },
-  {
-   "ind": "i1",
-   "kilde": "Anadolu",
-   "resume": "Rusland kalder en mulig udstationering af franske og britiske soldater i Estland for 'endnu en runde konfrontation'. Kreml siger, at Moskva ikke har oplysninger om planer om tropper i Narva.",
+   "id": "20261218-kremlin-says-british-french-troops-in-narva-would-",
+   "ts": "2026-12-18T13:18:51.000Z",
+   "titel": "Kremlin Says British, French Troops in Narva Would Mean New Confrontation",
+   "resume": "",
+   "kilde": "The Eastern Herald",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXBmOTRCVU9Pd1Vjc05hN3dqbHAzNFJydlJrQnlBeFplRTBjRU16WFo4QlVUdTd3aGtDc1VxN1BLVDA4bXRfUTh2YmlBTE5FS0t5S243elpRRFlyZXNOUkgtMnQ1LUhmZ2t4R1dlelJMZEZLci1JLS1OVkQzY0ZOQm9RN0RQY0k?oc=5",
+   "zone": "narva",
    "scen": [
     "B",
     "C"
    ],
+   "ind": "i1",
    "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:20:00Z",
-   "titel": "Kreml: mulige franske og britiske tropper i Estland er ny konfrontation",
-   "ts": "2026-12-18T13:15:00Z",
-   "url": "",
-   "zone": "narva",
-   "id": "20261218-kreml-narva-tropper",
-   "via": "Claude",
-   "ogsaa": [
-    {
-     "id": "20261218-kremlin-says-british-french-troops-in-narva-would-",
-     "ts": "2026-12-18T13:18:51.000Z",
-     "titel": "Kremlin Says British, French Troops in Narva Would Mean New Confrontation",
-     "resume": "",
-     "kilde": "The Eastern Herald",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXBmOTRCVU9Pd1Vjc05hN3dqbHAzNFJydlJrQnlBeFplRTBjRU16WFo4QlVUdTd3aGtDc1VxN1BLVDA4bXRfUTh2YmlBTE5FS0t5S243elpRRFlyZXNOUkgtMnQ1LUhmZ2t4R1dlelJMZEZLci1JLS1OVkQzY0ZOQm9RN0RQY0k?oc=5",
-     "zone": "narva",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T08:27:24.643Z"
-    }
-   ]
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z",
+   "ogsaa": []
   }
  ]
 }
