@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T17:47:24.176Z",
+ "opdateret": "2027-01-01T18:02:37.536Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-війська-росії-в-калінінграді-плани-путіна-щодо-пос",
@@ -184,21 +184,6 @@
    ]
   },
   {
-   "id": "20270101-vennerne-slog-alarm-da-17årig-faldt-ned-i-stenbrud",
-   "ts": "2027-01-01T08:06:00.000Z",
-   "titel": "Vennerne slog alarm da 17-årig faldt ned i stenbrud",
-   "resume": "Bornholms Brandvæsen måtte tilkalde hjælp fra Beredskabsstyrelsen og Forsvarets redningshelikopter, da en 17-årig dreng natten til fredag faldt i et stenbrud ved Knudsker. Det fortæller Per Zarzycki, der er indsatsleder i Bornholms Brandvæsen, til Ritzau. - Han har været ude at gå sammen med sine kammerater, hvor de så lige pludselig ikke kan finde ham, og så ringer de til os, siger han. Brandvæse",
-   "kilde": "TV2 Bornholm",
-   "url": "https://www.tv2bornholm.dk/bornholm/vennerne-slog-alarm-da-17-arig-faldt-ned-i-stenbrud-52516",
-   "zone": "bornholm",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "TV2 Bornholm",
-   "tilfoejet": "2027-01-01T08:17:21.059Z",
-   "ogsaa": []
-  },
-  {
    "id": "20270101-polen-varsler-militærøvelse-til-8-jan",
    "ts": "2027-01-01T07:00:00.000Z",
    "titel": "Polen varsler militærøvelse til 8. jan.",
@@ -307,19 +292,35 @@
    "tilfoejet": "2027-01-01T17:47:23.835Z",
    "ogsaa": [
     {
-     "id": "20270101-beredskabsstyrelsen-og-en-helikopter-måtte-hjælpe-",
-     "ts": "2027-01-01T05:30:00Z",
-     "titel": "Beredskabsstyrelsen og en helikopter måtte hjælpe brandvæsenet med redningsaktionen : Ung mand reddet op fra stenbrud nytårsnat » Bornholm . nu",
-     "resume": "",
-     "kilde": "bornholm.nu",
-     "url": "https://bornholm.nu/?Id=145275",
+     "id": "20270101-vennerne-slog-alarm-da-17årig-faldt-ned-i-stenbrud",
+     "ts": "2027-01-01T08:06:00.000Z",
+     "titel": "Vennerne slog alarm da 17-årig faldt ned i stenbrud",
+     "resume": "Bornholms Brandvæsen måtte tilkalde hjælp fra Beredskabsstyrelsen og Forsvarets redningshelikopter, da en 17-årig dreng natten til fredag faldt i et stenbrud ved Knudsker. Det fortæller Per Zarzycki, der er indsatsleder i Bornholms Brandvæsen, til Ritzau. - Han har været ude at gå sammen med sine kammerater, hvor de så lige pludselig ikke kan finde ham, og så ringer de til os, siger han. Brandvæse",
+     "kilde": "TV2 Bornholm",
+     "url": "https://www.tv2bornholm.dk/bornholm/vennerne-slog-alarm-da-17-arig-faldt-ned-i-stenbrud-52516",
      "zone": "bornholm",
      "scen": [],
      "ind": "",
      "sikkerhed": "ubekræftet",
-     "via": "GDELT",
-     "tilfoejet": "2027-01-01T05:46:31.657Z"
-    },
+     "via": "TV2 Bornholm",
+     "tilfoejet": "2027-01-01T08:17:21.059Z"
+    }
+   ]
+  },
+  {
+   "id": "20270101-beredskabsstyrelsen-og-en-helikopter-måtte-hjælpe-",
+   "ts": "2027-01-01T05:30:00Z",
+   "titel": "Beredskabsstyrelsen og en helikopter måtte hjælpe brandvæsenet med redningsaktionen : Ung mand reddet op fra stenbrud nytårsnat » Bornholm . nu",
+   "resume": "",
+   "kilde": "bornholm.nu",
+   "url": "https://bornholm.nu/?Id=145275",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2027-01-01T05:46:31.657Z",
+   "ogsaa": [
     {
      "id": "20270101-nyheder-beredskabsstyrelsen-og-en-helikopter-måtte",
      "ts": "2027-01-01T09:30:00Z",
