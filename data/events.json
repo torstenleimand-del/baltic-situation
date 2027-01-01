@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T07:17:49.506Z",
+ "opdateret": "2027-01-01T07:32:16.029Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -16730,24 +16730,6 @@
    "zone": "riga",
    "id": "20261218-letland-sabotage",
    "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-baltic-sea-ministers-urge-faster-intel-sharing-to-",
-   "ts": "2026-12-18T07:26:00.000Z",
-   "titel": "Baltic Sea ministers urge faster intel sharing to thwart Russian sabotage",
-   "resume": "Interior ministers from the Baltic Sea nations meeting in Tallinn called for European states to share intelligence faster to foil Russian sabotage and hybrid attacks.",
-   "kilde": "ERR News",
-   "url": "https://news.err.ee/1610228536/baltic-sea-ministers-urge-faster-intel-sharing-to-thwart-russian-sabotage",
-   "zone": "ostersoen",
-   "scen": [
-    "A",
-    "B"
-   ],
-   "ind": "i8",
-   "sikkerhed": "ubekræftet",
-   "via": "ERR News",
-   "tilfoejet": "2026-12-19T08:27:24.645Z",
    "ogsaa": []
   }
  ]
