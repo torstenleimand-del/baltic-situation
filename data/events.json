@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T17:02:51.519Z",
+ "opdateret": "2027-01-01T17:17:02.341Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-війська-росії-в-калінінграді-плани-путіна-щодо-пос",
@@ -675,6 +675,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T15:03:33.427Z"
+    },
+    {
+     "id": "20270101-finlands-stubb-sees-no-quick-end-to-russias-war-in",
+     "ts": "2027-01-01T17:00:00.000Z",
+     "titel": "Finland’s Stubb sees no quick end to Russia’s war in Ukraine but pledges continued support for Kyiv",
+     "resume": "",
+     "kilde": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYU9EVGZ5TVZlaE5pNmJoVHlvN29SSW1sYkV4YnEydTRTMENOWkRqNTFqckZhR2lIbjVyNUp5UWctZUpINDNDOUV0akd4a094ODdtdU1sTVE0ejRNSUl2V0VQck9GdG5zbHJRRUk5R214bmlGdjEtV0Y0ZUJDaVg4eE1FcVllSnprNFB4QWFhOElLZnJEUEltZk1lN2tnZjlTai1Uelh30gGiAUFVX3lxTE9PdkNKSW5GX1pQaXZBemY1ekRlWEpEaVJRTkc0ZUo2eE1laDI2Y3Z2YmFmOE0wNzNXQXFiejZlSFhqTlJodEJNOXJSLXhGMDNSMGl2M0NBbUI0VXJFOWVjcnJud0lVR2EzYUhDcXhXSWRrNkRHSmNyUDNSOXU4WXZtUWt1clF0VGpJdzBQbFhMYzdxdVp2MVhOa3ppVXZmb2FvQQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T17:17:02.129Z"
     }
    ]
   },
@@ -16800,39 +16814,22 @@
    "ogsaa": []
   },
   {
-   "ind": "i7",
-   "kilde": "AOL",
-   "resume": "Ruslands øverste general angriber Nato og kommer med atomtrusler mod Storbritannien.",
+   "id": "20261218-russias-top-general-valery-gerasimov-claims-nato-c",
+   "ts": "2026-12-18T18:05:00.000Z",
+   "titel": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+   "resume": "",
+   "kilde": "Meduza",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNU1BHV1NjenVCc0JIQ05iZEVIX1VSOHdGcmtxQnFvODZ0T3E3RXZGR3JQSXZLM2lhS2lEOWJScFQyQ21CckxOQkFxN0FUeG5YbjhQVF9tendjamgydk1VajI5SzdUMy1MRmprbWp0NHRhT2FKTFpUWi1FTEk0MnVEbmxBajdOTnM5TElNOW1mNzVYY2lGMkc2M0RCOWR5YkY1bHpTVXBUc014aTJSQUZBYTZuUzZZVkdJRFNzbGRZaTlFQXdrQjlEVmg3Nm5vcjFObHBIaHh6T0tLamNoOUVHT0FKQ25JVzUxSnhmU1ZjTG9EalNUcmp0TjJtbWxteWdhSlRSWFBxYm9SemV6ZWZFc2I1bzZoUTJoeDVDVzAtSGpKX2lrUFRVUUZR0gGvAkFVX3lxTE1rWHBEcjNhS2hTdW9qdWNvQ3JoRjRHcEp2Yk5TTDcwUlc3bWtIM0R4ZVB6dUJQWHFOM3Ywb0xuMHhHUmpiVmE0enZKNjdJQzBhb0ltZEJPb0w0clUyWDJzeGdsN20yLUh2VjZYRV9PUlJmT0xvLUZ2eTZVVkFYckZyZGJyVGVvaVkzRGYwbTRxbERnektQa2VFUl9YSWxkZ3RKSHZwX2JOTkpTMkV2Y2RFMmhwaGJzUjUzaXpWWXNKQlZXdDBURnQycjltX3hfTlJ0bllMNnAwNlhFU3dHSlRDaktPSlVUUC1WTk9UcktuR0xaMjlBTW9WYjdjSzRNdmlwbUItcTdwcDd5UjVleXhhU2dFR2s5bEU0N1pBemhLRkRUejdxQlMwbm1FcDlrYw?oc=5",
+   "zone": "kaliningrad",
    "scen": [
     "B",
     "C"
    ],
+   "ind": "i1",
    "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Russisk general: Nato kan samle 300.000 soldater ved grænsen på en måned",
-   "ts": "2026-12-18T17:10:00Z",
-   "url": "https://www.aol.com/articles/russia-issues-sick-nuclear-strike-163600000.html",
-   "zone": "kaliningrad",
-   "id": "20261218-general-atomtrussel",
-   "via": "Claude",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.643Z",
    "ogsaa": [
-    {
-     "id": "20261218-russias-top-general-valery-gerasimov-claims-nato-c",
-     "ts": "2026-12-18T18:05:00.000Z",
-     "titel": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-     "resume": "",
-     "kilde": "Meduza",
-     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNU1BHV1NjenVCc0JIQ05iZEVIX1VSOHdGcmtxQnFvODZ0T3E3RXZGR3JQSXZLM2lhS2lEOWJScFQyQ21CckxOQkFxN0FUeG5YbjhQVF9tendjamgydk1VajI5SzdUMy1MRmprbWp0NHRhT2FKTFpUWi1FTEk0MnVEbmxBajdOTnM5TElNOW1mNzVYY2lGMkc2M0RCOWR5YkY1bHpTVXBUc014aTJSQUZBYTZuUzZZVkdJRFNzbGRZaTlFQXdrQjlEVmg3Nm5vcjFObHBIaHh6T0tLamNoOUVHT0FKQ25JVzUxSnhmU1ZjTG9EalNUcmp0TjJtbWxteWdhSlRSWFBxYm9SemV6ZWZFc2I1bzZoUTJoeDVDVzAtSGpKX2lrUFRVUUZR0gGvAkFVX3lxTE1rWHBEcjNhS2hTdW9qdWNvQ3JoRjRHcEp2Yk5TTDcwUlc3bWtIM0R4ZVB6dUJQWHFOM3Ywb0xuMHhHUmpiVmE0enZKNjdJQzBhb0ltZEJPb0w0clUyWDJzeGdsN20yLUh2VjZYRV9PUlJmT0xvLUZ2eTZVVkFYckZyZGJyVGVvaVkzRGYwbTRxbERnektQa2VFUl9YSWxkZ3RKSHZwX2JOTkpTMkV2Y2RFMmhwaGJzUjUzaXpWWXNKQlZXdDBURnQycjltX3hfTlJ0bllMNnAwNlhFU3dHSlRDaktPSlVUUC1WTk9UcktuR0xaMjlBTW9WYjdjSzRNdmlwbUItcTdwcDd5UjVleXhhU2dFR2s5bEU0N1pBemhLRkRUejdxQlMwbm1FcDlrYw?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T08:27:24.643Z"
-    },
     {
      "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
      "ts": "2026-12-19T11:38:00.000Z",
