@@ -1,10 +1,11 @@
 {
- "opdateret": "2027-01-01T15:17:27.506Z",
+ "opdateret": "2027-01-01T15:32:50.820Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -16794,24 +16795,6 @@
      "tilfoejet": "2026-12-19T13:15:00.796Z"
     }
    ]
-  },
-  {
-   "id": "20261218-kaliningrad-russias-plan-for-military-buildup-need",
-   "ts": "2026-12-18T15:27:52.000Z",
-   "titel": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
-   "resume": "",
-   "kilde": "The Conversation",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU2lHanNXc3JtQ21aMmZEUndIc2wxUUt0eG1HeXNqQU9VemxCV1NXNThTOXNGSXNzcWdxVFRIS2lrWW1leWNWX0NYbERBUVM0UVd3QVVZUzZCQTBqZGg0Y3ZaOGs5RHRGc3BmQVlCaUMtRk5EVnZNZjliWnRqeDVWRkNLZzA3MGRLOUx6UlNBYjVkRmpqal9LeTZMYS03RG1TbF9ZXzktYXNEMXVsUUdlVS1wS01KUmFoWnE0?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "ind": "i1",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.641Z",
-   "ogsaa": []
   }
  ]
 }
