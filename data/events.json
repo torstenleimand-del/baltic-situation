@@ -1,8 +1,7 @@
 {
- "opdateret": "2027-01-01T18:16:39.279Z",
+ "opdateret": "2027-01-01T18:33:00.287Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "5 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-фінляндія-приєдналася-до-інтегрованої-системи-прот",
@@ -32,7 +31,22 @@
    "tilfoejet": "2027-01-01T18:16:32.381Z",
    "orig": "Фінляндія приєдналася до інтегрованої системи протиповітряної та протиракетної оборони НАТО",
    "oversat": true,
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20270101-finland-joins-natos-integrated-air-and-missile-def",
+     "ts": "2027-01-01T18:17:20.000Z",
+     "titel": "Finland joins NATO’s integrated air and missile defense system",
+     "resume": "",
+     "kilde": "Operativ Məlumat Mərkəzi",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRHLWtsc2JKQ0NxUGJfUGVVRHJnLUp6ajZfMklPWnhkQ0dLR0JMX0JtQW1zR2xrZkVqblZFeDJKa1ppVWlqcHhGXzdEcHNDWlYzaFNNbVdOQW9GWWRGcEdsekthejhWMlh5b1VBdks1V1hnWEI2YmVJZlRpN1h3SGdvZHppY3FVSlk2cDBDRGhtRUFQd0lYUmVDUEsxUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T18:33:00.017Z"
+    }
+   ]
   },
   {
    "id": "20270101-президент-финляндии-стубб-о-дипломатии-говорить-мя",
