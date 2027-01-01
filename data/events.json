@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T15:47:25.622Z",
+ "opdateret": "2027-01-01T16:02:52.825Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-message-received-russia-to-nato-dare-to-touch-kali",
@@ -16269,6 +16269,36 @@
    "ogsaa": []
   },
   {
+   "id": "20261219-ukraina-40-000-ryska-soldater-ska-förstärka-kalini",
+   "ts": "2026-12-19T09:58:20.000Z",
+   "titel": "Ukraina: 40 000 ryska soldater ska förstärka Kaliningrad",
+   "resume": "",
+   "kilde": "https://morgonbladet.se/",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXF3VDdQMWxvSk9vc0hNMzBKSUp2Nnd6YjdLaUQ1S1NYTWNnT1dLeWJXT3A4dkRkcmppZTgxVzNmTnNzTlNuY2x5UDR5NU96ZVQ0YjBFeUhuSVpYcDFuNDhWZnhzclRqVGs2Z1BPWE5jLTVOT1cySkFMNmVra3hQLXZlUzBrYUdfZzJVUUN6Skw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T13:15:00.800Z",
+   "ogsaa": [
+    {
+     "id": "20261219-russia-has-transferred-most-of-its-forces-from-kal",
+     "ts": "2026-12-19T12:05:00.000Z",
+     "titel": "Russia Has Transferred Most of Its Forces From Kaliningrad to Ukraine, Where They Are Being Destroyed — Lithuanian Foreign Minister",
+     "resume": "",
+     "kilde": "uatv.ua",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkxJcl9DWVRtN2Y3UzU0UEhYQXp3Um5VdFd3cGNKU2trQ2ZzNVgzQnIwdE5ScC1taTIxWWV2YkRraUlMZGZiYXk3bm5tVGV3dmpGMVNIYXV2X1JGY190UE5BWWxDR0FSaS15MW1yS2ZUWkxNeUJCLTBKaUFjSTgxUnBNMlFHcW8xanJDWWhLSTR6TzF4Z2RQaHcxdVhEdTM2VExEc1FJMTY5czFhZ0s1NzB1b2RYOHE4V2NVd19fQWtzVWV2NVA2dGI1aGNGM2xvMk5HaTJqRjFQdzZ0dk5HTHNn?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T13:15:00.796Z"
+    }
+   ]
+  },
+  {
    "id": "20261219-a-russianpolish-deescalation-deal-is-the-key-to-av",
    "ts": "2026-12-19T09:13:00.000Z",
    "titel": "A Russian-Polish De-Escalation Deal Is The Key To Averting A NATO Invasion Of Kaliningrad",
@@ -16784,53 +16814,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.643Z",
    "ogsaa": []
-  },
-  {
-   "id": "20261218-russias-main-forces-from-kaliningrad-have-been-tra",
-   "ts": "2026-12-18T15:58:05.000Z",
-   "titel": "Russia’s main forces from Kaliningrad have been transferred to Ukraine, where the Ukrainian Armed Forces are successfully destroying them – Lithuania’s foreign minister",
-   "resume": "",
-   "kilde": "Українські Національні Новини (УНН)",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbmdINXFtZGJaTlZ3VDV4OUdwN0xSLVAzTVJWTG1Wa3RXcU91VnNnX3QweHNvaWNCZExYNmVLM0JGbk0xby13bDhyd09GVnN0OGxPUm0xYTl5TUN2N0UxaUx2dFMzd2xqRWxCUTVHOFJoZ1NTRC11WUh4QW9JYVRQNnhtbk11U2c4dUZZVEx3WEZ6U1RqaG0za3FLNXBoZFk1MWtKWVFxYnVrZWhBZUlFVzNaNktONTZVXzRZbC1iZFc1NjJzT1cyeWdHbS01ZEc5Sm1yZXRnUDVjTnpJOUtFcnVlY250RnVUMmJVV0tKU2tXdklIbXZBQ3FjU2dlaWhHXzhvSHBDSzZidjRpRkJzeS1zbjLSAZMCQVVfeXFMT09NTGg2S2dITmZfRjgxLXFJUWFlTGxCajE3M0NzbGJscWtFSkN1ejZ5bDN2YWhEbWxJcmM3S1JLX2M1OVhoQjNEeDF6YzlPNUVSTGNGb2loZGpxME55b1RvVDJKSTVsWk9adjduQ2MyZUxXeTc2N3pqNmNpNHdhazc0TF9tWU5oMzJvbzNmaTVHTU01dmlPZmdBUUMtQkFuc25wVEdYVmlsemtFUnBvNGFkRjFnU2RtV0hSUkJpT2dhYThuUkRHMzJlUndpN1RTeFVRdFFhUExqSjBpNXBiNWR2RnVnejRRdkNFYUNkZVBjS1VXZVNSMjZPQ1cwWnJXS3N6ZTRZbXUzYjhkajdCdTdUT1U?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "ind": "i1",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": [
-    {
-     "id": "20261219-ukraina-40-000-ryska-soldater-ska-förstärka-kalini",
-     "ts": "2026-12-19T09:58:20.000Z",
-     "titel": "Ukraina: 40 000 ryska soldater ska förstärka Kaliningrad",
-     "resume": "",
-     "kilde": "https://morgonbladet.se/",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXF3VDdQMWxvSk9vc0hNMzBKSUp2Nnd6YjdLaUQ1S1NYTWNnT1dLeWJXT3A4dkRkcmppZTgxVzNmTnNzTlNuY2x5UDR5NU96ZVQ0YjBFeUhuSVpYcDFuNDhWZnhzclRqVGs2Z1BPWE5jLTVOT1cySkFMNmVra3hQLXZlUzBrYUdfZzJVUUN6Skw?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T13:15:00.800Z"
-    },
-    {
-     "id": "20261219-russia-has-transferred-most-of-its-forces-from-kal",
-     "ts": "2026-12-19T12:05:00.000Z",
-     "titel": "Russia Has Transferred Most of Its Forces From Kaliningrad to Ukraine, Where They Are Being Destroyed — Lithuanian Foreign Minister",
-     "resume": "",
-     "kilde": "uatv.ua",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkxJcl9DWVRtN2Y3UzU0UEhYQXp3Um5VdFd3cGNKU2trQ2ZzNVgzQnIwdE5ScC1taTIxWWV2YkRraUlMZGZiYXk3bm5tVGV3dmpGMVNIYXV2X1JGY190UE5BWWxDR0FSaS15MW1yS2ZUWkxNeUJCLTBKaUFjSTgxUnBNMlFHcW8xanJDWWhLSTR6TzF4Z2RQaHcxdVhEdTM2VExEc1FJMTY5czFhZ0s1NzB1b2RYOHE4V2NVd19fQWtzVWV2NVA2dGI1aGNGM2xvMk5HaTJqRjFQdzZ0dk5HTHNn?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T13:15:00.796Z"
-    }
-   ]
   }
  ]
 }
