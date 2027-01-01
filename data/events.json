@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T15:32:50.820Z",
+ "opdateret": "2027-01-01T15:47:25.622Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20270101-message-received-russia-to-nato-dare-to-touch-kali",
@@ -80,6 +80,24 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2027-01-01T12:17:01.224Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20270101-nato-assesses-russias-potential-military-reinforce",
+   "ts": "2027-01-01T12:01:04.000Z",
+   "titel": "NATO Assesses Russia’s Potential Military Reinforcement of Kaliningrad",
+   "resume": "",
+   "kilde": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVFXN2ZmanNORDZaeFFPNVg5eFA5Qm4wR09UZlE4cGlEU0NjMnIwZ2ZQLUNma2hxdFNBWFE4Rktsb3IzakRSVm5sTTR3ZjR1UDB2dVo5M09nTS1TT0txUzBWTWxGRWdKeHRFLXJ4TkZaN1ktMENQSHQxRmVGYzI0LUxJX2xQZHVQYnE0YjUwWkpyYTlIQUZyUDhRaVdrM0w3bmczU2p0cExPeFBWRldXOA?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-01T15:47:25.260Z",
    "ogsaa": []
   },
   {
@@ -13665,6 +13683,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T01:17:22.799Z"
+    },
+    {
+     "id": "20261231-russia-and-ukraine-exchange-more-prisoners-as-new-",
+     "ts": "2026-12-31T20:15:31.000Z",
+     "titel": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "resume": "",
+     "kilde": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T15:47:25.261Z"
     },
     {
      "id": "20261231-russia-ukraine-trade-accusations-of-breaking-ny-tr",
