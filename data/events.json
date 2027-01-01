@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T19:47:23.535Z",
+ "opdateret": "2027-01-01T20:02:37.124Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
@@ -14050,6 +14050,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T15:03:33.427Z"
+    },
+    {
+     "id": "20270101-finland-joins-nato-joint-air-defence-network-after",
+     "ts": "2027-01-01T19:51:18.000Z",
+     "titel": "Finland joins NATO joint air defence network after Kh-101 missile incident",
+     "resume": "",
+     "kilde": "UkrMedia News",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wU012MGtqSW5TZ2RtOUhLT0VuZV9jcHVFQlZzempqWlphV0pqcDdUX01DbTVCTmVIV1k1cDB5QmdyTHA3bDdVUkNWWFlCZi00cERQX3JBM05PYUhBSF9fbFNQN3JPdWZoTHI4WlIzd2RqeE5yZXRHc3NHc0dnOEk?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T20:02:36.773Z"
     }
    ]
   },
@@ -16969,24 +16983,6 @@
    "zone": "riga",
    "id": "20261218-nb8-hybrid",
    "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-russias-sabotage-plot-in-romania-gives-nato-the-ul",
-   "ts": "2026-12-18T19:55:45.000Z",
-   "titel": "Russia’s sabotage plot in Romania gives NATO the ultimate excuse to invade Kaliningrad? | Putin, War | Hindustan Times",
-   "resume": "",
-   "kilde": "Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeXdCR1dnYVozLVdXNkU1SndpMlp1ZmZsV1R2aTlOZU5mZU5LVklnRGlyLU5TSGJsYVRsc2RFLUx2alhjbzYzbmdPM1NwQ1owUFRJLXJDc01kLVBpNHQyYXREZUVlWXpIRUVfMGNWVlhkMVBoa3U1eGFnTEJUajN6WTh6NmVmRGdEeUsxMXYtMUhfd1JObXdTNGNHV2szRjdLdWtmNVF0Wkg0MUlFT0NCTU1Mc29hQ1pNRGZ1czA5QVZFU1M0VjcwZWZQTXE4YWFPTGpSU2puRjZ0ZjBMWmRvSkpiSFZnTTgyYzJtVGlKQmcwM2ZWVHIySdIB_gFBVV95cUxQbDFxeG0tUXVkYkFjSHFpaGplekF0VmVYYmNyZjFtc1Q4aDFPbUt3cTlYYU94aWIwbkM5Vnh1ZVR2cTY1NnZvVnZ3aURIclpEdlM3SWV2VmJvNlYzbUZDdXFqakpZN19wVzlLdjdhSFk0NzBpREtQTVI1aGs1Z0xSY2dVQ3hybGlUYU9VNzczb2ZNRVU0elMzZkZXVG5YUGJaRjNrdmlWNmZVa0xRWXlvUjFSSERkeWd2UWhRNWlCMWlLOUZQRnpSOTJmN0lVSEFTLW1QYW02SkE5YnEwSm9TYW8yb3IzdEdJNktRdDNXaFhwd2t5QWFWZURCZndWdw?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "A",
-    "B"
-   ],
-   "ind": "i8",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
    "ogsaa": []
   }
  ]
