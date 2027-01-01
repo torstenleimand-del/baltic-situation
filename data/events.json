@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T14:47:28.072Z",
+ "opdateret": "2027-01-01T15:03:33.775Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "3 nye hændelser",
  "events": [
   {
    "id": "20270101-message-received-russia-to-nato-dare-to-touch-kali",
@@ -587,6 +587,20 @@
      "tilfoejet": "2027-01-01T13:17:21.452Z"
     },
     {
+     "id": "20270101-finnish-president-assesses-prospects-of-war-in-ukr",
+     "ts": "2027-01-01T14:13:00.000Z",
+     "titel": "Finnish president assesses prospects of war in Ukraine ending soon",
+     "resume": "",
+     "kilde": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVzJ3V05uRDl5czNuYmtDeERnWkJmNWxTaXQ5ZjJmMDBwbVgwbTNVRF92NzBid2pjMVhBdXdKMW1HUzhnak1kdHNKN0RpeXBzaEYxWEkwdUtzNWQwNXlSWnR1NDLSAXBBVV95cUxPOFdMRld1dWhJOEo0ZlhPVW9sMTMwaWNROWJyQk04OGM1OEVMbXB5NHpWZWdxU1Rvak5laGhtVEtXNkxWN04yLWpWZjc1czdESEM4M0x1cTk2bTlQaW1vNk16LVN4dG5ibms1N2dROXhH?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T15:03:33.427Z"
+    },
+    {
      "id": "20270101-finnish-president-stubb-does-not-expect-the-war-in",
      "ts": "2027-01-01T14:22:23.000Z",
      "titel": "Finnish President Stubb does not expect the war in Ukraine to end soon and vows to continue supporting Kyiv",
@@ -599,6 +613,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T14:32:22.457Z"
+    },
+    {
+     "id": "20270101-russias-war-against-ukraine-will-not-end-soon-finl",
+     "ts": "2027-01-01T14:27:00.000Z",
+     "titel": "Russia’s war against Ukraine will not end soon, Finland will continue supporting Kyiv – Stubb",
+     "resume": "",
+     "kilde": "Цензор.НЕТ",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHFweEJ1X1lYMmJBQTJLNVZvQ0F4UHVaM2RXdWFoWlRWTzhyUjdmM21jdUpEamFiRmxad0V4UG1UczVoVmdTVUs3b3ZELXdxYTNyeHV2X2RNVUJ4Q3NVc3Y3d3FtcHRlaTZoYTdnT09zMmgxRDJvaDRDUHdfQjc3N3BZV0VLVjlaR2NPYUVCeGVvSnduOWt3RWN0NjY1VzJKNnZoOEdQRmtNNHYwLS15VHlYdTFQZFFuaEdvVGFoeXMtcm8?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T15:03:33.427Z"
     }
    ]
   },
@@ -13723,6 +13751,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T12:17:01.223Z"
+    },
+    {
+     "id": "20270101-video-kyiv-residents-pessimistic-about-48hour-ceas",
+     "ts": "2027-01-01T12:39:48.000Z",
+     "titel": "Video: Kyiv residents pessimistic about 48-hour ceasefire between Russia and Ukraine",
+     "resume": "",
+     "kilde": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV0gwSk50MHlwSDJFVWpweVgzajhRejBzUGduZG5JUGhPdHRwcUJBRXo2YlhkTkxFMHJMQ0NiQnJiSk9BSWNiekNFMkpnbHpOVkM0WTNyMzNzYTZCOWpjcGR6QlplV1JGSUVCb0lzaWp5ZTRvZUNaQm9lSW5CcDNKekhpWnhSSEk5Wk0tNEJXZHI0NF9lbkhxMjUyblFJMVB4SC1kZF9wY2RVaXg3NTlKS1BWT1ZwZw?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T15:03:33.427Z"
     }
    ]
   },
@@ -16785,21 +16831,6 @@
      "tilfoejet": "2026-12-19T08:27:24.641Z"
     }
    ]
-  },
-  {
-   "id": "20261218-edf-intel-chief-russia-waging-an-information-war-i",
-   "ts": "2026-12-18T14:58:00.000Z",
-   "titel": "EDF intel chief: Russia waging an information war in the Baltic",
-   "resume": "Russia continues to launch large-scale attacks on Ukraine's energy infrastructure and wage an active information war in the Baltic Sea region, Col. Ants Kiviselg, head of the EDF Intelligence Center, said",
-   "kilde": "ERR News",
-   "url": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic",
-   "zone": "ostersoen",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "ERR News",
-   "tilfoejet": "2026-12-19T08:27:24.645Z",
-   "ogsaa": []
   }
  ]
 }
