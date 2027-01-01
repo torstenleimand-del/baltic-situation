@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T09:16:58.562Z",
+ "opdateret": "2027-01-01T09:32:13.632Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -16746,23 +16746,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.644Z",
-   "ogsaa": []
-  },
-  {
-   "ind": "",
-   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
-   "resume": "Ifølge finske myndigheder har russiske efterretningstjenester forsøgt at overtage Signal-konti hos finske embedsmænd, der arbejder med udenrigs- og sikkerhedspolitik.",
-   "scen": [
-    "A"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:17:24Z",
-   "titel": "Finland: russisk efterretning forsøgte at kapre embedsmænds Signal-konti",
-   "ts": "2026-12-18T09:17:00Z",
-   "url": "",
-   "zone": "",
-   "id": "20261218-finland-signal-hacking",
-   "via": "Claude",
    "ogsaa": []
   }
  ]
