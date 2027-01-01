@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T03:03:15.743Z",
+ "opdateret": "2027-01-01T03:18:18.224Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20270101-ulykke-i-knudsker-sender-helikopter-på-vingerne",
+   "ts": "2027-01-01T03:03:00.000Z",
+   "titel": "Ulykke i Knudsker sender helikopter på vingerne",
+   "resume": "Lidt før klokken 03.00 nytårsnat var en helikopter på vingerne i Knudsker omkring Stubbeløkke Stenbrud. En ung mand var faldet i stenbruddet og var landet så langt nede, at Bornholms Brandvæsen ikke selv kunne få ham op. Det fortæller vagthavende ved Bornholms Brandvæsen, Per Zarzycki, og tilføjer, at Beredskabstyrelsen har bistået med at få manden op og finde ham. Hvordan manden er faldet i vides",
+   "kilde": "TV2 Bornholm",
+   "url": "https://www.tv2bornholm.dk/bornholm/ulykke-i-knudsker-sender-helikopter-pa-vingerne-de062",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "TV2 Bornholm",
+   "tilfoejet": "2027-01-01T03:18:17.960Z",
+   "ogsaa": []
+  },
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
    "ts": "2026-12-31T21:00:00.000Z",
