@@ -1,11 +1,10 @@
 {
- "opdateret": "2027-01-01T06:02:22.240Z",
+ "opdateret": "2027-01-01T06:17:29.129Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-polen-varsler-militærøvelse-til-8-jan",
