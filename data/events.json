@@ -1,10 +1,11 @@
 {
- "opdateret": "2027-01-01T16:32:33.029Z",
+ "opdateret": "2027-01-01T16:47:24.247Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-війська-росії-в-калінінграді-плани-путіна-щодо-пос",
@@ -259,6 +260,20 @@
      "tilfoejet": "2027-01-01T12:46:50.614Z",
      "orig": "Эстония разместила военных на постоянной основе в Нарве у границы с Россией",
      "oversat": true
+    },
+    {
+     "id": "20270101-estonia-establishes-permanent-infantry-brigade-pre",
+     "ts": "2027-01-01T13:03:04.000Z",
+     "titel": "Estonia Establishes Permanent Infantry Brigade Presence in Narva Near Russian Border",
+     "resume": "",
+     "kilde": "Военное дело",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc290eHZROWltQlVRcmVGdGw3bm04ekEzQWNsVTJoNFduaHFGOXRnaXlGZzF4c3A4dTFBNDBzZzU2c1RLWThLNER5X3JYYTFTaXFfeVFMeWR6Q25KdnBkeFIwUno5UEs3Sjg3UTY4RFVkMk90MThZZkdYSzhTLVZNUVNUa3hVWjhJV192TmRyVDhhOUJqMzBjQnpDalpvOE1VdExNcHNjYmVkejYyaGg3aWhpSWNsaEMwYm83azVmeWVmSDg?oc=5",
+     "zone": "narva",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-01T16:47:23.965Z"
     }
    ]
   },
@@ -16848,23 +16863,6 @@
      "tilfoejet": "2026-12-20T18:47:46.076Z"
     }
    ]
-  },
-  {
-   "id": "20261218-russia-issues-sick-nuclear-strike-threat-to-uk-in-",
-   "ts": "2026-12-18T16:41:52.000Z",
-   "titel": "Russia issues sick nuclear strike threat to UK in chilling '800,000 troops' warning",
-   "resume": "",
-   "kilde": "AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXBZazRHSi1WR1hQZ1RaQzNEanNVenJ3dmZPUmNtSXhrQUNIbDVMMzU4RjJoMEI5ZzZuWV9WS1dnZkhUZ1Q4a0F0cDJQU196V0E0WE5KbklwWFZhUVk2WmxjeE9ZUjZzN1BCbnZqdWpLcnZWSEdBaVNpR1BVWTlMQ2Qxdw?oc=5",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": []
   }
  ]
 }
