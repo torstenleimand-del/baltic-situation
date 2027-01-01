@@ -1,7 +1,8 @@
 {
- "opdateret": "2027-01-01T18:33:00.287Z",
+ "opdateret": "2027-01-01T18:46:55.078Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -17,21 +18,37 @@
  "note": "1 nye hændelser",
  "events": [
   {
-   "id": "20270101-фінляндія-приєдналася-до-інтегрованої-системи-прот",
+   "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
    "ts": "2027-01-01T17:30:00Z",
-   "titel": "Finland har tilsluttet sig NATO's integrerede luft- og missilforsvarssystem",
+   "titel": "Finland har tilsluttet sig NATOs luftrumsovervågningssystem: Adgang til radar-, satellit- og AWACS-data",
    "resume": "",
-   "kilde": "interfax.com.ua",
-   "url": "https://interfax.com.ua/news/general/1260936.html",
+   "kilde": "news.mail.ru",
+   "url": "https://news.mail.ru/politics/73686449/",
    "zone": "finland",
    "scen": [],
    "ind": "",
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
-   "tilfoejet": "2027-01-01T18:16:32.381Z",
-   "orig": "Фінляндія приєдналася до інтегрованої системи протиповітряної та протиракетної оборони НАТО",
+   "tilfoejet": "2027-01-01T18:46:53.203Z",
+   "orig": "Финляндия присоединилась к системе наблюдения за воздушным пространством НАТО : доступ к данным радаров , спутников и AWACS",
    "oversat": true,
    "ogsaa": [
+    {
+     "id": "20270101-фінляндія-приєдналася-до-інтегрованої-системи-прот",
+     "ts": "2027-01-01T17:30:00Z",
+     "titel": "Finland har tilsluttet sig NATO's integrerede luft- og missilforsvarssystem",
+     "resume": "",
+     "kilde": "interfax.com.ua",
+     "url": "https://interfax.com.ua/news/general/1260936.html",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T18:16:32.381Z",
+     "orig": "Фінляндія приєдналася до інтегрованої системи протиповітряної та протиракетної оборони НАТО",
+     "oversat": true
+    },
     {
      "id": "20270101-finland-joins-natos-integrated-air-and-missile-def",
      "ts": "2027-01-01T18:17:20.000Z",
