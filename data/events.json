@@ -1,11 +1,10 @@
 {
- "opdateret": "2027-01-01T13:17:21.812Z",
+ "opdateret": "2027-01-01T13:32:21.933Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-suomi-liittyi-naton-ohjuspuolustukseen-jos-venäjän",
@@ -16749,24 +16748,6 @@
    "sikkerhed": "ubekræftet",
    "via": "ERR News",
    "tilfoejet": "2026-12-19T08:27:24.645Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-kremlin-says-british-french-troops-in-narva-would-",
-   "ts": "2026-12-18T13:18:51.000Z",
-   "titel": "Kremlin Says British, French Troops in Narva Would Mean New Confrontation",
-   "resume": "",
-   "kilde": "The Eastern Herald",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXBmOTRCVU9Pd1Vjc05hN3dqbHAzNFJydlJrQnlBeFplRTBjRU16WFo4QlVUdTd3aGtDc1VxN1BLVDA4bXRfUTh2YmlBTE5FS0t5S243elpRRFlyZXNOUkgtMnQ1LUhmZ2t4R1dlelJMZEZLci1JLS1OVkQzY0ZOQm9RN0RQY0k?oc=5",
-   "zone": "narva",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "ind": "i1",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
    "ogsaa": []
   }
  ]
