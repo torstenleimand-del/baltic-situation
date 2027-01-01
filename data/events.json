@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T00:03:21.878Z",
+ "opdateret": "2027-01-01T00:17:59.460Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
@@ -2065,7 +2065,26 @@
    "via": "AIS",
    "tilfoejet": "2026-12-31T00:17:56.673Z",
    "type": "data",
-   "ogsaa": []
+   "ogsaa": [
+    {
+     "id": "20261229-1-mistænkt-skyggeflådeskib-passerede-bornholm-29-d",
+     "ts": "2026-12-29T22:59:00Z",
+     "titel": "1 mistænkt skyggeflådeskib passerede Bornholm 29. december",
+     "resume": "ONIKS (Rusland, 30 km fra øen, mod FOR ORDER). I alt 16 skibe fra listerne i danske farvande. Fra Søfartsstyrelsens AIS-data, ca. 3 døgn forsinket.",
+     "kilde": "Søfartsstyrelsen AIS (måling)",
+     "url": "https://www.opensanctions.org/#dma-bornholm-2026-12-29",
+     "zone": "bornholm",
+     "scen": [
+      "A",
+      "E"
+     ],
+     "ind": "i9",
+     "sikkerhed": "ubekræftet",
+     "via": "AIS",
+     "tilfoejet": "2027-01-01T00:17:59.181Z",
+     "type": "data"
+    }
+   ]
   },
   {
    "id": "20261228-путин-объяснил-нарушение-российским-самолетом-возд",
