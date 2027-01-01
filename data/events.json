@@ -1,10 +1,11 @@
 {
- "opdateret": "2027-01-01T01:32:17.431Z",
+ "opdateret": "2027-01-01T01:46:58.090Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20261231-rusland-sankt-petersborg-varsler-flådeøvelser-i-om",
