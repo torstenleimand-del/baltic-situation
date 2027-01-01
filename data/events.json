@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T08:47:53.961Z",
+ "opdateret": "2027-01-01T09:02:23.712Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-estonia-establishes-permanent-military-presence-in",
@@ -16763,21 +16763,6 @@
    "zone": "",
    "id": "20261218-finland-signal-hacking",
    "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-putin-has-reason-to-be-concerned-about-kaliningrad",
-   "ts": "2026-12-18T09:01:00.000Z",
-   "titel": "Putin Has Reason to Be Concerned About Kaliningrad: Ingram on a Possible NATO Plan and the Isolation of Crimea",
-   "resume": "",
-   "kilde": "24 Канал",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQTM4a2FyMnlXbXVpbVpyVG5qRVk4N3JwVHlWZ1NEeFpjV0VWNUJ2bGV0RW4wNm4wQ0xDSkU0OUJRTFZRWXY2S3d2blRCcjEwdDJ3eEFUbmpoaHRNZVdfS29kdjhLYjBqM2RSdGhuRy1YU3lUM2lYSG5GcDRxVnNlNDVrUjQxN1NxajhldGFYWkRwWHhw0gGaAUFVX3lxTFBpd3g2ZjVmZEQwR2NtSmozTF83X0J4a0ZvOGxTRkprTWE2aWp2aDFMQ0JxYTQyU0c1TFhlc2k3MmdheHo2TGExZFVQS09PQlAyWnI1SEg4ZXRVNktHeFV2MEltNTV0ZVdXR3dYMjZnaFFuSF9vRmc5Zm5vVk1NanZRWmhqT2E0YTJDTVY2c3Q4MHU0TTlxeWR1ZEE?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
    "ogsaa": []
   }
  ]
