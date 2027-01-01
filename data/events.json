@@ -1,7 +1,8 @@
 {
- "opdateret": "2027-01-01T18:02:37.536Z",
+ "opdateret": "2027-01-01T18:16:39.279Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,8 +15,63 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "5 nye hændelser",
  "events": [
+  {
+   "id": "20270101-фінляндія-приєдналася-до-інтегрованої-системи-прот",
+   "ts": "2027-01-01T17:30:00Z",
+   "titel": "Finland har tilsluttet sig NATO's integrerede luft- og missilforsvarssystem",
+   "resume": "",
+   "kilde": "interfax.com.ua",
+   "url": "https://interfax.com.ua/news/general/1260936.html",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2027-01-01T18:16:32.381Z",
+   "orig": "Фінляндія приєдналася до інтегрованої системи протиповітряної та протиракетної оборони НАТО",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20270101-президент-финляндии-стубб-о-дипломатии-говорить-мя",
+   "ts": "2027-01-01T16:30:00Z",
+   "titel": "Finlands præsident Stubb om diplomati: \"Tal blødt, og hav patronerne i løbet\", forsvar og afskrækkelse",
+   "resume": "",
+   "kilde": "news.mail.ru",
+   "url": "https://news.mail.ru/politics/73685867/",
+   "zone": "finland",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2027-01-01T18:16:32.381Z",
+   "orig": "Президент Финляндии Стубб о дипломатии : « говорить мягко и держать патроны в стволе », оборона и сдерживание",
+   "oversat": true,
+   "ogsaa": []
+  },
+  {
+   "id": "20270101-тысячи-нарушений-перемирия-и-собственная-баллистик",
+   "ts": "2027-01-01T16:00:00Z",
+   "titel": "Tusindvis af våbenhvileovertrædelser og eget ballistisk våben – sådan går Ukraine ind i år 2027",
+   "resume": "",
+   "kilde": "24tv.ua",
+   "url": "https://24tv.ua/ru/tysjachi-narushenij-peremirija-sobstvennaja-ballistika-ukraina_n3237110",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2027-01-01T18:16:32.381Z",
+   "orig": "Тысячи нарушений перемирия и собственная баллистика – как Украина встречает 2027 год",
+   "oversat": true,
+   "ogsaa": []
+  },
   {
    "id": "20270101-війська-росії-в-калінінграді-плани-путіна-щодо-пос",
    "ts": "2027-01-01T15:00:00Z",
@@ -1659,6 +1715,25 @@
      "tilfoejet": "2027-01-01T14:47:27.704Z"
     },
     {
+     "id": "20270101-россия-хочет-нарастить-войска-в-калининграде-и-пер",
+     "ts": "2027-01-01T15:30:00Z",
+     "titel": "Rusland ønsker at opbygge sine styrker i Kaliningrad og overføre yderligere styrker dertil – Bild",
+     "resume": "",
+     "kilde": "unn.ua",
+     "url": "https://unn.ua/ru/news/rossiya-khochet-narastit-voiska-v-kaliningrade-i-perebrosit-tuda-dopolnitelnie-sili-bild",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T18:16:32.382Z",
+     "orig": "Россия хочет нарастить войска в Калининграде и перебросить туда дополнительные силы - Bild",
+     "oversat": true
+    },
+    {
      "id": "20270101-росія-хоче-наростити-війська-у-калінінграді-та-пер",
      "ts": "2027-01-01T15:45:00Z",
      "titel": "Rusland ønsker at øge antallet af tropper i Kaliningrad og indsætte yderligere styrker der – Bild",
@@ -1672,6 +1747,22 @@
      "via": "GDELT",
      "tilfoejet": "2027-01-01T16:17:04.060Z",
      "orig": "Росія хоче наростити війська у Калінінграді та перекинути туди додаткові сили - Bild",
+     "oversat": true
+    },
+    {
+     "id": "20270101-генерал-нато-росія-планує-посилити-війська-в-калін",
+     "ts": "2027-01-01T16:15:00Z",
+     "titel": "NATO-general: Rusland planlægger at styrke sine tropper i Kaliningrad Nyheder fra LB. ua",
+     "resume": "",
+     "kilde": "lb.ua",
+     "url": "https://lb.ua/world/2027/01/01/792546_general_nato_rosiya_hoche.html",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "GDELT",
+     "tilfoejet": "2027-01-01T18:16:32.381Z",
+     "orig": "Генерал НАТО : Росія планує посилити війська в Калінінграді новини LB . ua",
      "oversat": true
     }
    ]
@@ -16629,6 +16720,34 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T08:27:24.644Z"
+    },
+    {
+     "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
+     "ts": "2026-12-19T11:38:00.000Z",
+     "titel": "Gerasimov claims NATO is planning blockade of Russia's Kaliningrad region",
+     "resume": "",
+     "kilde": "AzerNews",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BQk9MMjdabDQ3R3FTdGUyVzJJR0hCeTVIVVhIYTlqc01lYnpRd2loQ0I4QVBmX3BCN1l5ckN3bmNPUlBydGFCeWZ3SDlwOHJmczNkRA?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-19T13:15:00.796Z"
+    },
+    {
+     "id": "20261220-nato-has-a-plan-to-neutralize-russian-military-for",
+     "ts": "2026-12-20T10:30:00.000Z",
+     "titel": "NATO has a plan to neutralize Russian military forces in Kaliningrad, said General Tovey",
+     "resume": "",
+     "kilde": "ІА Король Данило",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVPRHBCVHRGNVFDUkM4WGdSMXR1VlVCanZ6VXN3T3JEUzk2c0w4cTdIS0VGdlBybExTUWY5MG5rQzFkWGM0SzdLZXhWVXJxTU5hTGRrNnFfV1ZGQWh6Q3gxT2JHdGYwMEZRLVZQSEJWOWxvSW1nWGJERUdSVEFQdW5xVFhhTDBzWjN1Zk1UWWE0UlFRZEJjYm9zWHRUZWlnemJramtfdGppWDhPeVVuc1ZnRGVvRWJqU1VnSDhxd2lCUERfOGFDR25LVFVfSE5BT3c?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T18:47:46.076Z"
     }
    ]
   },
@@ -16839,71 +16958,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-19T08:27:24.643Z",
    "ogsaa": []
-  },
-  {
-   "ind": "i1",
-   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
-   "resume": "Putin siger, at russisk infrastruktur nær Natos nyeste medlemmer skal øges, samtidig med meldinger om opbygning i Kaliningrad.",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Putin lover at udbygge infrastrukturen ved Natos grænse",
-   "ts": "2026-12-18T18:10:00Z",
-   "url": "",
-   "zone": "kaliningrad",
-   "id": "20261218-putin-natograense",
-   "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "id": "20261218-russias-top-general-valery-gerasimov-claims-nato-c",
-   "ts": "2026-12-18T18:05:00.000Z",
-   "titel": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-   "resume": "",
-   "kilde": "Meduza",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNU1BHV1NjenVCc0JIQ05iZEVIX1VSOHdGcmtxQnFvODZ0T3E3RXZGR3JQSXZLM2lhS2lEOWJScFQyQ21CckxOQkFxN0FUeG5YbjhQVF9tendjamgydk1VajI5SzdUMy1MRmprbWp0NHRhT2FKTFpUWi1FTEk0MnVEbmxBajdOTnM5TElNOW1mNzVYY2lGMkc2M0RCOWR5YkY1bHpTVXBUc014aTJSQUZBYTZuUzZZVkdJRFNzbGRZaTlFQXdrQjlEVmg3Nm5vcjFObHBIaHh6T0tLamNoOUVHT0FKQ25JVzUxSnhmU1ZjTG9EalNUcmp0TjJtbWxteWdhSlRSWFBxYm9SemV6ZWZFc2I1bzZoUTJoeDVDVzAtSGpKX2lrUFRVUUZR0gGvAkFVX3lxTE1rWHBEcjNhS2hTdW9qdWNvQ3JoRjRHcEp2Yk5TTDcwUlc3bWtIM0R4ZVB6dUJQWHFOM3Ywb0xuMHhHUmpiVmE0enZKNjdJQzBhb0ltZEJPb0w0clUyWDJzeGdsN20yLUh2VjZYRV9PUlJmT0xvLUZ2eTZVVkFYckZyZGJyVGVvaVkzRGYwbTRxbERnektQa2VFUl9YSWxkZ3RKSHZwX2JOTkpTMkV2Y2RFMmhwaGJzUjUzaXpWWXNKQlZXdDBURnQycjltX3hfTlJ0bllMNnAwNlhFU3dHSlRDaktPSlVUUC1WTk9UcktuR0xaMjlBTW9WYjdjSzRNdmlwbUItcTdwcDd5UjVleXhhU2dFR2s5bEU0N1pBemhLRkRUejdxQlMwbm1FcDlrYw?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "ind": "i1",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": [
-    {
-     "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
-     "ts": "2026-12-19T11:38:00.000Z",
-     "titel": "Gerasimov claims NATO is planning blockade of Russia's Kaliningrad region",
-     "resume": "",
-     "kilde": "AzerNews",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BQk9MMjdabDQ3R3FTdGUyVzJJR0hCeTVIVVhIYTlqc01lYnpRd2loQ0I4QVBmX3BCN1l5ckN3bmNPUlBydGFCeWZ3SDlwOHJmczNkRA?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T13:15:00.796Z"
-    },
-    {
-     "id": "20261220-nato-has-a-plan-to-neutralize-russian-military-for",
-     "ts": "2026-12-20T10:30:00.000Z",
-     "titel": "NATO has a plan to neutralize Russian military forces in Kaliningrad, said General Tovey",
-     "resume": "",
-     "kilde": "ІА Король Данило",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVPRHBCVHRGNVFDUkM4WGdSMXR1VlVCanZ6VXN3T3JEUzk2c0w4cTdIS0VGdlBybExTUWY5MG5rQzFkWGM0SzdLZXhWVXJxTU5hTGRrNnFfV1ZGQWh6Q3gxT2JHdGYwMEZRLVZQSEJWOWxvSW1nWGJERUdSVEFQdW5xVFhhTDBzWjN1Zk1UWWE0UlFRZEJjYm9zWHRUZWlnemJramtfdGppWDhPeVVuc1ZnRGVvRWJqU1VnSDhxd2lCUERfOGFDR25LVFVfSE5BT3c?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-20T18:47:46.076Z"
-    }
-   ]
   }
  ]
 }
