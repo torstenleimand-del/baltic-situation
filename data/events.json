@@ -1,11 +1,10 @@
 {
- "opdateret": "2027-01-01T15:03:33.775Z",
+ "opdateret": "2027-01-01T15:17:27.506Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "3 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270101-message-received-russia-to-nato-dare-to-touch-kali",
@@ -16797,40 +16796,22 @@
    ]
   },
   {
-   "ind": "i1",
+   "id": "20261218-kaliningrad-russias-plan-for-military-buildup-need",
+   "ts": "2026-12-18T15:27:52.000Z",
+   "titel": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
+   "resume": "",
    "kilde": "The Conversation",
-   "resume": "The Conversation vurderer, at Ruslands kapacitet til at styrke Kaliningrad er begrænset af krigen i Ukraine, som også har trukket på 11. armékorps, der forsvarer eksklaven.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU2lHanNXc3JtQ21aMmZEUndIc2wxUUt0eG1HeXNqQU9VemxCV1NXNThTOXNGSXNzcWdxVFRIS2lrWW1leWNWX0NYbERBUVM0UVd3QVVZUzZCQTBqZGg0Y3ZaOGs5RHRGc3BmQVlCaUMtRk5EVnZNZjliWnRqeDVWRkNLZzA3MGRLOUx6UlNBYjVkRmpqal9LeTZMYS03RG1TbF9ZXzktYXNEMXVsUUdlVS1wS01KUmFoWnE0?oc=5",
+   "zone": "kaliningrad",
    "scen": [
     "B",
     "C"
    ],
+   "ind": "i1",
    "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:20:00Z",
-   "titel": "Analyse: Ruslands planer om oprustning i Kaliningrad skal tages med forbehold",
-   "ts": "2026-12-18T15:15:00Z",
-   "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
-   "zone": "kaliningrad",
-   "id": "20261218-conversation-kaliningrad",
-   "via": "Claude",
-   "ogsaa": [
-    {
-     "id": "20261218-kaliningrad-russias-plan-for-military-buildup-need",
-     "ts": "2026-12-18T15:27:52.000Z",
-     "titel": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
-     "resume": "",
-     "kilde": "The Conversation",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU2lHanNXc3JtQ21aMmZEUndIc2wxUUt0eG1HeXNqQU9VemxCV1NXNThTOXNGSXNzcWdxVFRIS2lrWW1leWNWX0NYbERBUVM0UVd3QVVZUzZCQTBqZGg0Y3ZaOGs5RHRGc3BmQVlCaUMtRk5EVnZNZjliWnRqeDVWRkNLZzA3MGRLOUx6UlNBYjVkRmpqal9LeTZMYS03RG1TbF9ZXzktYXNEMXVsUUdlVS1wS01KUmFoWnE0?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T08:27:24.641Z"
-    }
-   ]
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T08:27:24.641Z",
+   "ogsaa": []
   }
  ]
 }
