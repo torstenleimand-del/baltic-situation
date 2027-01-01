@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-01T14:02:57.022Z",
+ "opdateret": "2027-01-01T14:18:04.494Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,8 +14,42 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20270101-2027-handlar-först-och-främst-om-överlevnad",
+   "ts": "2027-01-01T14:09:48.000Z",
+   "titel": "”2027 handlar först och främst om överlevnad”",
+   "resume": "Ryssland är inte berett till någon som helst kompromiss om vapenvila eller fred. Istället uppvaktar och opinionsbildar Kreml framgångsrikt i världen utanför Europa. Samtidigt blir allt fler ukrainska städer rena helveten att leva i, när glidbomber och drönare terroriserar gatorna.",
+   "kilde": "SVT Nyheter",
+   "url": "https://www.svt.se/nyheter/utrikes/2027-handlar-forst-och-framst-om-overlevnad",
+   "zone": "",
+   "scen": [
+    "C",
+    "D",
+    "F"
+   ],
+   "ind": "i3",
+   "sikkerhed": "ubekræftet",
+   "via": "SVT Nyheter",
+   "tilfoejet": "2027-01-01T14:18:04.227Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20270101-lithuania-buys-ten-magura-boats-for-the-naval-bloc",
+   "ts": "2027-01-01T13:15:00.000Z",
+   "titel": "Lithuania buys ten Magura boats for the naval blockade of Kaliningrad",
+   "resume": "",
+   "kilde": "EADaily",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblI2dVJYa21yVHROTXhkR0cxQkFkLXFxT29Hc201WURqZ2RDcUlTT2YxcEhWbElVVzgycWFKY3g2UmVzcTVMNnlZZDZJbzlOWWV5SkN5dGx2aFAyaGRvV3FYb0lfUnpWd3RSZkNNMVIwX3NRS0M4OUdEUkNudFZMZko2Ml8zdHBJakZFOHZXYmJITkN4dlJ3MGtYZlFlRkpTNERiQlp1VHhVcHhnQmJsUtIBsAFBVV95cUxOblI2dVJYa21yVHROTXhkR0cxQkFkLXFxT29Hc201WURqZ2RDcUlTT2YxcEhWbElVVzgycWFKY3g2UmVzcTVMNnlZZDZJbzlOWWV5SkN5dGx2aFAyaGRvV3FYb0lfUnpWd3RSZkNNMVIwX3NRS0M4OUdEUkNudFZMZko2Ml8zdHBJakZFOHZXYmJITkN4dlJ3MGtYZlFlRkpTNERiQlp1VHhVcHhnQmJsUg?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-01T14:18:04.224Z",
+   "ogsaa": []
+  },
   {
    "id": "20270101-suomi-liittyi-naton-ohjuspuolustukseen-jos-venäjän",
    "ts": "2027-01-01T12:10:07.000Z",
