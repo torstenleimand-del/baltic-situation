@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T07:47:44.731Z",
+ "opdateret": "2027-01-02T08:02:29.688Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
@@ -119,6 +119,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T21:17:21.676Z"
+    },
+    {
+     "id": "20270101-finland-gains-access-to-natos-radar-and-satellite-",
+     "ts": "2027-01-01T21:50:00.000Z",
+     "titel": "Finland gains access to NATO's radar and satellite intelligence - RBC-Ukraine",
+     "resume": "",
+     "kilde": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjJZZFRrRVpqZVZocnJzSWxrTjZmVkEyVmVHN2lRMFZ2dmx3d3BkS3pwUXBtbjBHWUdsUG5ybXlrZGtPNURHNEduYVRzM1JvSmJPcDgySlZyc1RFQU9XT3YtLXdTUl9CUkZvUGRQWnBqNGJfUU5MaWx2bHBKdzZUbEx0R2k3TU5ZcFV6R3Q3YW1zUQ?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T08:02:29.326Z"
     },
     {
      "id": "20270101-after-the-incident-involving-a-russian-missile-fin",
