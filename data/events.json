@@ -1,8 +1,7 @@
 {
- "opdateret": "2027-01-02T12:16:35.001Z",
+ "opdateret": "2027-01-02T12:32:34.820Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
