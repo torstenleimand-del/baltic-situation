@@ -1,11 +1,10 @@
 {
- "opdateret": "2027-01-02T01:03:07.917Z",
+ "opdateret": "2027-01-02T01:17:27.001Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -17015,41 +17014,6 @@
      "tilfoejet": "2026-12-19T08:27:24.642Z"
     }
    ]
-  },
-  {
-   "ind": "i7",
-   "kilde": "Institute for the Study of War",
-   "resume": "ISW vurderer, at nylige udtalelser fra højtstående russiske embedsmænd om Ruslands atomtriade sandsynligvis skal fremstille Moskva som i defensiven over for en påstået Nato-trussel.",
-   "scen": [
-    "B"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:20:00Z",
-   "titel": "ISW: russisk atomretorik skal fremstille Moskva som truet af Nato",
-   "ts": "2026-12-19T01:15:00Z",
-   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-18-2026/",
-   "zone": "",
-   "id": "20261219-isw-atomretorik",
-   "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "ind": "i9",
-   "kilde": "Carnegie Endowment",
-   "resume": "Krigsskibe med atomkapable missiler følger skyggeflådens tankskibe. Europa er splittet om håndhævelse af sanktioner.",
-   "scen": [
-    "A",
-    "E"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Carnegie: russiske krigsskibe eskorterer nu rutinemæssigt tankskibe i Østersøen",
-   "ts": "2026-12-19T01:10:00Z",
-   "url": "https://carnegieendowment.org/research/2026/12/how-russias-shadow-war-undermines-the-trump-administrations-goals-in-europe",
-   "zone": "ostersoen",
-   "id": "20261218-carnegie-eskorte",
-   "via": "Claude",
-   "ogsaa": []
   }
  ]
 }
