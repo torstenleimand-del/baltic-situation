@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T13:02:40.056Z",
+ "opdateret": "2027-01-02T13:17:03.079Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270102-drone-that-crashed-in-latvia-confirmed-as-ukrainia",
@@ -28,6 +28,21 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2027-01-02T12:46:58.688Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20270102-us-spy-plane-circles-russias-kaliningrad-exclave-f",
+   "ts": "2027-01-02T11:31:06.000Z",
+   "titel": "U.S. spy plane circles Russia’s Kaliningrad exclave for hours",
+   "resume": "",
+   "kilde": "The Defence Blog",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnJYNm1YeWpKd2s4ZW1aTFV1NUk1a1hDSlE2dy1aZTI4RU9jWExfQ2xPcjdOaERSNjJVMllNTGtFZ1p5SXNYTElzLVRORU0zRXVucVF1V283TXQyVWo4Q2Q2Y0l1ejdrX3RFY3RKVksyLTgtd1U5OWpLeV9HcHVWWmtFTEJkLVZlQlI5ejR30gGTAUFVX3lxTE4wZXZyaTJQLTJZR28wTFRGYU85VmJYSHc2UGRSLWZHN0hpYU5jaG0xcDE3R3pkODBfd25MSC1MRG1BZHVFejZUTEVtcjZmX2ZIUFlVc2VlT2VKNEVFellFMExYOXU3aW15RFNPTHlJN2pUTkpkOUVUZURVZTJyTi1YSlpCSFg0UWlYZHpWeEh3eXhscw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-02T13:17:02.717Z",
    "ogsaa": []
   },
   {
@@ -16945,21 +16960,6 @@
    "sikkerhed": "ubekræftet",
    "via": "TV2 Bornholm",
    "tilfoejet": "2026-12-19T14:39:02.809Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261219-kamertonmissilen-rysslands-nya-trumfkort-i-arktis-",
-   "ts": "2026-12-19T13:11:19.000Z",
-   "titel": "Kamerton-missilen: Rysslands nya trumfkort i Arktis och Östersjön.",
-   "resume": "",
-   "kilde": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWVDRmpuUnFRQUhXZi03UnNOeUtDNndTdXFXYkJKNWYzXy1qbmV4Q1MzOFd6eU9uOVEwT1hvcmpDZ0J5TUhMNEZqZUZ4bmtQSFBudHhOaTlRUjU0RWN6bHN0NTJXSTFHZ3pWNlg0N3k3dmtFTmZzdUtKOXN1Rm9MTE1YLXpGaU80dkdicEpR?oc=5",
-   "zone": "ostersoen",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T13:15:00.801Z",
    "ogsaa": []
   }
  ]
