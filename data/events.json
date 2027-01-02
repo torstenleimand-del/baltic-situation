@@ -1,10 +1,12 @@
 {
- "opdateret": "2027-01-02T02:32:33.801Z",
+ "opdateret": "2027-01-02T02:47:01.682Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -12,8 +14,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
+   "ts": "2027-01-02T00:15:00Z",
+   "titel": "Nyheder » Dansk Erhverv efterlyser mere hjælp til mindre virksomheder efter voldsom stigning i antallet af sikkerhedshuller : Små virksomheder kan komme i kø til it - hjælp » Bornholm . nu",
+   "resume": "",
+   "kilde": "bornholm.nu",
+   "url": "https://bornholm.nu/nyheder/smaa-virksomheder-kan-komme-i-koe-til-it-hjaelp/145290",
+   "zone": "bornholm",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "GDELT",
+   "tilfoejet": "2027-01-02T02:47:01.328Z",
+   "ogsaa": []
+  },
   {
    "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
    "ts": "2027-01-01T17:30:00Z",
@@ -14192,6 +14209,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T15:03:33.427Z"
+    },
+    {
+     "id": "20270101-us-says-ukraine-truce-holding-as-kyiv-moscow-repor",
+     "ts": "2027-01-01T14:32:02.000Z",
+     "titel": "US Says Ukraine Truce Holding as Kyiv, Moscow Report Thousands of Violations",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVWoyUlFkYk82Q0xOUlkwcV9hZWV4NkhTZHEzRnVJd3JjLWxsUEhiYldiMGphLUkzSWlDbFZSRlJhUEFoZXN4alpOWFBxMUpYUUhta283YjR0NkRJeS1wblFKOWRTeTBEQ05qRENrMllqODVaay1YdmsxRmJKN0FGcVEtU2MwdGNvZml2eV81U3YwOElpWlJJUjJNVVJzX2dsWFRoUTBERFdkLXZWZnBkZngxaWs?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T02:47:01.327Z"
     },
     {
      "id": "20270101-ukrainerussia-war-latest-kyiv-and-moscow-accuse-ea",
