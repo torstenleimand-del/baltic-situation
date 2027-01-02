@@ -1,7 +1,8 @@
 {
- "opdateret": "2027-01-02T11:46:58.919Z",
+ "opdateret": "2027-01-02T12:16:35.001Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -13,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
@@ -175,6 +176,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-02T11:32:12.846Z"
+    },
+    {
+     "id": "20270102-finland-joins-natos-shared-air-and-missile-defense",
+     "ts": "2027-01-02T12:09:02.000Z",
+     "titel": "Finland Joins NATO’s Shared Air and Missile Defense System",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmFKLXNwbnRpVkZLaDN1amhWbGt4OUJ1TDBLUkRtRlVsd1FBTkZNVFEwZFJEQlhpTWVXdFFreXZfclJTa2VtcXhRazlsQzh6aV9kSVVHOHZ1MHpRWTg0RGtIM0xEX3hIbUhjdGhHOU9pUHEzaHhCajFPMkJBdXhnNThsMVJ0LW15TXlzdnpuTDlyMnllb05jUXgwOEI?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T12:16:34.652Z"
     }
    ]
   },
@@ -14370,6 +14385,20 @@
      "tilfoejet": "2027-01-02T06:47:11.651Z"
     },
     {
+     "id": "20270102-finland-joins-natos-air-defense-network-after-down",
+     "ts": "2027-01-02T09:08:47.000Z",
+     "titel": "Finland Joins NATO’s Air Defense Network After Downing Russian Kh-101 Missile on Its Soil",
+     "resume": "",
+     "kilde": "Inkorr",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeURmaDdIQzdMRk1WbnNhRU1lVUJuUjJaNnB1N2pGeXFRY3oyVlR6d1ZBaWg5TnpGZXV5ZkR6c0Q4b194R0ZqVHF1S3prdTh2ampKN0lrZlN1ZmtBMGUtNDkzQnpuS256UDdGRklmVmxOLUZsYXVTMXhiTV9aMW8wdm1Da0ZxTXlURzJTRmJCSWM3bXpkOWtfV2hfNlNpMzdzdWpDM3UzdXNJZ2lwYnNJYWRVYnZzbWZGZmFMRHdpcmNUN1hjUGVyUGlIWmnSAdIBQVVfeXFMTWJ6WW9KQUIxNEV0S3lHcnFQVmNFRW85b0hLTzBoWHp3RV9fekk2d1IyMjZJOFNfQk02T01xcjU1cUFEOXNyX0JzRjN3dEpvT3dQMHVRSjExUS1OYm9NR0MxZXJiSXgxUndYaU5vQW1tZUE4dVFqSkp6MlVtdDMzdzdZcWQzNFBmdURpTVdSTlRRNUZ6Y2RwS29CX1RVZ1NSalNWZnFrZldVaUlBeEdMazdTREdycDBIdm15M3NjTm0yZmE3X0k0VF91YUw3SlNwa2l3?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T12:16:34.653Z"
+    },
+    {
      "id": "20270102-ukraine-invasion-day-1773-thousands-of-ceasefire-v",
      "ts": "2027-01-02T09:32:56.000Z",
      "titel": "Ukraine Invasion Day 1,773: Thousands of ceasefire violations reported",
@@ -16917,21 +16946,6 @@
    "sikkerhed": "ubekræftet",
    "via": "Google News",
    "tilfoejet": "2026-12-19T13:15:00.801Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261219-russia-has-transferred-most-of-its-forces-from-kal",
-   "ts": "2026-12-19T12:05:00.000Z",
-   "titel": "Russia Has Transferred Most of Its Forces From Kaliningrad to Ukraine, Where They Are Being Destroyed — Lithuanian Foreign Minister",
-   "resume": "",
-   "kilde": "uatv.ua",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkxJcl9DWVRtN2Y3UzU0UEhYQXp3Um5VdFd3cGNKU2trQ2ZzNVgzQnIwdE5ScC1taTIxWWV2YkRraUlMZGZiYXk3bm5tVGV3dmpGMVNIYXV2X1JGY190UE5BWWxDR0FSaS15MW1yS2ZUWkxNeUJCLTBKaUFjSTgxUnBNMlFHcW8xanJDWWhLSTR6TzF4Z2RQaHcxdVhEdTM2VExEc1FJMTY5czFhZ0s1NzB1b2RYOHE4V2NVd19fQWtzVWV2NVA2dGI1aGNGM2xvMk5HaTJqRjFQdzZ0dk5HTHNn?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T13:15:00.796Z",
    "ogsaa": []
   }
  ]
