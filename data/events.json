@@ -1,8 +1,7 @@
 {
- "opdateret": "2027-01-02T00:17:22.767Z",
+ "opdateret": "2027-01-02T00:32:18.513Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -15,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
   {
    "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
@@ -342,8 +341,11 @@
    "kilde": "news.mail.ru",
    "url": "https://news.mail.ru/politics/73682780/",
    "zone": "narva",
-   "scen": [],
-   "ind": "",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
    "sikkerhed": "ubekræftet",
    "via": "GDELT",
    "tilfoejet": "2027-01-01T09:46:51.137Z",
@@ -409,6 +411,23 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T16:47:23.965Z"
+    },
+    {
+     "id": "20270102-estonia-stations-troops-permanently-in-narva-on-ru",
+     "ts": "2027-01-02T00:15:02.000Z",
+     "titel": "Estonia Stations Troops Permanently in Narva on Russian Border",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaVdkMUY2VzVYT0VNRmpIanhEUzB3eHI4bk9UYnFoaUlUVHBhcklnVTlYeE1naU5yc0YtV3I4YjQ0M1pkUjdqVE9mTzRXTndwZ04xQUxpSEJVSTdsRU9KRC1GS1diaVRlSEVDRTV3UXUwY05ZQ1NEaXQ4eTdGTE9ZTEVQVTJJMmV1bnlRS2hWeHJ4VUZpYi10RENqOXBKLWptaVpj?oc=5",
+     "zone": "narva",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T00:32:18.148Z"
     }
    ]
   },
@@ -14161,6 +14180,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T23:17:21.567Z"
+    },
+    {
+     "id": "20270102-ukraine-reports-ballistic-missile-drones-as-new-ye",
+     "ts": "2027-01-02T00:16:02.000Z",
+     "titel": "Ukraine Reports Ballistic Missile, Drones as New Year Truce With Russia Expires",
+     "resume": "",
+     "kilde": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUktZXNJNFQ0NFgwU0tJaFFOeFRJT3NldWc1UXpfT1YyTVI2SXBSMjNWVDB0UUt4THNEU0xkdzg0a2Z1YlBhc3czVGhQWEMyTlYyZllPWHhKZ2VFLUJGTC1FX1JUM1hRYl9qYnJSdWpNNGR2RWM5ajlwS0VxZFU2VlFndkd3WmFfTlNLaFgza3JaZzdyQzRMYlIxbTZZVGFjMmpnMHc4eWQ1cDdheGFpQmVCdDRxZ3hW?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T00:32:18.148Z"
     }
    ]
   },
