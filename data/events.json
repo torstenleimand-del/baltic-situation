@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T00:32:18.513Z",
+ "opdateret": "2027-01-02T00:46:58.322Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14,7 +14,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "2 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
@@ -14180,6 +14180,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T23:17:21.567Z"
+    },
+    {
+     "id": "20270101-trt-world-new-years-truce-between-russia-ukraine-e",
+     "ts": "2027-01-01T23:11:15.000Z",
+     "titel": "TRT World - New Year's truce between Russia, Ukraine expires",
+     "resume": "",
+     "kilde": "Howl.link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5LWlQR21fSWt4Sl9ZbHZXdmNiclFueWo5RnRtb0ZIR2FIdnZIZzQxM1gteEVSYzI0UW5N?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T00:46:58.046Z"
     },
     {
      "id": "20270102-ukraine-reports-ballistic-missile-drones-as-new-ye",
