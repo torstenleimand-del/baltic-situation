@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T12:32:34.820Z",
+ "opdateret": "2027-01-02T12:46:58.970Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,23 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
+  {
+   "id": "20270102-drone-that-crashed-in-latvia-confirmed-as-ukrainia",
+   "ts": "2027-01-02T11:56:39.000Z",
+   "titel": "Drone that crashed in Latvia confirmed as Ukrainian / Article",
+   "resume": "",
+   "kilde": "Latvian Public Media",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjZjcDBOYm5sMGFwNHdLYUtmNnQ0cUdTT0M4emxHaFVabV9BdFV4ckJFcmZ3cndrLW5sWW95SWJEWjRRVXlZeDAteGVxeHdrOTBsWGpncEt0V1F4eXNubVdlbDRmcG5vRHFZNmVwNkhPUGVBYWxoSTBjVzFaVEtBbjRxSk91Z29zaVlpR2YxbVRiZjdVR1JnNGVsdlgwZ2hHbkxSNzFSYUpXYVYtVXJ2T2dzU1Y?oc=5",
+   "zone": "riga",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-02T12:46:58.688Z",
+   "ogsaa": []
+  },
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
    "ts": "2027-01-02T00:15:00Z",
