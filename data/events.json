@@ -1,8 +1,7 @@
 {
- "opdateret": "2027-01-02T04:16:26.153Z",
+ "opdateret": "2027-01-02T04:32:09.291Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -17058,23 +17057,6 @@
      "tilfoejet": "2026-12-20T18:47:46.076Z"
     }
    ]
-  },
-  {
-   "ind": "",
-   "kilde": "El País",
-   "resume": "El País beskriver, hvordan Estland møder både militær optrapning og en hybrid strategi med sabotage og spionage fra Rusland, bl.a. med forhindringssystemer få hundrede meter fra grænsen.",
-   "scen": [
-    "A"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:17:24Z",
-   "titel": "El País: Estland står over for russisk trussel på to fronter",
-   "ts": "2026-12-19T04:17:00Z",
-   "url": "https://english.elpais.com/international/2026-12-19/estonia-faces-a-growing-russian-threat-on-two-fronts-military-escalation-and-a-hybrid-strategy-of-sabotage-and-espionage.html",
-   "zone": "narva",
-   "id": "20261219-elpais-estland-trusler",
-   "via": "Claude",
-   "ogsaa": []
   }
  ]
 }
