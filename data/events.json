@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T01:17:27.001Z",
+ "opdateret": "2027-01-02T01:32:48.986Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
@@ -90,6 +90,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T21:17:21.676Z"
+    },
+    {
+     "id": "20270101-after-the-incident-involving-a-russian-missile-fin",
+     "ts": "2027-01-01T22:37:27.000Z",
+     "titel": "After the incident involving a Russian missile, Finland joined NATO’s integrated air and missile defense system",
+     "resume": "",
+     "kilde": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVB3QkMwZmhVcmw5R3ZyTkxQbno1ZDFRU1d6WUs2TXBsYXhaNFBGMUs3MXZmcXhTZzNlQVYtNjEtOFhYVFUwenlBakdRaWtSTjBldUxvQkxUZXF5Ykp0T3JLR2U5T1BsVHhrTHpFOGZBN1pWY1F5LWI1UlN2ODNSMWd5WjNtMVE5Y2lOT09WVmsxTGQxZTk1bEEwMzdzRTAxRE90aDRad3o2Rk8xeGhaa0l1NTVIVVYxOWNzYTlIOW82ZjBYVUl5cE45M1jSAcsBQVVfeXFMTUVrZU9rNU11X3pQN1ZWd2d4Q1gwRHZBVF9mSmhLUlVuNzhmeDMxR1hycjR3bTNjSnY1TWE0dWtmNDZfdEpkVjZGRVpKWnZEZzVnNE1rRFl4cW1fWklhcDBNendpQUU3SThJVGFhNUJsajQyc1gwLXp3ajhKNDNRXzRWTno0YkJmX2tyMVJtWW1lSDllZkFYMkZfd2p3MTE4dnBzZGtZemZ0aFJpaHEtSkJfY1BHRVU2ZThXZHJjVjFkTnJOZWNyajBPQ00?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T01:32:48.625Z"
     }
    ]
   },
