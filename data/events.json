@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T15:03:13.181Z",
+ "opdateret": "2027-01-02T15:17:33.965Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,8 +13,41 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "2 nye hændelser",
  "events": [
+  {
+   "id": "20270102-french-nato-troops-shoot-down-drone-after-romanian",
+   "ts": "2027-01-02T14:56:32.000Z",
+   "titel": "French NATO troops shoot down drone after Romanian airspace breach, authorities say",
+   "resume": "",
+   "kilde": "AOL.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0pBUS1DamtQZ09hVng2bHRlbmhzMEYxNXJvbGZVNHNuQ1l5ck9kZURndmZGOWxrS0l4dkRNWlhOY1JSVTNfS1ZBSkRmd1FXQXhxYTdkUzR1Y1pvbWNyem1jcWh1OHdzWW95ZzlGbDhtLXR3bmdzUk9rRGlzZVBDdg?oc=5",
+   "zone": "",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-02T15:17:33.691Z",
+   "ogsaa": []
+  },
+  {
+   "id": "20270102-french-media-warns-kaliningrad-blockade-could-trig",
+   "ts": "2027-01-02T11:57:03.000Z",
+   "titel": "French Media Warns Kaliningrad Blockade Could Trigger a Russia-NATO War",
+   "resume": "",
+   "kilde": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0RfMmpETFNUcTZFaDhURmZfMUVVQXplb2xoYk1EZTJPeTUweHdVcm5hN0JUY0tIWVRWSHJhc2NIMXFCelNwRkgyX011SWFTeEJXQzlqSkFTaGt5V2dpcHhfajVWYjRTYmRueEx4OVk4MExSbUpnSHFDZEV6cExTY2NWdU5CM0FyVEVNS2ZObGFFRGg3X0tjeU5UZkQ2Z25tMXM5NEtaSjlJLWlyeGRsVUJR?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "D",
+    "E"
+   ],
+   "ind": "i6",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2027-01-02T15:17:33.691Z",
+   "ogsaa": []
+  },
   {
    "id": "20270102-drone-that-crashed-in-latvia-confirmed-as-ukrainia",
    "ts": "2027-01-02T11:56:39.000Z",
