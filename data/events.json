@@ -1,18 +1,18 @@
 {
- "opdateret": "2027-01-02T05:18:38.974Z",
+ "opdateret": "2027-01-02T05:32:10.686Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
+  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
@@ -90,6 +90,20 @@
      "tilfoejet": "2027-01-01T20:16:58.884Z",
      "orig": "Финляндия вошла в систему противовоздушной и противоракетной обороны НАТО",
      "oversat": true
+    },
+    {
+     "id": "20270101-finland-integrated-into-nato-air-and-missile-defen",
+     "ts": "2027-01-01T19:53:21.000Z",
+     "titel": "Finland: integrated into NATO air and missile defence, with data flowing both ways",
+     "resume": "",
+     "kilde": "Cyprus Inform",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYmZ3REhMSDFVSVpBbWNQYjdqM1NVYlllQmRhWFFjTHRRZ3N4Tjd3eEcyRExQWkxvWEh1ZFJIcVlLYmVyNDhhMnlxcV9sVlUyR3ozQmw5RjREeklDcWhtVUJCREEzZ2c1X3ZKN3FFa2RsRnVCUWFWcnRFcWxlWk8zUElwUFBvc1VKSXR2a281dms0aUQxUjM2SkJDZUlRcWpWNHRFbkpNMHg5Nkt3YlpyaVdzbjNVWmc?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T05:32:10.478Z"
     },
     {
      "id": "20270101-finland-joined-natos-integrated-air-defense-system",
