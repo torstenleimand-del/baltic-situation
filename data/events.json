@@ -1,11 +1,10 @@
 {
- "opdateret": "2027-01-02T06:32:53.266Z",
+ "opdateret": "2027-01-02T06:47:11.862Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +12,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
@@ -14322,6 +14321,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-02T00:32:18.148Z"
+    },
+    {
+     "id": "20270102-fragile-new-year-truce-between-ukraine-and-russia-",
+     "ts": "2027-01-02T06:32:00.000Z",
+     "titel": "Fragile New Year truce between Ukraine and Russia comes to an end",
+     "resume": "",
+     "kilde": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFdaVDVESjZGeS1tWnRDOUZfUm4tcnNjVEpNSEpySXpnQ1FCSVU4YTJMRmg5WVBZR25ZblJ3RGFnSHZCRWhmYlJsbF9tUkhMREFZU1dFamZ4eWhBeUMtSHZNSm5wcElyMjJ1bGNNNDY5OTFWS1diS2Q4ZEtoZjRGX1ozMWREd3N6N3hQT3RqSzZ6dnFtLWRaTUl3UmVBSkI3VUhtMDR1aEZNdw?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T06:47:11.651Z"
     }
    ]
   },
@@ -16841,6 +16858,36 @@
    "ogsaa": []
   },
   {
+   "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
+   "ts": "2026-12-19T11:38:00.000Z",
+   "titel": "Gerasimov claims NATO is planning blockade of Russia's Kaliningrad region",
+   "resume": "",
+   "kilde": "AzerNews",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BQk9MMjdabDQ3R3FTdGUyVzJJR0hCeTVIVVhIYTlqc01lYnpRd2loQ0I4QVBmX3BCN1l5ckN3bmNPUlBydGFCeWZ3SDlwOHJmczNkRA?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T13:15:00.796Z",
+   "ogsaa": [
+    {
+     "id": "20261220-nato-has-a-plan-to-neutralize-russian-military-for",
+     "ts": "2026-12-20T10:30:00.000Z",
+     "titel": "NATO has a plan to neutralize Russian military forces in Kaliningrad, said General Tovey",
+     "resume": "",
+     "kilde": "ІА Король Данило",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVPRHBCVHRGNVFDUkM4WGdSMXR1VlVCanZ6VXN3T3JEUzk2c0w4cTdIS0VGdlBybExTUWY5MG5rQzFkWGM0SzdLZXhWVXJxTU5hTGRrNnFfV1ZGQWh6Q3gxT2JHdGYwMEZRLVZQSEJWOWxvSW1nWGJERUdSVEFQdW5xVFhhTDBzWjN1Zk1UWWE0UlFRZEJjYm9zWHRUZWlnemJramtfdGppWDhPeVVuc1ZnRGVvRWJqU1VnSDhxd2lCUERfOGFDR25LVFVfSE5BT3c?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T18:47:46.076Z"
+    }
+   ]
+  },
+  {
    "id": "20261219-ukraina-40-000-ryska-soldater-ska-förstärka-kalini",
    "ts": "2026-12-19T09:58:20.000Z",
    "titel": "Ukraina: 40 000 ryska soldater ska förstärka Kaliningrad",
@@ -16948,67 +16995,6 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T08:27:24.643Z"
-    }
-   ]
-  },
-  {
-   "id": "20261219-russia-says-neighbouring-countries-are-ready-to-ho",
-   "ts": "2026-12-19T06:41:04.000Z",
-   "titel": "Russia says neighbouring countries are ready to host nuclear weapons",
-   "resume": "",
-   "kilde": "Военное дело",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDZjS1ZBT2NMN1lnTllubHg0MWNabEhZdWdZVDUyM055V3Z5MFNkSUcydUtVbjBvb1RYc2JUVW1LQThkX3ZBWHFRNGROVFVEMERxekM1X200MWpTRDZXOG9iRUt3Y2M5eGo1aVNidEE3a3FxZWluaGs4NDFkTk5Qb0RNRFRiZ0w5Ung4UkZIWC1BRE9Xc2NuX0prQ29TOHhLT1ppVjY2M3pDT3VpNGc?oc=5",
-   "zone": "",
-   "scen": [
-    "B"
-   ],
-   "ind": "i7",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T15:47:34.378Z",
-   "ogsaa": []
-  },
-  {
-   "id": "20261219-russland-advarer-nato-om-planer-om-å-blokere-livsl",
-   "ts": "2026-12-19T06:34:24.000Z",
-   "titel": "Russland advarer NATO om planer om å blokere «livslinjen» Kaliningrad.",
-   "resume": "",
-   "kilde": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONENobEtlVFB5Z0swZkhvLTRYWDk0NURwZDA5anRmcjN6azBxcWw2YU13c3ZXcE8tRHVoTXNaVEFydkhzVFEzZVJtQlFReXhzUGQ5SGRwWFl3OUFKSFdrb1RmOWhseVo5d0kxRmdrYnVDSDJhSElxVzVQSHN0bC1McXZwNThpY2kyNmlzcEdwV1dvZw?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.644Z",
-   "ogsaa": [
-    {
-     "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
-     "ts": "2026-12-19T11:38:00.000Z",
-     "titel": "Gerasimov claims NATO is planning blockade of Russia's Kaliningrad region",
-     "resume": "",
-     "kilde": "AzerNews",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BQk9MMjdabDQ3R3FTdGUyVzJJR0hCeTVIVVhIYTlqc01lYnpRd2loQ0I4QVBmX3BCN1l5ckN3bmNPUlBydGFCeWZ3SDlwOHJmczNkRA?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T13:15:00.796Z"
-    },
-    {
-     "id": "20261220-nato-has-a-plan-to-neutralize-russian-military-for",
-     "ts": "2026-12-20T10:30:00.000Z",
-     "titel": "NATO has a plan to neutralize Russian military forces in Kaliningrad, said General Tovey",
-     "resume": "",
-     "kilde": "ІА Король Данило",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVPRHBCVHRGNVFDUkM4WGdSMXR1VlVCanZ6VXN3T3JEUzk2c0w4cTdIS0VGdlBybExTUWY5MG5rQzFkWGM0SzdLZXhWVXJxTU5hTGRrNnFfV1ZGQWh6Q3gxT2JHdGYwMEZRLVZQSEJWOWxvSW1nWGJERUdSVEFQdW5xVFhhTDBzWjN1Zk1UWWE0UlFRZEJjYm9zWHRUZWlnemJramtfdGppWDhPeVVuc1ZnRGVvRWJqU1VnSDhxd2lCUERfOGFDR25LVFVfSE5BT3c?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-20T18:47:46.076Z"
     }
    ]
   }
