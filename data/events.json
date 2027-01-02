@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T11:16:58.647Z",
+ "opdateret": "2027-01-02T11:32:13.104Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
@@ -161,6 +161,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-02T02:02:26.983Z"
+    },
+    {
+     "id": "20270102-finland-joins-natos-integrated-air-and-missile-def",
+     "ts": "2027-01-02T11:16:00.000Z",
+     "titel": "Finland joins NATO's integrated air and missile defense network after Russian missile incident",
+     "resume": "",
+     "kilde": "Hromadske",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2d2cmIybGNUZlVMWG1aUTVrMUk0bXIzdnpFVW5wUmtNV2FoOFZqSG8zYlA1clRmT1dneGlncWt1RU9HRGF0N3BzeW9vZXVLTzBJdVRrUUVEOXg5cXIyT09nSHVUcFp6VFZRSTh0UkpPQ1lmaVFldlgyZlllTzRJSnZFeHBZNmtGMFAwalRYcFZBRmlzV3RHN2htX1V0Ym1RWlNRbnk3NldpLXpVRVVTWFY4V2t4SVNFQmRGSW50TTIzcHBoTzRXbUIzd9IB0AFBVV95cUxQeGdpNko0TTMxd3lrbGU2NjV1cjJtQk5qeElNSE14U21DNE54c2FaLVhIc2pHTUtVaHU3dFNyVFl1NFFRSzJNazV5UWlLdHIwVzlyZ0xHS190UDFFNkU0d1M3UUlFdEFaeU9NeHJrNlNjbGFBMWpZckNST2VxazViUzV2Y3BtZnhHWlhhZkhKaDBid3hKMllpeTdwdGZ4bjBGbTJjWDY0VEtBaEFaaVBOejYzNnM1YUlJSl8tZFRtZDBiUkg0OWdXVXhydVBsaV9Q?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T11:32:12.846Z"
     }
    ]
   },
