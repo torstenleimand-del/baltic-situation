@@ -1,11 +1,11 @@
 {
- "opdateret": "2027-01-02T09:02:47.856Z",
+ "opdateret": "2027-01-02T09:16:36.911Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -16931,21 +16931,6 @@
      "tilfoejet": "2026-12-19T13:15:00.796Z"
     }
    ]
-  },
-  {
-   "id": "20261219-a-russianpolish-deescalation-deal-is-the-key-to-av",
-   "ts": "2026-12-19T09:13:00.000Z",
-   "titel": "A Russian-Polish De-Escalation Deal Is The Key To Averting A NATO Invasion Of Kaliningrad",
-   "resume": "",
-   "kilde": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Od2VwSElxUWVZak9KdVhibk15WUdWbjdmYVRxWjhvZTF0UzJhMEQ1MDUyc2x0d3lrY3Mw?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T09:40:58.024Z",
-   "ogsaa": []
   }
  ]
 }
