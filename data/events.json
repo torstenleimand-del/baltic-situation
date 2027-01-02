@@ -1,10 +1,11 @@
 {
- "opdateret": "2027-01-02T02:02:27.313Z",
+ "opdateret": "2027-01-02T02:17:19.353Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -886,6 +887,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T15:03:33.427Z"
+    },
+    {
+     "id": "20270101-president-of-finland-voiced-forecast-regarding-the",
+     "ts": "2027-01-01T14:52:00.000Z",
+     "titel": "President of Finland voiced forecast regarding the end of the war in Ukraine",
+     "resume": "",
+     "kilde": "Курс України",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHR4UVdYMW9JM0V5a29RNDUzRXgzd1pHdjA3TWVwVW1TaXJWOHl0Qmh3MGFJcHJqM0ZDR0pKa0dYZ2pGT25zRU9NWG42b1lFN3lkQURWcHRTYmtCZ24xcEw1QnhFVHloZUVDbGNUUVJEVXFWOWdzZ3RYREU1WXZxd1lrMHRiNHJLXzlWbGh3QVhYd19vR2tUOE00NHlvZkV4X0hHMXpOd0pmODJMN3R0UFJB?oc=5",
+     "zone": "finland",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T02:17:18.991Z"
     },
     {
      "id": "20270101-finlands-stubb-sees-no-quick-end-to-russias-war-in",
