@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T14:32:30.104Z",
+ "opdateret": "2027-01-02T14:46:59.348Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -16917,6 +16917,20 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-19T19:32:20.169Z"
+    },
+    {
+     "id": "20261220-why-is-russia-flying-an124-and-il76-cargo-planes-i",
+     "ts": "2026-12-20T02:08:10.000Z",
+     "titel": "Why is Russia flying An-124 and Il-76 cargo planes into Kaliningrad? What is known about the airlift",
+     "resume": "",
+     "kilde": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkxkbjhwc3lIamZHY01hM2l4SFNaOWt3NW1jczAwcnY2TlZGQ045Z0hEV3hKZGQ4QUptQXpKOXpvRlBuaVFtVlZPckJiczZ5cGtEem1hU0FabjQwbVg0OHJnYWU0dmg3Zm40Z3BPakx5QlBtMFB4WW1tMWZUanBUN2JVcEZhS0w3M1NQOFpKdGl3QVFJd0pXNjB4Qllpa0pENnVuRHBESjVsdlJucFpKWG8tbjFzeU54QkZhcFFB?oc=5",
+     "zone": "kaliningrad",
+     "scen": [],
+     "ind": "",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-20T02:17:40.046Z"
     }
    ]
   },
@@ -16934,36 +16948,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-19T15:02:40.512Z",
    "ogsaa": []
-  },
-  {
-   "id": "20261219-russia-is-flying-mystery-cargo-into-kaliningradand",
-   "ts": "2026-12-19T14:35:27.000Z",
-   "titel": "Russia Is Flying Mystery Cargo Into Kaliningrad—and Its Giant An-124 Is Returning Empty",
-   "resume": "",
-   "kilde": "UNITED24 Media",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPek5NNDNiQ0tGUUhjanpjVXptQzRId3Y4UkYzazM0ZFNzaTFjTVk3N2Y3MjZoYkRvWUgzcGZOQzNoLVRLRVBjb0l4VXFtOElHQkJHNmZLUEU4UGtYcUJQR2RCMWVCbXdvZWhuWkxWYkFERzlJSU90SkVwYl9mVEJqLU9OQldHM2FxQ1dseG0td0lOcHJzcGdPUGo5ZXNsM21sRHRTcGpEelBwVzJkcjlwNHRUZUFmVWszYkRPV0xMOGRPVFc4SXJGWmxTajJ6QW8?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T14:47:06.229Z",
-   "ogsaa": [
-    {
-     "id": "20261220-why-is-russia-flying-an124-and-il76-cargo-planes-i",
-     "ts": "2026-12-20T02:08:10.000Z",
-     "titel": "Why is Russia flying An-124 and Il-76 cargo planes into Kaliningrad? What is known about the airlift",
-     "resume": "",
-     "kilde": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkxkbjhwc3lIamZHY01hM2l4SFNaOWt3NW1jczAwcnY2TlZGQ045Z0hEV3hKZGQ4QUptQXpKOXpvRlBuaVFtVlZPckJiczZ5cGtEem1hU0FabjQwbVg0OHJnYWU0dmg3Zm40Z3BPakx5QlBtMFB4WW1tMWZUanBUN2JVcEZhS0w3M1NQOFpKdGl3QVFJd0pXNjB4Qllpa0pENnVuRHBESjVsdlJucFpKWG8tbjFzeU54QkZhcFFB?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-20T02:17:40.046Z"
-    }
-   ]
   }
  ]
 }
