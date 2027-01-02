@@ -1,12 +1,11 @@
 {
- "opdateret": "2027-01-02T05:02:45.443Z",
+ "opdateret": "2027-01-02T05:18:38.974Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -16402,6 +16401,42 @@
    ]
   },
   {
+   "id": "20261220-20-russian-heavy-transport-planes-land-in-kalining",
+   "ts": "2026-12-20T09:31:18.000Z",
+   "titel": "20 Russian heavy transport planes land in Kaliningrad in 4 days amid NATO tensions",
+   "resume": "",
+   "kilde": "Bankingnews",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb2VvZlNpODExLWhRUjZpV1JtYWhnaWtjZmZXbFFIVU01WXpMcjkzaDFlRk1ldXVNeEVOaE9qcUdHOHJHYzVEYTNhdU9pclFyeElTQUo0aFFtZDZHY0FiQ3p1SjNOZjdQdFFMaVV2cVY2NzFOUlZTNHY3WU52NjBRUWhSQTIxb05qd2ItU0s0ajRHT21iaUk0VUNBSXA5VzlMenh0elJnNGIzbkRzZER1U3FYenRRRjFkb1VjcmJ1TTZsY05TLWV5V0VSMm9oZw?oc=5",
+   "zone": "kaliningrad",
+   "scen": [
+    "B",
+    "C"
+   ],
+   "ind": "i1",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T10:02:28.753Z",
+   "ogsaa": [
+    {
+     "id": "20261221-russian-military-flights-to-kaliningrad-surge-amid",
+     "ts": "2026-12-21T20:04:23.000Z",
+     "titel": "Russian Military Flights to Kaliningrad Surge Amid Buildup Plans",
+     "resume": "",
+     "kilde": "Kyiv Post",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLTnk1cEd1dVEwbVJwWmF3ZjM3YUJiMmo3U1hwcEEzejZWN0VGWDhTSVBJRTd3QlB1ODBtSkRIWU9GT2Nsb3U5U2tsVQ?oc=5",
+     "zone": "kaliningrad",
+     "scen": [
+      "B",
+      "C"
+     ],
+     "ind": "i1",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2026-12-21T20:17:29.977Z"
+    }
+   ]
+  },
+  {
    "id": "20261220-insatsstyrkan-i-nattlig-räd-mot-rysskopplat-fartyg",
    "ts": "2026-12-20T09:03:46.000Z",
    "titel": "Insatsstyrkan i nattlig räd mot rysskopplat fartyg vid Gotland",
@@ -16919,101 +16954,19 @@
    "ogsaa": []
   },
   {
-   "ind": "i1",
-   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
-   "resume": "Kreml styrker den militære tilstedeværelse i eksklaven, og nabolandene frygter en konfrontation.",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Putin begynder at forstærke Kaliningrad",
-   "ts": "2026-12-19T05:10:00Z",
-   "url": "",
-   "zone": "kaliningrad",
-   "id": "20261219-kaliningrad-fortify",
-   "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "id": "20261219-russia-flies-20-transport-aircraft-into-kaliningra",
-   "ts": "2026-12-19T05:07:44.000Z",
-   "titel": "Russia Flies 20 Transport Aircraft Into Kaliningrad in Four Days",
-   "resume": "",
-   "kilde": "Envanter Medya",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeGtqclVTYXR5VUxNTG5NbHJjMVZpN0lkRElLT1cwUU9VVEpHUkdRMHk5TE1ZbHo3LWRMSEJqNzhoSDlEdUxsQ2FQSVZlWkQ4M29lZG1Nb212ZVdHa09aSEdDSHVSSG9XcUNlU1hhNFZrazg3eXhFY2ZMb3NPYmwwbFN6a18zMlE?oc=5",
-   "zone": "kaliningrad",
-   "scen": [
-    "B",
-    "C"
-   ],
-   "ind": "i1",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T08:27:24.643Z",
-   "ogsaa": [
-    {
-     "id": "20261220-20-russian-heavy-transport-planes-land-in-kalining",
-     "ts": "2026-12-20T09:31:18.000Z",
-     "titel": "20 Russian heavy transport planes land in Kaliningrad in 4 days amid NATO tensions",
-     "resume": "",
-     "kilde": "Bankingnews",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb2VvZlNpODExLWhRUjZpV1JtYWhnaWtjZmZXbFFIVU01WXpMcjkzaDFlRk1ldXVNeEVOaE9qcUdHOHJHYzVEYTNhdU9pclFyeElTQUo0aFFtZDZHY0FiQ3p1SjNOZjdQdFFMaVV2cVY2NzFOUlZTNHY3WU52NjBRUWhSQTIxb05qd2ItU0s0ajRHT21iaUk0VUNBSXA5VzlMenh0elJnNGIzbkRzZER1U3FYenRRRjFkb1VjcmJ1TTZsY05TLWV5V0VSMm9oZw?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-20T10:02:28.753Z"
-    },
-    {
-     "id": "20261221-russian-military-flights-to-kaliningrad-surge-amid",
-     "ts": "2026-12-21T20:04:23.000Z",
-     "titel": "Russian Military Flights to Kaliningrad Surge Amid Buildup Plans",
-     "resume": "",
-     "kilde": "Kyiv Post",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLTnk1cEd1dVEwbVJwWmF3ZjM3YUJiMmo3U1hwcEEzejZWN0VGWDhTSVBJRTd3QlB1ODBtSkRIWU9GT2Nsb3U5U2tsVQ?oc=5",
-     "zone": "kaliningrad",
-     "scen": [
-      "B",
-      "C"
-     ],
-     "ind": "i1",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-21T20:17:29.977Z"
-    }
-   ]
-  },
-  {
-   "id": "20261219-russia-warns-nato-about-plans-to-blockade-the-life",
-   "ts": "2026-12-19T05:05:31.000Z",
-   "titel": "Russia warns NATO about plans to blockade the \"lifeline\" Kaliningrad.",
+   "id": "20261219-russland-advarer-nato-om-planer-om-å-blokere-livsl",
+   "ts": "2026-12-19T06:34:24.000Z",
+   "titel": "Russland advarer NATO om planer om å blokere «livslinjen» Kaliningrad.",
    "resume": "",
    "kilde": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXFoNnpyVkw2dUcwbVBhUWpCd0pnbG5QV05QWWVacDVqcHM4RllROHRoc2dtenJvbXpROXpVV2ZUOXJTay1aZWVrdFl1SXozcWxZX2ZwWTB3cWNfVlZhRVVMNHJZZ1pPLTd0VFU4a0tnRmJ4dG54NEo4dmdDOFRYM2dIOWpaUndDX0tpYzFPRUgzUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONENobEtlVFB5Z0swZkhvLTRYWDk0NURwZDA5anRmcjN6azBxcWw2YU13c3ZXcE8tRHVoTXNaVEFydkhzVFEzZVJtQlFReXhzUGQ5SGRwWFl3OUFKSFdrb1RmOWhseVo5d0kxRmdrYnVDSDJhSElxVzVQSHN0bC1McXZwNThpY2kyNmlzcEdwV1dvZw?oc=5",
    "zone": "kaliningrad",
    "scen": [],
    "ind": "",
    "sikkerhed": "ubekræftet",
    "via": "Google News",
-   "tilfoejet": "2026-12-20T03:32:04.927Z",
+   "tilfoejet": "2026-12-19T08:27:24.644Z",
    "ogsaa": [
-    {
-     "id": "20261219-russland-advarer-nato-om-planer-om-å-blokere-livsl",
-     "ts": "2026-12-19T06:34:24.000Z",
-     "titel": "Russland advarer NATO om planer om å blokere «livslinjen» Kaliningrad.",
-     "resume": "",
-     "kilde": "Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONENobEtlVFB5Z0swZkhvLTRYWDk0NURwZDA5anRmcjN6azBxcWw2YU13c3ZXcE8tRHVoTXNaVEFydkhzVFEzZVJtQlFReXhzUGQ5SGRwWFl3OUFKSFdrb1RmOWhseVo5d0kxRmdrYnVDSDJhSElxVzVQSHN0bC1McXZwNThpY2kyNmlzcEdwV1dvZw?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T08:27:24.644Z"
-    },
     {
      "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
      "ts": "2026-12-19T11:38:00.000Z",
