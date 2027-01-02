@@ -1,7 +1,8 @@
 {
- "opdateret": "2027-01-02T00:02:37.587Z",
+ "opdateret": "2027-01-02T00:17:22.767Z",
  "kilder": [
   "Google News",
+  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
@@ -14,7 +15,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270101-финляндия-присоединилась-к-системе-наблюдения-за-в",
@@ -2773,6 +2774,24 @@
      "sikkerhed": "ubekræftet",
      "via": "AIS",
      "tilfoejet": "2027-01-01T00:17:59.181Z",
+     "type": "data"
+    },
+    {
+     "id": "20261230-4-skibe-fra-skyggeflåden-eller-sanktionslisterne-p",
+     "ts": "2026-12-30T22:59:00Z",
+     "titel": "4 skibe fra skyggeflåden eller sanktionslisterne passerede Bornholm 30. december",
+     "resume": "BIRUNI (Panama, 31 km fra øen, mod BALTIIC SEA/// TBA); MT SAURI (Cameroun, 32 km fra øen, mod GULF OF FINLAND); ABRIL (Rusland, 32 km fra øen, mod PRIMORSK); TIRAL (Sierra Leone, 37 km fra øen, mod SINGAPORE). I alt 21 skibe fra listerne i danske farvande. Fra Søfartsstyrelsens AIS-data, ca. 3 døgn forsinket.",
+     "kilde": "Søfartsstyrelsen AIS (måling)",
+     "url": "https://www.opensanctions.org/#dma-bornholm-2026-12-30",
+     "zone": "bornholm",
+     "scen": [
+      "A",
+      "E"
+     ],
+     "ind": "i9",
+     "sikkerhed": "ubekræftet",
+     "via": "AIS",
+     "tilfoejet": "2027-01-02T00:17:22.569Z",
      "type": "data"
     }
    ]
@@ -16974,24 +16993,6 @@
    "url": "https://carnegieendowment.org/research/2026/12/how-russias-shadow-war-undermines-the-trump-administrations-goals-in-europe",
    "zone": "ostersoen",
    "id": "20261218-carnegie-eskorte",
-   "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "ind": "",
-   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
-   "resume": "Efter at tre russiske krydsermissiler styrtede ned i Polen i november, presser Warszawa på for mere amerikansk støtte.",
-   "scen": [
-    "B",
-    "D"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Polen forbereder sig på mulig kamp på Natos østflanke",
-   "ts": "2026-12-19T00:10:00Z",
-   "url": "",
-   "zone": "suwalki",
-   "id": "20261219-polen-oestflanke",
    "via": "Claude",
    "ogsaa": []
   }
