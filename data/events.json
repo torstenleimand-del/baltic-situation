@@ -1,11 +1,11 @@
 {
- "opdateret": "2027-01-02T09:47:12.973Z",
+ "opdateret": "2027-01-02T10:02:28.599Z",
  "kilder": [
   "Google News",
-  "GDELT",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
+  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "0 nye hændelser",
+ "note": "1 nye hændelser",
  "events": [
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
@@ -14354,6 +14354,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-02T06:47:11.651Z"
+    },
+    {
+     "id": "20270102-ukraine-invasion-day-1773-thousands-of-ceasefire-v",
+     "ts": "2027-01-02T09:32:56.000Z",
+     "titel": "Ukraine Invasion Day 1,773: Thousands of ceasefire violations reported",
+     "resume": "",
+     "kilde": "Daily Kos",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1STTJEdTY0dzY3Qm4yQzVaNFlPRURUNzJxWUNiWmY1WGtHUzlEalFGZXVucGpQQUZQakVSRmdDZG1zT1VTU0xEWXk5X1g4QlhPNXBzeWF3RVBzUTBMVDE0OTB3SEpCaXhkYlJrYWliVDBsV2Nya0E?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T10:02:28.237Z"
     }
    ]
   },
@@ -16873,6 +16891,21 @@
    "ogsaa": []
   },
   {
+   "id": "20261219-russia-has-transferred-most-of-its-forces-from-kal",
+   "ts": "2026-12-19T12:05:00.000Z",
+   "titel": "Russia Has Transferred Most of Its Forces From Kaliningrad to Ukraine, Where They Are Being Destroyed — Lithuanian Foreign Minister",
+   "resume": "",
+   "kilde": "uatv.ua",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkxJcl9DWVRtN2Y3UzU0UEhYQXp3Um5VdFd3cGNKU2trQ2ZzNVgzQnIwdE5ScC1taTIxWWV2YkRraUlMZGZiYXk3bm5tVGV3dmpGMVNIYXV2X1JGY190UE5BWWxDR0FSaS15MW1yS2ZUWkxNeUJCLTBKaUFjSTgxUnBNMlFHcW8xanJDWWhLSTR6TzF4Z2RQaHcxdVhEdTM2VExEc1FJMTY5czFhZ0s1NzB1b2RYOHE4V2NVd19fQWtzVWV2NVA2dGI1aGNGM2xvMk5HaTJqRjFQdzZ0dk5HTHNn?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-19T13:15:00.796Z",
+   "ogsaa": []
+  },
+  {
    "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
    "ts": "2026-12-19T11:38:00.000Z",
    "titel": "Gerasimov claims NATO is planning blockade of Russia's Kaliningrad region",
@@ -16899,36 +16932,6 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2026-12-20T18:47:46.076Z"
-    }
-   ]
-  },
-  {
-   "id": "20261219-ukraina-40-000-ryska-soldater-ska-förstärka-kalini",
-   "ts": "2026-12-19T09:58:20.000Z",
-   "titel": "Ukraina: 40 000 ryska soldater ska förstärka Kaliningrad",
-   "resume": "",
-   "kilde": "https://morgonbladet.se/",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXF3VDdQMWxvSk9vc0hNMzBKSUp2Nnd6YjdLaUQ1S1NYTWNnT1dLeWJXT3A4dkRkcmppZTgxVzNmTnNzTlNuY2x5UDR5NU96ZVQ0YjBFeUhuSVpYcDFuNDhWZnhzclRqVGs2Z1BPWE5jLTVOT1cySkFMNmVra3hQLXZlUzBrYUdfZzJVUUN6Skw?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T13:15:00.800Z",
-   "ogsaa": [
-    {
-     "id": "20261219-russia-has-transferred-most-of-its-forces-from-kal",
-     "ts": "2026-12-19T12:05:00.000Z",
-     "titel": "Russia Has Transferred Most of Its Forces From Kaliningrad to Ukraine, Where They Are Being Destroyed — Lithuanian Foreign Minister",
-     "resume": "",
-     "kilde": "uatv.ua",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkxJcl9DWVRtN2Y3UzU0UEhYQXp3Um5VdFd3cGNKU2trQ2ZzNVgzQnIwdE5ScC1taTIxWWV2YkRraUlMZGZiYXk3bm5tVGV3dmpGMVNIYXV2X1JGY190UE5BWWxDR0FSaS15MW1yS2ZUWkxNeUJCLTBKaUFjSTgxUnBNMlFHcW8xanJDWWhLSTR6TzF4Z2RQaHcxdVhEdTM2VExEc1FJMTY5czFhZ0s1NzB1b2RYOHE4V2NVd19fQWtzVWV2NVA2dGI1aGNGM2xvMk5HaTJqRjFQdzZ0dk5HTHNn?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T13:15:00.796Z"
     }
    ]
   }
