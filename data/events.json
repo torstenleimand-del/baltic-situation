@@ -1,11 +1,10 @@
 {
- "opdateret": "2027-01-02T02:17:19.353Z",
+ "opdateret": "2027-01-02T02:32:33.801Z",
  "kilder": [
   "Google News",
   "DR Indland",
   "DR Udland",
   "TV2 Bornholm",
-  "ERR News",
   "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
@@ -14193,6 +14192,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-01T15:03:33.427Z"
+    },
+    {
+     "id": "20270101-ukrainerussia-war-latest-kyiv-and-moscow-accuse-ea",
+     "ts": "2027-01-01T16:01:23.000Z",
+     "titel": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year",
+     "resume": "",
+     "kilde": "Yahoo News Canada",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tTFJ2a1NpSFNCRExQNjFrMmZwYU9FZXVPa3loM3BQdDB0dmM2OEpmNUtZWFV6eldLTC12ZExxUzdKRDNPRm5VQ01XbjBWUm01MVNDSkp0Q0NRUjVRcUJPN2FPeF9MT3hpcjlVcEduTEpISHA5UWF3VnVmRmM?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T02:32:33.445Z"
     },
     {
      "id": "20270101-finland-joins-nato-joint-air-defence-network-after",
