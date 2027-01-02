@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T11:32:13.104Z",
+ "opdateret": "2027-01-02T11:46:58.919Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -13,7 +13,7 @@
   "NAVTEX",
   "AIS"
  ],
- "note": "1 nye hændelser",
+ "note": "0 nye hændelser",
  "events": [
   {
    "id": "20270102-nyheder-dansk-erhverv-efterlyser-mere-hjælp-til-mi",
@@ -16480,6 +16480,21 @@
    ]
   },
   {
+   "id": "20261220-nato-has-a-plan-to-neutralize-russian-military-for",
+   "ts": "2026-12-20T10:30:00.000Z",
+   "titel": "NATO has a plan to neutralize Russian military forces in Kaliningrad, said General Tovey",
+   "resume": "",
+   "kilde": "ІА Король Данило",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVPRHBCVHRGNVFDUkM4WGdSMXR1VlVCanZ6VXN3T3JEUzk2c0w4cTdIS0VGdlBybExTUWY5MG5rQzFkWGM0SzdLZXhWVXJxTU5hTGRrNnFfV1ZGQWh6Q3gxT2JHdGYwMEZRLVZQSEJWOWxvSW1nWGJERUdSVEFQdW5xVFhhTDBzWjN1Zk1UWWE0UlFRZEJjYm9zWHRUZWlnemJramtfdGppWDhPeVVuc1ZnRGVvRWJqU1VnSDhxd2lCUERfOGFDR25LVFVfSE5BT3c?oc=5",
+   "zone": "kaliningrad",
+   "scen": [],
+   "ind": "",
+   "sikkerhed": "ubekræftet",
+   "via": "Google News",
+   "tilfoejet": "2026-12-20T18:47:46.076Z",
+   "ogsaa": []
+  },
+  {
    "id": "20261220-20-russian-heavy-transport-planes-land-in-kalining",
    "ts": "2026-12-20T09:31:18.000Z",
    "titel": "20 Russian heavy transport planes land in Kaliningrad in 4 days amid NATO tensions",
@@ -16918,36 +16933,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-19T13:15:00.796Z",
    "ogsaa": []
-  },
-  {
-   "id": "20261219-gerasimov-claims-nato-is-planning-blockade-of-russ",
-   "ts": "2026-12-19T11:38:00.000Z",
-   "titel": "Gerasimov claims NATO is planning blockade of Russia's Kaliningrad region",
-   "resume": "",
-   "kilde": "AzerNews",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BQk9MMjdabDQ3R3FTdGUyVzJJR0hCeTVIVVhIYTlqc01lYnpRd2loQ0I4QVBmX3BCN1l5ckN3bmNPUlBydGFCeWZ3SDlwOHJmczNkRA?oc=5",
-   "zone": "kaliningrad",
-   "scen": [],
-   "ind": "",
-   "sikkerhed": "ubekræftet",
-   "via": "Google News",
-   "tilfoejet": "2026-12-19T13:15:00.796Z",
-   "ogsaa": [
-    {
-     "id": "20261220-nato-has-a-plan-to-neutralize-russian-military-for",
-     "ts": "2026-12-20T10:30:00.000Z",
-     "titel": "NATO has a plan to neutralize Russian military forces in Kaliningrad, said General Tovey",
-     "resume": "",
-     "kilde": "ІА Король Данило",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVPRHBCVHRGNVFDUkM4WGdSMXR1VlVCanZ6VXN3T3JEUzk2c0w4cTdIS0VGdlBybExTUWY5MG5rQzFkWGM0SzdLZXhWVXJxTU5hTGRrNnFfV1ZGQWh6Q3gxT2JHdGYwMEZRLVZQSEJWOWxvSW1nWGJERUdSVEFQdW5xVFhhTDBzWjN1Zk1UWWE0UlFRZEJjYm9zWHRUZWlnemJramtfdGppWDhPeVVuc1ZnRGVvRWJqU1VnSDhxd2lCUERfOGFDR25LVFVfSE5BT3c?oc=5",
-     "zone": "kaliningrad",
-     "scen": [],
-     "ind": "",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-20T18:47:46.076Z"
-    }
-   ]
   }
  ]
 }
