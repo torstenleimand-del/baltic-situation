@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T07:16:53.494Z",
+ "opdateret": "2027-01-02T07:33:01.938Z",
  "kilder": [
   "Google News",
   "GDELT",
@@ -7,7 +7,6 @@
   "DR Udland",
   "TV2 Bornholm",
   "ERR News",
-  "LRT English",
   "SVT Nyheter",
   "Estlands forsvar",
   "Militær kilde",
@@ -16948,57 +16947,6 @@
    "via": "Google News",
    "tilfoejet": "2026-12-19T13:18:56.689Z",
    "ogsaa": []
-  },
-  {
-   "ind": "",
-   "kilde": "Caspian Post",
-   "resume": "Letland risikerer at miste vigtige transitforbindelser til Kasakhstan og Usbekistan, hvis landet beslutter at lukke grænsen til Rusland.",
-   "scen": [
-    "A"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:17:24Z",
-   "titel": "Letland overvejer at lukke grænsen til Rusland",
-   "ts": "2026-12-19T07:23:00Z",
-   "url": "https://caspianpost.com/regions/latvia-risks-losing-transit-ties-with-kazakhstan-uzbekistan-over-russian-border-closure",
-   "zone": "riga",
-   "id": "20261219-letland-graenselukning",
-   "via": "Claude",
-   "ogsaa": []
-  },
-  {
-   "ind": "i7",
-   "kilde": "Nyhedssøgning (udgiver ikke angivet)",
-   "resume": "Moskva fremlægger seks militære prioriteter, herunder flere atommissiler og droneenheder.",
-   "scen": [
-    "B"
-   ],
-   "sikkerhed": "ubekræftet",
-   "tilfoejet": "2026-12-19T08:15:00Z",
-   "titel": "Rusland advarer om Nato-krig inden 2030 og styrker atom- og droneenheder",
-   "ts": "2026-12-19T07:23:00Z",
-   "url": "",
-   "zone": "",
-   "id": "20261219-rusland-nato-2030",
-   "via": "Claude",
-   "ogsaa": [
-    {
-     "id": "20261219-russia-warns-of-nato-war-by-2030-sets-six-prioriti",
-     "ts": "2026-12-19T07:24:00.000Z",
-     "titel": "Russia warns of Nato war by 2030; sets six priorities, boosts nuclear and drone forces",
-     "resume": "",
-     "kilde": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdU9SOFZQenNUTmxOUno0eHpDNmZZX0pHS1ZsSWhldWdDVHlfXzNFbmF3NWctdVlOSkhuSkVfM2RlQXllRjJoX3VCSDNkN1BJQ2FEVUstMTVfY2VMM3JfS1hXYWNOanU3blQ0a1ptRDNHY2N4MFFzcXdZaTROY3NkTjNlVkNBY3o3aEUyZEJQRHVrUFIwOGo4aDNnMHRWRzJRRnU3V3JtVndyamNJWldiWUpvb2tWWEJLaW5adTdWb2NfRU5aWGJkb0xPU2NOVGJrcWtqOUxfRFFyT2RmRzFiU1FMcWpkd3lYOGVEX1lITGpoUXVmMkVfX2I1aljSAYICQVVfeXFMTmxRbUxTVHctSDZLVEQ1ZnlUOXJTM3VDaVlra3pLY0VWN0NIWGY2VmYwUEZGUkNYMHF0OUlPUjh6bU9rS0NUVEFPYmVWRWJwYm9RN1Q0cXp2WmxycWFKYjNjV0cyZFFCTVdBN1loMjd3YlE1WWJPa0V3eXhtazE0eFhUUXY4NUduYmcyc3BWYl9aRi1QNXhHQ1Y2bEVTMEdGaUlGWkhaUElaNzhJZFZYN3ktbm4wRF9aS1ktTUtfUG9tMGtFMVljdTdSRWM0R25xc3VXNDlUZVc0Q3B1M2tMSlVKNGs1MTNNYmxYemxsb3pMSWhVaUliWHROWmJPN3ZUSTdn?oc=5",
-     "zone": "",
-     "scen": [
-      "B"
-     ],
-     "ind": "i7",
-     "sikkerhed": "ubekræftet",
-     "via": "Google News",
-     "tilfoejet": "2026-12-19T08:27:24.643Z"
-    }
-   ]
   }
  ]
 }
