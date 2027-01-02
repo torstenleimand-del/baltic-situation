@@ -1,5 +1,5 @@
 {
- "opdateret": "2027-01-02T13:17:03.079Z",
+ "opdateret": "2027-01-02T13:32:12.457Z",
  "kilder": [
   "Google News",
   "DR Indland",
@@ -14412,6 +14412,24 @@
      "sikkerhed": "ubekræftet",
      "via": "Google News",
      "tilfoejet": "2027-01-02T06:47:11.651Z"
+    },
+    {
+     "id": "20270102-ukrainerussia-war-latest-putins-forces-strike-ship",
+     "ts": "2027-01-02T08:54:12.000Z",
+     "titel": "Ukraine-Russia war latest: Putin’s forces strike ‘ship carrying military cargo’ in Black Sea after New Year truce ends",
+     "resume": "",
+     "kilde": "Yahoo News UK",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vdkNkQTJJVmVtWEY1czFDcWxaT2R2QjBUWUxSZ3pDY1hsYm82UDV3R1hXcmprNGx2dzhjWkw1UmpaV0ZWN0Fya2pjNDRyaC1VLWNyYi1LZkZzV3JqemJPd3ZuOVZRZnhpbWtkQm1HNUJqTDdacmdNYTVWeHY?oc=5",
+     "zone": "",
+     "scen": [
+      "C",
+      "D",
+      "F"
+     ],
+     "ind": "i3",
+     "sikkerhed": "ubekræftet",
+     "via": "Google News",
+     "tilfoejet": "2027-01-02T13:32:12.185Z"
     },
     {
      "id": "20270102-finland-joins-natos-air-defense-network-after-down",
